@@ -1,0 +1,84 @@
+import { FACT_LABEL, type Parsed } from "../core/facts.ts";
+import { tidy, type Result, type TwinResult, type Verdict } from "../core/check.ts";
+import type { Language } from "../core/languages.ts";
+
+export const VERDICT: Record<Verdict, string> = { lost: "Lost", suspect: "Suspect", clear: "No loss found" };
+export const Badge = ({ v }: { v: Verdict }) => <span className={`badge ${v}`}>{VERDICT[v]}</span>;
+
+/** The instruction with every fact the rules found marked, and the rest reported as unchecked. */
+export function Facts({ parsed }: { parsed: Parsed }) {
+  const out = [];
+  let at = 0;
+  for (const f of parsed.facts) {
+    out.push(parsed.text.slice(at, f.start), <mark key={f.start} title={FACT_LABEL[f.type]}>{f.text}<small>{FACT_LABEL[f.type]}</small></mark>);
+    at = f.end;
+  }
+  out.push(parsed.text.slice(at));
+  return (
+    <div className="facts">
+      <p className="marked">{out}</p>
+      {parsed.unchecked.length > 0 && (
+        <p className="unchecked"><strong>Not checked:</strong> {parsed.unchecked.map((u) => `“${u}”`).join(", ")}. No rule covers this wording, so treat it as unknown.</p>
+      )}
+    </div>
+  );
+}
+
+/** Marks the changed words. A twin has the same text as the original up to the changed fact. */
+export function Changed({ text, start, value }: { text: string; start: number; value: string }) {
+  return <>{text.slice(0, start)}<b className="chg">{text.slice(start, start + value.length)}</b>{text.slice(start + value.length)}</>;
+}
+
+export function Proof({ result, twin, lang }: { result: Result; twin: TwinResult; lang?: Language }) {
+  const start = result.parsed.facts[twin.fact].start;
+  const name = lang?.name ?? "Translation";
+  const side = (english: string, value: string, output: string) => (
+    <div className="side">
+      <div className="eng"><span className="cap">English</span><p><Changed text={english} start={start} value={value} /></p></div>
+      <div className="out"><span className="cap">{name}</span><p lang={lang?.code} dir={lang?.dir ?? "auto"}>{output}</p></div>
+    </div>
+  );
+  return (
+    <figure className={`proof ${twin.identical ? "same" : "diff"}`}>
+      <div className="pair">
+        {side(result.source, twin.from, result.output)}
+        {side(twin.text, twin.to, twin.output)}
+        <span className="join" aria-hidden="true">{twin.identical ? "=" : "≠"}</span>
+      </div>
+      <figcaption>
+        {twin.identical
+          ? <>The English differs. The translations are identical, all {[...tidy(twin.output)].length} characters. A reader cannot tell which instruction they were given.</>
+          : <>The two translations differ, so this detail had some effect. That does not show that either one is right.</>}
+      </figcaption>
+    </figure>
+  );
+}
+
+export function headline(r: Result, lang?: Language): string {
+  const name = lang?.name ?? "the translation";
+  const lost = r.twins.find((t) => t.identical);
+  if (lost) return `“${lost.from}” and “${lost.to}” come out the same in ${name}`;
+  if (r.verdict === "suspect") return `Something may be missing in ${name}`;
+  return "Each change we tried gave a different translation";
+}
+
+export function TwinTable({ twins, lang }: { twins: TwinResult[]; lang?: Language }) {
+  return (
+    <div className="scroll">
+      <table>
+        <thead><tr><th>Detail</th><th>Changed from</th><th>To</th><th>Translation after the change</th><th>Compared</th></tr></thead>
+        <tbody>
+          {twins.map((t) => (
+            <tr key={t.text}>
+              <td>{FACT_LABEL[t.type]}</td><td>{t.from}</td><td>{t.to}</td>
+              <td lang={lang?.code} dir={lang?.dir ?? "auto"}>{t.output}</td>
+              <td>{t.identical ? <b className="lost-text">Identical</b> : "Different"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+export const problem = (e: unknown) => (e instanceof Error ? e.message : "Something went wrong");

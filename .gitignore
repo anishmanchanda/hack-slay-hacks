@@ -1,0 +1,12 @@
+node_modules
+.npm-cache
+.home
+dist
+public/models
+test-results
+playwright-report
+*.log
+.DS_Store
+.venv
+.cache
+__pycache__

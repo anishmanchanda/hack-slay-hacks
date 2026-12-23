@@ -1,0 +1,48 @@
+{
+  "name": "lost-dose",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@anylang/bergamot-wasm": "0.0.3",
+    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.1",
+    "@fontsource-variable/noto-sans-arabic": "5.3.1",
+    "@fontsource-variable/noto-sans-bengali": "5.3.1",
+    "@fontsource-variable/noto-sans-devanagari": "5.3.2",
+    "@fontsource-variable/noto-sans-sc": "5.3.2",
+    "@fontsource-variable/noto-sans-tamil": "5.3.1",
+    "@langle/mt-ar-en": "2026.1211.0",
+    "@langle/mt-en-ar": "2026.1125.0",
+    "@langle/mt-en-bn": "2026.1207.0",
+    "@langle/mt-en-es": "2026.1125.0",
+    "@langle/mt-en-hi": "2026.1125.0",
+    "@langle/mt-en-ta": "2026.1207.0",
+    "@langle/mt-en-ur": "2026.1207.0",
+    "@langle/mt-en-vi": "2026.1206.0",
+    "@langle/mt-en-zh": "2026.1125.0",
+    "@langle/mt-es-en": "2026.1125.0",
+    "@langle/mt-zh-en": "2026.1207.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "testset": "node scripts/testset.ts",
+    "benchmark": "node scripts/benchmark.ts",
+    "test": "vitest run"
+  }
+}

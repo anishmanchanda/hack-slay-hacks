@@ -1,0 +1,3820 @@
+{
+ "lang": "vi",
+ "items": [
+  {
+   "source": "Take one tablet once a day.",
+   "output": "Uống một viên mỗi ngày một lần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a day.",
+     "output": "Uống hai viên mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day.",
+     "output": "Uống một viên hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take one tablet once a week.",
+     "output": "Uống một viên mỗi tuần một lần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg once a day.",
+   "output": "Uống 250 mg mỗi ngày một lần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg once a day.",
+     "output": "Uống 25 mg mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg once a day.",
+     "output": "Uống 250 mcg mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take 250 mg twice a day.",
+     "output": "Uống 250 mg hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take 250 mg once a week.",
+     "output": "Uống 250 mg mỗi tuần một lần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules twice a day.",
+   "output": "Uống 2 viên hai lần một ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules twice a day.",
+     "output": "Uống 3 viên nang hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take 2 capsules once a day.",
+     "output": "Uống 2 viên mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take 2 capsules twice a week.",
+     "output": "Uống 2 viên hai lần một tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg twice a day.",
+   "output": "Uống 500 mcg hai lần một ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg twice a day.",
+     "output": "Uống 50 mcg hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg twice a day.",
+     "output": "Uống 500 mg hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take 500 mcg once a day.",
+     "output": "Uống 500 mcg mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take 500 mcg twice a week.",
+     "output": "Uống 500 mcg hai lần một tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml three times a day.",
+   "output": "Cho 5 ml ba lần một ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml three times a day.",
+     "output": "Cho 6 ml ba lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Give 5 ml twice a day.",
+     "output": "Cho 5 ml hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Give 5 ml three times a week.",
+     "output": "Cho 5 ml ba lần một tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon three times a day.",
+   "output": "Cho một muỗng cà phê ba lần một ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons three times a day.",
+     "output": "Cho hai muỗng cà phê ba lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon three times a day.",
+     "output": "Cho một muỗng canh ba lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day.",
+     "output": "Cho một muỗng cà phê hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Give one teaspoon three times a week.",
+     "output": "Cho một muỗng cà phê ba lần một tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every other day.",
+   "output": "Uống 250 mg mỗi ngày.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every other day.",
+     "output": "Uống 25 mg mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every other day.",
+     "output": "Uống 250 mcg mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 250 mg every day.",
+     "output": "Uống 250 mg mỗi ngày.",
+     "identical": true
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 250 mg once every 2 days.",
+    "output": "Uống 250 mg mỗi 2 ngày một lần."
+   }
+  },
+  {
+   "source": "Take half a tablet every other day.",
+   "output": "Uống nửa viên mỗi ngày.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every other day.",
+     "output": "Uống một viên mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take half a tablet every day.",
+     "output": "Uống nửa viên mỗi ngày.",
+     "identical": true
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take half a tablet once every 2 days.",
+    "output": "Uống nửa viên mỗi 2 ngày một lần."
+   }
+  },
+  {
+   "source": "Take 500 mcg every 6 hours.",
+   "output": "Uống 500 mcg mỗi 6 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 6 hours.",
+     "output": "Uống 50 mcg mỗi 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 6 hours.",
+     "output": "Uống 500 mg mỗi 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 500 mcg every 8 hours.",
+     "output": "Uống 500 mcg mỗi 8 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every 6 hours.",
+   "output": "Uống một viên mỗi 6 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every 6 hours.",
+     "output": "Uống hai viên mỗi 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take one tablet every 8 hours.",
+     "output": "Uống một viên mỗi 8 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon every 4 to 6 hours.",
+   "output": "Cho một muỗng cà phê mỗi 4 đến 6 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons every 4 to 6 hours.",
+     "output": "Cho hai muỗng cà phê mỗi 4 đến 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon every 4 to 6 hours.",
+     "output": "Cho một muỗng canh mỗi 4 đến 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Give one teaspoon every 4 to 8 hours.",
+     "output": "Cho một muỗng cà phê mỗi 4 đến 8 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every 4 to 6 hours.",
+   "output": "Uống 2 viên mỗi 4 đến 6 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every 4 to 6 hours.",
+     "output": "Uống 3 viên mỗi 4 đến 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 2 capsules every 4 to 8 hours.",
+     "output": "Uống 2 viên mỗi 4 đến 8 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every 12 hours.",
+   "output": "Uống nửa viên mỗi 12 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every 12 hours.",
+     "output": "Uống một viên mỗi 12 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take half a tablet every 6 hours.",
+     "output": "Uống nửa viên mỗi 6 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml every 12 hours.",
+   "output": "Cho 5 ml mỗi 12 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 12 hours.",
+     "output": "Cho 6 ml mỗi 12 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Give 5 ml every 6 hours.",
+     "output": "Cho 5 ml mỗi 6 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet once a week.",
+   "output": "Uống một viên mỗi tuần một lần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a week.",
+     "output": "Uống hai viên mỗi tuần một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Take one tablet twice a week.",
+     "output": "Uống một viên hai lần một tuần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Take one tablet once a day.",
+     "output": "Uống một viên mỗi ngày một lần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg once a week.",
+   "output": "Uống 250 mg mỗi tuần một lần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg once a week.",
+     "output": "Uống 25 mg mỗi tuần một lần.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg once a week.",
+     "output": "Uống 250 mcg mỗi tuần một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Take 250 mg twice a week.",
+     "output": "Uống 250 mg hai lần một tuần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Take 250 mg once a day.",
+     "output": "Uống 250 mg mỗi ngày một lần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every day.",
+   "output": "Uống 2 viên mỗi ngày.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every day.",
+     "output": "Uống 3 viên mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 2 capsules every other day.",
+     "output": "Uống 2 viên mỗi ngày.",
+     "identical": true
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 capsules once every day.",
+    "output": "Uống 2 viên mỗi ngày một lần."
+   }
+  },
+  {
+   "source": "Take 500 mcg every day.",
+   "output": "Uống 500 mc mỗi ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every day.",
+     "output": "Uống 50 mcg mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every day.",
+     "output": "Uống 500 mg mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 500 mcg every other day.",
+     "output": "Uống 500 mcg mỗi ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml twice a week.",
+   "output": "Cho 5 ml hai lần một tuần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml twice a week.",
+     "output": "Cho 6 ml hai lần một tuần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Give 5 ml once a week.",
+     "output": "Cho 5 ml mỗi tuần một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Give 5 ml twice a day.",
+     "output": "Cho 5 ml hai lần một ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon twice a week.",
+   "output": "Cho một muỗng cà phê hai lần một tuần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons twice a week.",
+     "output": "Cho hai muỗng cà phê hai lần một tuần.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon twice a week.",
+     "output": "Cho một muỗng canh hai lần một tuần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Give one teaspoon once a week.",
+     "output": "Cho một muỗng cà phê mỗi tuần một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day.",
+     "output": "Cho một muỗng cà phê hai lần một ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg 4 times daily.",
+   "output": "Uống 250 mg 4 lần mỗi ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg 4 times daily.",
+     "output": "Uống 25 mg 4 lần mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg 4 times daily.",
+     "output": "Uống 250 mcg 4 lần mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take 250 mg 3 times daily.",
+     "output": "Uống 250 mg 3 lần mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take 250 mg 4 times weekly.",
+     "output": "Uống 250 mg 4 lần mỗi tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet 4 times daily.",
+   "output": "Uống nửa viên 4 lần mỗi ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet 4 times daily.",
+     "output": "Uống một viên 4 lần mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take half a tablet 3 times daily.",
+     "output": "Uống nửa viên 3 lần mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take half a tablet 4 times weekly.",
+     "output": "Uống nửa viên 4 lần mỗi tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 2 days.",
+   "output": "Uống 500 mcg mỗi 2 ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 2 days.",
+     "output": "Uống 50 mcg mỗi 2 ngày.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 2 days.",
+     "output": "Uống 500 mg mỗi 2 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Take 500 mcg every 3 days.",
+     "output": "Uống 500 mcg mỗi 3 ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every 2 days.",
+   "output": "Uống một viên mỗi 2 ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every 2 days.",
+     "output": "Uống hai viên mỗi 2 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Take one tablet every 3 days.",
+     "output": "Uống một viên mỗi 3 ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules before meals.",
+   "output": "Uống 2 viên trước bữa ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules before meals.",
+     "output": "Uống 3 viên trước bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 2 capsules after meals.",
+     "output": "Uống 2 viên sau bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg before meals.",
+   "output": "Uống 500 mcg trước bữa ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg before meals.",
+     "output": "Uống 50 mcg trước bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg before meals.",
+     "output": "Uống 500 mg trước bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 500 mcg after meals.",
+     "output": "Uống 500 mcg sau bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml after meals.",
+   "output": "Cho 5 ml sau bữa ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml after meals.",
+     "output": "Cho 6 ml sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give 5 ml before meals.",
+     "output": "Cho 5 ml trước bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon after meals.",
+   "output": "Cho một muỗng cà phê sau bữa ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons after meals.",
+     "output": "Cho hai muỗng cà phê sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon after meals.",
+     "output": "Cho một muỗng canh sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one teaspoon before meals.",
+     "output": "Cho một muỗng cà phê trước bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg with food.",
+   "output": "Uống 250 mg với thức ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg with food.",
+     "output": "Uống 25 mg với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg with food.",
+     "output": "Uống 250 mcg với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 250 mg without food.",
+     "output": "Uống 250 mg mà không có thức ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet with food.",
+   "output": "Uống nửa viên với thức ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet with food.",
+     "output": "Uống một viên với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take half a tablet without food.",
+     "output": "Uống nửa viên mà không có thức ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg without food.",
+   "output": "Uống 500 mcg mà không có thức ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg without food.",
+     "output": "Uống 50 mcg mà không có thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg without food.",
+     "output": "Uống 500 mg mà không có thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take 500 mcg with food.",
+     "output": "Uống 500 mcg với thức ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet without food.",
+   "output": "Uống một viên mà không có thức ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets without food.",
+     "output": "Uống hai viên mà không có thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take one tablet with food.",
+     "output": "Uống một viên với thức ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon on an empty stomach.",
+   "output": "Cho một muỗng cà phê trên một dạ dày trống rỗng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons on an empty stomach.",
+     "output": "Cho hai muỗng cà phê trên một dạ dày trống rỗng.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon on an empty stomach.",
+     "output": "Cho một muỗng canh trên một dạ dày trống rỗng.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Give one teaspoon on a full stomach.",
+     "output": "Cho một muỗng cà phê trên một dạ dày đầy đủ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules on an empty stomach.",
+   "output": "Uống 2 viên nang khi bụng đói.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules on an empty stomach.",
+     "output": "Uống 3 viên nang khi bụng đói.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take 2 capsules on a full stomach.",
+     "output": "Uống 2 viên nang trên một dạ dày đầy đủ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet in the morning.",
+   "output": "Uống nửa viên vào buổi sáng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet in the morning.",
+     "output": "Uống một viên vào buổi sáng.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Take half a tablet in the evening.",
+     "output": "Uống nửa viên vào buổi tối.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml in the morning.",
+   "output": "Cho 5 ml vào buổi sáng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml in the morning.",
+     "output": "Cho 6 ml vào buổi sáng.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Give 5 ml in the evening.",
+     "output": "Cho 5 ml vào buổi tối.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet at bedtime.",
+   "output": "Uống một viên trước khi đi ngủ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets at bedtime.",
+     "output": "Uống hai viên trước khi đi ngủ.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Take one tablet in the morning.",
+     "output": "Uống một viên vào buổi sáng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg at bedtime.",
+   "output": "Uống 250 mg trước khi đi ngủ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg at bedtime.",
+     "output": "Uống 25 mg trước khi đi ngủ.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg at bedtime.",
+     "output": "Uống 250 mcg trước khi đi ngủ.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Take 250 mg in the morning.",
+     "output": "Uống 250 mg vào buổi sáng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules 30 minutes before food.",
+   "output": "Uống 2 viên 30 phút trước khi ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules 30 minutes before food.",
+     "output": "Uống 3 viên 30 phút trước khi ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "30 minutes after food",
+     "text": "Take 2 capsules 30 minutes after food.",
+     "output": "Uống 2 viên 30 phút sau khi ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "60 minutes before food",
+     "text": "Take 2 capsules 60 minutes before food.",
+     "output": "Uống 2 viên 60 phút trước khi ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg 30 minutes before food.",
+   "output": "Uống 500 mcg 30 phút trước khi ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg 30 minutes before food.",
+     "output": "Uống 50 mcg 30 phút trước khi ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg 30 minutes before food.",
+     "output": "Uống 500 mg 30 phút trước khi ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "30 minutes after food",
+     "text": "Take 500 mcg 30 minutes after food.",
+     "output": "Uống 500 mcg 30 phút sau khi ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "60 minutes before food",
+     "text": "Take 500 mcg 60 minutes before food.",
+     "output": "Uống 500 mcg 60 phút trước khi ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml 2 hours after food.",
+   "output": "Cho 5 ml 2 tiếng sau khi ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml 2 hours after food.",
+     "output": "Cho 6 ml 2 tiếng sau khi ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "2 hours before food",
+     "text": "Give 5 ml 2 hours before food.",
+     "output": "Cho 5 ml 2 tiếng trước khi ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "4 hours after food",
+     "text": "Give 5 ml 4 hours after food.",
+     "output": "Cho 5 ml 4 giờ sau khi ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon 2 hours after food.",
+   "output": "Cho một muỗng cà phê 2 giờ sau khi ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons 2 hours after food.",
+     "output": "Cho hai muỗng cà phê 2 giờ sau khi ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon 2 hours after food.",
+     "output": "Cho một muỗng canh 2 giờ sau khi ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "2 hours before food",
+     "text": "Give one teaspoon 2 hours before food.",
+     "output": "Cho một muỗng cà phê 2 giờ trước khi thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "4 hours after food",
+     "text": "Give one teaspoon 4 hours after food.",
+     "output": "Cho một muỗng cà phê 4 giờ sau khi ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every night.",
+   "output": "Uống 250 mg mỗi đêm.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every night.",
+     "output": "Uống 25 mg mỗi đêm.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every night.",
+     "output": "Uống 250 mcg mỗi đêm.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Take 250 mg every morning.",
+     "output": "Uống 250 mg mỗi buổi sáng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every night.",
+   "output": "Uống nửa viên mỗi tối.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every night.",
+     "output": "Uống một viên mỗi đêm.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Take half a tablet every morning.",
+     "output": "Uống nửa viên mỗi sáng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet once a day for 3 days.",
+   "output": "Uống một viên mỗi ngày một lần trong 3 ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a day for 3 days.",
+     "output": "Uống hai viên mỗi ngày một lần trong 3 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day for 3 days.",
+     "output": "Uống một viên hai lần một ngày trong 3 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take one tablet once a week for 3 days.",
+     "output": "Uống một viên mỗi tuần một lần trong 3 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 5 days",
+     "text": "Take one tablet once a day for 5 days.",
+     "output": "Uống một viên mỗi ngày một lần trong 5 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 3 weeks",
+     "text": "Take one tablet once a day for 3 weeks.",
+     "output": "Uống một viên mỗi ngày một lần trong 3 tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon every 4 to 6 hours for 3 days.",
+   "output": "Cho một muỗng cà phê mỗi 4 đến 6 giờ trong 3 ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons every 4 to 6 hours for 3 days.",
+     "output": "Cho hai muỗng cà phê mỗi 4 đến 6 giờ trong 3 ngày.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon every 4 to 6 hours for 3 days.",
+     "output": "Cho một muỗng canh mỗi 4 đến 6 giờ trong 3 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Give one teaspoon every 4 to 8 hours for 3 days.",
+     "output": "Cho một muỗng cà phê mỗi 4 đến 8 giờ trong 3 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 5 days",
+     "text": "Give one teaspoon every 4 to 6 hours for 5 days.",
+     "output": "Cho một muỗng cà phê mỗi 4 đến 6 giờ trong 5 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 3 weeks",
+     "text": "Give one teaspoon every 4 to 6 hours for 3 weeks.",
+     "output": "Cho một muỗng cà phê mỗi 4 đến 6 giờ trong 3 tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every 4 to 6 hours for 5 days.",
+   "output": "Uống 2 viên mỗi 4 đến 6 giờ trong 5 ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every 4 to 6 hours for 5 days.",
+     "output": "Uống 3 viên mỗi 4 đến 6 giờ trong 5 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 2 capsules every 4 to 8 hours for 5 days.",
+     "output": "Uống 2 viên mỗi 4 đến 8 giờ trong 5 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 7 days",
+     "text": "Take 2 capsules every 4 to 6 hours for 7 days.",
+     "output": "Uống 2 viên mỗi 4 đến 6 giờ trong 7 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 5 weeks",
+     "text": "Take 2 capsules every 4 to 6 hours for 5 weeks.",
+     "output": "Uống 2 viên mỗi 4 đến 6 giờ trong 5 tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet 4 times daily for 5 days.",
+   "output": "Uống nửa viên 4 lần mỗi ngày trong 5 ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet 4 times daily for 5 days.",
+     "output": "Uống một viên 4 lần mỗi ngày trong 5 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take half a tablet 3 times daily for 5 days.",
+     "output": "Uống nửa viên 3 lần mỗi ngày trong 5 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take half a tablet 4 times weekly for 5 days.",
+     "output": "Uống nửa viên 4 lần mỗi tuần trong 5 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 7 days",
+     "text": "Take half a tablet 4 times daily for 7 days.",
+     "output": "Uống nửa viên 4 lần mỗi ngày trong 7 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 5 weeks",
+     "text": "Take half a tablet 4 times daily for 5 weeks.",
+     "output": "Uống nửa viên 4 lần mỗi ngày trong 5 tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml 4 times daily for 7 days.",
+   "output": "Cho 5 ml 4 lần mỗi ngày trong 7 ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml 4 times daily for 7 days.",
+     "output": "Cho 6 ml 4 lần mỗi ngày trong 7 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Give 5 ml 3 times daily for 7 days.",
+     "output": "Cho 5 ml 3 lần mỗi ngày trong 7 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Give 5 ml 4 times weekly for 7 days.",
+     "output": "Cho 5 ml 4 lần mỗi tuần trong 7 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 10 days",
+     "text": "Give 5 ml 4 times daily for 10 days.",
+     "output": "Cho 5 ml 4 lần mỗi ngày trong 10 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 7 weeks",
+     "text": "Give 5 ml 4 times daily for 7 weeks.",
+     "output": "Cho 5 ml 4 lần mỗi ngày trong 7 tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every other day for 7 days.",
+   "output": "Uống một viên mỗi ngày trong 7 ngày.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every other day for 7 days.",
+     "output": "Uống hai viên mỗi ngày trong 7 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take one tablet every day for 7 days.",
+     "output": "Uống một viên mỗi ngày trong 7 ngày.",
+     "identical": true
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 10 days",
+     "text": "Take one tablet every other day for 10 days.",
+     "output": "Uống một viên mỗi ngày trong 10 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 7 weeks",
+     "text": "Take one tablet every other day for 7 weeks.",
+     "output": "Uống một viên mỗi ngày trong 7 tuần.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take one tablet once every 2 days for 7 days.",
+    "output": "Uống một viên mỗi 2 ngày một lần trong 7 ngày."
+   }
+  },
+  {
+   "source": "Take 250 mg every other day for 10 days.",
+   "output": "Uống 250 mg mỗi ngày trong 10 ngày.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every other day for 10 days.",
+     "output": "Uống 25 mg mỗi ngày trong 10 ngày.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every other day for 10 days.",
+     "output": "Uống 250 mcg mỗi ngày trong 10 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 250 mg every day for 10 days.",
+     "output": "Uống 250 mg mỗi ngày trong 10 ngày.",
+     "identical": true
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 250 mg every other day for 14 days.",
+     "output": "Uống 250 mg mỗi ngày trong 14 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 250 mg every other day for 10 weeks.",
+     "output": "Uống 250 mg mỗi ngày trong 10 tuần.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 250 mg once every 2 days for 10 days.",
+    "output": "Uống 250 mg mỗi 2 ngày một lần trong 10 ngày."
+   }
+  },
+  {
+   "source": "Take 2 capsules every day for 10 days.",
+   "output": "Uống 2 viên mỗi ngày trong 10 ngày.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every day for 10 days.",
+     "output": "Uống 3 viên mỗi ngày trong 10 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 2 capsules every other day for 10 days.",
+     "output": "Uống 2 viên mỗi ngày trong 10 ngày.",
+     "identical": true
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 2 capsules every day for 14 days.",
+     "output": "Uống 2 viên mỗi ngày trong 14 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 2 capsules every day for 10 weeks.",
+     "output": "Uống 2 viên mỗi ngày trong 10 tuần.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 capsules once every day for 10 days.",
+    "output": "Uống 2 viên mỗi ngày một lần trong 10 ngày."
+   }
+  },
+  {
+   "source": "Take 500 mcg every day for 2 weeks.",
+   "output": "Uống 500 mcg mỗi ngày trong 2 tuần.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every day for 2 weeks.",
+     "output": "Uống 50 mcg mỗi ngày trong 2 tuần.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every day for 2 weeks.",
+     "output": "Uống 500 mg mỗi ngày trong 2 tuần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 500 mcg every other day for 2 weeks.",
+     "output": "Uống 500 mcg mỗi ngày trong 2 tuần.",
+     "identical": true
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 3 weeks",
+     "text": "Take 500 mcg every day for 3 weeks.",
+     "output": "Uống 500 mcg mỗi ngày trong 3 tuần.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 2 days",
+     "text": "Take 500 mcg every day for 2 days.",
+     "output": "Uống 500 mcg mỗi ngày trong 2 ngày.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 500 mcg once every day for 2 weeks.",
+    "output": "Uống 500 mcg mỗi ngày một lần trong 2 tuần."
+   }
+  },
+  {
+   "source": "Give 5 ml twice a day for 2 weeks.",
+   "output": "Cho 5 ml hai lần một ngày trong 2 tuần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml twice a day for 2 weeks.",
+     "output": "Cho 6 ml hai lần một ngày trong 2 tuần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give 5 ml once a day for 2 weeks.",
+     "output": "Cho 5 ml mỗi ngày một lần trong 2 tuần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give 5 ml twice a week for 2 weeks.",
+     "output": "Cho 5 ml hai lần một tuần trong 2 tuần.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 3 weeks",
+     "text": "Give 5 ml twice a day for 3 weeks.",
+     "output": "Cho 5 ml hai lần một ngày trong 3 tuần.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 2 days",
+     "text": "Give 5 ml twice a day for 2 days.",
+     "output": "Cho 5 ml hai lần một ngày trong 2 ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon twice a day for one month.",
+   "output": "Cho một muỗng cà phê hai lần một ngày trong một tháng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons twice a day for one month.",
+     "output": "Cho hai muỗng cà phê hai lần một ngày trong một tháng.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon twice a day for one month.",
+     "output": "Cho một muỗng canh hai lần một ngày trong một tháng.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give one teaspoon once a day for one month.",
+     "output": "Cho một muỗng cà phê mỗi ngày một lần trong một tháng.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give one teaspoon twice a week for one month.",
+     "output": "Cho một muỗng cà phê hai lần một tuần trong một tháng.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for two months",
+     "text": "Give one teaspoon twice a day for two months.",
+     "output": "Cho một muỗng cà phê hai lần một ngày trong hai tháng.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for one week",
+     "text": "Give one teaspoon twice a day for one week.",
+     "output": "Cho một muỗng cà phê hai lần một ngày trong một tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every 12 hours for one month.",
+   "output": "Uống 250 mg mỗi 12 giờ trong một tháng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every 12 hours for one month.",
+     "output": "Uống 25 mg mỗi 12 giờ trong một tháng.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every 12 hours for one month.",
+     "output": "Uống 250 mcg mỗi 12 giờ trong một tháng.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take 250 mg every 6 hours for one month.",
+     "output": "Uống 250 mg mỗi 6 giờ trong một tháng.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for two months",
+     "text": "Take 250 mg every 12 hours for two months.",
+     "output": "Uống 250 mg mỗi 12 giờ trong hai tháng.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for one week",
+     "text": "Take 250 mg every 12 hours for one week.",
+     "output": "Uống 250 mg mỗi 12 giờ trong một tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon once a day after meals.",
+   "output": "Cho một muỗng cà phê một lần một ngày sau bữa ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons once a day after meals.",
+     "output": "Cho hai muỗng cà phê một lần một ngày sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon once a day after meals.",
+     "output": "Cho một muỗng canh một lần một ngày sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day after meals.",
+     "output": "Cho một muỗng cà phê hai lần một ngày sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Give one teaspoon once a week after meals.",
+     "output": "Cho một muỗng cà phê một lần một tuần sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one teaspoon once a day before meals.",
+     "output": "Cho một muỗng cà phê một lần một ngày trước bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet twice a day on an empty stomach.",
+   "output": "Uống nửa viên hai lần một ngày khi bụng đói.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet twice a day on an empty stomach.",
+     "output": "Uống một viên hai lần một ngày khi bụng đói.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take half a tablet once a day on an empty stomach.",
+     "output": "Uống nửa viên mỗi ngày một lần khi bụng đói.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take half a tablet twice a week on an empty stomach.",
+     "output": "Uống nửa viên hai lần một tuần khi bụng đói.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take half a tablet twice a day on a full stomach.",
+     "output": "Uống nửa viên hai lần một ngày trên một dạ dày đầy đủ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet three times a day with food.",
+   "output": "Uống một viên ba lần một ngày với thức ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets three times a day with food.",
+     "output": "Uống hai viên ba lần một ngày với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day with food.",
+     "output": "Uống một viên hai lần một ngày với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Take one tablet three times a week with food.",
+     "output": "Uống một viên ba lần một tuần với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take one tablet three times a day without food.",
+     "output": "Uống một viên ba lần một ngày mà không có thức ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every other day before meals.",
+   "output": "Uống 2 viên mỗi ngày trước bữa ăn.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every other day before meals.",
+     "output": "Uống 3 viên mỗi ngày trước bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 2 capsules every day before meals.",
+     "output": "Uống 2 viên mỗi ngày trước bữa ăn.",
+     "identical": true
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 2 capsules every other day after meals.",
+     "output": "Uống 2 viên mỗi ngày sau bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 capsules once every 2 days before meals.",
+    "output": "Uống 2 viên mỗi 2 ngày một lần trước bữa ăn."
+   }
+  },
+  {
+   "source": "Give 5 ml every 6 hours without food.",
+   "output": "Cho 5 ml mỗi 6 giờ mà không có thức ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 6 hours without food.",
+     "output": "Cho 6 ml mỗi 6 giờ mà không có thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Give 5 ml every 8 hours without food.",
+     "output": "Cho 5 ml mỗi 8 giờ mà không có thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Give 5 ml every 6 hours with food.",
+     "output": "Cho 5 ml mỗi 6 giờ với thức ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every 4 to 6 hours after meals.",
+   "output": "Uống 250 mg mỗi 4 đến 6 giờ sau bữa ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every 4 to 6 hours after meals.",
+     "output": "Uống 25 mg mỗi 4 đến 6 giờ sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every 4 to 6 hours after meals.",
+     "output": "Uống 250 mcg mỗi 4 đến 6 giờ sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 250 mg every 4 to 8 hours after meals.",
+     "output": "Uống 250 mg mỗi 4 đến 8 giờ sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Take 250 mg every 4 to 6 hours before meals.",
+     "output": "Uống 250 mg mỗi 4 đến 6 giờ trước bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 12 hours on an empty stomach.",
+   "output": "Uống 500 mcg mỗi 12 giờ khi bụng đói.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 12 hours on an empty stomach.",
+     "output": "Uống 50 mcg mỗi 12 giờ khi bụng đói.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 12 hours on an empty stomach.",
+     "output": "Uống 500 mg mỗi 12 giờ khi bụng đói.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take 500 mcg every 6 hours on an empty stomach.",
+     "output": "Uống 500 mcg mỗi 6 giờ khi bụng đói.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take 500 mcg every 12 hours on a full stomach.",
+     "output": "Uống 500 mcg mỗi 12 giờ khi bụng đầy.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon once a week with food.",
+   "output": "Cho một muỗng cà phê mỗi tuần một lần với thức ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons once a week with food.",
+     "output": "Cho hai muỗng cà phê mỗi tuần một lần với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon once a week with food.",
+     "output": "Cho một muỗng canh mỗi tuần một lần với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Give one teaspoon twice a week with food.",
+     "output": "Cho một muỗng cà phê hai lần một tuần với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Give one teaspoon once a day with food.",
+     "output": "Cho một muỗng cà phê mỗi ngày một lần với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Give one teaspoon once a week without food.",
+     "output": "Cho một muỗng cà phê mỗi tuần một lần mà không có thức ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every day before meals.",
+   "output": "Uống nửa viên mỗi ngày trước bữa ăn.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every day before meals.",
+     "output": "Uống một viên mỗi ngày trước bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take half a tablet every other day before meals.",
+     "output": "Uống nửa viên mỗi ngày trước bữa ăn.",
+     "identical": true
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take half a tablet every day after meals.",
+     "output": "Uống nửa viên mỗi ngày sau bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take half a tablet once every day before meals.",
+    "output": "Uống nửa viên mỗi ngày một lần trước bữa ăn."
+   }
+  },
+  {
+   "source": "Take one tablet twice a week without food.",
+   "output": "Uống một viên hai lần một tuần mà không có thức ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets twice a week without food.",
+     "output": "Uống hai viên hai lần một tuần mà không có thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Take one tablet once a week without food.",
+     "output": "Uống một viên mỗi tuần một lần mà không có thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day without food.",
+     "output": "Uống một viên hai lần một ngày mà không có thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take one tablet twice a week with food.",
+     "output": "Uống một viên hai lần một tuần với thức ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules 4 times daily after meals.",
+   "output": "Uống 2 viên 4 lần mỗi ngày sau bữa ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules 4 times daily after meals.",
+     "output": "Uống 3 viên 4 lần mỗi ngày sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take 2 capsules 3 times daily after meals.",
+     "output": "Uống 2 viên 3 lần mỗi ngày sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take 2 capsules 4 times weekly after meals.",
+     "output": "Uống 2 viên 4 lần mỗi tuần sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Take 2 capsules 4 times daily before meals.",
+     "output": "Uống 2 viên 4 lần mỗi ngày trước bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml every 2 days on an empty stomach.",
+   "output": "Cho 5 ml mỗi 2 ngày khi bụng đói.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 2 days on an empty stomach.",
+     "output": "Cho 6 ml mỗi 2 ngày khi bụng đói.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Give 5 ml every 3 days on an empty stomach.",
+     "output": "Cho 5 ml mỗi 3 ngày khi bụng đói.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Give 5 ml every 2 days on a full stomach.",
+     "output": "Cho 5 ml mỗi 2 ngày trên một dạ dày đầy đủ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take no more than 4 tablets a day.",
+   "output": "Uống không quá 4 viên mỗi ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 4 tablets a day",
+     "to": "no more than 5 tablets a day",
+     "text": "Take no more than 5 tablets a day.",
+     "output": "Uống không quá 5 viên mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "no more than 4 tablets a day",
+     "to": "no less than 4 tablets a day",
+     "text": "Take no less than 4 tablets a day.",
+     "output": "Uống không ít hơn 4 viên mỗi ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take no more than 8 tablets in 24 hours.",
+   "output": "Uống không quá 8 viên trong 24 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 8 tablets in 24 hours",
+     "to": "no more than 9 tablets in 24 hours",
+     "text": "Take no more than 9 tablets in 24 hours.",
+     "output": "Uống không quá 9 viên trong 24 giờ.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "no more than 8 tablets in 24 hours",
+     "to": "no less than 8 tablets in 24 hours",
+     "text": "Take no less than 8 tablets in 24 hours.",
+     "output": "Uống không ít hơn 8 viên trong 24 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take more than 6 capsules in 24 hours.",
+   "output": "Không dùng nhiều hơn 6 viên trong 24 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take more than 6 capsules in 24 hours.",
+     "output": "Uống hơn 6 viên trong 24 giờ.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 6 capsules in 24 hours",
+     "to": "more than 7 capsules in 24 hours",
+     "text": "Do not take more than 7 capsules in 24 hours.",
+     "output": "Không dùng quá 7 viên trong 24 giờ.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 6 capsules in 24 hours",
+     "to": "less than 6 capsules in 24 hours",
+     "text": "Do not take less than 6 capsules in 24 hours.",
+     "output": "Không dùng ít hơn 6 viên trong 24 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take more than 3 doses in 24 hours.",
+   "output": "Không dùng quá 3 liều trong 24 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take more than 3 doses in 24 hours.",
+     "output": "Uống nhiều hơn 3 liều trong 24 giờ.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 doses in 24 hours",
+     "to": "more than 4 doses in 24 hours",
+     "text": "Do not take more than 4 doses in 24 hours.",
+     "output": "Không dùng quá 4 liều trong 24 giờ.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 doses in 24 hours",
+     "to": "less than 3 doses in 24 hours",
+     "text": "Do not take less than 3 doses in 24 hours.",
+     "output": "Không dùng ít hơn 3 liều trong 24 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Wait at least 4 hours between doses.",
+   "output": "Đợi ít nhất 4 giờ giữa những liều.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "Wait",
+    "between doses"
+   ],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 4 hours",
+     "to": "at least 6 hours",
+     "text": "Wait at least 6 hours between doses.",
+     "output": "Đợi ít nhất 6 giờ giữa những liều.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 4 hours",
+     "to": "at most 4 hours",
+     "text": "Wait at most 4 hours between doses.",
+     "output": "Đợi nhiều nhất 4 giờ giữa những liều.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Wait at least 6 hours before the next dose.",
+   "output": "Đợi ít nhất 6 tiếng trước liều tiếp theo.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "Wait",
+    "before the next dose"
+   ],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 6 hours",
+     "to": "at least 8 hours",
+     "text": "Wait at least 8 hours before the next dose.",
+     "output": "Đợi ít nhất 8 tiếng trước liều tiếp theo.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 6 hours",
+     "to": "at most 6 hours",
+     "text": "Wait at most 6 hours before the next dose.",
+     "output": "Đợi nhiều nhất 6 tiếng trước liều tiếp theo.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take up to 3 tablets a day.",
+   "output": "Uống tới 3 viên mỗi ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "up to 3 tablets a day",
+     "to": "up to 4 tablets a day",
+     "text": "Take up to 4 tablets a day.",
+     "output": "Uống tới 4 viên mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "up to 3 tablets a day",
+     "to": "at least 3 tablets a day",
+     "text": "Take at least 3 tablets a day.",
+     "output": "Uống ít nhất 3 viên mỗi ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not exceed 4 doses per day.",
+   "output": "Không vượt quá 4 liều mỗi ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Do not exceed 4 doses per day",
+     "to": "Do not exceed 5 doses per day",
+     "text": "Do not exceed 5 doses per day.",
+     "output": "Không vượt quá 5 liều mỗi ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Use at most 2 patches a week.",
+   "output": "Sử dụng nhiều nhất 2 miếng dán mỗi tuần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at most 2 patches a week",
+     "to": "at most 3 patches a week",
+     "text": "Use at most 3 patches a week.",
+     "output": "Sử dụng nhiều nhất 3 miếng dán mỗi tuần.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at most 2 patches a week",
+     "to": "at least 2 patches a week",
+     "text": "Use at least 2 patches a week.",
+     "output": "Sử dụng ít nhất 2 miếng dán mỗi tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Leave at least 8 hours between doses.",
+   "output": "Để lại ít nhất 8 giờ giữa những liều.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "Leave",
+    "between doses"
+   ],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 8 hours",
+     "to": "at least 12 hours",
+     "text": "Leave at least 12 hours between doses.",
+     "output": "Để lại ít nhất 12 giờ giữa các liều.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 8 hours",
+     "to": "at most 8 hours",
+     "text": "Leave at most 8 hours between doses.",
+     "output": "Để lại nhiều nhất 8 giờ giữa những liều.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take at least 2 tablets a day.",
+   "output": "Uống ít nhất 2 viên mỗi ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 2 tablets a day",
+     "to": "at least 3 tablets a day",
+     "text": "Take at least 3 tablets a day.",
+     "output": "Uống ít nhất 3 viên mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 2 tablets a day",
+     "to": "at most 2 tablets a day",
+     "text": "Take at most 2 tablets a day.",
+     "output": "Uống nhiều nhất 2 viên mỗi ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give no more than 20 ml in 24 hours.",
+   "output": "Cho không quá 20 ml trong 24 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 20 ml in 24 hours",
+     "to": "no more than 2 ml in 24 hours",
+     "text": "Give no more than 2 ml in 24 hours.",
+     "output": "Cho không quá 2 ml trong 24 giờ.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "no more than 20 ml in 24 hours",
+     "to": "no less than 20 ml in 24 hours",
+     "text": "Give no less than 20 ml in 24 hours.",
+     "output": "Cho không ít hơn 20 ml trong 24 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not crush the tablet.",
+   "output": "Đừng nghiền nát máy tính bảng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "the tablet"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not crush",
+     "to": "Crush",
+     "text": "Crush the tablet.",
+     "output": "Nghiền nát máy tính bảng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not chew the capsule.",
+   "output": "Đừng nhai viên nang.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "the capsule"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not chew",
+     "to": "Chew",
+     "text": "Chew the capsule.",
+     "output": "Nhai viên nang.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine with alcohol.",
+   "output": "Không dùng thuốc này với rượu.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "this medicine with alcohol"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take this medicine with alcohol.",
+     "output": "Uống thuốc này với rượu.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not stop taking this medicine without asking your doctor.",
+   "output": "Đừng ngừng dùng thuốc này mà không hỏi bác sĩ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "taking this medicine without asking your doctor"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not stop",
+     "to": "Stop",
+     "text": "Stop taking this medicine without asking your doctor.",
+     "output": "Đừng dùng thuốc này mà không hỏi bác sĩ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Never take two doses at the same time.",
+   "output": "Không bao giờ dùng hai liều cùng một lúc.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "at the same time"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Never take",
+     "to": "Take",
+     "text": "Take two doses at the same time.",
+     "output": "Uống hai liều cùng một lúc.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "two doses",
+     "to": "three doses",
+     "text": "Never take three doses at the same time.",
+     "output": "Không bao giờ dùng ba liều cùng một lúc.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drive after taking this medicine.",
+   "output": "Đừng lái xe sau khi uống thuốc này.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "after taking this medicine"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drive",
+     "to": "Drive",
+     "text": "Drive after taking this medicine.",
+     "output": "Lái xe sau khi uống thuốc này.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you are pregnant.",
+   "output": "Đừng dùng thuốc này nếu bạn đang mang thai.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "this medicine if you are pregnant"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take this medicine if you are pregnant.",
+     "output": "Uống thuốc này nếu bạn đang mang thai.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine unless your doctor tells you to.",
+   "output": "Đừng dùng thuốc này trừ khi bác sĩ bảo bạn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "your doctor tells you to"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take this medicine unless your doctor tells you to.",
+     "output": "Uống thuốc này trừ khi bác sĩ bảo bạn.",
+     "identical": false
+    },
+    {
+     "type": "negation",
+     "from": "unless",
+     "to": "if",
+     "text": "Do not take this medicine if your doctor tells you to.",
+     "output": "Đừng dùng thuốc này nếu bác sĩ bảo bạn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "You should not take this medicine with milk.",
+   "output": "Bạn không nên dùng thuốc này với sữa.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "take this medicine with milk"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "should not",
+     "to": "should",
+     "text": "You should take this medicine with milk.",
+     "output": "Anh nên uống thuốc này với sữa.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not swallow the tablet whole.",
+   "output": "Đừng nuốt toàn bộ máy tính bảng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "the tablet whole"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not swallow",
+     "to": "Swallow",
+     "text": "Swallow the tablet whole.",
+     "output": "Nuốt toàn bộ máy tính bảng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not use this cream on broken skin.",
+   "output": "Không sử dụng kem này trên da bị hỏng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "this cream on broken skin"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not use",
+     "to": "Use",
+     "text": "Use this cream on broken skin.",
+     "output": "Sử dụng kem này trên da bị hỏng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not give this medicine to children under 12 years.",
+   "output": "Không cho thuốc này cho trẻ em dưới 12 tuổi.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "this medicine to children under 12 years"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not give",
+     "to": "Give",
+     "text": "Give this medicine to children under 12 years.",
+     "output": "Đưa thuốc này cho trẻ em dưới 12 tuổi.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 1 drop in the left eye twice a day.",
+   "output": "Đặt 1 giọt vào mắt trái hai lần một ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 drop",
+     "to": "2 drops",
+     "text": "Put 2 drops in the left eye twice a day.",
+     "output": "Đặt 2 giọt vào mắt trái hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left eye",
+     "to": "the right eye",
+     "text": "Put 1 drop in the right eye twice a day.",
+     "output": "Đặt 1 giọt vào mắt phải hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left eye",
+     "to": "both eyes",
+     "text": "Put 1 drop in both eyes twice a day.",
+     "output": "Đặt 1 giọt trong cả hai mắt hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Put 1 drop in the left eye once a day.",
+     "output": "Đặt 1 giọt vào mắt trái mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Put 1 drop in the left eye twice a week.",
+     "output": "Đặt 1 giọt vào mắt trái hai lần một tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 2 drops in the right eye every 4 hours.",
+   "output": "Đặt 2 giọt vào mắt phải mỗi 4 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 drops",
+     "to": "3 drops",
+     "text": "Put 3 drops in the right eye every 4 hours.",
+     "output": "Đặt 3 giọt vào mắt phải mỗi 4 giờ.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right eye",
+     "to": "the left eye",
+     "text": "Put 2 drops in the left eye every 4 hours.",
+     "output": "Cho 2 giọt vào mắt trái mỗi 4 giờ.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right eye",
+     "to": "both eyes",
+     "text": "Put 2 drops in both eyes every 4 hours.",
+     "output": "Đặt 2 giọt trong cả hai mắt mỗi 4 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 hours",
+     "to": "every 6 hours",
+     "text": "Put 2 drops in the right eye every 6 hours.",
+     "output": "Đặt 2 giọt vào mắt phải mỗi 6 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 3 drops in the left ear at bedtime.",
+   "output": "Đặt 3 giọt vào tai trái trước khi đi ngủ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "3 drops",
+     "to": "4 drops",
+     "text": "Put 4 drops in the left ear at bedtime.",
+     "output": "Đặt 4 giọt vào tai trái trước khi đi ngủ.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left ear",
+     "to": "the right ear",
+     "text": "Put 3 drops in the right ear at bedtime.",
+     "output": "Đặt 3 giọt vào tai phải trước khi đi ngủ.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left ear",
+     "to": "both ears",
+     "text": "Put 3 drops in both ears at bedtime.",
+     "output": "Đặt 3 giọt vào cả hai tai trước khi đi ngủ.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Put 3 drops in the left ear in the morning.",
+     "output": "Cho 3 giọt vào tai trái vào buổi sáng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put one drop in both eyes in the morning.",
+   "output": "Đặt một giọt trong cả hai mắt vào buổi sáng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one drop",
+     "to": "two drops",
+     "text": "Put two drops in both eyes in the morning.",
+     "output": "Đặt hai giọt vào cả hai mắt vào buổi sáng.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "both eyes",
+     "to": "the left eye",
+     "text": "Put one drop in the left eye in the morning.",
+     "output": "Đặt một giọt vào mắt trái vào buổi sáng.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Put one drop in both eyes in the evening.",
+     "output": "Đặt một giọt trong cả hai mắt vào buổi tối.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 2 drops in the right ear three times a day.",
+   "output": "Đặt 2 giọt vào tai phải ba lần một ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 drops",
+     "to": "3 drops",
+     "text": "Put 3 drops in the right ear three times a day.",
+     "output": "Đặt 3 giọt vào tai phải ba lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right ear",
+     "to": "the left ear",
+     "text": "Put 2 drops in the left ear three times a day.",
+     "output": "Đặt 2 giọt vào tai trái ba lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right ear",
+     "to": "both ears",
+     "text": "Put 2 drops in both ears three times a day.",
+     "output": "Đặt 2 giọt trong cả hai tai ba lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Put 2 drops in the right ear twice a day.",
+     "output": "Cho 2 giọt vào tai phải hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Put 2 drops in the right ear three times a week.",
+     "output": "Đặt 2 giọt vào tai phải ba lần một tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Use 1 spray in each nostril once a day.",
+   "output": "Sử dụng 1 bình xịt trong mỗi lỗ mũi mỗi ngày một lần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 spray",
+     "to": "2 sprays",
+     "text": "Use 2 sprays in each nostril once a day.",
+     "output": "Sử dụng 2 bình xịt trong mỗi lỗ mũi mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "each nostril",
+     "to": "the left nostril",
+     "text": "Use 1 spray in the left nostril once a day.",
+     "output": "Sử dụng 1 bình xịt ở lỗ mũi bên trái mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Use 1 spray in each nostril twice a day.",
+     "output": "Sử dụng 1 bình xịt trong mỗi lỗ mũi hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Use 1 spray in each nostril once a week.",
+     "output": "Sử dụng 1 bình xịt trong mỗi lỗ mũi mỗi tuần một lần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put one tablet under the tongue.",
+   "output": "Đặt một viên dưới lưỡi.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Put two tablets under the tongue.",
+     "output": "Đặt hai viên dưới lưỡi.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "under the tongue",
+     "to": "on the tongue",
+     "text": "Put one tablet on the tongue.",
+     "output": "Đặt một viên thuốc lên lưỡi.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 1 drop in both ears every night.",
+   "output": "Đặt 1 giọt trong cả hai tai mỗi đêm.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 drop",
+     "to": "2 drops",
+     "text": "Put 2 drops in both ears every night.",
+     "output": "Đặt 2 giọt vào cả hai tai mỗi đêm.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "both ears",
+     "to": "the left ear",
+     "text": "Put 1 drop in the left ear every night.",
+     "output": "Đặt 1 giọt vào tai trái mỗi đêm.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Put 1 drop in both ears every morning.",
+     "output": "Đặt 1 giọt trong cả hai tai mỗi buổi sáng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Apply one patch to the left arm once a week.",
+   "output": "Áp dụng một miếng vá cho cánh tay trái mỗi tuần một lần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one patch",
+     "to": "two patches",
+     "text": "Apply two patches to the left arm once a week.",
+     "output": "Áp dụng hai miếng dán cho cánh tay trái mỗi tuần một lần.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left arm",
+     "to": "the right arm",
+     "text": "Apply one patch to the right arm once a week.",
+     "output": "Áp dụng một miếng vá cho cánh tay phải mỗi tuần một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Apply one patch to the left arm twice a week.",
+     "output": "Áp dụng một miếng vá cho cánh tay trái hai lần một tuần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Apply one patch to the left arm once a day.",
+     "output": "Thong một miếng dán cho cánh tay trái mỗi ngày một lần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 to 2 tablets every 6 hours.",
+   "output": "Uống 1 đến 2 viên mỗi 6 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 to 2 tablets",
+     "to": "1 to 3 tablets",
+     "text": "Take 1 to 3 tablets every 6 hours.",
+     "output": "Uống 1 đến 3 viên mỗi 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 to 2 tablets every 8 hours.",
+     "output": "Uống 1 đến 2 viên mỗi 8 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 2.5 ml twice a day.",
+   "output": "Cho 2,5 ml hai lần một ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2.5 ml",
+     "to": "4 ml",
+     "text": "Give 4 ml twice a day.",
+     "output": "Cho 4 ml hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give 2.5 ml once a day.",
+     "output": "Cho 2,5 ml mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give 2.5 ml twice a week.",
+     "output": "Cho 2,5 ml hai lần một tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one tablespoon after meals.",
+   "output": "Cho một muỗng canh sau bữa ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablespoon",
+     "to": "two tablespoons",
+     "text": "Give two tablespoons after meals.",
+     "output": "Cho hai muỗng canh sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one tablespoon",
+     "to": "one teaspoon",
+     "text": "Give one teaspoon after meals.",
+     "output": "Cho một muỗng cà phê sau bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one tablespoon before meals.",
+     "output": "Cho một muỗng canh trước bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give half a teaspoon at bedtime.",
+   "output": "Cho nửa muỗng cà phê trước khi đi ngủ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a teaspoon",
+     "to": "one teaspoon",
+     "text": "Give one teaspoon at bedtime.",
+     "output": "Cho một muỗng cà phê trước khi đi ngủ.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "half a teaspoon",
+     "to": "half a tablespoon",
+     "text": "Give half a tablespoon at bedtime.",
+     "output": "Cho nửa muỗng canh trước khi đi ngủ.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Give half a teaspoon in the morning.",
+     "output": "Cho nửa muỗng cà phê vào buổi sáng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1000 mg every 8 hours.",
+   "output": "Uống 1000 mg mỗi 8 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1000 mg",
+     "to": "100 mg",
+     "text": "Take 100 mg every 8 hours.",
+     "output": "Uống 100 mg mỗi 8 giờ.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "1000 mg",
+     "to": "1000 mcg",
+     "text": "Take 1000 mcg every 8 hours.",
+     "output": "Uống 1000 mcg mỗi 8 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 8 hours",
+     "to": "every 12 hours",
+     "text": "Take 1000 mg every 12 hours.",
+     "output": "Uống 1000 mg mỗi 12 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 100 mcg in the morning.",
+   "output": "Uống 100 mcg vào buổi sáng.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "100 mcg",
+     "to": "10 mcg",
+     "text": "Take 10 mcg in the morning.",
+     "output": "Uống 10 mcg vào buổi sáng.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "100 mcg",
+     "to": "100 mg",
+     "text": "Take 100 mg in the morning.",
+     "output": "Uống 100 mg vào buổi sáng.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Take 100 mcg in the evening.",
+     "output": "Uống 100 mcg vào buổi tối.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 5 mg once a day.",
+   "output": "Uống 5 mg mỗi ngày một lần.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 mg",
+     "to": "6 mg",
+     "text": "Take 6 mg once a day.",
+     "output": "Uống 6 mg mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "5 mg",
+     "to": "5 mcg",
+     "text": "Take 5 mcg once a day.",
+     "output": "Uống 5 mcg mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take 5 mg twice a day.",
+     "output": "Uống 5 mg hai lần một ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take 5 mg once a week.",
+     "output": "Uống 5 mg mỗi tuần một lần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Inhale 2 puffs every 4 hours.",
+   "output": "Hít 2 nhát mỗi 4 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 puffs",
+     "to": "3 puffs",
+     "text": "Inhale 3 puffs every 4 hours.",
+     "output": "Hít 3 nhát mỗi 4 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 hours",
+     "to": "every 6 hours",
+     "text": "Inhale 2 puffs every 6 hours.",
+     "output": "Hít 2 nhát mỗi 6 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Inject 10 units before meals.",
+   "output": "Tiêm 10 đơn vị trước bữa ăn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "Inject"
+   ],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "10 units",
+     "to": "1 unit",
+     "text": "Inject 1 unit before meals.",
+     "output": "Tiêm 1 đơn vị trước bữa ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Inject 10 units after meals.",
+     "output": "Tiêm 10 đơn vị sau bữa ăn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take two tablets now, then one tablet every 6 hours.",
+   "output": "Uống hai viên ngay bây giờ, sau đó một viên mỗi 6 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "now, then"
+   ],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "two tablets",
+     "to": "three tablets",
+     "text": "Take three tablets now, then one tablet every 6 hours.",
+     "output": "Uống ba viên ngay bây giờ, sau đó một viên mỗi 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets now, then two tablets every 6 hours.",
+     "output": "Uống hai viên ngay bây giờ, sau đó hai viên mỗi 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take two tablets now, then one tablet every 8 hours.",
+     "output": "Uống hai viên ngay bây giờ, sau đó một viên mỗi 8 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ]
+}

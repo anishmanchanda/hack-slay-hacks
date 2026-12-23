@@ -1,0 +1,4003 @@
+{
+ "lang": "ar",
+ "items": [
+  {
+   "source": "Take one tablet once a day.",
+   "output": "تناول قرصًا واحدًا مرة واحدة في اليوم.",
+   "back": "Take one tablet once a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a day.",
+     "output": "تناول قرصين مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day.",
+     "output": "خذ قرص واحد مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take one tablet once a week.",
+     "output": "تناول قرص واحد مرة واحدة في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg once a day.",
+   "output": "تناول 250 ملغ مرة واحدة في اليوم.",
+   "back": "Take 250 mg once a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg once a day.",
+     "output": "تناول 25 ملغ مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg once a day.",
+     "output": "خذ 250 ميكروغرام مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take 250 mg twice a day.",
+     "output": "خذ 250 ملغ مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take 250 mg once a week.",
+     "output": "تناول 250 ملغ مرة واحدة في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules twice a day.",
+   "output": "تناول 2 كبسولات مرتين في اليوم.",
+   "back": "Take 2 capsules twice a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules twice a day.",
+     "output": "تناول 3 كبسولات مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take 2 capsules once a day.",
+     "output": "تناول 2 كبسولات مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take 2 capsules twice a week.",
+     "output": "تناول 2 كبسولات مرتين في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg twice a day.",
+   "output": "خذ 500 ميكروغرام مرتين في اليوم.",
+   "back": "Take 500 micrograms twice a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg twice a day.",
+     "output": "خذ 50 ميكروغرام مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg twice a day.",
+     "output": "خذ 500 ملغ مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take 500 mcg once a day.",
+     "output": "خذ 500 ميكروغرام مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take 500 mcg twice a week.",
+     "output": "خذ 500 ميكروغرام مرتين في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml three times a day.",
+   "output": "تعطي 5 مل ثلاث مرات في اليوم.",
+   "back": "Give 5 ml three times a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml three times a day.",
+     "output": "إعطاء 6 مل ثلاث مرات في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Give 5 ml twice a day.",
+     "output": "إعطاء 5 مل مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Give 5 ml three times a week.",
+     "output": "إعطاء 5 مل ثلاث مرات في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon three times a day.",
+   "output": "تعطي ملعقة صغيرة ثلاث مرات في اليوم.",
+   "back": "Give a teaspoon three times a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons three times a day.",
+     "output": "تعطي ملاقمين صغيرتين ثلاث مرات في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon three times a day.",
+     "output": "أعط ملعقة كبيرة ثلاث مرات في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day.",
+     "output": "تعطي ملعقة صغيرة مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Give one teaspoon three times a week.",
+     "output": "تعطي ملعقة صغيرة ثلاث مرات في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every other day.",
+   "output": "تناول 250 ملغ كل يوم.",
+   "back": "Take 250 mg every day.",
+   "verdict": "lost",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "\"every other day\" came back as \"every 1 day\""
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every other day.",
+     "output": "تناول 25 ملغ كل يوم.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every other day.",
+     "output": "خذ 250 ميكروغرام كل يوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 250 mg every day.",
+     "output": "تناول 250 ملغ كل يوم.",
+     "identical": true
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 250 mg once every 2 days.",
+    "output": "تناول 250 ملغ مرة واحدة كل يومين."
+   }
+  },
+  {
+   "source": "Take half a tablet every other day.",
+   "output": "خذ نصف قرص كل يوم.",
+   "back": "Take half a tablet every day.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "\"every other day\" came back as \"every 1 day\""
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every other day.",
+     "output": "خذ قرصًا واحدًا كل يوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take half a tablet every day.",
+     "output": "تناول نصف قرص كل يوم.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take half a tablet once every 2 days.",
+    "output": "تناول نصف قرص مرة واحدة كل 2 أيام."
+   }
+  },
+  {
+   "source": "Take 500 mcg every 6 hours.",
+   "output": "تناول 500 ميكروغرام كل 6 ساعات.",
+   "back": "Take 500 micrograms every 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 6 hours.",
+     "output": "خذ 50 ميكروغرام كل 6 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 6 hours.",
+     "output": "تناول 500 ملغ كل 6 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 500 mcg every 8 hours.",
+     "output": "خذ 500 ميكروغرام كل 8 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every 6 hours.",
+   "output": "تناول قرص واحد كل 6 ساعات.",
+   "back": "Take one tablet every 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every 6 hours.",
+     "output": "تناول قرصين كل 6 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take one tablet every 8 hours.",
+     "output": "تناول قرص واحد كل 8 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon every 4 to 6 hours.",
+   "output": "تعطي ملعقة صغيرة واحدة كل 4 إلى 6 ساعات.",
+   "back": "Give one teaspoon every 4 to 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons every 4 to 6 hours.",
+     "output": "إعطاء ملاقستين صغيرتين كل 4 إلى 6 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon every 4 to 6 hours.",
+     "output": "إعطاء ملعقة واحدة كل 4 إلى 6 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Give one teaspoon every 4 to 8 hours.",
+     "output": "تعطي ملعقة صغيرة واحدة كل 4 إلى 8 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every 4 to 6 hours.",
+   "output": "تناول كبسولة كل 4 إلى 6 ساعات.",
+   "back": "Take a capsule every 4 to 6 hours.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "number",
+     "type": "dose",
+     "detail": "The number 2 from \"2 capsules\" was not found in the translation"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "\"2 capsules\" came back as \"1 capsule\""
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every 4 to 6 hours.",
+     "output": "تناول 3 كبسولات كل 4 إلى 6 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 2 capsules every 4 to 8 hours.",
+     "output": "تناول كبسولة 2 كل 4 إلى 8 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 2,
+    "text": "Take 2 capsules. How often: once every 4 to 6 hours.",
+    "output": "خذ 2 كبسولات. كم مرة: مرة واحدة كل 4 إلى 6 ساعات."
+   }
+  },
+  {
+   "source": "Take half a tablet every 12 hours.",
+   "output": "تناول نصف قرص كل 12 ساعة.",
+   "back": "Take half a tablet every 12 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every 12 hours.",
+     "output": "تناول قرص واحد كل 12 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take half a tablet every 6 hours.",
+     "output": "تناول نصف قرص كل 6 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml every 12 hours.",
+   "output": "إعطاء 5 مل كل 12 ساعة.",
+   "back": "Give 5 ml every 12 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 12 hours.",
+     "output": "إعطاء 6 مل كل 12 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Give 5 ml every 6 hours.",
+     "output": "إعطاء 5 مل كل 6 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet once a week.",
+   "output": "تناول قرص واحد مرة واحدة في الأسبوع.",
+   "back": "Take one tablet once a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a week.",
+     "output": "تناول قرصين مرة واحدة في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Take one tablet twice a week.",
+     "output": "تناول قرص واحد مرتين في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Take one tablet once a day.",
+     "output": "تناول قرصًا واحدًا مرة واحدة في اليوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg once a week.",
+   "output": "تناول 250 ملغ مرة واحدة في الأسبوع.",
+   "back": "Take 250 mg once a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg once a week.",
+     "output": "تناول 25 ملغ مرة واحدة في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg once a week.",
+     "output": "خذ 250 ميكروغرام مرة واحدة في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Take 250 mg twice a week.",
+     "output": "خذ 250 ملغ مرتين في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Take 250 mg once a day.",
+     "output": "تناول 250 ملغ مرة واحدة في اليوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every day.",
+   "output": "تناول 2 كبسولة كل يوم.",
+   "back": "Take 2 capsules every day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every day.",
+     "output": "تناول 3 كبسولات كل يوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 2 capsules every other day.",
+     "output": "تناول 2 كبسولات كل يوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every day.",
+   "output": "خذ 500 ميكروغرام كل يوم.",
+   "back": "Take 500 micrograms every day.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every day.",
+     "output": "خذ 50 ميكروغرام كل يوم.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every day.",
+     "output": "تناول 500 ملغ كل يوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 500 mcg every other day.",
+     "output": "خذ 500 ميكروغرام كل يوم.",
+     "identical": true
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 500 mcg once every day.",
+    "output": "خذ 500 ميكروغرام مرة كل يوم."
+   }
+  },
+  {
+   "source": "Give 5 ml twice a week.",
+   "output": "امنح 5 مل مرتين في الأسبوع.",
+   "back": "Give 5 ml twice a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml twice a week.",
+     "output": "إعطاء 6 مل مرتين في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Give 5 ml once a week.",
+     "output": "إعطاء 5 مل مرة واحدة في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Give 5 ml twice a day.",
+     "output": "إعطاء 5 مل مرتين في اليوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon twice a week.",
+   "output": "أعط ملعقة صغيرة مرتين في الأسبوع.",
+   "back": "Give a teaspoon twice a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons twice a week.",
+     "output": "أعط ملاعق صغيرة مرتين في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon twice a week.",
+     "output": "أعط ملعقة كبيرة مرتين في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Give one teaspoon once a week.",
+     "output": "تعطي ملعقة صغيرة مرة واحدة في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day.",
+     "output": "تعطي ملعقة صغيرة مرتين في اليوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg 4 times daily.",
+   "output": "تناول 250 ملغ 4 مرات يوميا.",
+   "back": "Take 250 mg 4 times daily.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg 4 times daily.",
+     "output": "تناول 25 ملغ 4 مرات يوميا.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg 4 times daily.",
+     "output": "خذ 250 ميكروغرام 4 مرات يوميا.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take 250 mg 3 times daily.",
+     "output": "تناول 250 ملغ 3 مرات يوميا.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take 250 mg 4 times weekly.",
+     "output": "خذ 250 ملغ 4 مرات أسبوعيا.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet 4 times daily.",
+   "output": "تناول نصف قرص 4 مرات يوميا.",
+   "back": "Take half a tablet 4 times a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet 4 times daily.",
+     "output": "تناول قرص واحد 4 مرات يوميا.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take half a tablet 3 times daily.",
+     "output": "تناول نصف قرص 3 مرات يوميا.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take half a tablet 4 times weekly.",
+     "output": "خذ نصف قرص 4 مرات أسبوعيا.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 2 days.",
+   "output": "خذ 500 ميكروغرام كل يومين.",
+   "back": "Take 500 micrograms every two days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 2 days.",
+     "output": "خذ 50 ميكروغرام كل يومين.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 2 days.",
+     "output": "تناول 500 ملغ كل يومين.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Take 500 mcg every 3 days.",
+     "output": "خذ 500 ميكروغرام كل 3 أيام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every 2 days.",
+   "output": "تناول قرص واحد كل 2 أيام.",
+   "back": "Take one tablet every 2 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every 2 days.",
+     "output": "تناول قرصين كل 2 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Take one tablet every 3 days.",
+     "output": "تناول قرص واحد كل 3 أيام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules before meals.",
+   "output": "تناول 2 كبسولات قبل الوجبات.",
+   "back": "Eat 2 capsules before meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules before meals.",
+     "output": "تناول 3 كبسولات قبل الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 2 capsules after meals.",
+     "output": "تناول 2 كبسولات بعد الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg before meals.",
+   "output": "تناول 500 ميكروغرام قبل الوجبات.",
+   "back": "Take 500 micrograms before meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg before meals.",
+     "output": "تناول 50 ميكروغرام قبل الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg before meals.",
+     "output": "تناول 500 ملغ قبل الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 500 mcg after meals.",
+     "output": "تناول 500 ميكروغرام بعد الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml after meals.",
+   "output": "إعطاء 5 مل بعد الوجبات.",
+   "back": "Give 5 ml after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml after meals.",
+     "output": "إعطاء 6 مل بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give 5 ml before meals.",
+     "output": "إعطاء 5 مل قبل الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon after meals.",
+   "output": "أعط ملعقة صغيرة واحدة بعد الوجبات.",
+   "back": "Give one teaspoon after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons after meals.",
+     "output": "أعط ملاعق صغيرة بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon after meals.",
+     "output": "أعط ملعقة كبيرة بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one teaspoon before meals.",
+     "output": "أعط ملعقة صغيرة قبل الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg with food.",
+   "output": "خذ 250 ملغ مع الطعام.",
+   "back": "Take 250 mg with food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg with food.",
+     "output": "تناول 25 ملغ مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg with food.",
+     "output": "خذ 250 ميكروغرام مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 250 mg without food.",
+     "output": "خذ 250 ملغ بدون طعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet with food.",
+   "output": "خذ نصف قرص مع الطعام.",
+   "back": "Take half a tablet with food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet with food.",
+     "output": "تناول قرص واحد مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take half a tablet without food.",
+     "output": "خذ نصف قرص بدون طعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg without food.",
+   "output": "خذ 500 ميكروغرام بدون طعام.",
+   "back": "Take 500 micrograms without food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg without food.",
+     "output": "خذ 50 ميكروغرام بدون طعام.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg without food.",
+     "output": "خذ 500 ملغ بدون طعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take 500 mcg with food.",
+     "output": "خذ 500 ميكروغرام مع الطعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet without food.",
+   "output": "خذ قرص واحد بدون طعام.",
+   "back": "Take one tablet without food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets without food.",
+     "output": "تناول قرصين بدون طعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take one tablet with food.",
+     "output": "تناول قرص واحد مع الطعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon on an empty stomach.",
+   "output": "أعط ملعقة صغيرة واحدة على معدة فارغة.",
+   "back": "Give one teaspoon on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons on an empty stomach.",
+     "output": "أعط ملاعق صغيرة على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon on an empty stomach.",
+     "output": "أعط ملعقة كبيرة على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Give one teaspoon on a full stomach.",
+     "output": "أعط ملعقة صغيرة واحدة على معدة ممتلئة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules on an empty stomach.",
+   "output": "خذ 2 كبسولات على معدة فارغة.",
+   "back": "Take 2 capsules on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules on an empty stomach.",
+     "output": "خذ 3 كبسولات على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take 2 capsules on a full stomach.",
+     "output": "خذ 2 كبسولات على معدة ممتلئة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet in the morning.",
+   "output": "خذ نصف قرص في الصباح.",
+   "back": "Take half a tablet in the morning.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet in the morning.",
+     "output": "خذ قرص واحد في الصباح.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Take half a tablet in the evening.",
+     "output": "خذ نصف قرص في المساء.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml in the morning.",
+   "output": "أعط 5 مل في الصباح.",
+   "back": "Give 5 ml in the morning.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml in the morning.",
+     "output": "أعط 6 مل في الصباح.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Give 5 ml in the evening.",
+     "output": "إعطاء 5 مل في المساء.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet at bedtime.",
+   "output": "خذ قرص واحد في وقت النوم.",
+   "back": "Take one tablet at bedtime.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets at bedtime.",
+     "output": "تناول قرصين في وقت النوم.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Take one tablet in the morning.",
+     "output": "خذ قرص واحد في الصباح.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg at bedtime.",
+   "output": "خذ 250 ملغ في وقت النوم.",
+   "back": "Take 250 mg at bedtime.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg at bedtime.",
+     "output": "خذ 25 ملغ في وقت النوم.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg at bedtime.",
+     "output": "خذ 250 ميكروغرام في وقت النوم.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Take 250 mg in the morning.",
+     "output": "خذ 250 ملغ في الصباح.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules 30 minutes before food.",
+   "output": "تناول كبسولة قبل 30 دقيقة من الطعام.",
+   "back": "Take a capsule 30 minutes before food.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "number",
+     "type": "dose",
+     "detail": "The number 2 from \"2 capsules\" was not found in the translation"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "\"2 capsules\" came back as \"1 capsule\""
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules 30 minutes before food.",
+     "output": "تناول 3 كبسولات قبل 30 دقيقة من الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "30 minutes after food",
+     "text": "Take 2 capsules 30 minutes after food.",
+     "output": "تناول كبسولة 2 بعد 30 دقيقة من الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "60 minutes before food",
+     "text": "Take 2 capsules 60 minutes before food.",
+     "output": "تناول كبسولة قبل 60 دقيقة من الطعام.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 5,
+    "text": null,
+    "output": null
+   }
+  },
+  {
+   "source": "Take 500 mcg 30 minutes before food.",
+   "output": "خذ 500 ميكروغرام قبل 30 دقيقة من الطعام.",
+   "back": "Take 500 micrograms 30 minutes before food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg 30 minutes before food.",
+     "output": "خذ 50 ميكروغرام قبل 30 دقيقة من الطعام.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg 30 minutes before food.",
+     "output": "تناول 500 ملغ قبل 30 دقيقة من الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "30 minutes after food",
+     "text": "Take 500 mcg 30 minutes after food.",
+     "output": "خذ 500 ميكروغرام بعد 30 دقيقة من الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "60 minutes before food",
+     "text": "Take 500 mcg 60 minutes before food.",
+     "output": "خذ 500 ميكروغرام قبل 60 دقيقة من الطعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml 2 hours after food.",
+   "output": "إعطاء 5 مل 2 ساعة بعد الطعام.",
+   "back": "Give 5 ml 2 hours after food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml 2 hours after food.",
+     "output": "إعطاء 6 مل 2 ساعة بعد الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "2 hours before food",
+     "text": "Give 5 ml 2 hours before food.",
+     "output": "إعطاء 5 مل 2 ساعة قبل الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "4 hours after food",
+     "text": "Give 5 ml 4 hours after food.",
+     "output": "إعطاء 5 مل 4 ساعات بعد الطعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon 2 hours after food.",
+   "output": "إعطاء ملعقة صغيرة بعد 2 ساعة من الطعام.",
+   "back": "Give a teaspoon after 2 hours of food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons 2 hours after food.",
+     "output": "إعطاء ملقمتين صغيرتين بعد 2 ساعة من الطعام.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon 2 hours after food.",
+     "output": "إعطاء ملعقة كبيرة 2 ساعة بعد الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "2 hours before food",
+     "text": "Give one teaspoon 2 hours before food.",
+     "output": "إعطاء ملعقة صغيرة 2 ساعة قبل الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "4 hours after food",
+     "text": "Give one teaspoon 4 hours after food.",
+     "output": "إعطاء ملعقة صغيرة بعد 4 ساعات من الطعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every night.",
+   "output": "تناول 250 ملغ كل ليلة.",
+   "back": "Take 250 mg every night.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every night.",
+     "output": "خذ 25 ملغ كل ليلة.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every night.",
+     "output": "خذ 250 ميكروغرام كل ليلة.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Take 250 mg every morning.",
+     "output": "تناول 250 ملغ كل صباح.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every night.",
+   "output": "خذ نصف قرص كل ليلة.",
+   "back": "Take half a tablet every night.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every night.",
+     "output": "خذ قرص واحد كل ليلة.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Take half a tablet every morning.",
+     "output": "تناول نصف قرص كل صباح.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet once a day for 3 days.",
+   "output": "تناول قرص واحد مرة واحدة في اليوم لمدة 3 أيام.",
+   "back": "Take one tablet once a day for 3 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a day for 3 days.",
+     "output": "تناول قرصين مرة واحدة في اليوم لمدة 3 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day for 3 days.",
+     "output": "تناول قرص واحد مرتين في اليوم لمدة 3 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take one tablet once a week for 3 days.",
+     "output": "تناول قرص واحد مرة واحدة في الأسبوع لمدة 3 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 5 days",
+     "text": "Take one tablet once a day for 5 days.",
+     "output": "تناول قرصًا واحدًا مرة واحدة يوميًا لمدة 5 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 3 weeks",
+     "text": "Take one tablet once a day for 3 weeks.",
+     "output": "تناول قرص واحد مرة واحدة في اليوم لمدة 3 أسابيع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon every 4 to 6 hours for 3 days.",
+   "output": "إعطاء ملعقة صغيرة واحدة كل 4 إلى 6 ساعات لمدة 3 أيام.",
+   "back": "Give 1 teaspoon every 4 to 6 hours for 3 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons every 4 to 6 hours for 3 days.",
+     "output": "إعطاء ملقمتين صغيرتين كل 4 إلى 6 ساعات لمدة 3 أيام.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon every 4 to 6 hours for 3 days.",
+     "output": "إعطاء ملعقة واحدة كل 4 إلى 6 ساعات لمدة 3 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Give one teaspoon every 4 to 8 hours for 3 days.",
+     "output": "إعطاء ملعقة صغيرة واحدة كل 4 إلى 8 ساعات لمدة 3 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 5 days",
+     "text": "Give one teaspoon every 4 to 6 hours for 5 days.",
+     "output": "إعطاء ملعقة صغيرة واحدة كل 4 إلى 6 ساعات لمدة 5 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 3 weeks",
+     "text": "Give one teaspoon every 4 to 6 hours for 3 weeks.",
+     "output": "إعطاء ملعقة صغيرة واحدة كل 4 إلى 6 ساعات لمدة 3 أسابيع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every 4 to 6 hours for 5 days.",
+   "output": "تناول كبسولة كل 4 إلى 6 ساعات لمدة 5 أيام.",
+   "back": "Take a capsule every 4 to 6 hours for 5 days.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "number",
+     "type": "dose",
+     "detail": "The number 2 from \"2 capsules\" was not found in the translation"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "\"2 capsules\" came back as \"1 capsule\""
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every 4 to 6 hours for 5 days.",
+     "output": "تناول 3 كبسولات كل 4 إلى 6 ساعات لمدة 5 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 2 capsules every 4 to 8 hours for 5 days.",
+     "output": "تناول كبسولة كل 4 إلى 8 ساعات لمدة 5 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 7 days",
+     "text": "Take 2 capsules every 4 to 6 hours for 7 days.",
+     "output": "تناول كبسولة كل 4 إلى 6 ساعات لمدة 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 5 weeks",
+     "text": "Take 2 capsules every 4 to 6 hours for 5 weeks.",
+     "output": "تناول كبسولة كل 4 إلى 6 ساعات لمدة 5 أسابيع.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 9,
+    "text": null,
+    "output": null
+   }
+  },
+  {
+   "source": "Take half a tablet 4 times daily for 5 days.",
+   "output": "تناول نصف قرص 4 مرات يوميا لمدة 5 أيام.",
+   "back": "Take half a tablet 4 times a day for 5 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet 4 times daily for 5 days.",
+     "output": "تناول قرص واحد 4 مرات يوميا لمدة 5 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take half a tablet 3 times daily for 5 days.",
+     "output": "تناول نصف قرص 3 مرات يوميا لمدة 5 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take half a tablet 4 times weekly for 5 days.",
+     "output": "تناول نصف قرص 4 مرات أسبوعيا لمدة 5 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 7 days",
+     "text": "Take half a tablet 4 times daily for 7 days.",
+     "output": "تناول نصف قرص 4 مرات يوميا لمدة 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 5 weeks",
+     "text": "Take half a tablet 4 times daily for 5 weeks.",
+     "output": "تناول نصف قرص 4 مرات يوميا لمدة 5 أسابيع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml 4 times daily for 7 days.",
+   "output": "إعطاء 5 مل 4 مرات يوميا لمدة 7 أيام.",
+   "back": "Give 5 ml 4 times daily for 7 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml 4 times daily for 7 days.",
+     "output": "إعطاء 6 مل 4 مرات يوميا لمدة 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Give 5 ml 3 times daily for 7 days.",
+     "output": "إعطاء 5 مل 3 مرات يوميا لمدة 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Give 5 ml 4 times weekly for 7 days.",
+     "output": "امنح 5 مل 4 مرات أسبوعيًا لمدة 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 10 days",
+     "text": "Give 5 ml 4 times daily for 10 days.",
+     "output": "إعطاء 5 مل 4 مرات يوميا لمدة 10 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 7 weeks",
+     "text": "Give 5 ml 4 times daily for 7 weeks.",
+     "output": "امنح 5 مل 4 مرات يومياً لمدة 7 أسابيع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every other day for 7 days.",
+   "output": "تناول قرصًا واحدًا كل يومين لمدة 7 أيام.",
+   "back": "Take one tablet every 2 days for 7 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every other day for 7 days.",
+     "output": "تناول قرصين كل يومين لمدة 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take one tablet every day for 7 days.",
+     "output": "تناول قرص واحد كل يوم لمدة 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 10 days",
+     "text": "Take one tablet every other day for 10 days.",
+     "output": "تناول قرصًا واحدًا كل يومين لمدة 10 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 7 weeks",
+     "text": "Take one tablet every other day for 7 weeks.",
+     "output": "تناول قرصًا واحدًا كل يومين لمدة 7 أسابيع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every other day for 10 days.",
+   "output": "تناول 250 ملغ كل يوم لمدة 10 أيام.",
+   "back": "Take 250 mg every day for 10 days.",
+   "verdict": "lost",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "\"every other day\" came back as \"every 1 day\""
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every other day for 10 days.",
+     "output": "تناول 25 ملغ كل يوم لمدة 10 أيام.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every other day for 10 days.",
+     "output": "خذ 250 ميكروغرام كل يوم لمدة 10 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 250 mg every day for 10 days.",
+     "output": "تناول 250 ملغ كل يوم لمدة 10 أيام.",
+     "identical": true
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 250 mg every other day for 14 days.",
+     "output": "تناول 250 ملغ كل يوم لمدة 14 يومًا.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 250 mg every other day for 10 weeks.",
+     "output": "تناول 250 ملغ كل يوم لمدة 10 أسابيع.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 250 mg once every 2 days for 10 days.",
+    "output": "تناول 250 ملغ مرة واحدة كل يومين لمدة 10 أيام."
+   }
+  },
+  {
+   "source": "Take 2 capsules every day for 10 days.",
+   "output": "تناول كبسولة 2 كل يوم لمدة 10 أيام.",
+   "back": "Take 2 capsules every day for 10 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every day for 10 days.",
+     "output": "تناول 3 كبسولات كل يوم لمدة 10 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 2 capsules every other day for 10 days.",
+     "output": "تناول كبسولة كل يومين لمدة 10 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 2 capsules every day for 14 days.",
+     "output": "تناول كبسولة 2 كل يوم لمدة 14 يومًا.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 2 capsules every day for 10 weeks.",
+     "output": "تناول كبسولة 2 كل يوم لمدة 10 أسابيع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every day for 2 weeks.",
+   "output": "خذ 500 ميكروغرام كل يوم لمدة أسبوعين.",
+   "back": "Take 500 micrograms every day for two weeks.",
+   "verdict": "lost",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every day for 2 weeks.",
+     "output": "خذ 50 ميكروغرام كل يوم لمدة أسبوعين.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every day for 2 weeks.",
+     "output": "تناول 500 ملغ كل يوم لمدة أسبوعين.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 500 mcg every other day for 2 weeks.",
+     "output": "خذ 500 ميكروغرام كل يوم لمدة أسبوعين.",
+     "identical": true
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 3 weeks",
+     "text": "Take 500 mcg every day for 3 weeks.",
+     "output": "خذ 500 ميكروغرام كل يوم لمدة 3 أسابيع.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 2 days",
+     "text": "Take 500 mcg every day for 2 days.",
+     "output": "خذ 500 ميكروغرام كل يوم لمدة يومين.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 500 mcg once every day for 2 weeks.",
+    "output": "خذ 500 ميكروغرام مرة واحدة كل يوم لمدة أسبوعين."
+   }
+  },
+  {
+   "source": "Give 5 ml twice a day for 2 weeks.",
+   "output": "إعطاء 5 مل مرتين في اليوم لمدة 2 أسابيع.",
+   "back": "Give 5 ml twice a day for 2 weeks.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml twice a day for 2 weeks.",
+     "output": "إعطاء 6 مل مرتين في اليوم لمدة أسبوعين.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give 5 ml once a day for 2 weeks.",
+     "output": "إعطاء 5 مل مرة واحدة في اليوم لمدة 2 أسابيع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give 5 ml twice a week for 2 weeks.",
+     "output": "إعطاء 5 مل مرتين في الأسبوع لمدة 2 أسابيع.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 3 weeks",
+     "text": "Give 5 ml twice a day for 3 weeks.",
+     "output": "إعطاء 5 مل مرتين في اليوم لمدة 3 أسابيع.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 2 days",
+     "text": "Give 5 ml twice a day for 2 days.",
+     "output": "إعطاء 5 مل مرتين في اليوم لمدة يومين.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon twice a day for one month.",
+   "output": "إعطاء ملعقة صغيرة مرتين في اليوم لمدة شهر واحد.",
+   "back": "Give a teaspoon twice a day for one month.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons twice a day for one month.",
+     "output": "إعطاء مسبتين صغيرتين مرتين في اليوم لمدة شهر واحد.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon twice a day for one month.",
+     "output": "امنح ملعقة كبيرة مرتين في اليوم لمدة شهر واحد.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give one teaspoon once a day for one month.",
+     "output": "تعطي ملعقة صغيرة مرة واحدة في اليوم لمدة شهر واحد.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give one teaspoon twice a week for one month.",
+     "output": "تعطي ملعقة صغيرة مرتين في الأسبوع لمدة شهر واحد.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for two months",
+     "text": "Give one teaspoon twice a day for two months.",
+     "output": "إعطاء ملعقة صغيرة مرتين في اليوم لمدة شهرين.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for one week",
+     "text": "Give one teaspoon twice a day for one week.",
+     "output": "أعط ملعقة صغيرة مرتين في اليوم لمدة أسبوع واحد.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every 12 hours for one month.",
+   "output": "تناول 250 ملغ كل 12 ساعة لمدة شهر واحد.",
+   "back": "Take 250 mg every 12 hours for one month.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every 12 hours for one month.",
+     "output": "تناول 25 ملغ كل 12 ساعة لمدة شهر واحد.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every 12 hours for one month.",
+     "output": "تناول 250 ميكروغرام كل 12 ساعة لمدة شهر واحد.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take 250 mg every 6 hours for one month.",
+     "output": "تناول 250 ملغ كل 6 ساعات لمدة شهر واحد.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for two months",
+     "text": "Take 250 mg every 12 hours for two months.",
+     "output": "تناول 250 ملغ كل 12 ساعة لمدة شهرين.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for one week",
+     "text": "Take 250 mg every 12 hours for one week.",
+     "output": "تناول 250 ملغ كل 12 ساعة لمدة أسبوع واحد.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon once a day after meals.",
+   "output": "تعطي ملعقة صغيرة مرة واحدة في اليوم بعد الوجبات.",
+   "back": "Give a teaspoon once a day after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons once a day after meals.",
+     "output": "امنح ملاعق صغيرة مرة واحدة في اليوم بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon once a day after meals.",
+     "output": "إعطاء ملعقة كبيرة مرة واحدة في اليوم بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day after meals.",
+     "output": "إعطاء ملعقة صغيرة مرتين في اليوم بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Give one teaspoon once a week after meals.",
+     "output": "تعطي ملعقة صغيرة مرة واحدة في الأسبوع بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one teaspoon once a day before meals.",
+     "output": "أعط ملعقة صغيرة مرة واحدة في اليوم قبل الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet twice a day on an empty stomach.",
+   "output": "خذ نصف قرص مرتين في اليوم على معدة فارغة.",
+   "back": "Take half a tablet twice a day on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet twice a day on an empty stomach.",
+     "output": "خذ قرصًا واحدًا مرتين يوميًا على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take half a tablet once a day on an empty stomach.",
+     "output": "تناول نصف قرص مرة واحدة في اليوم على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take half a tablet twice a week on an empty stomach.",
+     "output": "تناول نصف قرص مرتين في الأسبوع على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take half a tablet twice a day on a full stomach.",
+     "output": "تناول نصف قرص مرتين في اليوم على معدة ممتلئة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet three times a day with food.",
+   "output": "تناول قرصًا واحدًا ثلاث مرات في اليوم مع الطعام.",
+   "back": "Take one tablet three times a day with food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets three times a day with food.",
+     "output": "تناول قرصين ثلاث مرات في اليوم مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day with food.",
+     "output": "تناول قرصًا واحدًا مرتين في اليوم مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Take one tablet three times a week with food.",
+     "output": "تناول قرصًا واحدًا ثلاث مرات في الأسبوع مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take one tablet three times a day without food.",
+     "output": "تناول قرصًا واحدًا ثلاث مرات في اليوم بدون طعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every other day before meals.",
+   "output": "تناول 2 كبسولات كل يوم قبل الوجبات.",
+   "back": "Take 2 capsules every day before meals.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "\"every other day\" came back as \"every 1 day\""
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every other day before meals.",
+     "output": "تناول 3 كبسولات كل يوم قبل الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 2 capsules every day before meals.",
+     "output": "تناول 2 كبسولة كل يوم قبل الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 2 capsules every other day after meals.",
+     "output": "تناول 2 كبسولات كل يوم بعد الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 capsules once every 2 days before meals.",
+    "output": "تناول 2 كبسولات مرة واحدة كل 2 أيام قبل وجبات الطعام."
+   }
+  },
+  {
+   "source": "Give 5 ml every 6 hours without food.",
+   "output": "إعطاء 5 مل كل 6 ساعات بدون طعام.",
+   "back": "Give 5 ml every 6 hours without food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 6 hours without food.",
+     "output": "إعطاء 6 مل كل 6 ساعات بدون طعام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Give 5 ml every 8 hours without food.",
+     "output": "إعطاء 5 مل كل 8 ساعات بدون طعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Give 5 ml every 6 hours with food.",
+     "output": "إعطاء 5 مل كل 6 ساعات مع الطعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every 4 to 6 hours after meals.",
+   "output": "تناول 250 ملغ كل 4 إلى 6 ساعات بعد الوجبات.",
+   "back": "Take 250 mg every 4 to 6 hours after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every 4 to 6 hours after meals.",
+     "output": "تناول 25 ملغ كل 4 إلى 6 ساعات بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every 4 to 6 hours after meals.",
+     "output": "تناول 250 ميكروغرام كل 4 إلى 6 ساعات بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 250 mg every 4 to 8 hours after meals.",
+     "output": "تناول 250 ملغ كل 4 إلى 8 ساعات بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Take 250 mg every 4 to 6 hours before meals.",
+     "output": "تناول 250 ملغ كل 4 إلى 6 ساعات قبل الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 12 hours on an empty stomach.",
+   "output": "تناول 500 ميكروغرام كل 12 ساعة على معدة فارغة.",
+   "back": "Take 500 micrograms every 12 hours on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 12 hours on an empty stomach.",
+     "output": "تناول 50 ميكروغرام كل 12 ساعة على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 12 hours on an empty stomach.",
+     "output": "تناول 500 ملغ كل 12 ساعة على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take 500 mcg every 6 hours on an empty stomach.",
+     "output": "تناول 500 ميكروغرام كل 6 ساعات على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take 500 mcg every 12 hours on a full stomach.",
+     "output": "تناول 500 ميكروغرام كل 12 ساعة على معدة ممتلئة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon once a week with food.",
+   "output": "امنح ملعقة صغيرة مرة واحدة في الأسبوع مع الطعام.",
+   "back": "Give a teaspoon once a week with food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons once a week with food.",
+     "output": "إعطاء ملقمتين صغيرتين مرة واحدة في الأسبوع مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon once a week with food.",
+     "output": "إعطاء ملعقة واحدة مرة واحدة في الأسبوع مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Give one teaspoon twice a week with food.",
+     "output": "امنح ملعقة صغيرة مرتين في الأسبوع مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Give one teaspoon once a day with food.",
+     "output": "تعطي ملعقة صغيرة مرة واحدة في اليوم مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Give one teaspoon once a week without food.",
+     "output": "إعطاء ملعقة صغيرة مرة واحدة في الأسبوع بدون طعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every day before meals.",
+   "output": "تناول نصف قرص كل يوم قبل الوجبات.",
+   "back": "Take half a tablet every day before meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every day before meals.",
+     "output": "تناول قرصًا واحدًا كل يوم قبل الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take half a tablet every other day before meals.",
+     "output": "تناول نصف قرص كل يومين قبل الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take half a tablet every day after meals.",
+     "output": "تناول نصف قرص كل يوم بعد الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet twice a week without food.",
+   "output": "تناول قرص واحد مرتين في الأسبوع بدون طعام.",
+   "back": "Take one tablet twice a week without food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets twice a week without food.",
+     "output": "تناول قرصين مرتين في الأسبوع بدون طعام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Take one tablet once a week without food.",
+     "output": "تناول قرصًا واحدًا مرة واحدة في الأسبوع بدون طعام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day without food.",
+     "output": "تناول قرص واحد مرتين في اليوم بدون طعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take one tablet twice a week with food.",
+     "output": "تناول قرصًا واحدًا مرتين في الأسبوع مع الطعام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules 4 times daily after meals.",
+   "output": "تناول كبسولة 4 مرات يوميا بعد الوجبات.",
+   "back": "Take a capsule 4 times a day after meals.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "number",
+     "type": "dose",
+     "detail": "The number 2 from \"2 capsules\" was not found in the translation"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "\"2 capsules\" came back as \"1 capsule\""
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules 4 times daily after meals.",
+     "output": "تناول 3 كبسولات 4 مرات يوميًا بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take 2 capsules 3 times daily after meals.",
+     "output": "تناول كبسولة 3 مرات يوميا بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take 2 capsules 4 times weekly after meals.",
+     "output": "تناول كبسولات 2 4 مرات أسبوعيا بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Take 2 capsules 4 times daily before meals.",
+     "output": "تناول كبسولات 4 مرات يوميا قبل الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take capsules (number: 2) 4 times daily after meals.",
+    "output": "تناول كبسولات (العدد: 2) 4 مرات يوميا بعد الوجبات."
+   }
+  },
+  {
+   "source": "Give 5 ml every 2 days on an empty stomach.",
+   "output": "إعطاء 5 مل كل يومين على معدة فارغة.",
+   "back": "Give 5 ml every two days on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 2 days on an empty stomach.",
+     "output": "إعطاء 6 مل كل يومين على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Give 5 ml every 3 days on an empty stomach.",
+     "output": "إعطاء 5 مل كل 3 أيام على معدة فارغة.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Give 5 ml every 2 days on a full stomach.",
+     "output": "إعطاء 5 مل كل يومين على معدة ممتلئة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take no more than 4 tablets a day.",
+   "output": "لا تأخذ أكثر من 4 أقراص في اليوم.",
+   "back": "Do not take more than 4 tablets a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 4 tablets a day",
+     "to": "no more than 5 tablets a day",
+     "text": "Take no more than 5 tablets a day.",
+     "output": "لا تأخذ أكثر من 5 أقراص في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "no more than 4 tablets a day",
+     "to": "no less than 4 tablets a day",
+     "text": "Take no less than 4 tablets a day.",
+     "output": "تناول ما لا يقل عن 4 أقراص في اليوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take no more than 8 tablets in 24 hours.",
+   "output": "لا تأخذ أكثر من 8 أقراص في 24 ساعة.",
+   "back": "Do not take more than 8 tablets in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 8 tablets in 24 hours",
+     "to": "no more than 9 tablets in 24 hours",
+     "text": "Take no more than 9 tablets in 24 hours.",
+     "output": "لا تأخذ أكثر من 9 أقراص في 24 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "no more than 8 tablets in 24 hours",
+     "to": "no less than 8 tablets in 24 hours",
+     "text": "Take no less than 8 tablets in 24 hours.",
+     "output": "تناول ما لا يقل عن 8 أقراص في 24 ساعة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take more than 6 capsules in 24 hours.",
+   "output": "لا تأخذ أكثر من 6 كبسولات في 24 ساعة.",
+   "back": "Do not take more than 6 capsules in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take more than 6 capsules in 24 hours.",
+     "output": "تناول أكثر من 6 كبسولات في 24 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 6 capsules in 24 hours",
+     "to": "more than 7 capsules in 24 hours",
+     "text": "Do not take more than 7 capsules in 24 hours.",
+     "output": "لا تأخذ أكثر من 7 كبسولات في 24 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 6 capsules in 24 hours",
+     "to": "less than 6 capsules in 24 hours",
+     "text": "Do not take less than 6 capsules in 24 hours.",
+     "output": "لا تأخذ أقل من 6 كبسولات في 24 ساعة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take more than 3 doses in 24 hours.",
+   "output": "لا تأخذ أكثر من 3 جرعات في 24 ساعة.",
+   "back": "Do not take more than 3 doses in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take more than 3 doses in 24 hours.",
+     "output": "تناول أكثر من 3 جرعات في 24 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 doses in 24 hours",
+     "to": "more than 4 doses in 24 hours",
+     "text": "Do not take more than 4 doses in 24 hours.",
+     "output": "لا تأخذ أكثر من 4 جرعات في 24 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 doses in 24 hours",
+     "to": "less than 3 doses in 24 hours",
+     "text": "Do not take less than 3 doses in 24 hours.",
+     "output": "لا تأخذ أقل من 3 جرعات في 24 ساعة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Wait at least 4 hours between doses.",
+   "output": "انتظر 4 ساعات على الأقل بين الجرعات.",
+   "back": "Wait at least 4 hours between doses.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "Wait",
+    "between doses"
+   ],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 4 hours",
+     "to": "at least 6 hours",
+     "text": "Wait at least 6 hours between doses.",
+     "output": "انتظر 6 ساعات على الأقل بين الجرعات.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 4 hours",
+     "to": "at most 4 hours",
+     "text": "Wait at most 4 hours between doses.",
+     "output": "انتظر 4 ساعات بين الجرعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Wait at least 6 hours before the next dose.",
+   "output": "انتظر 6 ساعات على الأقل قبل الجرعة التالية.",
+   "back": "Wait at least 6 hours before the next dose.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "Wait",
+    "before the next dose"
+   ],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 6 hours",
+     "to": "at least 8 hours",
+     "text": "Wait at least 8 hours before the next dose.",
+     "output": "انتظر 8 ساعات على الأقل قبل الجرعة التالية.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 6 hours",
+     "to": "at most 6 hours",
+     "text": "Wait at most 6 hours before the next dose.",
+     "output": "انتظر 6 ساعات على الأكثر قبل الجرعة التالية.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take up to 3 tablets a day.",
+   "output": "تناول ما يصل إلى 3 أقراص في اليوم.",
+   "back": "Take up to 3 tablets a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "up to 3 tablets a day",
+     "to": "up to 4 tablets a day",
+     "text": "Take up to 4 tablets a day.",
+     "output": "تناول ما يصل إلى 4 أقراص في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "up to 3 tablets a day",
+     "to": "at least 3 tablets a day",
+     "text": "Take at least 3 tablets a day.",
+     "output": "تناول 3 أقراص على الأقل في اليوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not exceed 4 doses per day.",
+   "output": "لا تتجاوز 4 جرعات في اليوم.",
+   "back": "Do not exceed 4 doses per day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Do not exceed 4 doses per day",
+     "to": "Do not exceed 5 doses per day",
+     "text": "Do not exceed 5 doses per day.",
+     "output": "لا تتجاوز 5 جرعات في اليوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Use at most 2 patches a week.",
+   "output": "استخدم على الأكثر 2 بقع في الأسبوع.",
+   "back": "Use at most 2 stains per week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at most 2 patches a week",
+     "to": "at most 3 patches a week",
+     "text": "Use at most 3 patches a week.",
+     "output": "استخدم على الأكثر 3 بقع في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at most 2 patches a week",
+     "to": "at least 2 patches a week",
+     "text": "Use at least 2 patches a week.",
+     "output": "استخدم 2 بقع على الأقل في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Leave at least 8 hours between doses.",
+   "output": "اترك ما لا يقل عن 8 ساعات بين الجرعات.",
+   "back": "Leave at least 8 hours between doses.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "Leave",
+    "between doses"
+   ],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 8 hours",
+     "to": "at least 12 hours",
+     "text": "Leave at least 12 hours between doses.",
+     "output": "اترك ما لا يقل عن 12 ساعة بين الجرعات.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 8 hours",
+     "to": "at most 8 hours",
+     "text": "Leave at most 8 hours between doses.",
+     "output": "اترك 8 ساعات على الأكثر بين الجرعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take at least 2 tablets a day.",
+   "output": "تناول 2 حبة على الأقل في اليوم.",
+   "back": "Eat at least 2 pills a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 2 tablets a day",
+     "to": "at least 3 tablets a day",
+     "text": "Take at least 3 tablets a day.",
+     "output": "تناول 3 أقراص على الأقل في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 2 tablets a day",
+     "to": "at most 2 tablets a day",
+     "text": "Take at most 2 tablets a day.",
+     "output": "تناول على الأكثر 2 حبة في اليوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give no more than 20 ml in 24 hours.",
+   "output": "لا تعطي أكثر من 20 مل في 24 ساعة.",
+   "back": "Do not give more than 20 ml in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 20 ml in 24 hours",
+     "to": "no more than 2 ml in 24 hours",
+     "text": "Give no more than 2 ml in 24 hours.",
+     "output": "لا تعطي أكثر من 2 مل في 24 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "no more than 20 ml in 24 hours",
+     "to": "no less than 20 ml in 24 hours",
+     "text": "Give no less than 20 ml in 24 hours.",
+     "output": "إعطاء ما لا يقل عن 20 مل في 24 ساعة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not crush the tablet.",
+   "output": "لا تسحق اللوح.",
+   "back": "Don't crush the board.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "the tablet"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not crush",
+     "to": "Crush",
+     "text": "Crush the tablet.",
+     "output": "سحق اللوح.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not chew the capsule.",
+   "output": "لا تمضغ الكبسولة.",
+   "back": "Don't chew the capsule.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "the capsule"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not chew",
+     "to": "Chew",
+     "text": "Chew the capsule.",
+     "output": "مضغ الكبسولة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine with alcohol.",
+   "output": "لا تأخذ هذا الدواء مع الكحول.",
+   "back": "Do not take this medicine with alcohol.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "this medicine with alcohol"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take this medicine with alcohol.",
+     "output": "تناول هذا الدواء مع الكحول.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not stop taking this medicine without asking your doctor.",
+   "output": "لا تتوقف عن تناول هذا الدواء دون أن تسأل طبيبك.",
+   "back": "Do not stop taking this medicine without asking your doctor.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "taking this medicine without asking your doctor"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not stop",
+     "to": "Stop",
+     "text": "Stop taking this medicine without asking your doctor.",
+     "output": "توقف عن تناول هذا الدواء دون أن تسأل طبيبك.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Never take two doses at the same time.",
+   "output": "لا تأخذ جرعتين في نفس الوقت.",
+   "back": "Don't take two doses at the same time.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "at the same time"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Never take",
+     "to": "Take",
+     "text": "Take two doses at the same time.",
+     "output": "تناول جرعتين في نفس الوقت.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "two doses",
+     "to": "three doses",
+     "text": "Never take three doses at the same time.",
+     "output": "لا تأخذ ثلاث جرعات في نفس الوقت.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drive after taking this medicine.",
+   "output": "لا تقود السيارة بعد تناول هذا الدواء.",
+   "back": "Don’t drive after taking this medicine.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "after taking this medicine"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drive",
+     "to": "Drive",
+     "text": "Drive after taking this medicine.",
+     "output": "القيادة بعد تناول هذا الدواء.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you are pregnant.",
+   "output": "لا تأخذي هذا الدواء إذا كنت حاملاً.",
+   "back": "Don't take this medicine if you're pregnant.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "this medicine if you are pregnant"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take this medicine if you are pregnant.",
+     "output": "تناولي هذا الدواء إذا كنت حاملاً.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine unless your doctor tells you to.",
+   "output": "لا تأخذ هذا الدواء إلا إذا أخبرك طبيبك بذلك.",
+   "back": "Do not take this medicine unless your doctor tells you.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "your doctor tells you to"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "Take",
+     "text": "Take this medicine unless your doctor tells you to.",
+     "output": "تناول هذا الدواء ما لم يخبرك طبيبك بذلك.",
+     "identical": false
+    },
+    {
+     "type": "negation",
+     "from": "unless",
+     "to": "if",
+     "text": "Do not take this medicine if your doctor tells you to.",
+     "output": "لا تأخذ هذا الدواء إذا أخبرك طبيبك بذلك.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "You should not take this medicine with milk.",
+   "output": "يجب أن لا تأخذ هذا الدواء مع الحليب.",
+   "back": "You should not take this medicine with milk.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "take this medicine with milk"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "should not",
+     "to": "should",
+     "text": "You should take this medicine with milk.",
+     "output": "يجب أن تأخذ هذا الدواء مع الحليب.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not swallow the tablet whole.",
+   "output": "لا تبتلع الجهاز اللوحي بالكامل.",
+   "back": "Don't swallow the entire tablet.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "the tablet whole"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not swallow",
+     "to": "Swallow",
+     "text": "Swallow the tablet whole.",
+     "output": "ابتلع الجهاز كله.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not use this cream on broken skin.",
+   "output": "لا تستخدم هذا الكريم على الجلد المكسور.",
+   "back": "Do not use this cream on broken skin.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "this cream on broken skin"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not use",
+     "to": "Use",
+     "text": "Use this cream on broken skin.",
+     "output": "استخدم هذا الكريم على الجلد المكسور.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not give this medicine to children under 12 years.",
+   "output": "لا تعطي هذا الدواء للأطفال دون سن 12 عامًا.",
+   "back": "Do not give this medicine to children under 12 years of age.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "this medicine to children under 12 years"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not give",
+     "to": "Give",
+     "text": "Give this medicine to children under 12 years.",
+     "output": "أعط هذا الدواء للأطفال دون سن 12 عامًا.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 1 drop in the left eye twice a day.",
+   "output": "ضع 1 قطرة في العين اليسرى مرتين في اليوم.",
+   "back": "Apply 1 drop in the left eye twice a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 drop",
+     "to": "2 drops",
+     "text": "Put 2 drops in the left eye twice a day.",
+     "output": "ضع 2 قطرات في العين اليسرى مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left eye",
+     "to": "the right eye",
+     "text": "Put 1 drop in the right eye twice a day.",
+     "output": "ضع 1 قطرة في العين اليمنى مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left eye",
+     "to": "both eyes",
+     "text": "Put 1 drop in both eyes twice a day.",
+     "output": "ضع 1 قطرة في كلتا العينين مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Put 1 drop in the left eye once a day.",
+     "output": "ضع 1 قطرة في العين اليسرى مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Put 1 drop in the left eye twice a week.",
+     "output": "ضع 1 قطرة في العين اليسرى مرتين في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 2 drops in the right eye every 4 hours.",
+   "output": "ضع قطرتين في العين اليمنى كل 4 ساعات.",
+   "back": "Apply 2 drops in the right eye every 4 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 drops",
+     "to": "3 drops",
+     "text": "Put 3 drops in the right eye every 4 hours.",
+     "output": "ضع 3 قطرات في العين اليمنى كل 4 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right eye",
+     "to": "the left eye",
+     "text": "Put 2 drops in the left eye every 4 hours.",
+     "output": "ضع قطرتين في العين اليسرى كل 4 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right eye",
+     "to": "both eyes",
+     "text": "Put 2 drops in both eyes every 4 hours.",
+     "output": "ضع قطرتين في كلتا العينين كل 4 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 hours",
+     "to": "every 6 hours",
+     "text": "Put 2 drops in the right eye every 6 hours.",
+     "output": "ضع قطرتين في العين اليمنى كل 6 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 3 drops in the left ear at bedtime.",
+   "output": "ضع 3 قطرات في الأذن اليسرى عند النوم.",
+   "back": "Put 3 drops in the left ear when sleeping.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "3 drops",
+     "to": "4 drops",
+     "text": "Put 4 drops in the left ear at bedtime.",
+     "output": "ضع 4 قطرات في الأذن اليسرى عند النوم.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left ear",
+     "to": "the right ear",
+     "text": "Put 3 drops in the right ear at bedtime.",
+     "output": "ضع 3 قطرات في الأذن اليمنى في وقت النوم.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left ear",
+     "to": "both ears",
+     "text": "Put 3 drops in both ears at bedtime.",
+     "output": "ضع 3 قطرات في كلتا الأذنين في وقت النوم.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Put 3 drops in the left ear in the morning.",
+     "output": "ضع 3 قطرات في الأذن اليسرى في الصباح.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put one drop in both eyes in the morning.",
+   "output": "ضع قطرة واحدة في كلتا العينين في الصباح.",
+   "back": "Put one drop in both eyes in the morning.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one drop",
+     "to": "two drops",
+     "text": "Put two drops in both eyes in the morning.",
+     "output": "ضع قطرتين في كلتا العينين في الصباح.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "both eyes",
+     "to": "the left eye",
+     "text": "Put one drop in the left eye in the morning.",
+     "output": "ضع قطرة واحدة في العين اليسرى في الصباح.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Put one drop in both eyes in the evening.",
+     "output": "ضع قطرة واحدة في كلتا العينين في المساء.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 2 drops in the right ear three times a day.",
+   "output": "ضع 2 قطرات في الأذن اليمنى ثلاث مرات في اليوم.",
+   "back": "Put 2 drops in the right ear three times a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 drops",
+     "to": "3 drops",
+     "text": "Put 3 drops in the right ear three times a day.",
+     "output": "ضع 3 قطرات في الأذن اليمنى ثلاث مرات في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right ear",
+     "to": "the left ear",
+     "text": "Put 2 drops in the left ear three times a day.",
+     "output": "ضع 2 قطرات في الأذن اليسرى ثلاث مرات في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right ear",
+     "to": "both ears",
+     "text": "Put 2 drops in both ears three times a day.",
+     "output": "ضع 2 قطرات في كلتا الأذنين ثلاث مرات في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Put 2 drops in the right ear twice a day.",
+     "output": "ضع 2 قطرات في الأذن اليمنى مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Put 2 drops in the right ear three times a week.",
+     "output": "ضع 2 قطرات في الأذن اليمنى ثلاث مرات في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Use 1 spray in each nostril once a day.",
+   "output": "استخدم 1 رذاذ في كل فتحة الأنف مرة واحدة في اليوم.",
+   "back": "Use 1 spray in each nostril once a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 spray",
+     "to": "2 sprays",
+     "text": "Use 2 sprays in each nostril once a day.",
+     "output": "استخدم 2 بخاخات في كل فتحة أنف مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "each nostril",
+     "to": "the left nostril",
+     "text": "Use 1 spray in the left nostril once a day.",
+     "output": "استخدم 1 رذاذ في فتحة الأنف اليسرى مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Use 1 spray in each nostril twice a day.",
+     "output": "استخدم 1 رذاذ في كل فتحة الأنف مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Use 1 spray in each nostril once a week.",
+     "output": "استخدم 1 رذاذ في كل فتحة الأنف مرة واحدة في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put one tablet under the tongue.",
+   "output": "ضع قرصًا واحدًا تحت اللسان.",
+   "back": "Put one tablet under the tongue.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Put two tablets under the tongue.",
+     "output": "ضع قرصين تحت اللسان.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "under the tongue",
+     "to": "on the tongue",
+     "text": "Put one tablet on the tongue.",
+     "output": "ضع قرصًا واحدًا على اللسان.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 1 drop in both ears every night.",
+   "output": "ضع 1 قطرة في كلتا الأذنين كل ليلة.",
+   "back": "Put 1 drop in both ears every night.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 drop",
+     "to": "2 drops",
+     "text": "Put 2 drops in both ears every night.",
+     "output": "وضع 2 قطرات في كلتا الأذنين كل ليلة.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "both ears",
+     "to": "the left ear",
+     "text": "Put 1 drop in the left ear every night.",
+     "output": "ضع 1 قطرة في الأذن اليسرى كل ليلة.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Put 1 drop in both ears every morning.",
+     "output": "ضع 1 قطرة في كلتا الأذنين كل صباح.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Apply one patch to the left arm once a week.",
+   "output": "ضعي رقعة واحدة على الذراع اليسرى مرة في الأسبوع.",
+   "back": "Place one patch on the left arm once a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one patch",
+     "to": "two patches",
+     "text": "Apply two patches to the left arm once a week.",
+     "output": "ضع بقعتين على الذراع الأيسر مرة واحدة في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left arm",
+     "to": "the right arm",
+     "text": "Apply one patch to the right arm once a week.",
+     "output": "تطبيق رقعة واحدة على الذراع اليمنى مرة واحدة في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Apply one patch to the left arm twice a week.",
+     "output": "ضعي رقعة واحدة على الذراع الأيسر مرتين في الأسبوع.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Apply one patch to the left arm once a day.",
+     "output": "ضعي رقعة واحدة على الذراع اليسرى مرة واحدة في اليوم.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 to 2 tablets every 6 hours.",
+   "output": "تناول 1 إلى 2 حبة كل 6 ساعات.",
+   "back": "Take 1 to 2 tablets every 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 to 2 tablets",
+     "to": "1 to 3 tablets",
+     "text": "Take 1 to 3 tablets every 6 hours.",
+     "output": "تناول 1 إلى 3 أقراص كل 6 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 to 2 tablets every 8 hours.",
+     "output": "تناول 1 إلى 2 حبة كل 8 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 2.5 ml twice a day.",
+   "output": "تعطي 2.5 مل مرتين في اليوم.",
+   "back": "Give 2.5 ml twice a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2.5 ml",
+     "to": "4 ml",
+     "text": "Give 4 ml twice a day.",
+     "output": "إعطاء 4 مل مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give 2.5 ml once a day.",
+     "output": "تعطي 2.5 مل مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give 2.5 ml twice a week.",
+     "output": "إعطاء 2.5 مل مرتين في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one tablespoon after meals.",
+   "output": "أعط ملعقة كبيرة بعد الوجبات.",
+   "back": "Give a tablespoon after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablespoon",
+     "to": "two tablespoons",
+     "text": "Give two tablespoons after meals.",
+     "output": "إعطاء ملعقتين كبيرتين بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one tablespoon",
+     "to": "one teaspoon",
+     "text": "Give one teaspoon after meals.",
+     "output": "أعط ملعقة صغيرة واحدة بعد الوجبات.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one tablespoon before meals.",
+     "output": "أعط ملعقة كبيرة قبل الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give half a teaspoon at bedtime.",
+   "output": "أعط نصف ملعقة صغيرة في وقت النوم.",
+   "back": "Give half a teaspoon at bedtime.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a teaspoon",
+     "to": "one teaspoon",
+     "text": "Give one teaspoon at bedtime.",
+     "output": "أعط ملعقة صغيرة في وقت النوم.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "half a teaspoon",
+     "to": "half a tablespoon",
+     "text": "Give half a tablespoon at bedtime.",
+     "output": "أعط نصف ملعقة كبيرة في وقت النوم.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Give half a teaspoon in the morning.",
+     "output": "أعط نصف ملعقة صغيرة في الصباح.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1000 mg every 8 hours.",
+   "output": "تناول 1000 ملغ كل 8 ساعات.",
+   "back": "Take 1000 mg every 8 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1000 mg",
+     "to": "100 mg",
+     "text": "Take 100 mg every 8 hours.",
+     "output": "تناول 100 ملغ كل 8 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "1000 mg",
+     "to": "1000 mcg",
+     "text": "Take 1000 mcg every 8 hours.",
+     "output": "خذ 1000 ميكروغرام كل 8 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 8 hours",
+     "to": "every 12 hours",
+     "text": "Take 1000 mg every 12 hours.",
+     "output": "تناول 1000 ملغ كل 12 ساعة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 100 mcg in the morning.",
+   "output": "خذ 100 ميكروغرام في الصباح.",
+   "back": "Take 100 micrograms in the morning.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "100 mcg",
+     "to": "10 mcg",
+     "text": "Take 10 mcg in the morning.",
+     "output": "خذ 10 ميكروغرام في الصباح.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "100 mcg",
+     "to": "100 mg",
+     "text": "Take 100 mg in the morning.",
+     "output": "خذ 100 ملغ في الصباح.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Take 100 mcg in the evening.",
+     "output": "خذ 100 ميكروغرام في المساء.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 5 mg once a day.",
+   "output": "تناول 5 ملغ مرة واحدة في اليوم.",
+   "back": "Take 5 mg once a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 mg",
+     "to": "6 mg",
+     "text": "Take 6 mg once a day.",
+     "output": "تناول 6 ملغ مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "5 mg",
+     "to": "5 mcg",
+     "text": "Take 5 mcg once a day.",
+     "output": "خذ 5 ميكروغرام مرة واحدة في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take 5 mg twice a day.",
+     "output": "تناول 5 ملغ مرتين في اليوم.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take 5 mg once a week.",
+     "output": "تناول 5 ملغ مرة واحدة في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Inhale 2 puffs every 4 hours.",
+   "output": "استنشاق 2 نفخات كل 4 ساعات.",
+   "back": "Inhale 2 puffs every 4 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 puffs",
+     "to": "3 puffs",
+     "text": "Inhale 3 puffs every 4 hours.",
+     "output": "استنشاق 3 نفث كل 4 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 hours",
+     "to": "every 6 hours",
+     "text": "Inhale 2 puffs every 6 hours.",
+     "output": "استنشاق 2 نفث كل 6 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Inject 10 units before meals.",
+   "output": "حقن 10 وحدات قبل الوجبات.",
+   "back": "Inject 10 units before meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "Inject"
+   ],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "10 units",
+     "to": "1 unit",
+     "text": "Inject 1 unit before meals.",
+     "output": "حقن 1 وحدة قبل وجبات الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Inject 10 units after meals.",
+     "output": "حقن 10 وحدات بعد الوجبات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take two tablets now, then one tablet every 6 hours.",
+   "output": "تناول قرصين الآن ، ثم قرص واحد كل 6 ساعات.",
+   "back": "Take two tablets now, then one tablet every 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "now, then"
+   ],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "two tablets",
+     "to": "three tablets",
+     "text": "Take three tablets now, then one tablet every 6 hours.",
+     "output": "تناول ثلاثة أقراص الآن ، ثم قرص واحد كل 6 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets now, then two tablets every 6 hours.",
+     "output": "تناول قرصين الآن ، ثم قرصين كل 6 ساعات.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take two tablets now, then one tablet every 8 hours.",
+     "output": "تناول قرصين الآن ، ثم قرص واحد كل 8 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ]
+}

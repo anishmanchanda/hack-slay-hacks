@@ -1,0 +1,425 @@
+{
+ "instructions": 111,
+ "checks": 888,
+ "pairs": 2632,
+ "identical": 30,
+ "byType": {
+  "dose": {
+   "pairs": 984,
+   "identical": 4
+  },
+  "frequency": {
+   "pairs": 704,
+   "identical": 25
+  },
+  "timing": {
+   "pairs": 344,
+   "identical": 1
+  },
+  "duration": {
+   "pairs": 192,
+   "identical": 0
+  },
+  "limit": {
+   "pairs": 184,
+   "identical": 0
+  },
+  "negation": {
+   "pairs": 120,
+   "identical": 0
+  },
+  "site": {
+   "pairs": 104,
+   "identical": 0
+  }
+ },
+ "lost": 30,
+ "lostReworded": 29,
+ "languages": [
+  {
+   "lang": "hi",
+   "instructions": 111,
+   "pairs": 329,
+   "identical": 2,
+   "byType": {
+    "dose": {
+     "pairs": 123,
+     "identical": 2
+    },
+    "frequency": {
+     "pairs": 88,
+     "identical": 0
+    },
+    "timing": {
+     "pairs": 43,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 2,
+   "suspect": 0,
+   "clear": 109,
+   "lostReworded": 2
+  },
+  {
+   "lang": "bn",
+   "instructions": 111,
+   "pairs": 329,
+   "identical": 9,
+   "byType": {
+    "dose": {
+     "pairs": 123,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 88,
+     "identical": 9
+    },
+    "timing": {
+     "pairs": 43,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 9,
+   "suspect": 0,
+   "clear": 102,
+   "lostReworded": 9
+  },
+  {
+   "lang": "ta",
+   "instructions": 111,
+   "pairs": 329,
+   "identical": 1,
+   "byType": {
+    "dose": {
+     "pairs": 123,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 88,
+     "identical": 1
+    },
+    "timing": {
+     "pairs": 43,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 1,
+   "suspect": 0,
+   "clear": 110,
+   "lostReworded": 1
+  },
+  {
+   "lang": "ur",
+   "instructions": 111,
+   "pairs": 329,
+   "identical": 0,
+   "byType": {
+    "dose": {
+     "pairs": 123,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 88,
+     "identical": 0
+    },
+    "timing": {
+     "pairs": 43,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 0,
+   "suspect": 0,
+   "clear": 111,
+   "lostReworded": 0
+  },
+  {
+   "lang": "ar",
+   "instructions": 111,
+   "pairs": 329,
+   "identical": 4,
+   "byType": {
+    "dose": {
+     "pairs": 123,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 88,
+     "identical": 4
+    },
+    "timing": {
+     "pairs": 43,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 4,
+   "suspect": 6,
+   "clear": 101,
+   "lostReworded": 4
+  },
+  {
+   "lang": "es",
+   "instructions": 111,
+   "pairs": 329,
+   "identical": 0,
+   "byType": {
+    "dose": {
+     "pairs": 123,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 88,
+     "identical": 0
+    },
+    "timing": {
+     "pairs": 43,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 0,
+   "suspect": 0,
+   "clear": 111,
+   "lostReworded": 0
+  },
+  {
+   "lang": "vi",
+   "instructions": 111,
+   "pairs": 329,
+   "identical": 9,
+   "byType": {
+    "dose": {
+     "pairs": 123,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 88,
+     "identical": 9
+    },
+    "timing": {
+     "pairs": 43,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 9,
+   "suspect": 0,
+   "clear": 102,
+   "lostReworded": 9
+  },
+  {
+   "lang": "zh",
+   "instructions": 111,
+   "pairs": 329,
+   "identical": 5,
+   "byType": {
+    "dose": {
+     "pairs": 123,
+     "identical": 2
+    },
+    "frequency": {
+     "pairs": 88,
+     "identical": 2
+    },
+    "timing": {
+     "pairs": 43,
+     "identical": 1
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 5,
+   "suspect": 6,
+   "clear": 100,
+   "lostReworded": 4
+  }
+ ],
+ "phrases": [
+  {
+   "type": "frequency",
+   "a": "every day",
+   "b": "every other day",
+   "pairs": 80,
+   "identical": 23,
+   "languages": [
+    "bn",
+    "ta",
+    "ar",
+    "vi"
+   ]
+  },
+  {
+   "type": "frequency",
+   "a": "once a week",
+   "b": "twice a week",
+   "pairs": 56,
+   "identical": 2,
+   "languages": [
+    "zh"
+   ]
+  },
+  {
+   "type": "dose",
+   "a": "250 mcg",
+   "b": "250 mg",
+   "pairs": 80,
+   "identical": 2,
+   "languages": [
+    "zh"
+   ]
+  },
+  {
+   "type": "dose",
+   "a": "half a tablespoon",
+   "b": "half a teaspoon",
+   "pairs": 8,
+   "identical": 1,
+   "languages": [
+    "hi"
+   ]
+  },
+  {
+   "type": "timing",
+   "a": "in the evening",
+   "b": "in the morning",
+   "pairs": 32,
+   "identical": 1,
+   "languages": [
+    "zh"
+   ]
+  },
+  {
+   "type": "dose",
+   "a": "one tablespoon",
+   "b": "one teaspoon",
+   "pairs": 88,
+   "identical": 1,
+   "languages": [
+    "hi"
+   ]
+  }
+ ]
+}
