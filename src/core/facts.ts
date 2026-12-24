@@ -2,7 +2,7 @@
 // Every fact knows how to say itself with a different value, which is how twins are made.
 // Anything no rule covers is reported as unchecked, never as safe.
 
-export type FactType = "dose" | "frequency" | "duration" | "timing" | "limit" | "negation" | "site";
+export type FactType = "dose" | "frequency" | "duration" | "timing" | "limit" | "negation" | "site" | "warning";
 
 export const FACT_LABEL: Record<FactType, string> = {
   dose: "Dose",
@@ -12,6 +12,7 @@ export const FACT_LABEL: Record<FactType, string> = {
   limit: "Limit",
   negation: "Do / do not",
   site: "Where",
+  warning: "Warning",
 };
 
 /** One way of wording a fact. `own` wordings leave the sentence and become a sentence of their own. */
@@ -201,6 +202,126 @@ const cased = (raw: string, s: string) => {
   const styled = raw.includes(".") ? `${[...s].join(".")}.` : s;
   return /^[A-Z.]+$/.test(raw) ? styled.toUpperCase() : styled;
 };
+
+/**
+ * Things that warnings name: the words for each, a different thing to swap in, and another way to say it.
+ * Words that are not listed here stay "not checked".
+ */
+const NAMED: { is: string; re: string; other: string; again?: string }[] = [
+  { is: "kidney", re: "(?:kidney|renal)(?: disease| problems| failure)?", other: "liver" },
+  { is: "liver", re: "(?:liver|hepatic)(?: disease| problems| failure)?", other: "kidney" },
+  { is: "rash", re: "(?:skin )?rash(?:es)?", other: "fever", again: "skin rash" },
+  { is: "fever", re: "fever|high temperature", other: "rash", again: "high temperature" },
+  { is: "pregnant", re: "pregnant|pregnancy", other: "breastfeeding", again: "expecting a baby" },
+  { is: "breastfeeding", re: "breast-?feeding|nursing", other: "pregnant" },
+  { is: "penicillin", re: "penicillin", other: "aspirin" },
+  { is: "aspirin", re: "aspirin", other: "penicillin" },
+  { is: "ibuprofen", re: "ibuprofen", other: "paracetamol" },
+  { is: "paracetamol", re: "paracetamol|acetaminophen", other: "ibuprofen" },
+  { is: "alcohol", re: "alcohol(?:ic (?:drinks?|beverages?))?", other: "milk", again: "alcoholic drinks" },
+  { is: "milk", re: "milk", other: "alcohol" },
+  { is: "grapefruit", re: "grapefruit", other: "orange" },
+  { is: "chest pain", re: "chest pains?|pain in (?:the|your) chest", other: "stomach pain", again: "pain in your chest" },
+  { is: "stomach pain", re: "(?:stomach|abdominal) pains?|pain in (?:the|your) stomach", other: "chest pain", again: "pain in your stomach" },
+  { is: "asthma", re: "asthma", other: "diabetes" },
+  { is: "diabetes", re: "diabetes", other: "asthma" },
+  { is: "bleeding", re: "bleed(?:ing|s)?", other: "itching" },
+  { is: "drowsiness", re: "drowsiness|sleepiness", other: "nausea", again: "sleepiness" },
+  { is: "dizziness", re: "dizz(?:y|iness|ily|ies)", other: "itching" },
+  { is: "driving", re: "driving", other: "swimming" },
+  { is: "broken skin", re: "(?:broken|damaged) skin", other: "dry skin" },
+];
+const NOT_BEFORE = String.raw`(?<!\b(?:not|never|cannot|to)\s+|n['’]t\s+)`;
+/** Two opposite readings of a warning. `value` starts with its kind, so that like is compared with like. */
+const either = (yes: string, no: string, say: [string, string][]) =>
+  draft<boolean>("warning", [true, false], (v) => (v ? yes : no), say.map(([a, b]) => (v: boolean) => (v ? a : b)));
+
+/** Warnings, conditions and handling. Checked before the general "do not" rule. */
+const WARNINGS: Rule[] = [
+  { // even if you feel better
+    re: /\beven (?:if|when) you (?:feel|are feeling|are) (?:better|well|good|fine)\b/gi,
+    make: (m) => either("finish: even if better", "finish: until better", [[m[0], "only until you feel better"], ["do not stop when you feel better", "stop when you feel better"]]),
+  },
+  { // until it is finished
+    re: /\buntil (?:(?:it is|they are|you have) )?(?:all )?(?:finished|gone|used up)(?: it| them)?\b/gi,
+    make: (m) => either("finish: all", "finish: until better", [[m[0], "until you feel better"], ["until none is left", "until you feel well"]]),
+  },
+  { // if you have, if you do not get, when you are
+    re: /\b(if|when|whenever|in case) you (?:(do not|don['’]t) )?(?!do\b|don|should|must|will|may|can|need|eat|go\b|wake|sleep)([a-z]+)( not)?\b/gi,
+    make: (m) => {
+      const verb = m[3].toLowerCase(), be = verb === "are", no = !!(m[2] || m[4]);
+      const say = (lead: string, not: boolean) => (be ? `${lead} you are${not ? " not" : ""}` : `${lead} you ${not ? "do not " : ""}${verb}`);
+      const v = (not: boolean) => (not ? "if: not so" : "if: so");
+      return either(v(no), v(!no), [[m[0], say(m[1].toLowerCase(), !no)], [say("in case", no), say("in case", !no)]]);
+    },
+  },
+  { // children under 12 years
+    re: new RegExp(String.raw`\b(under|below|younger than|less than|over|above|older than)\s+(?:the age of\s+)?(${NUM})\s*(?:(year|month)s?(?: old| of age)?|(?=[.,;]|$))`, "gi"),
+    make: (m, text) => {
+      if (!m[3] && !/the age of|child|kid|adult|people|baby|babies|infant/i.test(text)) return null;
+      const q = num(m[2]), u = m[3]?.toLowerCase() ?? "year", under = /under|below|younger|less/i.test(m[1]);
+      type V = { under: boolean; n: number };
+      const age = (v: V, w: string) => `${w} ${v.n === 1 ? u : `${u}s`}`;
+      return draft<V>("warning", [{ under, n: q.n }, { under: !under, n: q.n }, { under, n: q.n > 10 ? q.n - 10 : q.n + 2 }],
+        (v) => `age: ${v.under ? "under" : "over"} ${v.n} ${u}`,
+        [(v) => `${v.under === under ? m[1] : under ? "over" : "under"} ${age(v, like(v.n, q))}`,
+          (v) => `${v.under ? "younger" : "older"} than ${age(v, digits(v.n))}`], { numbers: [q.n] });
+    },
+  },
+  { // stop taking
+    re: new RegExp(String.raw`${NOT_BEFORE}\bstop (taking|using|giving)\b`, "gi"),
+    make: (m) => {
+      const verb = m[1].toLowerCase();
+      return either("go on: no", "go on: yes", [[m[0], `keep ${verb}`], [`do not continue ${verb}`, `continue ${verb}`]]);
+    },
+  },
+  { // call your doctor
+    re: new RegExp(String.raw`${NOT_BEFORE}\b(call|see|tell|contact|ask|consult|inform) (your|a|the) (doctor|physician|pharmacist)\b`, "gi"),
+    make: (m) => either("ask: yes", "ask: no", [[m[0], `do not ${m[0].toLowerCase()}`], [`you must ${m[0].toLowerCase()}`, `you do not need to ${m[0].toLowerCase()}`]]),
+  },
+  {
+    re: /\bwithout (asking|telling|consulting|talking to|checking with)\b/gi,
+    make: (m) => either("ask: first", "ask: already", [[m[0], `after ${m[1].toLowerCase()}`], [`before ${m[1].toLowerCase()}`, `after you finish ${m[1].toLowerCase()}`]]),
+  },
+  {
+    re: /\ballergic to\b/gi,
+    make: (m) => either("allergy: yes", "allergy: no", [[m[0], "already taking"], ["allergic (sensitive) to", "already using"]]),
+  },
+  { // may cause
+    re: /\b(?:may|can|could|might) (?:cause|make you)\b/gi,
+    make: (m) => {
+      const what = /you$/i.test(m[0]) ? "make you" : "cause";
+      return either("effect: yes", "effect: no", [[m[0], `does not ${what}`], [`sometimes ${what === "cause" ? "causes" : "makes you"}`, `never ${what === "cause" ? "causes" : "makes you"}`]]);
+    },
+  },
+  { // shake the bottle
+    re: new RegExp(String.raw`${NOT_BEFORE}\bshake\b`, "gi"),
+    make: (m) => either("shake: yes", "shake: no", [[m[0], "do not shake"], ["always shake", "never shake"]]),
+  },
+  { // swallow the tablet whole
+    re: new RegExp(String.raw`${NOT_BEFORE}\bswallow (the|each|your) (?:(?:whole|entire) (tablet|capsule|pill)|(tablet|capsule|pill)s?(?: as a)? whole)\b`, "gi"),
+    make: (m) => {
+      const it = `${m[1]} ${m[2] ?? m[3]}`;
+      return either("whole: yes", "whole: no", [[m[0], `chew ${it}`], [`swallow ${it} without chewing it`, `chew ${it} before you swallow it`]]);
+    },
+  },
+  {
+    re: /\bout of (?:the )?reach (?:of|for|from) (?:the )?children\b/gi,
+    make: (m) => either("reach: no", "reach: yes", [[m[0], "within the reach of children"], ["where children cannot reach it", "where children can reach it"]]),
+  },
+  {
+    re: /\bin (?:the|a) (?:refrigerator|fridge)\b/gi,
+    make: (m) => either("store: cold", "store: room", [[m[0], "at room temperature"], ["in a cold place", "in a warm place"]]),
+  },
+  ...NAMED.map((w): Rule => ({
+    re: new RegExp(String.raw`\b(?:${w.re})\b`, "gi"),
+    make: (m) => {
+      const tail = / (?:disease|problems|failure)$/i.exec(m[0])?.[0] ?? "";
+      const other = /^dizzy$/i.test(m[0]) ? "itchy" : w.other + tail;
+      return either(`name: ${w.is}`, `name: ${w.other}`, [[m[0], other], ...(w.again ? [[w.again, other] as [string, string]] : [])]);
+    },
+  })),
+];
 
 const RULES: Rule[] = [
   { // BID, t.i.d., qds. "OD" is left out on purpose: it can mean once a day or the right eye.
@@ -492,6 +613,7 @@ const RULES: Rule[] = [
       return SHORT[s] ? { ...d, abbr: unit } : d;
     },
   },
+  ...WARNINGS,
   { // do not crush
     re: /\b(do not|don['’]t|never)\s+(?!exceed\b)([a-z]+)\b/gi,
     make: (m) => {
@@ -525,7 +647,7 @@ function canonicalUnit(u: string): string {
 
 // Words that carry no dosing fact on their own. Everything else outside a fact is reported.
 const PLAIN = new Set(("take give use put apply place inhale instil insert swallow the a an your this it its of to in into and then medicine medication "
-  + "dose doses please you for with by on").split(" "));
+  + "dose doses please you for with by on wait leave keep store inject between next doctor pharmacist").split(" "));
 
 export function parse(text: string): Parsed {
   const taken: Fact[] = [];

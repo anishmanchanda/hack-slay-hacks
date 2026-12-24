@@ -3,7 +3,10 @@ import { parse, render, toNumber, twins, type Fact, type FactType, type Parsed, 
 import { differences } from "./back.ts";
 import type { Language } from "./languages.ts";
 
-export type Verdict = "lost" | "suspect" | "clear";
+/** "partial" is "clear" with some of the instruction not covered by any rule. */
+export type Verdict = "lost" | "suspect" | "partial" | "clear";
+/** The translation needs another wording. A partial result found nothing wrong in what it could test. */
+export const inTrouble = (v: Verdict) => v === "lost" || v === "suspect";
 export type Translate = (text: string) => string | Promise<string>;
 
 export interface TwinResult extends Twin {
@@ -12,7 +15,7 @@ export interface TwinResult extends Twin {
 }
 
 export interface Concern {
-  kind: "number" | "back" | "english" | "abbr";
+  kind: "number" | "back" | "english" | "abbr" | "word";
   type: FactType;
   detail: string;
   /** Index of the fact in the instruction, when the concern is about one. */
@@ -82,6 +85,12 @@ export function leftInEnglish(parsed: Parsed, output: string, lang?: Language): 
 const shorthand = (parsed: Parsed): Concern[] => parsed.facts.flatMap((f, fact): Concern[] =>
   f.abbr ? [{ kind: "abbr", type: f.type, fact, detail: `“${f.abbr}” is shorthand that translators often copy or misread` }] : []);
 
+/** "Swallow the tablet whole" can come out as a tablet computer, and the back-translation then says "tablet" again. */
+function wrongWord(text: string, output: string, lang?: Language): Concern[] {
+  const word = /\btab(?:let)?s?\b/i.test(text) && lang?.device?.find((w) => output.normalize("NFC").toLowerCase().includes(w.normalize("NFC")));
+  return word ? [{ kind: "word", type: "dose", detail: `“${word}” means a tablet computer or a device, not a pill` }] : [];
+}
+
 /**
  * The stricter test a new wording has to pass. Being different from its twins is not enough:
  * every number in it must survive, nothing may be left in English, and where a reverse model exists
@@ -95,7 +104,7 @@ export function whyNot(source: Parsed, text: string, output: string, lang?: Lang
   if (lang?.code === "zh" && /不含食物/.test(output) && source.facts.some((f) => f.value === "without food")) {
     return "“不含食物” can describe what the tablet contains instead of when to take it";
   }
-  const why = leftInEnglish(source, output, lang)[0] ?? (back === undefined ? undefined : differences(source, back, text)[0]);
+  const why = wrongWord(source.text, output, lang)[0] ?? leftInEnglish(source, output, lang)[0] ?? (back === undefined ? undefined : differences(source, back, text)[0]);
   return why?.detail ?? null;
 }
 
@@ -109,11 +118,11 @@ export function concernsFor(parsed: Parsed, output: string, lang?: Language, bac
   const returned = back === undefined ? [] : differences(parsed, back).map((d): Concern =>
     ({ kind: "back", type: d.type, detail: d.detail, ...(d.fact !== undefined && { fact: d.fact }) }));
   const left = leftInEnglish(parsed, output, lang);
-  return [...missing, ...left, ...shorthand(parsed).filter((c) => !left.some((l) => l.fact === c.fact)), ...returned];
+  return [...wrongWord(parsed.text, output, lang), ...missing, ...left, ...shorthand(parsed).filter((c) => !left.some((l) => l.fact === c.fact)), ...returned];
 }
 
-export const verdictOf = (t: { identical: boolean }[], concerns: Concern[]): Verdict =>
-  t.some((x) => x.identical) ? "lost" : concerns.length ? "suspect" : "clear";
+export const verdictOf = (t: { identical: boolean }[], concerns: Concern[], unchecked: string[]): Verdict =>
+  t.some((x) => x.identical) ? "lost" : concerns.length ? "suspect" : unchecked.length ? "partial" : "clear";
 
 export interface CheckOptions {
   lang?: Language;
@@ -137,7 +146,7 @@ export async function check(source: string, translate: Translate, o: CheckOption
   let back: string | undefined;
   if (o.back) { back = await o.back(output); step(); }
   const concerns = concernsFor(parsed, output, o.lang, back);
-  return { source, output, back, parsed, twins: results, concerns, verdict: verdictOf(results, concerns) };
+  return { source, output, back, parsed, twins: results, concerns, verdict: verdictOf(results, concerns, parsed.unchecked) };
 }
 
 export interface Attempt {
@@ -179,9 +188,12 @@ export async function reword(r: Result, translate: Translate, o: CheckOptions = 
   const trouble = new Set(r.twins.filter((t) => t.identical).map((t) => t.fact));
   for (const c of r.concerns) if (c.fact !== undefined) trouble.add(c.fact);
   const attempts: Attempt[] = [];
-  const list = candidates(r.parsed, trouble).slice(0, MAX_ATTEMPTS);
+  // When "tablet" was read as a computer, every wording says "pill" instead.
+  const device = r.concerns.some((c) => c.kind === "word");
+  const word = (s: string) => (device ? s.replace(/\btablet(s?)\b/gi, "pill$1") : s);
+  const list = [...(device ? [r.parsed.facts.map(() => 0)] : []), ...candidates(r.parsed, trouble)].slice(0, MAX_ATTEMPTS);
   for (const [i, wording] of list.entries()) {
-    const text = render(r.parsed, wording);
+    const text = word(render(r.parsed, wording));
     const output = await translate(text);
     const back = o.back ? await o.back(output) : undefined;
     let rejected: string | null = concernsFor(r.parsed, output, o.lang).find((c) => c.kind === "number")?.detail ?? whyNot(r.parsed, text, output, o.lang, back);
@@ -190,9 +202,9 @@ export async function reword(r: Result, translate: Translate, o: CheckOptions = 
       // Facts already in trouble are tested first, so a bad wording is dropped quickly.
       const order = twins(r.parsed, wording).sort((a, b) => Number(trouble.has(b.fact)) - Number(trouble.has(a.fact)));
       for (const t of order) {
-        const out = await translate(t.text);
+        const changed = word(t.text), out = await translate(changed);
         const identical = same(output, out);
-        done.push({ ...t, output: out, identical });
+        done.push({ ...t, text: changed, output: out, identical });
         if (identical) { rejected = `"${t.from}" and "${t.to}" still translate the same`; break; }
       }
     }

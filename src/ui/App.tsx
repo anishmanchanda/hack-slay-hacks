@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
 import { AnyTranslator } from "./AnyTranslator.tsx";
 import { Evidence } from "./Evidence.tsx";
+import { Review } from "./Review.tsx";
 import { Test } from "./Test.tsx";
 
 const TABS = [["test", "Test"], ["any", "Other translators"], ["evidence", "Evidence"]] as const;
-type Tab = (typeof TABS)[number][0];
-const fromHash = (): Tab => TABS.find(([id]) => `#${id}` === location.hash)?.[0] ?? "test";
+type Tab = (typeof TABS)[number][0] | "review";
+const fromHash = (): Tab => location.hash === "#review" ? "review" : TABS.find(([id]) => `#${id}` === location.hash)?.[0] ?? "test";
 
 export function App() {
   const [tab, setTab] = useState<Tab>(fromHash);
@@ -31,6 +32,7 @@ export function App() {
         <div hidden={tab !== "test"}><Test /></div>
         <div hidden={tab !== "any"}><AnyTranslator /></div>
         {tab === "evidence" && <Evidence />}
+        {tab === "review" && <Review />}
       </main>
       <footer className="wrap">
         <p>

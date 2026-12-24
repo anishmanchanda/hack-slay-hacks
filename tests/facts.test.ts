@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { parse, render, twins } from "../src/core/facts.ts";
 import labels from "../data/labels.json" with { type: "json" };
+import unseen from "../data/unseen.json" with { type: "json" };
+import warnings from "../data/warnings.json" with { type: "json" };
 import testset from "../data/testset.json" with { type: "json" };
-import { buildTestset, LABELS } from "../scripts/testset.ts";
+import { buildTestset, LABELS, UNSEEN, WARNINGS } from "../scripts/testset.ts";
 
 const found = (s: string) => parse(s).facts.map((f) => `${f.type}: ${f.value}`);
 const twinTexts = (s: string) => twins(parse(s)).map((t) => t.text);
@@ -29,7 +31,14 @@ describe("fact finder", () => {
     ["Maximum 4 in 24 hours.", ["limit: max 4"]],
     ["Take 1-2 tabs q4h prn.", ["dose: 1-2 tablet", "frequency: every 4 hour", "timing: as needed"]],
     ["Maximum 8 tablets in 24 hours.", ["limit: max 8 tablet"]],
-    ["Avoid alcohol.", ["negation: not"]],
+    ["Avoid alcohol.", ["negation: not", "warning: name: alcohol"]],
+    ["Stop taking this medicine if you get a rash.", ["warning: go on: no", "warning: if: so", "warning: name: rash"]],
+    ["Do not take this if you do not have diabetes.", ["negation: not", "warning: if: not so", "warning: name: diabetes"]],
+    ["Do not give it to children under the age of 6.", ["negation: not", "warning: age: under 6 year"]],
+    ["Take it even if you feel better.", ["warning: finish: even if better"]],
+    ["Do not stop taking it.", ["negation: not"]],
+    ["Swallow the capsules whole.", ["warning: whole: yes"]],
+    ["Take one tablet if you need it.", ["dose: 1 tablet", "timing: as needed"]],
     ["Take 1,000 mg every 2 days.", ["dose: 1000 mg".replace("mg", "milligram"), "frequency: every 2 day"]],
   ])("%s", (text, facts) => expect(found(text)).toEqual(facts));
 
@@ -40,7 +49,7 @@ describe("fact finder", () => {
 
   it("reports what it cannot parse instead of calling it safe", () => {
     expect(parse("Take 1 tab OD.").unchecked).toEqual(["OD"]);
-    expect(parse("Take one tablet with grapefruit.").unchecked).toEqual(["with grapefruit"]);
+    expect(parse("Take one tablet with cranberry juice.").unchecked).toEqual(["with cranberry juice"]);
     expect(parse("Take one tablet once a day.").unchecked).toEqual([]);
   });
 
@@ -68,8 +77,12 @@ describe("twins", () => {
     expect(twinTexts("Do not crush the tablet.")).toEqual(["Crush the tablet."]);
     expect(twinTexts("Give one teaspoon.")).toEqual(["Give two teaspoons.", "Give one tablespoon."]);
   });
+  it("turns a warning around", () => {
+    expect(twinTexts("Stop taking this medicine if you get a rash.")).toEqual(["Keep taking this medicine if you get a rash.", "Stop taking this medicine if you do not get a rash.", "Stop taking this medicine if you get a fever."]);
+    expect(twinTexts("Do not drive if you are dizzy.")).toContain("Do not drive if you are not dizzy.");
+  });
   it("holds for every benchmark instruction", () => {
-    for (const s of [...testset, ...labels]) {
+    for (const s of [...testset, ...labels, ...warnings, ...unseen]) {
       const p = parse(s), list = twins(p);
       expect(list.length, s).toBeGreaterThan(0);
       expect(render(p)).toBe(s);
@@ -82,7 +95,7 @@ describe("twins", () => {
 describe("new wordings", () => {
   // Reads each rewording back with the same rules: whatever is recognised must carry the original value.
   it("never change a value", () => {
-    for (const s of [...testset, ...labels]) {
+    for (const s of [...testset, ...labels, ...warnings, ...unseen]) {
       const p = parse(s);
       p.facts.forEach((f, i) => f.wordings.forEach((w, k) => {
         expect(w.say.length, s).toBe(f.altValues.length + 1);
@@ -103,4 +116,6 @@ describe("new wordings", () => {
 it("the saved test set matches its generator", () => {
   expect(testset).toEqual(buildTestset());
   expect(labels).toEqual(LABELS);
+  expect(warnings).toEqual(WARNINGS);
+  expect(unseen).toEqual(UNSEEN);
 });

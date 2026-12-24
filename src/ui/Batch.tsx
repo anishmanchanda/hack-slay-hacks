@@ -7,6 +7,13 @@ import { loadOutside } from "./data.ts";
 import { problem } from "./parts.tsx";
 
 const inputs = allSentences(testset);
+/** Online translators limit the length of one paste. Google Translate takes 5,000 characters. */
+const PART = 4800;
+const parts = inputs.reduce<string[][]>((all, s) => {
+  const last = all.at(-1);
+  if (last && last.join("\n").length + 1 + s.length <= PART) last.push(s); else all.push([s]);
+  return all;
+}, []);
 const percent = (n: number, total: number) => (100 * n / total).toFixed(1) + "%";
 const download = (rows: string[]) => "data:text/plain;charset=utf-8," + encodeURIComponent(rows.join("\n") + "\n");
 
@@ -34,6 +41,7 @@ export function Batch() {
   const [code, setCode] = useState("zh");
   const [text, setText] = useState("");
   const [score, setScore] = useState<Outside>();
+  const [copied, setCopied] = useState(-1);
   const [error, setError] = useState("");
   const reset = () => { setScore(undefined); setError(""); };
   async function sample() {
@@ -54,6 +62,11 @@ export function Batch() {
     <summary>Test the full benchmark · {inputs.length} lines</summary>
     <p><a download="english.txt" href={download(inputs)}>Download the generated English sentences</a> and translate them in order, one per line.
       Or load the saved local Qwen3 run to reproduce its scores.</p>
+    <p>For a website such as Google Translate, paste {parts.length} parts one after another and add each answer below the last one.</p>
+    <div className="row">
+      {parts.map((p, i) => <button key={i} type="button" onClick={() => { navigator.clipboard?.writeText(p.join("\n")).then(() => setCopied(i), () => {}); }}>
+        {copied === i ? "Copied" : `Copy part ${i + 1}`} ({p.length} lines)</button>)}
+    </div>
     <label>Benchmark responses<textarea rows={5} value={text} onChange={(e) => {reset(); setText(e.target.value);}} /></label>
     <div className="row">
       <label>Target language<select value={code} onChange={(e) => {reset(); setCode(e.target.value);}}>

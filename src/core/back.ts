@@ -27,6 +27,12 @@ export function plainEnglish(text: string, unit = "tablet", single = false): str
     .replace(/\b(times?|once|twice|thrice)\s+(?:in|within)\s+(?:a|one)\s+(day|week)\b/gi, "$1 a $2")
     // "a day" with no count in front means every day: "Take 2 capsules a day".
     .replace(/(\b(?:times?|once|twice|thrice|half|within|in|for|after|than|during)\s+)?\b(?:a|per|each)\s+(day|week)\b/gi, (m, n, p) => (n ? m : `every ${p}`))
+    // Conditions: "if a rash occurs", "if there is a rash", "during pregnancy", "if the dose is missed"
+    .replace(/\b(?:if|when) there (?:is|are)\b/gi, "if you have")
+    .replace(/\b(?:if|when) ((?:an? |the )?[a-z]+(?: [a-z]+)?) (?:occurs?|appears?|develops?)\b/gi, "if you have $1")
+    .replace(/\b(?:during|in) pregnancy\b|\b(?:if|when|while) pregnant\b/gi, "if you are pregnant")
+    .replace(/\bif (?:a|the) dose is missed\b/gi, "if you miss a dose")
+    .replace(/\b(may|can|could|might) lead to\b/gi, "$1 cause")
     // "Take one every 6 hours", "take the pill once a day"
     .replace(new RegExp(String.raw`\b(${VERB})\s+(${COUNT})\s+(?=(?:every|each|at|in|once|twice|before|after)\b)`, "gi"), `$1 $2 ${unit} `)
     .replace(new RegExp(String.raw`\bthen\s+(?:take\s+)?(${COUNT})\s+(?=every\b)`, "gi"), `then $1 ${unit} `);
@@ -62,7 +68,7 @@ function meaning(type: FactType, value: string): string {
   return value;
 }
 /** Two facts of the same kind can be compared: "morning" with "night", but not "morning" with "after food". */
-const kindOf = (type: FactType, value: string) => type !== "timing" ? type
+const kindOf = (type: FactType, value: string) => type === "warning" ? value.split(":")[0] : type !== "timing" ? type
   : /food|stomach/.test(value) ? "food" : /needed|regularly/.test(value) ? "need" : "part of day";
 
 // Words that say nothing new when they turn up in a back-translation of a medicine instruction.
@@ -77,7 +83,7 @@ const SAME = [
   "food meal eat eaten eating", "crush break grind smash", "maximum max", "broken damaged injured", "doctor physician", "medicine medication drug", "sleep bed bedtime asleep",
   "child kid children", "year age old", "ask consult consulting advice", "milligram mg", "microgram mcg µg", "ml millilitre milliliter", "inject injection injecting injected",
   "mouth oral orally", "hour hours", "whole entire", "tell advise instruct", "stomach fasting", "alcohol alcoholic wine", "daily day", "night evening nightly", "leave wait",
-  "drive driving", "inhale inhalation inhaled inhaling", "patch patches plaster", "teaspoon tsp spoon teaspoonful", "tablespoon tbsp", "swallow", "need needed necessary required", "skin", "weekly week", "monthly month",
+  "drive driving", "inhale inhalation inhaled inhaling", "patch patches plaster", "teaspoon tsp spoon teaspoonful", "tablespoon tbsp", "swallow", "call contact phone", "well thoroughly", "keep stay", "cause lead", "miss missed", "away immediately", "start begin beginning", "need needed necessary required", "skin", "weekly week", "monthly month",
 ].map((g) => g.split(" "));
 const stem = (w: string) => {
   const l = w.toLowerCase().replace(/'s$/, "");
@@ -105,9 +111,10 @@ function measured(text: string): string[] {
  * `wording` is the English that was actually translated, when it is a rewording of the instruction.
  */
 export function differences(source: Parsed, backText: string, wording = source.text): Difference[] {
-  const back = backText.replace(/[‘’]/g, "'").replace(/'(?:re|s|ll|ve)\b/g, " ");
+  const back = backText.replace(/[‘’]/g, "'").replace(/\byou're\b/gi, "you are").replace(/'(?:re|s|ll|ve)\b/g, " ");
   const unit = /(tablet|capsule|drop|puff|patch|teaspoon|tablespoon)/.exec(source.facts.find((f) => f.type === "dose")?.value ?? "")?.[1];
-  const theirs = parse(plainEnglish(back, unit, source.facts.some((f) => f.type === "dose" && /^1 (tablet|capsule)$/.test(f.value)))).facts;
+  const plain = plainEnglish(back, unit, source.facts.some((f) => f.type === "dose" && /^1 (tablet|capsule)$/.test(f.value)));
+  const theirs = parse(plain).facts;
   const out: Difference[] = [];
   const quote = (l: string[]) => `“${[...new Set(l)].join("”, “")}”`;
   const m = (f: Fact) => meaning(f.type, f.value);
@@ -142,6 +149,7 @@ export function differences(source: Parsed, backText: string, wording = source.t
       return;
     }
     if (theirs.some((t) => t.type === f.type && m(t) === m(f))) return;
+    if (f.type === "warning" && out.some((d) => d.detail.includes(`“${f.text}`))) return; // already reported with "avoid"
     const k = kindOf(f.type, f.value);
     // A value that belongs to another part of the same instruction is not a replacement for this one.
     const rivals = theirs.filter((t) => kindOf(t.type, t.value) === k && !source.facts.some((s) => s.type === t.type && m(s) === m(t)));
@@ -163,7 +171,9 @@ export function differences(source: Parsed, backText: string, wording = source.t
   const ours = new Set([...measured(source.text), ...measured(wording)].map((s) => s.toLowerCase()));
   const wrong = measured(back).filter((s) => !ours.has(s.toLowerCase()));
   for (const s of wrong) out.push({ kind: "added", type: "dose", detail: `The dose came back as “${s}”` });
-  const fresh = newWords([source.text, wording, ...source.facts.map((f) => f.wordings.map((w) => w.say[0]).join(" "))], back)
+  // Another form of a warning that did come back, such as "bleed" for "bleeding", is not a new word.
+  const matched = theirs.filter((t) => t.type === "warning" && source.facts.some((f) => f.type === t.type && f.value === t.value)).map((t) => t.text);
+  const fresh = newWords([source.text, wording, ...matched, ...source.facts.map((f) => f.wordings.map((w) => w.say[0]).join(" "))], plain)
     .filter((w) => !out.some((d) => d.detail.toLowerCase().includes(w)));
   if (fresh.length) out.push({ kind: "added", type: "dose", detail: `${quote(fresh)} ${fresh.length === 1 ? "is" : "are"} in the back-translation but not in the instruction` });
   return out;

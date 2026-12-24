@@ -35,6 +35,14 @@ def saved():
     b.click("Teaspoon, Hindi")
     has(b, "Nothing here checks the meaning")
 
+    b.click("Swallow whole, Chinese")
+    has(b, "Suspect", "平板电脑", "became a device in Chinese")
+    b.click("Call your doctor, Hindi")
+    has(b, "Partly checked", "part of this was not checked", "lasts", "Where this fits")
+    lacks(b, "Reword and retest")
+    b.click("Note for the person who checks it")
+    has(b, "Not tested: \"lasts\"")
+
     b.click("Other translators")
     b.click("Fill in a sample")
     has(b, "4 of 4 lines")
@@ -56,11 +64,20 @@ def saved():
     b.click("Evidence")
     has(b, q["translator"])
     has(b, f"{summary['identical']} of {summary['pairs']:,}", f"{summary['backChecked']['flagged']} of {summary['backChecked']['checks']}", "Read by a fluent reader", f"{summary['identical']} pairs")
+    unseen = json.load(urllib.request.urlopen(base + "results/unseen.json"))
+    has(b, f"{unseen['falseAlarms']} of {unseen['same']}", f"{unseen['caught']} of {unseen['different']}", f"{summary['planted']['caught']} of {summary['planted']['planted']}")
     b.js("(document.querySelector('.matrix button').click(), true)")
     b.wait("document.querySelectorAll('.pairs li').length > 0 && document.querySelectorAll('.pairs li:not(.same)').length === 0")
 
+    b.js("(location.hash = 'review', true)")
+    has(b, "Do you read one of these languages?", "0 of ")
+    b.click("Same meaning")
+    has(b, "1 of ", "1 of 1 correct, so those were false alarms", "Download the sheet")
+    b.click("Same meaning")  # pressing it again takes the answer back
+    b.wait("!document.querySelector('main').innerText.includes('Download the sheet')")
+
     b.view.resize(390, 800)
-    for tab in ("test", "any", "evidence"):
+    for tab in ("test", "any", "evidence", "review"):
         b.js(f"(location.hash = '{tab}', true)")
         b.pause(400)
         wide = b.js("document.documentElement.scrollWidth - innerWidth")
@@ -108,6 +125,9 @@ def refusal():
     b.click("Reword and retest")
     has(b, "Candidate for review · no change flagged on return", "The rules see no difference", seconds=110)
     lacks(b, "服用1片不含食物。 每周做两次。")
+    b.click("Swallow whole, Chinese")
+    b.click("Reword and retest")
+    has(b, "Swallow the pill whole.", "Candidate for review", seconds=110)
     clean(b)
 
 
@@ -142,6 +162,18 @@ def shots():
     b.click("Twice a week, Chinese")
     has(b, "These do not match")
     b.shot(path("7-back-translation.png"))
+    b.click("Swallow whole, Chinese")
+    b.click("Reword and retest")
+    has(b, "Swallow the pill whole.", seconds=110)
+    b.shot(path("8-tablet.png"))
+    b.click("Call your doctor, Hindi")
+    has(b, "Partly checked")
+    b.shot(path("9-partly-checked.png"))
+    b.js("(location.hash = 'review', true)")
+    b.wait("document.querySelectorAll('.pairs li').length > 0")
+    b.view.resize(b.view.width(), 900)
+    b.shot(path("10-review.png"), full=False)
+    b.js("(location.hash = 'test', true)")
     b.view.resize(390, 800)
     b.click("Every other day")
     has(b, "come out the same in Vietnamese")

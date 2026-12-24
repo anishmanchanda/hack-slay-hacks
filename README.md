@@ -21,39 +21,82 @@ PORT=9000 ./run.sh    # another port
 The first run downloads about 400 MB of translation models from the npm registry. After that it works offline. There is no
 API key and no account. Everything is installed inside this folder.
 
+## Who it is for
+
+Staff who hand out written instructions and use machine translation when no interpreter is there: a clinic nurse, a community
+pharmacist, a carer.
+
+1. **Before printing or sending**, they check each English sentence on its own.
+2. **Lost or Suspect** means do not use the translation. They try the new wording, or stop if none is offered.
+3. **In every case**, they copy the note under the result and send it to an interpreter, a bilingual colleague or a pharmacist. The
+   note holds both texts, what was found and what was not tested. That person decides.
+
+This is a proposal. No clinic, pharmacist or carer has tried it yet.
+
 ## Try this
 
 1. The first page opens on a saved result. Press **Check live** to run the model in your browser.
 2. Press **Reword and retest**. It offers a wording whose changed versions all translate differently.
 3. Choose **Twice a week, Chinese**. Translated back, it says "Take a pill last week and don't eat food".
 4. Choose **5 ml without food, Chinese** and press **Reword and retest**. Nothing passes, so it says to ask a pharmacist.
-5. Choose **Label shorthand, Spanish**. "2 tabs" comes back as "eyelashes". Rewording writes the shorthand out in full.
-6. Open **Other translators** to test any app or website by copy and paste, and **Evidence** for every measured pair.
+5. Choose **Swallow whole, Chinese**. The Chinese says to swallow a tablet computer. **Reword and retest** offers "Swallow the pill
+   whole", which does not.
+6. Choose **Call your doctor, Hindi**. The verdict is Partly checked, and it lists the words no rule covers.
+7. Choose **Label shorthand, Spanish**. "2 tabs" comes back as "eyelashes". Rewording writes the shorthand out in full.
+8. Open **Other translators** to test any app or website by copy and paste, and **Evidence** for every measured pair.
 
 ## What we measured
 
-The benchmark has 111 made-up instructions in 8 languages, which gives 2,632 pairs of instructions that differ in one detail.
+The benchmark has 111 made-up instructions in 8 languages, which gives 2,672 pairs of instructions that differ in one detail.
+Each pair of English sentences is counted once for each language.
 
 | Result | Count |
 | --- | --- |
-| Pairs with identical translations | 30 of 2,632 (1.1%) |
+| Pairs with identical translations | 30 of 2,672 (1.1%) |
 | "Every day" swapped with "every other day" | 23 of 80 identical (28.8%) |
 | "Once a week" swapped with "twice a week" | 2 of 56 identical, both in Chinese |
 | Pairs that differ in duration, limit, do/do not, or body site | 0 of 600 identical |
 | Translations flagged by the back-translation check (Arabic, Spanish, Chinese) | 48 of 333. 43 of them had no identical pair |
 
-73 of the 888 translations were marked Lost or Suspect. The reword search gave these results:
+Of the 888 translations, 77 were marked Lost or Suspect. In another 81, nothing was found but some words had no rule, so the verdict
+is Partly checked. The reword search gave these results:
 
 | Result | Count |
 | --- | --- |
-| A wording with no difference flagged when translated back | 39 |
-| A wording with no check of its meaning, because the language has no reverse model | 21 |
+| A wording with no difference flagged when translated back | 41 |
+| A wording with no check of its meaning, because the language has no reverse model | 23 |
 | Declined | 13 |
 
-**These are not counts of correct translations.** No fluent reader has checked any of them yet (0 of 216, including the first-page examples).
+**These are not counts of correct translations.** No fluent reader has checked any of them yet (0 of 329, which also
+counts the flagged translations and the first-page examples).
 
-A second set of 26 instructions uses label shorthand, such as "Take 1 tab BID". In 115 of 208 translations some English was left
+**Warnings.** Another 26 sentences are warnings, such as "Stop taking this medicine if you get a rash". 2 of 504 pairs were
+identical, both in Tamil. The back-translation check flagged 12 of 78 translations. In 60 of 208, nothing was found but part of the
+sentence had no rule.
+
+"Swallow the tablet whole" and two similar sentences in the main set came out as a tablet computer or a device in Chinese, Vietnamese and
+Arabic, 9 translations in all. Translating back often hides this, because the word returns as "tablet". The tool now looks for those
+words directly, and writing "pill" instead removed them in all 9.
+
+**Label shorthand.** Another 26 instructions use label shorthand, such as "Take 1 tab BID". In 115 of 208 translations some English was left
 standing. Every instruction with shorthand is marked Suspect by rule, so the Suspect count for that set is not a finding.
+
+### How far to trust the back-translation check
+
+| Test | Result |
+| --- | --- |
+| New sentences whose meaning came back intact, but were flagged (false alarms) | 2 of 113 |
+| New sentences whose meaning did change, and were flagged | 6 of 7 |
+| Planted errors that were flagged | 850 of 852 |
+
+The new sentences are 40 instructions written after the last change to the rules, and translated into Arabic, Spanish and Chinese and
+back. The AI coding agent that built this project judged whether each returned sentence means the same, before seeing the flags. Both
+sides are in English, so you can check every judgement on the Evidence page or in `data/unseen/labels.json`. No person has checked them
+yet, and seven changed meanings is a small number. The one that was missed is "Do not take this medicine with ibuprofen", which came
+back as "Do not take ibuprofen medications."
+
+For the planted errors, we gave the check the translation of the changed version in place of the right one. These are changes the rules
+already know, so that rate is a best case. Neither test sees an error that only shows in the other language.
 
 ### A second translator: a small language model
 
@@ -61,10 +104,10 @@ We also ran the same 111 instructions through Qwen3-0.6B, a general language mod
 
 | Result, English to Chinese | Qwen3-0.6B |
 | --- | --- |
-| Pairs with identical translations | 10 of 329 (3.0%) |
+| Pairs with identical translations | 10 of 334 (3.0%) |
 | Instructions marked Lost | 9 of 111 |
 | Instructions marked Suspect | 13 of 111 |
-| Responses with no Chinese characters at all | 29 of 429 |
+| Responses with no Chinese characters at all | 29 of 437 |
 
 This is a very small, compressed model with one plain prompt. It says nothing about larger models or about popular services such as
 Google Translate, which we have not tested. The Suspect count uses no back-translation, so do not compare it with the table above.
@@ -74,7 +117,7 @@ overwrites those files.
 
 ## How it works
 
-1. **Fact finder** (`src/core/facts.ts`). Fixed rules mark dose, frequency, duration, timing, limits, negation and body site. They
+1. **Fact finder** (`src/core/facts.ts`). Fixed rules mark dose, frequency, duration, timing, limits, negation, body site and warnings. They
    read common label shorthand such as BID, q4h, prn and "1-2 tabs". Wording that no rule covers is shown as "Not checked".
 2. **Twin test** (`src/core/check.ts`). It changes one fact at a time and translates each version separately with the same settings.
    Only Unicode form and spacing are normalised before comparing.
@@ -82,21 +125,23 @@ overwrites those files.
    facts that vanished or changed, and words that came from nowhere, such as "5 ml of food".
 4. **Verdict**.
    - **Lost**: two different instructions gave the same translation.
-   - **Suspect**: a number is missing, English was left standing, the instruction uses shorthand, or the back-translation differs.
+   - **Suspect**: a number is missing, "tablet" became a computer, English was left standing, the instruction uses shorthand, or the back-translation differs.
+   - **Partly checked**: nothing was found, but no rule covers some of the words. They are listed.
    - **No loss found**: none of these happened. This does not mean the translation is correct.
 5. **Reword and retest**. It tries up to 24 wordings. One is offered only if all its twins differ, its numbers survive, its
    shorthand is written out and, where a reverse model exists, the back-translation matches. Otherwise it declines.
 
 ## Add your own evidence
 
-**Score another translator.** `data/sentences.txt` has all 429 benchmark sentences, one on each line. Translate the file with any
+**Score another translator.** `data/sentences.txt` has all 437 benchmark sentences, one on each line. Translate the file with any
 tool, keep one sentence on each line, and save the output. Then run:
 
 ```
 npm run outside -- add hi output.txt "Name of translator"
 ```
 
-The counts appear on the Evidence page. You can also paste the output into **Other translators**, under "Test the full benchmark".
+The counts appear on the Evidence page. You can also paste the output into **Other translators**, under "Test the full
+benchmark". That page has buttons that copy the list in parts short enough for Google Translate.
 
 The saved Qwen run was made this way. To repeat it (about 900 MB of downloads and files, and a minute or two of computing):
 
@@ -106,8 +151,9 @@ node scripts/qwen.mjs
 npm run outside -- add zh .cache/qwen/zh.txt "Qwen3-0.6B Q4_K_M"
 ```
 
-**Have a fluent reader check the results.** `data/review` has one sheet for each language. The reader puts "yes" or "no" in the
-"correct" column. Then run `npm run review` to update the count on the Evidence page.
+**Have a fluent reader check the results.** Send them the page at `#review`, for example `http://localhost:8000/#review`. They press
+"Same meaning" or "Not the same", then download a sheet. Put it in `data/review` in place of the empty one and run `npm run review`.
+The sheets start with the translations the back-translation check flagged, so a "yes" there is a false alarm.
 
 ## AI and other components
 
@@ -130,10 +176,11 @@ same answer every time. AI coding agents wrote most of the code and text in this
 - Identical translations prove that a distinction was lost. They do not show which version is wrong. In some pairs the original
   was translated acceptably and only the changed version was not.
 - The back-translation check has false alarms, for example "after meals" that comes back as "after lunch". It also misses words
-  with two meanings. The Arabic wording offered for "Do not crush the tablet" appears to mean a tablet computer, and passed.
+  with two meanings. "Tablet" is the only one with a check of its own.
 - Hindi, Bengali, Tamil, Urdu and Vietnamese have no reverse model here, so nothing checks the meaning in those languages.
-- The word lists in the back-translation check were adjusted after seeing results from this benchmark, so its counts may look better
-  than they would on new sentences. The identical-pair counts do not depend on those lists.
+- The back-translation check was adjusted after seeing results from the benchmark and the warnings. Only the 40 new sentences test it
+  fairly. The identical-pair counts do not depend on it.
+- Warnings are covered by a fixed list of conditions, illnesses, medicines and handling steps. Anything else is listed as not checked.
 - The sentences are generated from templates. The rates are not estimates for real prescriptions.
 - Results apply only to these models and versions, not to other translators.
 - The rules read English only. Shorthand with two meanings, such as "OD", is reported as not checked.

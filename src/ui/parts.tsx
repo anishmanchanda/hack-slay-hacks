@@ -2,11 +2,15 @@ import { FACT_LABEL, type Parsed } from "../core/facts.ts";
 import { tidy, type Result, type TwinResult, type Verdict } from "../core/check.ts";
 import type { Language } from "../core/languages.ts";
 
-export const VERDICT: Record<Verdict, string> = { lost: "Lost", suspect: "Suspect", clear: "No loss found" };
+export const VERDICT: Record<Verdict, string> = { lost: "Lost", suspect: "Suspect", partial: "Partly checked", clear: "No loss found" };
 export const Badge = ({ v }: { v: Verdict }) => <span className={`badge ${v}`}>{VERDICT[v]}</span>;
 
+export const NotChecked = ({ parsed }: { parsed: Parsed }) => parsed.unchecked.length > 0 && (
+  <p className="unchecked"><strong>Not checked:</strong> {parsed.unchecked.map((u) => `“${u}”`).join(", ")}. No rule covers this wording, so treat it as unknown.</p>
+);
+
 /** The instruction with every fact the rules found marked, and the rest reported as unchecked. */
-export function Facts({ parsed }: { parsed: Parsed }) {
+export function Facts({ parsed, brief = false }: { parsed: Parsed; brief?: boolean }) {
   const out = [];
   let at = 0;
   for (const f of parsed.facts) {
@@ -17,9 +21,7 @@ export function Facts({ parsed }: { parsed: Parsed }) {
   return (
     <div className="facts">
       <p className="marked">{out}</p>
-      {parsed.unchecked.length > 0 && (
-        <p className="unchecked"><strong>Not checked:</strong> {parsed.unchecked.map((u) => `“${u}”`).join(", ")}. No rule covers this wording, so treat it as unknown.</p>
-      )}
+      {!brief && <NotChecked parsed={parsed} />}
     </div>
   );
 }
@@ -60,9 +62,11 @@ export function headline(r: Result, lang?: Language): string {
   if (lost) return `“${lost.from}” and “${lost.to}” come out the same in ${name}`;
   if (r.verdict === "suspect") {
     const kinds = r.concerns.map((c) => c.kind);
+    if (kinds.includes("word")) return `“Tablet” became a device in ${name}`;
     if (kinds.includes("abbr") || kinds.includes("english")) return `This shorthand may not survive in ${name}`;
     return kinds.includes("number") ? `A number may be missing in ${name}` : `The ${lang?.name ?? "translation"} may say something else`;
   }
+  if (r.verdict === "partial") return "No loss found, but part of this was not checked";
   return "Each change we tried gave a different translation";
 }
 

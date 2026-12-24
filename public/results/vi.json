@@ -2675,10 +2675,7 @@
    "output": "Đợi ít nhất 4 giờ giữa những liều.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Wait",
-    "between doses"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -2702,10 +2699,9 @@
   {
    "source": "Wait at least 6 hours before the next dose.",
    "output": "Đợi ít nhất 6 tiếng trước liều tiếp theo.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "Wait",
     "before the next dose"
    ],
    "twins": [
@@ -2803,10 +2799,7 @@
    "output": "Để lại ít nhất 8 giờ giữa những liều.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Leave",
-    "between doses"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -2882,8 +2875,14 @@
   {
    "source": "Do not crush the tablet.",
    "output": "Đừng nghiền nát máy tính bảng.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "word",
+     "type": "dose",
+     "detail": "“máy tính bảng” means a tablet computer or a device, not a pill"
+    }
+   ],
    "unchecked": [
     "the tablet"
    ],
@@ -2897,12 +2896,17 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Do not crush the pill.",
+    "output": "Đừng nghiền nát viên thuốc.",
+    "confirmed": false
+   }
   },
   {
    "source": "Do not chew the capsule.",
    "output": "Đừng nhai viên nang.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "the capsule"
@@ -2924,9 +2928,7 @@
    "output": "Không dùng thuốc này với rượu.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine with alcohol"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2935,6 +2937,14 @@
      "text": "Take this medicine with alcohol.",
      "output": "Uống thuốc này với rượu.",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not take this medicine with milk.",
+     "output": "Không dùng thuốc này với sữa.",
+     "identical": false
     }
    ],
    "reword": null
@@ -2942,10 +2952,10 @@
   {
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "Đừng ngừng dùng thuốc này mà không hỏi bác sĩ.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "taking this medicine without asking your doctor"
+    "taking this medicine"
    ],
    "twins": [
     {
@@ -2955,6 +2965,14 @@
      "text": "Stop taking this medicine without asking your doctor.",
      "output": "Đừng dùng thuốc này mà không hỏi bác sĩ.",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "without asking",
+     "to": "after asking",
+     "text": "Do not stop taking this medicine after asking your doctor.",
+     "output": "Đừng ngừng dùng thuốc này sau khi hỏi bác sĩ.",
+     "identical": false
     }
    ],
    "reword": null
@@ -2962,7 +2980,7 @@
   {
    "source": "Never take two doses at the same time.",
    "output": "Không bao giờ dùng hai liều cùng một lúc.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "at the same time"
@@ -2990,7 +3008,7 @@
   {
    "source": "Do not drive after taking this medicine.",
    "output": "Đừng lái xe sau khi uống thuốc này.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "after taking this medicine"
@@ -3012,9 +3030,7 @@
    "output": "Đừng dùng thuốc này nếu bạn đang mang thai.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine if you are pregnant"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3023,6 +3039,22 @@
      "text": "Take this medicine if you are pregnant.",
      "output": "Uống thuốc này nếu bạn đang mang thai.",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not pregnant.",
+     "output": "Không dùng thuốc này nếu bạn không mang thai.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take this medicine if you are breastfeeding.",
+     "output": "Không dùng thuốc này nếu bạn đang cho con bú.",
+     "identical": false
     }
    ],
    "reword": null
@@ -3030,7 +3062,7 @@
   {
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "Đừng dùng thuốc này trừ khi bác sĩ bảo bạn.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "your doctor tells you to"
@@ -3060,9 +3092,7 @@
    "output": "Bạn không nên dùng thuốc này với sữa.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "take this medicine with milk"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3071,6 +3101,14 @@
      "text": "You should take this medicine with milk.",
      "output": "Anh nên uống thuốc này với sữa.",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "milk",
+     "to": "alcohol",
+     "text": "You should not take this medicine with alcohol.",
+     "output": "Bạn không nên uống thuốc này với rượu.",
+     "identical": false
     }
    ],
    "reword": null
@@ -3078,8 +3116,14 @@
   {
    "source": "Do not swallow the tablet whole.",
    "output": "Đừng nuốt toàn bộ máy tính bảng.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "word",
+     "type": "dose",
+     "detail": "“máy tính bảng” means a tablet computer or a device, not a pill"
+    }
+   ],
    "unchecked": [
     "the tablet whole"
    ],
@@ -3093,15 +3137,20 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Do not swallow the pill whole.",
+    "output": "Đừng nuốt toàn bộ viên thuốc.",
+    "confirmed": false
+   }
   },
   {
    "source": "Do not use this cream on broken skin.",
    "output": "Không sử dụng kem này trên da bị hỏng.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "this cream on broken skin"
+    "this cream on"
    ],
    "twins": [
     {
@@ -3111,6 +3160,14 @@
      "text": "Use this cream on broken skin.",
      "output": "Sử dụng kem này trên da bị hỏng.",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "broken skin",
+     "to": "dry skin",
+     "text": "Do not use this cream on dry skin.",
+     "output": "Không sử dụng kem này trên da khô.",
+     "identical": false
     }
    ],
    "reword": null
@@ -3118,10 +3175,10 @@
   {
    "source": "Do not give this medicine to children under 12 years.",
    "output": "Không cho thuốc này cho trẻ em dưới 12 tuổi.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "this medicine to children under 12 years"
+    "this medicine to children"
    ],
    "twins": [
     {
@@ -3130,6 +3187,22 @@
      "to": "give",
      "text": "Give this medicine to children under 12 years.",
      "output": "Đưa thuốc này cho trẻ em dưới 12 tuổi.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "over 12 years",
+     "text": "Do not give this medicine to children over 12 years.",
+     "output": "Không cho trẻ dùng thuốc này trên 12 tuổi.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "under 2 years",
+     "text": "Do not give this medicine to children under 2 years.",
+     "output": "Không cho thuốc này cho trẻ dưới 2 tuổi.",
      "identical": false
     }
    ],
@@ -3766,9 +3839,7 @@
    "output": "Tiêm 10 đơn vị trước bữa ăn.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Inject"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -3792,7 +3863,7 @@
   {
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "Uống hai viên ngay bây giờ, sau đó một viên mỗi 6 giờ.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "now, then"
@@ -4968,9 +5039,7 @@
    "output": "Tránh uống rượu.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "alcohol"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -4979,6 +5048,14 @@
      "text": "Do not avoid alcohol.",
      "output": "Đừng tránh rượu.",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Avoid milk.",
+     "output": "Tránh sữa.",
+     "identical": false
     }
    ],
    "reword": null
@@ -4986,10 +5063,10 @@
   {
    "source": "Avoid grapefruit juice.",
    "output": "Tránh nước ép bưởi.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "grapefruit juice"
+    "juice"
    ],
    "twins": [
     {
@@ -4998,6 +5075,14 @@
      "to": "do not avoid",
      "text": "Do not avoid grapefruit juice.",
      "output": "Đừng tránh nước ép bưởi.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "grapefruit",
+     "to": "orange",
+     "text": "Avoid orange juice.",
+     "output": "Tránh nước cam.",
      "identical": false
     }
    ],
@@ -5008,9 +5093,7 @@
    "output": "Tránh lái xe.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "driving"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5018,6 +5101,825 @@
      "to": "do not avoid",
      "text": "Do not avoid driving.",
      "output": "Đừng tránh lái xe.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "driving",
+     "to": "swimming",
+     "text": "Avoid swimming.",
+     "output": "Tránh bơi.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "warnings": [
+  {
+   "source": "Stop taking this medicine if you get a rash.",
+   "output": "Ngừng dùng thuốc này nếu bạn bị phát ban.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine if you get a rash.",
+     "output": "Tiếp tục dùng thuốc này nếu bạn bị phát ban.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you get",
+     "to": "if you do not get",
+     "text": "Stop taking this medicine if you do not get a rash.",
+     "output": "Ngừng dùng thuốc này nếu bạn không bị phát ban.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "rash",
+     "to": "fever",
+     "text": "Stop taking this medicine if you get a fever.",
+     "output": "Đừng uống thuốc này nếu bị sốt.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Stop using this cream if your skin starts bleeding.",
+   "output": "Ngừng sử dụng kem này nếu da bạn bắt đầu chảy máu.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "this cream if your skin starts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop using",
+     "to": "keep using",
+     "text": "Keep using this cream if your skin starts bleeding.",
+     "output": "Tiếp tục sử dụng kem này nếu da bạn bắt đầu chảy máu.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "bleeding",
+     "to": "itching",
+     "text": "Stop using this cream if your skin starts itching.",
+     "output": "Ngừng sử dụng kem này nếu da bạn bắt đầu ngứa.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Call your doctor if you have chest pain.",
+   "output": "Gọi bác sĩ nếu bạn bị đau ngực.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if you have chest pain.",
+     "output": "Đừng gọi cho bác sĩ nếu bạn bị đau ngực.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Call your doctor if you do not have chest pain.",
+     "output": "Gọi cho bác sĩ nếu bạn không bị đau ngực.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "chest pain",
+     "to": "stomach pain",
+     "text": "Call your doctor if you have stomach pain.",
+     "output": "Gọi cho bác sĩ nếu bạn bị đau dạ dày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Call your doctor if the fever lasts more than 3 days.",
+   "output": "Gọi bác sĩ nếu sốt kéo dài hơn 3 ngày.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "if the",
+    "lasts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if the fever lasts more than 3 days.",
+     "output": "Đừng gọi cho bác sĩ nếu sốt kéo dài hơn 3 ngày.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "fever",
+     "to": "rash",
+     "text": "Call your doctor if the rash lasts more than 3 days.",
+     "output": "Gọi bác sĩ nếu phát ban kéo dài hơn 3 ngày.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "more than 5 days",
+     "text": "Call your doctor if the fever lasts more than 5 days.",
+     "output": "Gọi bác sĩ nếu sốt kéo dài hơn 5 ngày.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "less than 3 days",
+     "text": "Call your doctor if the fever lasts less than 3 days.",
+     "output": "Gọi bác sĩ nếu sốt kéo dài dưới 3 ngày.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have kidney disease.",
+   "output": "Không dùng thuốc này nếu bạn bị bệnh thận.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have kidney disease.",
+     "output": "Uống thuốc này nếu bạn bị bệnh thận.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have kidney disease.",
+     "output": "Không dùng thuốc này nếu bạn không bị bệnh thận.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "kidney disease",
+     "to": "liver disease",
+     "text": "Do not take this medicine if you have liver disease.",
+     "output": "Không dùng thuốc này nếu bạn bị bệnh gan.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have liver disease.",
+   "output": "Không dùng thuốc này nếu bạn bị bệnh gan.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have liver disease.",
+     "output": "Uống thuốc này nếu bạn bị bệnh gan.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have liver disease.",
+     "output": "Không dùng thuốc này nếu bạn không bị bệnh gan.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "liver disease",
+     "to": "kidney disease",
+     "text": "Do not take this medicine if you have kidney disease.",
+     "output": "Không dùng thuốc này nếu bạn bị bệnh thận.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you are allergic to penicillin.",
+   "output": "Không dùng thuốc này nếu bạn bị dị ứng với penicillin.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you are allergic to penicillin.",
+     "output": "Uống thuốc này nếu bạn bị dị ứng với penicillin.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not allergic to penicillin.",
+     "output": "Không dùng thuốc này nếu bạn không bị dị ứng với penicillin.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "allergic to",
+     "to": "already taking",
+     "text": "Do not take this medicine if you are already taking penicillin.",
+     "output": "Đừng dùng thuốc này nếu bạn đã dùng penicillin.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "penicillin",
+     "to": "aspirin",
+     "text": "Do not take this medicine if you are allergic to aspirin.",
+     "output": "Không dùng thuốc này nếu bạn bị dị ứng với aspirin.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are pregnant.",
+   "output": "Hãy nói với bác sĩ nếu bạn đang mang thai.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are pregnant.",
+     "output": "Đừng nói với bác sĩ nếu bạn đang mang thai.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not pregnant.",
+     "output": "Hãy nói với bác sĩ nếu bạn không có thai.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Tell your doctor if you are breastfeeding.",
+     "output": "Nói với bác sĩ nếu bạn đang cho con bú.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are breastfeeding.",
+   "output": "Nói với bác sĩ nếu bạn đang cho con bú.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are breastfeeding.",
+     "output": "Đừng nói với bác sĩ nếu bạn đang cho con bú.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not breastfeeding.",
+     "output": "Nói với bác sĩ của bạn nếu bạn không cho con bú.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "breastfeeding",
+     "to": "pregnant",
+     "text": "Tell your doctor if you are pregnant.",
+     "output": "Hãy nói với bác sĩ nếu bạn đang mang thai.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have asthma.",
+   "output": "Đừng dùng thuốc này nếu bạn bị hen suyễn.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have asthma.",
+     "output": "Uống thuốc này nếu bạn bị hen suyễn.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have asthma.",
+     "output": "Không dùng thuốc này nếu bạn không bị hen suyễn.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "asthma",
+     "to": "diabetes",
+     "text": "Do not take this medicine if you have diabetes.",
+     "output": "Đừng dùng thuốc này nếu bạn bị tiểu đường.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not give aspirin to children under 16 years.",
+   "output": "Không dùng aspirin cho trẻ em dưới 16 tuổi.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "to children"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not give",
+     "to": "give",
+     "text": "Give aspirin to children under 16 years.",
+     "output": "Cho trẻ dùng aspirin dưới 16 tuổi.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "aspirin",
+     "to": "penicillin",
+     "text": "Do not give penicillin to children under 16 years.",
+     "output": "Không dùng penicillin cho trẻ em dưới 16 tuổi.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "over 16 years",
+     "text": "Do not give aspirin to children over 16 years.",
+     "output": "Không dùng aspirin cho trẻ em trên 16 tuổi.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "under 6 years",
+     "text": "Do not give aspirin to children under 6 years.",
+     "output": "Không dùng aspirin cho trẻ em dưới 6 tuổi.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drink alcohol while taking this medicine.",
+   "output": "Không uống rượu khi dùng thuốc này.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "while taking this medicine"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drink",
+     "to": "drink",
+     "text": "Drink alcohol while taking this medicine.",
+     "output": "Uống rượu khi dùng thuốc này.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not drink milk while taking this medicine.",
+     "output": "Không uống sữa khi dùng thuốc này.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause drowsiness.",
+   "output": "Thuốc này có thể gây buồn ngủ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause drowsiness.",
+     "output": "Thuốc này không gây buồn ngủ.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "drowsiness",
+     "to": "nausea",
+     "text": "This medicine may cause nausea.",
+     "output": "Thuốc này có thể gây buồn nôn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause dizziness.",
+   "output": "Thuốc này có thể gây chóng mặt.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause dizziness.",
+     "output": "Thuốc này không gây chóng mặt.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "dizziness",
+     "to": "itching",
+     "text": "This medicine may cause itching.",
+     "output": "Thuốc này có thể gây ngứa.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drive if you feel dizzy.",
+   "output": "Đừng lái xe nếu bạn cảm thấy chóng mặt.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drive",
+     "to": "drive",
+     "text": "Drive if you feel dizzy.",
+     "output": "Lái xe nếu bạn cảm thấy chóng mặt.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you feel",
+     "to": "if you do not feel",
+     "text": "Do not drive if you do not feel dizzy.",
+     "output": "Đừng lái xe nếu bạn không cảm thấy chóng mặt.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "dizzy",
+     "to": "itchy",
+     "text": "Do not drive if you feel itchy.",
+     "output": "Đừng lái xe nếu bạn cảm thấy ngứa.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take all of the tablets, even if you feel better.",
+   "output": "Lấy tất cả các viên thuốc, ngay cả khi bạn cảm thấy tốt hơn.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "Take all of the tablets"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "even if you feel better",
+     "to": "only until you feel better",
+     "text": "Take all of the tablets, only until you feel better.",
+     "output": "Lấy tất cả các viên thuốc, chỉ cho đến khi bạn cảm thấy tốt hơn.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Shake the bottle well before use.",
+   "output": "Lắc chai tốt trước khi sử dụng.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "the bottle well before use"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Shake",
+     "to": "do not shake",
+     "text": "Do not shake the bottle well before use.",
+     "output": "Không lắc chai tốt trước khi sử dụng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take ibuprofen if you are pregnant.",
+   "output": "Không dùng ibuprofen nếu bạn đang mang thai.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take ibuprofen if you are pregnant.",
+     "output": "Dùng ibuprofen nếu bạn đang mang thai.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "ibuprofen",
+     "to": "paracetamol",
+     "text": "Do not take paracetamol if you are pregnant.",
+     "output": "Không dùng paracetamol nếu bạn đang mang thai.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take ibuprofen if you are not pregnant.",
+     "output": "Không dùng ibuprofen nếu bạn không mang thai.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take ibuprofen if you are breastfeeding.",
+     "output": "Không dùng ibuprofen nếu bạn đang cho con bú.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "If you miss a dose, skip it and take the next dose at the usual time.",
+   "output": "Nếu bạn bỏ lỡ một liều, bỏ qua nó và dùng liều tiếp theo vào thời gian thông thường.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "skip it and take the next dose at the usual time"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "If you miss",
+     "to": "if you do not miss",
+     "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
+     "output": "Nếu bạn không bỏ lỡ một liều, bỏ qua nó và dùng liều tiếp theo vào thời gian thông thường.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "a dose",
+     "to": "two doses",
+     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
+     "output": "Nếu bạn bỏ lỡ hai liều, hãy bỏ qua nó và dùng liều tiếp theo vào thời điểm thông thường.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take two doses if you miss a dose.",
+   "output": "Không dùng hai liều nếu bạn bỏ lỡ một liều.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take two doses if you miss a dose.",
+     "output": "Uống hai liều nếu bạn bỏ lỡ một liều.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "two doses",
+     "to": "three doses",
+     "text": "Do not take three doses if you miss a dose.",
+     "output": "Không dùng ba liều nếu bạn bỏ lỡ một liều.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you miss",
+     "to": "if you do not miss",
+     "text": "Do not take two doses if you do not miss a dose.",
+     "output": "Không dùng hai liều nếu bạn không bỏ lỡ một liều.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "a dose",
+     "to": "two doses",
+     "text": "Do not take two doses if you miss two doses.",
+     "output": "Không dùng hai liều nếu bạn bỏ lỡ hai liều.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Keep out of the reach of children.",
+   "output": "Tránh xa tầm với của trẻ em.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "out of the reach of children",
+     "to": "within the reach of children",
+     "text": "Keep within the reach of children.",
+     "output": "Giữ trong tầm tay của trẻ em.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Store in the refrigerator.",
+   "output": "Bảo quản trong tủ lạnh.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "in the refrigerator",
+     "to": "at room temperature",
+     "text": "Store at room temperature.",
+     "output": "Bảo quản ở nhiệt độ phòng.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Swallow the tablet whole.",
+   "output": "Nuốt toàn bộ máy tính bảng.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "word",
+     "type": "dose",
+     "detail": "“máy tính bảng” means a tablet computer or a device, not a pill"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Swallow the tablet whole",
+     "to": "chew the tablet",
+     "text": "Chew the tablet.",
+     "output": "Nhai máy tính bảng.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Swallow the pill whole.",
+    "output": "Nuốt hết viên thuốc.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Stop taking this medicine and call your doctor if you have stomach pain.",
+   "output": "Ngừng dùng thuốc này và gọi cho bác sĩ nếu bạn bị đau dạ dày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine and call your doctor if you have stomach pain.",
+     "output": "Tiếp tục dùng thuốc này và gọi cho bác sĩ nếu bạn bị đau dạ dày.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "call your doctor",
+     "to": "do not call your doctor",
+     "text": "Stop taking this medicine and do not call your doctor if you have stomach pain.",
+     "output": "Ngừng dùng thuốc này và không gọi cho bác sĩ nếu bạn bị đau dạ dày.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Stop taking this medicine and call your doctor if you do not have stomach pain.",
+     "output": "Ngừng dùng thuốc này và gọi cho bác sĩ nếu bạn không bị đau dạ dày.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "stomach pain",
+     "to": "chest pain",
+     "text": "Stop taking this medicine and call your doctor if you have chest pain.",
+     "output": "Ngừng dùng thuốc này và gọi cho bác sĩ nếu bạn bị đau ngực.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Get medical help right away if you have trouble breathing.",
+   "output": "Nhận trợ giúp y tế ngay nếu bạn khó thở.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "Get medical help right away",
+    "trouble breathing"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Get medical help right away if you do not have trouble breathing.",
+     "output": "Nhận trợ giúp y tế ngay nếu bạn không bị khó thở.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take this medicine until it is finished.",
+   "output": "Uống thuốc này cho đến khi xong.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "until it is finished",
+     "to": "until you feel better",
+     "text": "Take this medicine until you feel better.",
+     "output": "Uống thuốc này cho đến khi bạn cảm thấy tốt hơn.",
      "identical": false
     }
    ],

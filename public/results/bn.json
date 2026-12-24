@@ -2675,10 +2675,7 @@
    "output": "ডোজ মধ্যে অন্তত 4 ঘন্টা অপেক্ষা করুন।",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Wait",
-    "between doses"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -2702,10 +2699,9 @@
   {
    "source": "Wait at least 6 hours before the next dose.",
    "output": "পরবর্তী ডোজের কমপক্ষে 6 ঘন্টা আগে অপেক্ষা করুন।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "Wait",
     "before the next dose"
    ],
    "twins": [
@@ -2803,10 +2799,7 @@
    "output": "ডোজ মধ্যে অন্তত 8 ঘন্টা ছেড়ে দিন।",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Leave",
-    "between doses"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -2882,7 +2875,7 @@
   {
    "source": "Do not crush the tablet.",
    "output": "ট্যাবলেটটি চূর্ণ করবেন না।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "the tablet"
@@ -2902,7 +2895,7 @@
   {
    "source": "Do not chew the capsule.",
    "output": "ক্যাপসুল চিবাবেন না।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "the capsule"
@@ -2924,9 +2917,7 @@
    "output": "এই ঔষধটি অ্যালকোহলের সাথে গ্রহণ করবেন না।",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine with alcohol"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2935,6 +2926,14 @@
      "text": "Take this medicine with alcohol.",
      "output": "এই ঔষধটি অ্যালকোহল দিয়ে গ্রহণ করুন।",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not take this medicine with milk.",
+     "output": "এই ঔষধ দুধ দিয়ে খাবেন না।",
+     "identical": false
     }
    ],
    "reword": null
@@ -2942,10 +2941,10 @@
   {
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "আপনার ডাক্তারকে জিজ্ঞাসা না করে এই ঔষধ খাওয়া বন্ধ করবেন না।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "taking this medicine without asking your doctor"
+    "taking this medicine"
    ],
    "twins": [
     {
@@ -2955,6 +2954,14 @@
      "text": "Stop taking this medicine without asking your doctor.",
      "output": "আপনার ডাক্তারকে জিজ্ঞাসা না করে এই ঔষধ খাওয়া বন্ধ করুন।",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "without asking",
+     "to": "after asking",
+     "text": "Do not stop taking this medicine after asking your doctor.",
+     "output": "আপনার ডাক্তারকে জিজ্ঞাসা করার পরে এই ঔষধটি খাওয়া বন্ধ করবেন না।",
+     "identical": false
     }
    ],
    "reword": null
@@ -2962,7 +2969,7 @@
   {
    "source": "Never take two doses at the same time.",
    "output": "একই সময়ে দু'টি ডোজ নেবেন না।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "at the same time"
@@ -2990,7 +2997,7 @@
   {
    "source": "Do not drive after taking this medicine.",
    "output": "এই ঔষধ খাওয়ার পর গাড়ি চালাবেন না।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "after taking this medicine"
@@ -3012,9 +3019,7 @@
    "output": "আপনি গর্ভবতী হলে এই ঔষধ গ্রহণ করবেন না।",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine if you are pregnant"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3023,6 +3028,22 @@
      "text": "Take this medicine if you are pregnant.",
      "output": "আপনি যদি গর্ভবতী হন তবে এই ঔষধটি নিন।",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not pregnant.",
+     "output": "গর্ভবতী না হলে এই ঔষধ খাবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take this medicine if you are breastfeeding.",
+     "output": "আপনি যদি বুকের দুধ পান করেন তবে এই ঔষধটি গ্রহণ করবেন না।",
+     "identical": false
     }
    ],
    "reword": null
@@ -3030,7 +3051,7 @@
   {
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "আপনার ডাক্তার আপনাকে না বললে এই ঔষধটি গ্রহণ করবেন না।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "your doctor tells you to"
@@ -3060,9 +3081,7 @@
    "output": "আপনি দুধ দিয়ে এই ঔষধ গ্রহণ করা উচিত নয়।",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "take this medicine with milk"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3071,6 +3090,14 @@
      "text": "You should take this medicine with milk.",
      "output": "এই ঔষধটি দুধের সাথে গ্রহণ করুন।",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "milk",
+     "to": "alcohol",
+     "text": "You should not take this medicine with alcohol.",
+     "output": "আপনি এই ঔষধটি অ্যালকোহল দিয়ে গ্রহণ করবেন না।",
+     "identical": false
     }
    ],
    "reword": null
@@ -3078,7 +3105,7 @@
   {
    "source": "Do not swallow the tablet whole.",
    "output": "ট্যাবলেটটি পুরো গিলে ফেলবেন না।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "the tablet whole"
@@ -3098,10 +3125,10 @@
   {
    "source": "Do not use this cream on broken skin.",
    "output": "ভাঙা ত্বকে এই ক্রিম ব্যবহার করবেন না।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "this cream on broken skin"
+    "this cream on"
    ],
    "twins": [
     {
@@ -3111,6 +3138,14 @@
      "text": "Use this cream on broken skin.",
      "output": "ভাঙা ত্বকে এই ক্রিমটি ব্যবহার করুন।",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "broken skin",
+     "to": "dry skin",
+     "text": "Do not use this cream on dry skin.",
+     "output": "শুষ্ক ত্বকে এই ক্রিম ব্যবহার করবেন না।",
+     "identical": false
     }
    ],
    "reword": null
@@ -3118,10 +3153,10 @@
   {
    "source": "Do not give this medicine to children under 12 years.",
    "output": "12 বছরের কম বয়সী শিশুদের এই ঔষধ দেবেন না।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "this medicine to children under 12 years"
+    "this medicine to children"
    ],
    "twins": [
     {
@@ -3130,6 +3165,22 @@
      "to": "give",
      "text": "Give this medicine to children under 12 years.",
      "output": "এই ঔষধটি 12 বছরের কম বয়সী শিশুদের দিন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "over 12 years",
+     "text": "Do not give this medicine to children over 12 years.",
+     "output": "12 বছরের বেশি বয়সী শিশুদের এই ঔষধটি দেবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "under 2 years",
+     "text": "Do not give this medicine to children under 2 years.",
+     "output": "2 বছরের কম বয়সী শিশুদের এই ঔষধটি দেবেন না।",
      "identical": false
     }
    ],
@@ -3766,9 +3817,7 @@
    "output": "খাবারের আগে 10 ইউনিট ইনজেকশন করুন।",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Inject"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -3792,7 +3841,7 @@
   {
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "এখন দুটি ট্যাবলেট নিন, তারপরে প্রতি 6 ঘন্টায় একটি ট্যাবলেট।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "now, then"
@@ -4983,9 +5032,7 @@
    "output": "অ্যালকোহল এড়িয়ে চলুন।",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "alcohol"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -4994,6 +5041,14 @@
      "text": "Do not avoid alcohol.",
      "output": "মদ্যপান এড়িয়ে চলবে না।",
      "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Avoid milk.",
+     "output": "দুধ এড়িয়ে চলুন।",
+     "identical": false
     }
    ],
    "reword": null
@@ -5001,10 +5056,10 @@
   {
    "source": "Avoid grapefruit juice.",
    "output": "দ্রাক্ষারসের রস এড়িয়ে চলুন।",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "grapefruit juice"
+    "juice"
    ],
    "twins": [
     {
@@ -5013,6 +5068,14 @@
      "to": "do not avoid",
      "text": "Do not avoid grapefruit juice.",
      "output": "দ্রাক্ষারসের রস এড়িয়ে চলবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "grapefruit",
+     "to": "orange",
+     "text": "Avoid orange juice.",
+     "output": "কমলররজুস এড়য় এ",
      "identical": false
     }
    ],
@@ -5023,9 +5086,7 @@
    "output": "গাড়ি চালানো এড়িয়ে চলুন।",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "driving"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5033,6 +5094,814 @@
      "to": "do not avoid",
      "text": "Do not avoid driving.",
      "output": "গাড়ি চালানো থেকে বিরত থাকুন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "driving",
+     "to": "swimming",
+     "text": "Avoid swimming.",
+     "output": "সাঁতার এড়িয়ে চলুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "warnings": [
+  {
+   "source": "Stop taking this medicine if you get a rash.",
+   "output": "আপনি যদি ফুসকুড়ি পান তবে এই ঔষধটি খাওয়া বন্ধ করুন।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine if you get a rash.",
+     "output": "আপনি যদি ফুসকুড়ি পান তবে এই ঔষধটি গ্রহণ করতে থাকুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you get",
+     "to": "if you do not get",
+     "text": "Stop taking this medicine if you do not get a rash.",
+     "output": "আপনি যদি ফুসকুড়ি না পান তবে এই ঔষধটি গ্রহণ করা বন্ধ করুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "rash",
+     "to": "fever",
+     "text": "Stop taking this medicine if you get a fever.",
+     "output": "জ্বর হলে এই ওষুধ খাওয়া বন্ধ করুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Stop using this cream if your skin starts bleeding.",
+   "output": "আপনার ত্বক রক্ত পড়া শুরু করলে এই ক্রিম ব্যবহার বন্ধ করুন।",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "this cream if your skin starts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop using",
+     "to": "keep using",
+     "text": "Keep using this cream if your skin starts bleeding.",
+     "output": "আপনার ত্বক রক্তপাত শুরু হলে এই ক্রিমটি ব্যবহার করতে থাকুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "bleeding",
+     "to": "itching",
+     "text": "Stop using this cream if your skin starts itching.",
+     "output": "আপনার ত্বক চুলকানি শুরু করলে এই ক্রিমটি ব্যবহার বন্ধ করুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Call your doctor if you have chest pain.",
+   "output": "বুকে ব্যথা পেলে আপনার ডাক্তারকে ফোন করুন।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if you have chest pain.",
+     "output": "বুকে ব্যথা পেলে ডাক্তার বলবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Call your doctor if you do not have chest pain.",
+     "output": "বুকে ব্যথা না থাকলে আপনার ডাক্তারকে ফোন করুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "chest pain",
+     "to": "stomach pain",
+     "text": "Call your doctor if you have stomach pain.",
+     "output": "পেট ব্যথা পেলে আপনার ডাক্তারকে ফোন করুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Call your doctor if the fever lasts more than 3 days.",
+   "output": "আপনার ডাক্তারকে কল করুন যদি জ্বর 3 দিনের বেশি স্থায়ী হয়।",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "if the",
+    "lasts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if the fever lasts more than 3 days.",
+     "output": "জ্বর 3 দিনের বেশি স্থায়ী হলে আপনার ডাক্তারকে কল করবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "fever",
+     "to": "rash",
+     "text": "Call your doctor if the rash lasts more than 3 days.",
+     "output": "আপনার ডাক্তারকে কল করুন যদি ফুসকুড়ি 3 দিনের বেশি স্থায়ী হয়।",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "more than 5 days",
+     "text": "Call your doctor if the fever lasts more than 5 days.",
+     "output": "জ্বর 5 দিনের বেশি স্থায়ী হলে আপনার ডাক্তারকে কল করুন।",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "less than 3 days",
+     "text": "Call your doctor if the fever lasts less than 3 days.",
+     "output": "জ্বর 3 দিনেরও কম সময়ে স্থায়ী হলে আপনার ডাক্তারকে কল করুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have kidney disease.",
+   "output": "কিডনি রোগ হলে এই ঔষধ খাবেন না।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have kidney disease.",
+     "output": "আপনার যদি কিডনি রোগ থাকে তবে এই ঔষধটি নিন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have kidney disease.",
+     "output": "কিডনি রোগ না থাকলে এই ঔষধ খাবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "kidney disease",
+     "to": "liver disease",
+     "text": "Do not take this medicine if you have liver disease.",
+     "output": "আপনার যদি লিভারের রোগ থাকে তবে এই ঔষধটি গ্রহণ করবেন না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have liver disease.",
+   "output": "আপনার যদি লিভারের রোগ থাকে তবে এই ঔষধটি গ্রহণ করবেন না।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have liver disease.",
+     "output": "আপনার যদি লিভারের রোগ থাকে তবে এই ঔষধটি নিন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have liver disease.",
+     "output": "লিভারের রোগ না থাকলে এই ঔষধ খাবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "liver disease",
+     "to": "kidney disease",
+     "text": "Do not take this medicine if you have kidney disease.",
+     "output": "কিডনি রোগ হলে এই ঔষধ খাবেন না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you are allergic to penicillin.",
+   "output": "আপনি যদি পেনিসিলিনের প্রতি অ্যালার্জিক হন তবে এই ঔষধটি গ্রহণ করবেন না।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you are allergic to penicillin.",
+     "output": "আপনি যদি পেনিসিলিনের প্রতি অ্যালার্জিযুক্ত হন তবে এই ঔষধটি নিন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not allergic to penicillin.",
+     "output": "আপনি যদি পেনিসিলিনে অ্যালার্জি না হন তবে এই ঔষধটি গ্রহণ করবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "allergic to",
+     "to": "already taking",
+     "text": "Do not take this medicine if you are already taking penicillin.",
+     "output": "আপনি যদি ইতিমধ্যে পেনিসিলিন গ্রহণ করেন তবে এই ঔষধটি গ্রহণ করবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "penicillin",
+     "to": "aspirin",
+     "text": "Do not take this medicine if you are allergic to aspirin.",
+     "output": "আপনি যদি অ্যাসপিরিনে অ্যালার্জিক হন তবে এই ঔষধটি গ্রহণ করবেন না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are pregnant.",
+   "output": "আপনি গর্ভবতী হলে আপনার ডাক্তারকে বলুন।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are pregnant.",
+     "output": "আপনি গর্ভবতী হলে আপনার ডাক্তারকে বলবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not pregnant.",
+     "output": "আপনি গর্ভবতী না হলে আপনার ডাক্তারকে বলুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Tell your doctor if you are breastfeeding.",
+     "output": "আপনি যদি বুকের দুধ পান করেন তবে আপনার ডাক্তারকে বলুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are breastfeeding.",
+   "output": "আপনি যদি বুকের দুধ পান করেন তবে আপনার ডাক্তারকে বলুন।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are breastfeeding.",
+     "output": "আপনি যদি বুকের দুধ পান করেন তবে আপনার ডাক্তারকে বলবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not breastfeeding.",
+     "output": "আপনি যদি বুকের দুধ না পান তবে আপনার ডাক্তারকে বলুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "breastfeeding",
+     "to": "pregnant",
+     "text": "Tell your doctor if you are pregnant.",
+     "output": "আপনি গর্ভবতী হলে আপনার ডাক্তারকে বলুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have asthma.",
+   "output": "হাঁপানি থাকলে এই ঔষধ খাবেন না।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have asthma.",
+     "output": "আপনার যদি হাঁপানি থাকে তবে এই ঔষধটি নিন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have asthma.",
+     "output": "হাঁপানি না থাকলে এই ঔষধ খাবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "asthma",
+     "to": "diabetes",
+     "text": "Do not take this medicine if you have diabetes.",
+     "output": "ডায়াবেটিস থাকলে এই ঔষধ খাবেন না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not give aspirin to children under 16 years.",
+   "output": "16 বছরের কম বয়সী শিশুদের অ্যাসপিরিন দেবেন না।",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "to children"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not give",
+     "to": "give",
+     "text": "Give aspirin to children under 16 years.",
+     "output": "16 বছরের কম বয়সী শিশুদের অ্যাসপিরিন দিন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "aspirin",
+     "to": "penicillin",
+     "text": "Do not give penicillin to children under 16 years.",
+     "output": "16 বছরের কম বয়সী শিশুদের পেনিসিলিন দেবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "over 16 years",
+     "text": "Do not give aspirin to children over 16 years.",
+     "output": "16 বছরের বেশি বয়সী শিশুদের অ্যাসপিরিন দেবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "under 6 years",
+     "text": "Do not give aspirin to children under 6 years.",
+     "output": "6 বছরের কম বয়সী শিশুদের অ্যাসপিরিন দেবেন না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drink alcohol while taking this medicine.",
+   "output": "এই ঔষধ খাওয়ার সময় অ্যালকোহল পান করবেন না।",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "while taking this medicine"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drink",
+     "to": "drink",
+     "text": "Drink alcohol while taking this medicine.",
+     "output": "এই ঔষধ খাওয়ার সময় অ্যালকোহল পান করুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not drink milk while taking this medicine.",
+     "output": "এই ঔষধ খাওয়ার সময় দুধ পান করবেন না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause drowsiness.",
+   "output": "এই ঔষধ তন্দ্রা সৃষ্টি করতে পারে।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause drowsiness.",
+     "output": "এই ঔষধের কোনো কারণ নেই।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "drowsiness",
+     "to": "nausea",
+     "text": "This medicine may cause nausea.",
+     "output": "এই ঔষধ বমি বমি ভাব হতে পারে।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause dizziness.",
+   "output": "এই ঔষধ মাথা ঘোরা হতে পারে।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause dizziness.",
+     "output": "এই ঔষধের ফলে মাথা ঘোরা হয় না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "dizziness",
+     "to": "itching",
+     "text": "This medicine may cause itching.",
+     "output": "এই ঔষধ চুলকানি হতে পারে।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drive if you feel dizzy.",
+   "output": "আপনি যদি মাথা ঘোরা অনুভব করেন তবে গাড়ি চালাবেন না।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drive",
+     "to": "drive",
+     "text": "Drive if you feel dizzy.",
+     "output": "আপনি যদি মাথা ঘোরা অনুভব করেন তবে ড্রাইভ করুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you feel",
+     "to": "if you do not feel",
+     "text": "Do not drive if you do not feel dizzy.",
+     "output": "মাথা না পেলে গাড়ি চালাবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "dizzy",
+     "to": "itchy",
+     "text": "Do not drive if you feel itchy.",
+     "output": "আপনি যদি চুলকানি অনুভব করেন তবে গাড়ি চালাবেন না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take all of the tablets, even if you feel better.",
+   "output": "সমস্ত ট্যাবলেট নিন, এমনকি যদি আপনি ভাল বোধ করেন।",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "Take all of the tablets"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "even if you feel better",
+     "to": "only until you feel better",
+     "text": "Take all of the tablets, only until you feel better.",
+     "output": "সমস্ত ট্যাবলেট নিন, যতক্ষণ না আপনি ভাল বোধ করেন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Shake the bottle well before use.",
+   "output": "ব্যবহার করার আগে বোতলটি ভালভাবে ঝাঁকান।",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "the bottle well before use"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Shake",
+     "to": "do not shake",
+     "text": "Do not shake the bottle well before use.",
+     "output": "ব্যবহার করার আগে বোতলটি ভালভাবে ঝাঁকান না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take ibuprofen if you are pregnant.",
+   "output": "আপনি গর্ভবতী হলে আইবুপ্রোফেন গ্রহণ করবেন না।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take ibuprofen if you are pregnant.",
+     "output": "আপনি যদি গর্ভবতী হন তবে আইবুপ্রোফেন নিন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "ibuprofen",
+     "to": "paracetamol",
+     "text": "Do not take paracetamol if you are pregnant.",
+     "output": "আপনি গর্ভবতী হলে প্যারাসিটামল গ্রহণ করবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take ibuprofen if you are not pregnant.",
+     "output": "আপনি গর্ভবতী না হলে আইবুপ্রোফেন গ্রহণ করবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take ibuprofen if you are breastfeeding.",
+     "output": "আপনি যদি বুকের দুধ খাওয়ান তবে আইবুপ্রোফেন গ্রহণ করবেন না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "If you miss a dose, skip it and take the next dose at the usual time.",
+   "output": "আপনি যদি একটি ডোজ মিস করেন তবে এটি এড়িয়ে যান এবং স্বাভাবিক সময়ে পরবর্তী ডোজ নিন।",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "skip it and take the next dose at the usual time"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "If you miss",
+     "to": "if you do not miss",
+     "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
+     "output": "আপনি যদি কোনও ডোজ মিস না করেন তবে এটি এড়িয়ে যান এবং স্বাভাবিক সময়ে পরবর্তী ডোজ নিন।",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "a dose",
+     "to": "two doses",
+     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
+     "output": "আপনি যদি দুটি ডোজ মিস করেন তবে এটি এড়িয়ে যান এবং স্বাভাবিক সময়ে পরবর্তী ডোজ নিন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take two doses if you miss a dose.",
+   "output": "আপনি যদি একটি ডোজ মিস করেন তবে দুটি ডোজ নেবেন না।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take two doses if you miss a dose.",
+     "output": "আপনি যদি একটি ডোজ মিস করেন তবে দুটি ডোজ নিন।",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "two doses",
+     "to": "three doses",
+     "text": "Do not take three doses if you miss a dose.",
+     "output": "আপনি যদি একটি ডোজ মিস করেন তবে তিনটি ডোজ নেবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you miss",
+     "to": "if you do not miss",
+     "text": "Do not take two doses if you do not miss a dose.",
+     "output": "আপনি যদি একটি ডোজ মিস না করেন তবে দুটি ডোজ নেবেন না।",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "a dose",
+     "to": "two doses",
+     "text": "Do not take two doses if you miss two doses.",
+     "output": "আপনি যদি দুটি ডোজ মিস করেন তবে দুটি ডোজ নেবেন না।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Keep out of the reach of children.",
+   "output": "শিশুদের নাগালের বাইরে থাকুন।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "out of the reach of children",
+     "to": "within the reach of children",
+     "text": "Keep within the reach of children.",
+     "output": "শিশুদের নাগালের মধ্যে রাখুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Store in the refrigerator.",
+   "output": "রেফ্রিজারেটরে রাখুন।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "in the refrigerator",
+     "to": "at room temperature",
+     "text": "Store at room temperature.",
+     "output": "রুম তাপমাত্রা সংরক্ষণ করুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Swallow the tablet whole.",
+   "output": "ট্যাবলেটটি সম্পূর্ণ গিলে ফেলা।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Swallow the tablet whole",
+     "to": "chew the tablet",
+     "text": "Chew the tablet.",
+     "output": "ট্যাবলেটটি চিবুন করুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Stop taking this medicine and call your doctor if you have stomach pain.",
+   "output": "এই ঔষধ খাওয়া বন্ধ করুন এবং আপনার পেট ব্যথা থাকলে আপনার ডাক্তারকে কল করুন।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine and call your doctor if you have stomach pain.",
+     "output": "এই ঔষধটি গ্রহণ করতে থাকুন এবং আপনার পেটে ব্যথা থাকলে আপনার ডাক্তারকে কল করুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "call your doctor",
+     "to": "do not call your doctor",
+     "text": "Stop taking this medicine and do not call your doctor if you have stomach pain.",
+     "output": "এই ঔষধ খাওয়া বন্ধ করুন এবং আপনার পেট ব্যথা থাকলে আপনার ডাক্তারকে কল করবেন না।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Stop taking this medicine and call your doctor if you do not have stomach pain.",
+     "output": "এই ঔষধ খাওয়া বন্ধ করুন এবং আপনার পেট ব্যথা না থাকলে আপনার ডাক্তারকে কল করুন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "stomach pain",
+     "to": "chest pain",
+     "text": "Stop taking this medicine and call your doctor if you have chest pain.",
+     "output": "এই ঔষধ খাওয়া বন্ধ করুন এবং আপনার বুকে ব্যথা থাকলে আপনার ডাক্তারকে কল করুন।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Get medical help right away if you have trouble breathing.",
+   "output": "শ্বাস নিতে সমস্যা হলে অবিলম্বে চিকিৎসা সহায়তা পান।",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "Get medical help right away",
+    "trouble breathing"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Get medical help right away if you do not have trouble breathing.",
+     "output": "শ্বাস নিতে সমস্যা না হলে অবিলম্বে চিকিৎসা সহায়তা পান।",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take this medicine until it is finished.",
+   "output": "শেষ না হওয়া পর্যন্ত এই ঔষধটি ব্যবহার করুন।",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "until it is finished",
+     "to": "until you feel better",
+     "text": "Take this medicine until you feel better.",
+     "output": "আপনি ভাল বোধ না হওয়া পর্যন্ত এই ঔষধটি গ্রহণ করুন।",
      "identical": false
     }
    ],

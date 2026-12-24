@@ -3,6 +3,7 @@ import { differences } from "../src/core/back.ts";
 import { check, MAX_ATTEMPTS, reword, same, showsNumber, whyNot } from "../src/core/check.ts";
 import { parse } from "../src/core/facts.ts";
 import { language } from "../src/core/languages.ts";
+import { noteFor } from "../src/core/note.ts";
 import { compare, nextWordings, sentences } from "../src/core/paste.ts";
 
 const loses = (from: RegExp, to: string) => (s: string) => `T:${s.replace(from, to)}`;
@@ -21,6 +22,19 @@ describe("verdicts", () => {
   it("is suspect when the back-translation disagrees", async () => {
     const r = await check("Take 250 mg every other day.", (s) => s + "!", { back: () => "Take 250 mg every day." });
     expect(r.verdict).toBe("suspect");
+  });
+  it("is only partly checked when a part has no rule", async () => {
+    const t = (s: string) => `T:${s}`;
+    const r = await check("Take one tablet with cranberry juice.", t);
+    expect([r.verdict, r.parsed.unchecked]).toEqual(["partial", ["with cranberry juice"]]);
+    expect((await check("Take one tablet with cranberry juice.", () => "same")).verdict).toBe("lost");
+    expect(compare(r.source, sentences(r.source).map(t).join("\n")).verdict).toBe("partial");
+  });
+  it("puts the finding and the untested part in the note for the reader", async () => {
+    const t = loses(/every other day/, "every day"), r = await check("Take 250 mg every other day with juice.", t);
+    const note = noteFor(r, language("hi"), await reword(r, t));
+    for (const s of ['"every other day" and "every day" give the same Hindi sentence', 'Not tested: "with juice"', "Suggested new wording, also not checked by a person", "once every 2 days"]) expect(note).toContain(s);
+    expect(noteFor(await check("Take 250 mg daily.", (s) => `T:${s}`))).toContain("does not show that the translation is right");
   });
   it("finds no loss when everything stays distinct", async () => {
     expect((await check("Take 250 mg every other day.", (s) => `T:${s}`)).verdict).toBe("clear");
@@ -59,6 +73,8 @@ describe("back-translation", () => {
     ["a dropped warning target", "Avoid alcohol.", "Avoid drinking.", /avoid “alcohol”/],
     ["a dropped limit window", "Maximum 4 in 24 hours.", "Maximum 4.", /24-hour limit/],
     ["a limit turned into a duration", "Maximum 4 tablets in 24 hours.", "Maximum 4 tablets for 24 hours.", /24-hour limit/],
+    ["a warning turned around", "Tell your doctor if you are pregnant.", "Tell your doctor if you are not pregnant.", /if you are/],
+    ["a different illness", "Do not take this if you have asthma.", "Do not take this if you have diabetes.", /came back as “diabetes”/],
     ["a changed limit", "Take no more than 4 tablets a day.", "Take at least 4 tablets a day.", /limit/],
   ])("flags %s", (_, source, back, why) => expect(diff(source, back).join("; ")).toMatch(why));
   it.each([
@@ -66,6 +82,8 @@ describe("back-translation", () => {
     ["Take 500 mcg every 2 days.", "Take 500 micrograms every two days."],
     ["Give one teaspoon once a day after meals.", "Give a teaspoon once a day after eating."],
     ["Take one tablet every night.", "Take one tablet per night."],
+    ["Stop taking this medicine if you get a rash.", "If a rash occurs, stop taking this medicine."],
+    ["Do not take ibuprofen if you are pregnant.", "Do not take ibuprofen during pregnancy."],
     ["Do not swallow the tablet whole.", "Don't swallow the entire tablet."],
   ])("accepts %s as %s", (source, back) => expect(diff(source, back)).toEqual([]));
   it("does not flag a value that belongs to another part of the instruction", () => {
@@ -107,6 +125,18 @@ describe("label shorthand", () => {
     expect(r.found?.text).toBe("Take 1 to 2 tablets by mouth every 4 to 6 hours as needed for 7 days.");
     const limit = await reword(await check("Take 1 tab daily, max 2 tabs per day.", t), t);
     expect(limit.found?.text).toBe("Take 1 tablet daily, max 2 tablets per day.");
+  });
+});
+
+describe("tablet read as a computer", () => {
+  const vi = language("vi"), t = (s: string) => `${s.replace(/tablet/i, "máy tính bảng")}`;
+  it("is suspect, and is retried with “pill”", async () => {
+    const r = await check("Swallow the tablet whole.", t, { lang: vi });
+    expect([r.verdict, r.concerns[0].kind]).toEqual(["suspect", "word"]);
+    expect((await reword(r, t, { lang: vi })).found?.text).toBe("Swallow the pill whole.");
+  });
+  it("leaves the medicine word alone", async () => {
+    expect((await check("Swallow the tablet whole.", (s) => s.replace("tablet", "viên thuốc"), { lang: vi })).verdict).toBe("clear");
   });
 });
 

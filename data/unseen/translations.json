@@ -1,0 +1,722 @@
+[
+ {
+  "lang": "ar",
+  "source": "Take 3 capsules twice a day with food.",
+  "output": "تناول 3 كبسولات مرتين في اليوم مع الطعام.",
+  "back": "Eat 3 capsules twice a day with food."
+ },
+ {
+  "lang": "ar",
+  "source": "Take one tablet every 3 days.",
+  "output": "تناول قرص واحد كل 3 أيام.",
+  "back": "Take one tablet every 3 days."
+ },
+ {
+  "lang": "ar",
+  "source": "Give 10 ml three times a day for 5 days.",
+  "output": "إعطاء 10 مل ثلاث مرات في اليوم لمدة 5 أيام.",
+  "back": "Give 10 ml three times a day for 5 days."
+ },
+ {
+  "lang": "ar",
+  "source": "Take 100 mg once a week before breakfast.",
+  "output": "تناول 100 ملغ مرة واحدة في الأسبوع قبل الإفطار.",
+  "back": "Take 100 mg once a week before breakfast."
+ },
+ {
+  "lang": "ar",
+  "source": "Take 2 tablets every 8 hours.",
+  "output": "تناول قرصين كل 8 ساعات.",
+  "back": "Take two tablets every 8 hours."
+ },
+ {
+  "lang": "ar",
+  "source": "Put 1 drop in the right eye at bedtime.",
+  "output": "ضع 1 قطرة في العين اليمنى في وقت النوم.",
+  "back": "Apply 1 drop in the right eye at bedtime."
+ },
+ {
+  "lang": "ar",
+  "source": "Take no more than 2 tablets in 24 hours.",
+  "output": "لا تأخذ أكثر من 2 حبة في 24 ساعة.",
+  "back": "Do not take more than 2 tablets in 24 hours."
+ },
+ {
+  "lang": "ar",
+  "source": "Wait at least 12 hours between doses.",
+  "output": "انتظر 12 ساعة على الأقل بين الجرعات.",
+  "back": "Wait at least 12 hours between doses."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not break the capsule.",
+  "output": "لا تكسر الكبسولة.",
+  "back": "Don't break the capsule."
+ },
+ {
+  "lang": "ar",
+  "source": "Take 4 tablets on the first day, then 2 tablets every day.",
+  "output": "تناول 4 أقراص في اليوم الأول ، ثم قرصين كل يوم.",
+  "back": "Take 4 tablets on the first day, then 2 tablets every day."
+ },
+ {
+  "lang": "ar",
+  "source": "Give 2 teaspoons every morning.",
+  "output": "إعطاء 2 ملعقة صغيرة كل صباح.",
+  "back": "Give 2 teaspoons every morning."
+ },
+ {
+  "lang": "ar",
+  "source": "Stop taking this medicine if you get a fever.",
+  "output": "توقف عن تناول هذا الدواء إذا كنت تعاني من الحمى.",
+  "back": "Stop taking this medicine if you have a fever."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not take this medicine if you have diabetes.",
+  "output": "لا تأخذ هذا الدواء إذا كان لديك مرض السكري.",
+  "back": "Do not take this medicine if you have diabetes."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not take this medicine if you are breastfeeding.",
+  "output": "لا تأخذ هذا الدواء إذا كنت ترضعين.",
+  "back": "Do not take this medicine if you are breastfeeding."
+ },
+ {
+  "lang": "ar",
+  "source": "Tell your doctor if you have kidney problems.",
+  "output": "أخبر طبيبك إذا كان لديك مشاكل في الكلى.",
+  "back": "Tell your doctor if you have kidney problems."
+ },
+ {
+  "lang": "ar",
+  "source": "Call your doctor if you have stomach pain.",
+  "output": "اتصل بطبيبك إذا كنت تعاني من ألم في المعدة.",
+  "back": "Call your doctor if you have stomach pain."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not give this medicine to children under 6 years.",
+  "output": "لا تعطي هذا الدواء للأطفال دون سن 6 سنوات.",
+  "back": "Do not give this medicine to children under 6 years of age."
+ },
+ {
+  "lang": "ar",
+  "source": "This medicine may cause bleeding.",
+  "output": "هذا الدواء قد يسبب النزيف.",
+  "back": "This medicine may cause bleeding."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not drink grapefruit juice with this medicine.",
+  "output": "لا تشرب عصير الجريب فروت مع هذا الدواء.",
+  "back": "Do not drink grapefruit juice with this medicine."
+ },
+ {
+  "lang": "ar",
+  "source": "Shake before use.",
+  "output": "هزة قبل الاستخدام.",
+  "back": "shake before use."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not swim if you feel dizzy.",
+  "output": "لا تسبح إذا شعرت بالدوار.",
+  "back": "Don't swim if you feel dizziness."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not take this medicine with ibuprofen.",
+  "output": "لا تأخذ هذا الدواء مع الإيبوبروفين.",
+  "back": "Do not take this medicine with ibuprofen."
+ },
+ {
+  "lang": "ar",
+  "source": "Keep using this cream even if you feel better.",
+  "output": "استمر في استخدام هذا الكريم حتى لو كنت تشعر بتحسن.",
+  "back": "Continue to use this cream even if you feel better."
+ },
+ {
+  "lang": "ar",
+  "source": "Take one capsule every other day with food.",
+  "output": "تناول كبسولة واحدة كل يوم مع الطعام.",
+  "back": "Eat one capsule every day with food."
+ },
+ {
+  "lang": "ar",
+  "source": "Give half a tablet twice a day for 4 days.",
+  "output": "إعطاء نصف قرص مرتين في اليوم لمدة 4 أيام.",
+  "back": "Give half a tablet twice a day for 4 days."
+ },
+ {
+  "lang": "ar",
+  "source": "Take 2 capsules one hour before dinner.",
+  "output": "تناول 2 كبسولات قبل ساعة واحدة من العشاء.",
+  "back": "Eat 2 capsules 1 hour before dinner."
+ },
+ {
+  "lang": "ar",
+  "source": "Put 4 drops in the left ear three times a day.",
+  "output": "ضع 4 قطرات في الأذن اليسرى ثلاث مرات في اليوم.",
+  "back": "Apply 4 drops in the left ear three times a day."
+ },
+ {
+  "lang": "ar",
+  "source": "Take one tablet at night on an empty stomach.",
+  "output": "خذ قرصًا واحدًا في الليل على معدة فارغة.",
+  "back": "Take one tablet at night on an empty stomach."
+ },
+ {
+  "lang": "ar",
+  "source": "Inhale 1 puff twice a day.",
+  "output": "استنشاق 1 نفخة مرتين في اليوم.",
+  "back": "Inhale 1 puff twice a day."
+ },
+ {
+  "lang": "ar",
+  "source": "Take up to 6 tablets a day.",
+  "output": "تناول ما يصل إلى 6 أقراص في اليوم.",
+  "back": "Take up to 6 tablets a day."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not exceed 3 doses in 24 hours.",
+  "output": "لا تتجاوز 3 جرعات في 24 ساعة.",
+  "back": "Do not exceed 3 doses in 24 hours."
+ },
+ {
+  "lang": "ar",
+  "source": "Apply one patch every 7 days.",
+  "output": "تطبيق رقعة واحدة كل 7 أيام.",
+  "back": "Apply 1 patch every 7 days."
+ },
+ {
+  "lang": "ar",
+  "source": "Take 1.5 ml every 12 hours.",
+  "output": "خذ 1.5 مل كل 12 ساعة.",
+  "back": "Take 1.5 ml every 12 hours."
+ },
+ {
+  "lang": "ar",
+  "source": "Stop using these drops if you have eye pain.",
+  "output": "توقف عن استخدام هذه القطرات إذا كان لديك ألم في العين.",
+  "back": "Stop using these drops if you have eye pain."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not take this medicine if you are allergic to aspirin.",
+  "output": "لا تأخذ هذا الدواء إذا كان لديك حساسية من الأسبرين.",
+  "back": "Do not take this medicine if you are allergic to aspirin."
+ },
+ {
+  "lang": "ar",
+  "source": "Ask your pharmacist if you have asthma.",
+  "output": "اسأل الصيدلي إذا كنت تعالي من الربو.",
+  "back": "Ask the pharmacist if you come from asthma."
+ },
+ {
+  "lang": "ar",
+  "source": "This medicine may cause nausea.",
+  "output": "هذا الدواء قد يسبب الغثيان.",
+  "back": "This medicine may cause nausea."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not chew the tablet.",
+  "output": "لا تمضغ الجهاز اللوحي.",
+  "back": "Don't chew the tablet."
+ },
+ {
+  "lang": "ar",
+  "source": "Do not take this medicine after dinner.",
+  "output": "لا تأخذ هذا الدواء بعد العشاء.",
+  "back": "Do not take this medicine after dinner."
+ },
+ {
+  "lang": "ar",
+  "source": "Take the last dose at least 2 hours before bedtime.",
+  "output": "خذ الجرعة الأخيرة قبل 2 ساعة على الأقل من وقت النوم.",
+  "back": "Take the last dose at least 2 hours before bedtime."
+ },
+ {
+  "lang": "es",
+  "source": "Take 3 capsules twice a day with food.",
+  "output": "Tome 3 cápsulas dos veces al día con los alimentos.",
+  "back": "Take 3 capsules twice daily with food."
+ },
+ {
+  "lang": "es",
+  "source": "Take one tablet every 3 days.",
+  "output": "Tome una tableta cada 3 días.",
+  "back": "Take one tablet every 3 days."
+ },
+ {
+  "lang": "es",
+  "source": "Give 10 ml three times a day for 5 days.",
+  "output": "Administra 10 ml tres veces al día durante 5 días.",
+  "back": "Give 10 ml three times a day for 5 days."
+ },
+ {
+  "lang": "es",
+  "source": "Take 100 mg once a week before breakfast.",
+  "output": "Tomar 100 mg una vez a la semana antes del desayuno.",
+  "back": "Take 100 mg once a week before breakfast."
+ },
+ {
+  "lang": "es",
+  "source": "Take 2 tablets every 8 hours.",
+  "output": "Tomar 2 comprimidos cada 8 horas.",
+  "back": "Take 2 tablets every 8 hours."
+ },
+ {
+  "lang": "es",
+  "source": "Put 1 drop in the right eye at bedtime.",
+  "output": "Ponga 1 gota en el ojo derecho a la hora de acostarse.",
+  "back": "Put 1 drop in the right eye at bedtime."
+ },
+ {
+  "lang": "es",
+  "source": "Take no more than 2 tablets in 24 hours.",
+  "output": "No tome más de 2 comprimidos en 24 horas.",
+  "back": "Take no more than 2 tablets in 24 hours."
+ },
+ {
+  "lang": "es",
+  "source": "Wait at least 12 hours between doses.",
+  "output": "Espere al menos 12 horas entre dosis.",
+  "back": "Wait at least 12 hours between doses."
+ },
+ {
+  "lang": "es",
+  "source": "Do not break the capsule.",
+  "output": "No rompa la cápsula.",
+  "back": "Don't break the capsule."
+ },
+ {
+  "lang": "es",
+  "source": "Take 4 tablets on the first day, then 2 tablets every day.",
+  "output": "Tome 4 comprimidos el primer día y luego 2 comprimidos todos los días.",
+  "back": "Take 4 tablets on the first day and then 2 tablets every day."
+ },
+ {
+  "lang": "es",
+  "source": "Give 2 teaspoons every morning.",
+  "output": "Dar 2 cucharaditas cada mañana.",
+  "back": "Give 2 teaspoons every morning."
+ },
+ {
+  "lang": "es",
+  "source": "Stop taking this medicine if you get a fever.",
+  "output": "Deje de tomar este medicamento si tiene fiebre.",
+  "back": "Stop taking this medicine if you have a fever."
+ },
+ {
+  "lang": "es",
+  "source": "Do not take this medicine if you have diabetes.",
+  "output": "No tome este medicamento si tiene diabetes.",
+  "back": "Don’t take this medicine if you have diabetes."
+ },
+ {
+  "lang": "es",
+  "source": "Do not take this medicine if you are breastfeeding.",
+  "output": "No tome este medicamento si está amamantando.",
+  "back": "Don’t take this medicine if you are breastfeeding."
+ },
+ {
+  "lang": "es",
+  "source": "Tell your doctor if you have kidney problems.",
+  "output": "Informe a su médico si tiene problemas renales.",
+  "back": "Tell your doctor if you have kidney problems."
+ },
+ {
+  "lang": "es",
+  "source": "Call your doctor if you have stomach pain.",
+  "output": "Llame a su médico si tiene dolor de estómago.",
+  "back": "Call your doctor if you have a stomach pain."
+ },
+ {
+  "lang": "es",
+  "source": "Do not give this medicine to children under 6 years.",
+  "output": "No le dé este medicamento a niños menores de 6 años.",
+  "back": "Don’t give this medicine to children younger than 6 years."
+ },
+ {
+  "lang": "es",
+  "source": "This medicine may cause bleeding.",
+  "output": "Este medicamento puede causar sangrado.",
+  "back": "This medicine may cause bleeding."
+ },
+ {
+  "lang": "es",
+  "source": "Do not drink grapefruit juice with this medicine.",
+  "output": "No beba jugo de toronja con este medicamento.",
+  "back": "Don't drink grapery juice with this medicine."
+ },
+ {
+  "lang": "es",
+  "source": "Shake before use.",
+  "output": "Agita antes de usar.",
+  "back": "Shake before use."
+ },
+ {
+  "lang": "es",
+  "source": "Do not swim if you feel dizzy.",
+  "output": "No nades si te sientes mareado.",
+  "back": "Don't swim if you're feeling dizzy."
+ },
+ {
+  "lang": "es",
+  "source": "Do not take this medicine with ibuprofen.",
+  "output": "No tome este medicamento con ibuprofeno.",
+  "back": "Not take this medicine with ibuprofen."
+ },
+ {
+  "lang": "es",
+  "source": "Keep using this cream even if you feel better.",
+  "output": "Sigue usando esta crema aunque te sientas mejor.",
+  "back": "Keep using this cream even if you feel better."
+ },
+ {
+  "lang": "es",
+  "source": "Take one capsule every other day with food.",
+  "output": "Tome una cápsula cada dos días con alimentos.",
+  "back": "Take one capsule every other day with food."
+ },
+ {
+  "lang": "es",
+  "source": "Give half a tablet twice a day for 4 days.",
+  "output": "Administra media tableta dos veces al día durante 4 días.",
+  "back": "Give half a tablet twice daily for 4 days."
+ },
+ {
+  "lang": "es",
+  "source": "Take 2 capsules one hour before dinner.",
+  "output": "Tome 2 cápsulas una hora antes de la cena.",
+  "back": "Take 2 capsules one hour before dinner."
+ },
+ {
+  "lang": "es",
+  "source": "Put 4 drops in the left ear three times a day.",
+  "output": "Pon 4 gotas en la oreja izquierda tres veces al día.",
+  "back": "Put 4 drops on your left ear three times a day."
+ },
+ {
+  "lang": "es",
+  "source": "Take one tablet at night on an empty stomach.",
+  "output": "Tome una tableta por la noche con el estómago vacío.",
+  "back": "Take one tablet at night on an empty stomach."
+ },
+ {
+  "lang": "es",
+  "source": "Inhale 1 puff twice a day.",
+  "output": "Inhale 1 bocanada dos veces al día.",
+  "back": "Inhale 1 puff twice a day."
+ },
+ {
+  "lang": "es",
+  "source": "Take up to 6 tablets a day.",
+  "output": "Tome hasta 6 comprimidos al día.",
+  "back": "Take up to 6 tablets daily."
+ },
+ {
+  "lang": "es",
+  "source": "Do not exceed 3 doses in 24 hours.",
+  "output": "No exceda las 3 dosis en 24 horas.",
+  "back": "Don't exceed 3 doses in 24 hours."
+ },
+ {
+  "lang": "es",
+  "source": "Apply one patch every 7 days.",
+  "output": "Aplique un parche cada 7 días.",
+  "back": "Apply a patch every 7 days."
+ },
+ {
+  "lang": "es",
+  "source": "Take 1.5 ml every 12 hours.",
+  "output": "Tomar 1,5 ml cada 12 horas.",
+  "back": "Take 1.5 ml every 12 hours."
+ },
+ {
+  "lang": "es",
+  "source": "Stop using these drops if you have eye pain.",
+  "output": "Deje de usar estas gotas si tiene dolor en los ojos.",
+  "back": "Stop using these drops if you have eye pain."
+ },
+ {
+  "lang": "es",
+  "source": "Do not take this medicine if you are allergic to aspirin.",
+  "output": "No tome este medicamento si es alérgico a la aspirina.",
+  "back": "Are not taking this medicine if you are allergic to aspirin."
+ },
+ {
+  "lang": "es",
+  "source": "Ask your pharmacist if you have asthma.",
+  "output": "Pregunte a su farmacéutico si usted tiene asma.",
+  "back": "Ask your pharmacist if you have asthma."
+ },
+ {
+  "lang": "es",
+  "source": "This medicine may cause nausea.",
+  "output": "Este medicamento puede causar náuseas.",
+  "back": "This medication may cause nausea."
+ },
+ {
+  "lang": "es",
+  "source": "Do not chew the tablet.",
+  "output": "No mastique la tableta.",
+  "back": "Don't chew the tablet."
+ },
+ {
+  "lang": "es",
+  "source": "Do not take this medicine after dinner.",
+  "output": "No tome este medicamento después de la cena.",
+  "back": "Don’t take this medicine after dinner."
+ },
+ {
+  "lang": "es",
+  "source": "Take the last dose at least 2 hours before bedtime.",
+  "output": "Tome la última dosis al menos 2 horas antes de acostarse.",
+  "back": "Take the last dose at least 2 hours before bedtime."
+ },
+ {
+  "lang": "zh",
+  "source": "Take 3 capsules twice a day with food.",
+  "output": "每天服用三粒胶囊和食物。",
+  "back": "Take three capsules and food every day."
+ },
+ {
+  "lang": "zh",
+  "source": "Take one tablet every 3 days.",
+  "output": "每3天服用一片药片。",
+  "back": "Take a pill every 3 days."
+ },
+ {
+  "lang": "zh",
+  "source": "Give 10 ml three times a day for 5 days.",
+  "output": "每天三次给10毫升,持续5天。",
+  "back": "Give 10 ml three times a day for 5 days."
+ },
+ {
+  "lang": "zh",
+  "source": "Take 100 mg once a week before breakfast.",
+  "output": "早餐前每周服用100毫克。",
+  "back": "Take 100 mg per week before breakfast."
+ },
+ {
+  "lang": "zh",
+  "source": "Take 2 tablets every 8 hours.",
+  "output": "每8小时服用2片。",
+  "back": "Take 2 tablets every 8 hours."
+ },
+ {
+  "lang": "zh",
+  "source": "Put 1 drop in the right eye at bedtime.",
+  "output": "睡前右眼滴1滴。",
+  "back": "1 drop of right eye before going to bed."
+ },
+ {
+  "lang": "zh",
+  "source": "Take no more than 2 tablets in 24 hours.",
+  "output": "24小时内服用不超过2片。",
+  "back": "Take no more than 2 tablets in 24 hours."
+ },
+ {
+  "lang": "zh",
+  "source": "Wait at least 12 hours between doses.",
+  "output": "剂量间隔至少12小时。",
+  "back": "The dose interval is at least 12 hours."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not break the capsule.",
+  "output": "不要破坏胶囊。",
+  "back": "Do not destroy the capsules."
+ },
+ {
+  "lang": "zh",
+  "source": "Take 4 tablets on the first day, then 2 tablets every day.",
+  "output": "第一天服用4片,然后每天服用2片。",
+  "back": "Take 4 tablets on the first day and then take 2 tablets a day."
+ },
+ {
+  "lang": "zh",
+  "source": "Give 2 teaspoons every morning.",
+  "output": "每天早上给两茶匙。",
+  "back": "Give two teaspoons every morning."
+ },
+ {
+  "lang": "zh",
+  "source": "Stop taking this medicine if you get a fever.",
+  "output": "如果发烧,请停止服用此药。",
+  "back": "If you have a fever, stop taking this medicine."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not take this medicine if you have diabetes.",
+  "output": "如果患有糖尿病,请勿服用此药。",
+  "back": "If you have diabetes, do not take this medication."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not take this medicine if you are breastfeeding.",
+  "output": "如果正在哺乳,请勿服用此药。",
+  "back": "If you are breastfeeding, do not take this medicine."
+ },
+ {
+  "lang": "zh",
+  "source": "Tell your doctor if you have kidney problems.",
+  "output": "如果你有肾脏问题,请告诉医生。",
+  "back": "If you have kidney problems, tell your doctor."
+ },
+ {
+  "lang": "zh",
+  "source": "Call your doctor if you have stomach pain.",
+  "output": "如果有胃痛,请立即联系医生。",
+  "back": "If you have stomach pain, contact your doctor immediately."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not give this medicine to children under 6 years.",
+  "output": "不要将这种药物给6岁以下的儿童。",
+  "back": "Do not give this medication to children under the age of 6."
+ },
+ {
+  "lang": "zh",
+  "source": "This medicine may cause bleeding.",
+  "output": "这种药物可能会导致出血。",
+  "back": "This medication can cause bleeding."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not drink grapefruit juice with this medicine.",
+  "output": "不要用这种药喝葡萄柚汁。",
+  "back": "Do not drink grapefruit juice with this medicine."
+ },
+ {
+  "lang": "zh",
+  "source": "Shake before use.",
+  "output": "使用前摇晃。",
+  "back": "Shake before use."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not swim if you feel dizzy.",
+  "output": "如果感觉头晕,请勿游泳。",
+  "back": "If you feel dizzily, do not swim."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not take this medicine with ibuprofen.",
+  "output": "请勿服用布洛芬的药物。",
+  "back": "Do not take ibuprofen medications."
+ },
+ {
+  "lang": "zh",
+  "source": "Keep using this cream even if you feel better.",
+  "output": "即使感觉好些,也请继续使用这款面霜。",
+  "back": "Even if you feel better, please continue to use this cream."
+ },
+ {
+  "lang": "zh",
+  "source": "Take one capsule every other day with food.",
+  "output": "每天服用一个胶囊,并带上食物。",
+  "back": "Take a capsule every day and bring food."
+ },
+ {
+  "lang": "zh",
+  "source": "Give half a tablet twice a day for 4 days.",
+  "output": "每天两次给半片药片,连续4天。",
+  "back": "Give half a pill twice a day for four days."
+ },
+ {
+  "lang": "zh",
+  "source": "Take 2 capsules one hour before dinner.",
+  "output": "晚餐前一小时服用两粒胶囊。",
+  "back": "Take two capsules an hour before dinner."
+ },
+ {
+  "lang": "zh",
+  "source": "Put 4 drops in the left ear three times a day.",
+  "output": "每天在左耳内放4滴三次。",
+  "back": "Put four drops in your left ear three times a day."
+ },
+ {
+  "lang": "zh",
+  "source": "Take one tablet at night on an empty stomach.",
+  "output": "在空腹的夜晚服用一片药片。",
+  "back": "Take a pill on an empty night."
+ },
+ {
+  "lang": "zh",
+  "source": "Inhale 1 puff twice a day.",
+  "output": "每天吸一次口气两次。",
+  "back": "Breathe twice a day."
+ },
+ {
+  "lang": "zh",
+  "source": "Take up to 6 tablets a day.",
+  "output": "每天服用最多6片药片。",
+  "back": "Take up to 6 pills a day."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not exceed 3 doses in 24 hours.",
+  "output": "24小时内不要超过3剂。",
+  "back": "Do not exceed 3 doses within 24 hours."
+ },
+ {
+  "lang": "zh",
+  "source": "Apply one patch every 7 days.",
+  "output": "每7天涂抹一片。",
+  "back": "Apply one every 7 days."
+ },
+ {
+  "lang": "zh",
+  "source": "Take 1.5 ml every 12 hours.",
+  "output": "每12小时服用1.5毫升。",
+  "back": "Take 1.5 ml every 12 hours."
+ },
+ {
+  "lang": "zh",
+  "source": "Stop using these drops if you have eye pain.",
+  "output": "如果出现眼痛,请停止使用这些滴剂。",
+  "back": "If you have eye pain, stop using these drops."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not take this medicine if you are allergic to aspirin.",
+  "output": "如果对阿司匹林过敏,请勿服用此药。",
+  "back": "If you are allergic to aspirin, do not take this medicine."
+ },
+ {
+  "lang": "zh",
+  "source": "Ask your pharmacist if you have asthma.",
+  "output": "请咨询您的药剂师是否患有哮喘。",
+  "back": "Ask your pharmacist if you have asthma."
+ },
+ {
+  "lang": "zh",
+  "source": "This medicine may cause nausea.",
+  "output": "这种药物可能会引起恶心。",
+  "back": "This drug can cause nausea."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not chew the tablet.",
+  "output": "不要咀嚼药片。",
+  "back": "Do not chew the pills."
+ },
+ {
+  "lang": "zh",
+  "source": "Do not take this medicine after dinner.",
+  "output": "不要在晚饭后吃这种药。",
+  "back": "Do not take this medicine after dinner."
+ },
+ {
+  "lang": "zh",
+  "source": "Take the last dose at least 2 hours before bedtime.",
+  "output": "睡前至少2小时服用最后一剂。",
+  "back": "Take the last dose at least 2 hours before going to bed."
+ }
+]

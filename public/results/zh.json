@@ -15,7 +15,8 @@
      "to": "two tablets",
      "text": "Take two tablets once a day.",
      "output": "每天服用两片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take two pills a day."
     },
     {
      "type": "frequency",
@@ -23,7 +24,8 @@
      "to": "twice a day",
      "text": "Take one tablet twice a day.",
      "output": "每天服用一片药片两次。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill twice a day."
     },
     {
      "type": "frequency",
@@ -31,7 +33,8 @@
      "to": "once a week",
      "text": "Take one tablet once a week.",
      "output": "上周服用一次。",
-     "identical": false
+     "identical": false,
+     "back": "Take it once last week."
     }
    ],
    "reword": null
@@ -50,7 +53,8 @@
      "to": "25 mg",
      "text": "Take 25 mg once a day.",
      "output": "每天服用一次25毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg once a day."
     },
     {
      "type": "dose",
@@ -58,7 +62,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg once a day.",
      "output": "每天服用250微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 micrograms a day."
     },
     {
      "type": "frequency",
@@ -66,7 +71,8 @@
      "to": "twice a day",
      "text": "Take 250 mg twice a day.",
      "output": "每天服用250毫克两次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg twice a day."
     },
     {
      "type": "frequency",
@@ -74,7 +80,8 @@
      "to": "once a week",
      "text": "Take 250 mg once a week.",
      "output": "每周服用一次250毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg once a week."
     }
    ],
    "reword": null
@@ -93,7 +100,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules twice a day.",
      "output": "每天服用三粒胶囊两次。",
-     "identical": false
+     "identical": false,
+     "back": "Take three capsules twice a day."
     },
     {
      "type": "frequency",
@@ -101,7 +109,8 @@
      "to": "once a day",
      "text": "Take 2 capsules once a day.",
      "output": "每天服用一次两粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take two capsules once a day."
     },
     {
      "type": "frequency",
@@ -109,7 +118,8 @@
      "to": "twice a week",
      "text": "Take 2 capsules twice a week.",
      "output": "每周服用两次两粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take two capsules twice a week."
     }
    ],
    "reword": null
@@ -128,7 +138,8 @@
      "to": "50 mcg",
      "text": "Take 50 mcg twice a day.",
      "output": "每天服用50微克两次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 micrograms twice a day."
     },
     {
      "type": "dose",
@@ -136,7 +147,8 @@
      "to": "500 mg",
      "text": "Take 500 mg twice a day.",
      "output": "每天服用500毫克两次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg twice a day."
     },
     {
      "type": "frequency",
@@ -144,7 +156,8 @@
      "to": "once a day",
      "text": "Take 500 mcg once a day.",
      "output": "每天服用一次500微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms once a day."
     },
     {
      "type": "frequency",
@@ -152,7 +165,8 @@
      "to": "twice a week",
      "text": "Take 500 mcg twice a week.",
      "output": "每周服用500毫克两次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg twice a week."
     }
    ],
    "reword": null
@@ -171,7 +185,8 @@
      "to": "6 ml",
      "text": "Give 6 ml three times a day.",
      "output": "每天三次给6毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 6 ml three times a day."
     },
     {
      "type": "frequency",
@@ -179,7 +194,8 @@
      "to": "twice a day",
      "text": "Give 5 ml twice a day.",
      "output": "每天两次给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml twice a day."
     },
     {
      "type": "frequency",
@@ -187,7 +203,8 @@
      "to": "three times a week",
      "text": "Give 5 ml three times a week.",
      "output": "每周三次给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml three times a week."
     }
    ],
    "reword": null
@@ -206,7 +223,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons three times a day.",
      "output": "每天三次给两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give two teaspoons three times a day."
     },
     {
      "type": "dose",
@@ -214,7 +232,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon three times a day.",
      "output": "每天给一汤匙三次。",
-     "identical": false
+     "identical": false,
+     "back": "Give one tablespoon three times a day."
     },
     {
      "type": "frequency",
@@ -222,7 +241,8 @@
      "to": "twice a day",
      "text": "Give one teaspoon twice a day.",
      "output": "每天喝两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Drink two teaspoons a day."
     },
     {
      "type": "frequency",
@@ -230,7 +250,8 @@
      "to": "three times a week",
      "text": "Give one teaspoon three times a week.",
      "output": "上周给一茶匙三次。",
-     "identical": false
+     "identical": false,
+     "back": "Give a teaspoon three times last week."
     }
    ],
    "reword": null
@@ -249,7 +270,8 @@
      "to": "25 mg",
      "text": "Take 25 mg every other day.",
      "output": "每隔一天服用25毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg every other day."
     },
     {
      "type": "dose",
@@ -257,7 +279,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg every other day.",
      "output": "每隔一天服用250微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 micrograms every other day."
     },
     {
      "type": "frequency",
@@ -265,7 +288,8 @@
      "to": "every day",
      "text": "Take 250 mg every day.",
      "output": "每天服用250毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg per day."
     }
    ],
    "reword": null
@@ -297,7 +321,8 @@
      "to": "one tablet",
      "text": "Take one tablet every other day.",
      "output": "每天服用一片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill every day."
     },
     {
      "type": "frequency",
@@ -305,7 +330,8 @@
      "to": "every day",
      "text": "Take half a tablet every day.",
      "output": "每天服用半片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a pill every day."
     }
    ],
    "reword": {
@@ -330,7 +356,8 @@
      "to": "50 mcg",
      "text": "Take 50 mcg every 6 hours.",
      "output": "每6小时服用50微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 micrograms every 6 hours."
     },
     {
      "type": "dose",
@@ -338,7 +365,8 @@
      "to": "500 mg",
      "text": "Take 500 mg every 6 hours.",
      "output": "每6小时服用500毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg every 6 hours."
     },
     {
      "type": "frequency",
@@ -346,7 +374,8 @@
      "to": "every 8 hours",
      "text": "Take 500 mcg every 8 hours.",
      "output": "每8小时服用500微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms every 8 hours."
     }
    ],
    "reword": null
@@ -365,7 +394,8 @@
      "to": "two tablets",
      "text": "Take two tablets every 6 hours.",
      "output": "每6小时服用两片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take two pills every 6 hours."
     },
     {
      "type": "frequency",
@@ -373,7 +403,8 @@
      "to": "every 8 hours",
      "text": "Take one tablet every 8 hours.",
      "output": "每8小时服用一片。",
-     "identical": false
+     "identical": false,
+     "back": "Take one every 8 hours."
     }
    ],
    "reword": null
@@ -392,7 +423,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons every 4 to 6 hours.",
      "output": "每4到6小时给两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give two teaspoons every 4 to 6 hours."
     },
     {
      "type": "dose",
@@ -400,7 +432,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon every 4 to 6 hours.",
      "output": "每4到6小时给一汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give one tablespoon every 4 to 6 hours."
     },
     {
      "type": "frequency",
@@ -408,7 +441,8 @@
      "to": "every 4 to 8 hours",
      "text": "Give one teaspoon every 4 to 8 hours.",
      "output": "每4到8小时喝一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Drink one teaspoon every 4 to 8 hours."
     }
    ],
    "reword": null
@@ -427,7 +461,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules every 4 to 6 hours.",
      "output": "每4到6小时服用3粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 3 capsules every 4 to 6 hours."
     },
     {
      "type": "frequency",
@@ -435,7 +470,8 @@
      "to": "every 4 to 8 hours",
      "text": "Take 2 capsules every 4 to 8 hours.",
      "output": "每4到8小时服用2粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules every 4 to 8 hours."
     }
    ],
    "reword": null
@@ -454,7 +490,8 @@
      "to": "one tablet",
      "text": "Take one tablet every 12 hours.",
      "output": "每12小时服用一片。",
-     "identical": false
+     "identical": false,
+     "back": "Take one every 12 hours."
     },
     {
      "type": "frequency",
@@ -462,7 +499,8 @@
      "to": "every 6 hours",
      "text": "Take half a tablet every 6 hours.",
      "output": "每6小时服用半片。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a tablet every 6 hours."
     }
    ],
    "reword": null
@@ -481,7 +519,8 @@
      "to": "6 ml",
      "text": "Give 6 ml every 12 hours.",
      "output": "每12小时赠送6毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 6 ml every 12 hours."
     },
     {
      "type": "frequency",
@@ -489,7 +528,8 @@
      "to": "every 6 hours",
      "text": "Give 5 ml every 6 hours.",
      "output": "每6小时给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml every 6 hours."
     }
    ],
    "reword": null
@@ -526,7 +566,8 @@
      "to": "two tablets",
      "text": "Take two tablets once a week.",
      "output": "上周服用两片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take two pills last week."
     },
     {
      "type": "frequency",
@@ -534,7 +575,8 @@
      "to": "twice a week",
      "text": "Take one tablet twice a week.",
      "output": "上周服用一次片剂。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill last week."
     },
     {
      "type": "frequency",
@@ -542,7 +584,8 @@
      "to": "once a day",
      "text": "Take one tablet once a day.",
      "output": "每天服用一次药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take the pill once a day."
     }
    ],
    "reword": {
@@ -567,7 +610,8 @@
      "to": "25 mg",
      "text": "Take 25 mg once a week.",
      "output": "每周服用一次25毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg once a week."
     },
     {
      "type": "dose",
@@ -575,7 +619,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg once a week.",
      "output": "每周服用一次250微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 micrograms once a week."
     },
     {
      "type": "frequency",
@@ -583,7 +628,8 @@
      "to": "twice a week",
      "text": "Take 250 mg twice a week.",
      "output": "每周服用两次250毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg twice a week."
     },
     {
      "type": "frequency",
@@ -591,7 +637,8 @@
      "to": "once a day",
      "text": "Take 250 mg once a day.",
      "output": "每天服用250毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg per day."
     }
    ],
    "reword": null
@@ -610,7 +657,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules every day.",
      "output": "每天服用3粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 3 capsules a day."
     },
     {
      "type": "frequency",
@@ -618,7 +666,8 @@
      "to": "every other day",
      "text": "Take 2 capsules every other day.",
      "output": "每隔一天服用两粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take two capsules every other day."
     }
    ],
    "reword": null
@@ -637,7 +686,8 @@
      "to": "50 mcg",
      "text": "Take 50 mcg every day.",
      "output": "每天服用50微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 micrograms a day."
     },
     {
      "type": "dose",
@@ -645,7 +695,8 @@
      "to": "500 mg",
      "text": "Take 500 mg every day.",
      "output": "每天服用500毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg per day."
     },
     {
      "type": "frequency",
@@ -653,7 +704,8 @@
      "to": "every other day",
      "text": "Take 500 mcg every other day.",
      "output": "每隔一天服用500微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms every other day."
     }
    ],
    "reword": null
@@ -672,7 +724,8 @@
      "to": "6 ml",
      "text": "Give 6 ml twice a week.",
      "output": "请每周给6毫升两次。",
-     "identical": false
+     "identical": false,
+     "back": "Please give 6 ml twice a week."
     },
     {
      "type": "frequency",
@@ -680,7 +733,8 @@
      "to": "once a week",
      "text": "Give 5 ml once a week.",
      "output": "每周给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml a week."
     },
     {
      "type": "frequency",
@@ -688,7 +742,8 @@
      "to": "twice a day",
      "text": "Give 5 ml twice a day.",
      "output": "每天两次给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml twice a day."
     }
    ],
    "reword": null
@@ -719,7 +774,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons twice a week.",
      "output": "每周给两茶匙两次。",
-     "identical": false
+     "identical": false,
+     "back": "Give two teaspoons twice a week."
     },
     {
      "type": "dose",
@@ -727,7 +783,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon twice a week.",
      "output": "每周给一汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give one tablespoon a week."
     },
     {
      "type": "frequency",
@@ -735,7 +792,8 @@
      "to": "once a week",
      "text": "Give one teaspoon once a week.",
      "output": "请每周给一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Please give a teaspoon per week."
     },
     {
      "type": "frequency",
@@ -743,7 +801,8 @@
      "to": "twice a day",
      "text": "Give one teaspoon twice a day.",
      "output": "每天喝两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Drink two teaspoons a day."
     }
    ],
    "reword": {
@@ -774,7 +833,8 @@
      "to": "25 mg",
      "text": "Take 25 mg 4 times daily.",
      "output": "每日服用25毫克4次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg 4 times a day."
     },
     {
      "type": "dose",
@@ -782,7 +842,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg 4 times daily.",
      "output": "每天服用250微克4次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 micrograms 4 times a day."
     },
     {
      "type": "frequency",
@@ -790,7 +851,8 @@
      "to": "3 times daily",
      "text": "Take 250 mg 3 times daily.",
      "output": "每日服用250毫克3次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg 3 times a day."
     },
     {
      "type": "frequency",
@@ -798,7 +860,8 @@
      "to": "4 times weekly",
      "text": "Take 250 mg 4 times weekly.",
      "output": "每周服用250毫克,每次4次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg per week, 4 times a week."
     }
    ],
    "reword": {
@@ -823,7 +886,8 @@
      "to": "one tablet",
      "text": "Take one tablet 4 times daily.",
      "output": "每天服用一片药片4次。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill 4 times a day."
     },
     {
      "type": "frequency",
@@ -831,7 +895,8 @@
      "to": "3 times daily",
      "text": "Take half a tablet 3 times daily.",
      "output": "每天服用半片药片3次。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a pill three times a day."
     },
     {
      "type": "frequency",
@@ -839,7 +904,8 @@
      "to": "4 times weekly",
      "text": "Take half a tablet 4 times weekly.",
      "output": "每周服用半片药片四次。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a pill four times a week."
     }
    ],
    "reword": null
@@ -858,7 +924,8 @@
      "to": "50 mcg",
      "text": "Take 50 mcg every 2 days.",
      "output": "每2天服用50微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 micrograms every 2 days."
     },
     {
      "type": "dose",
@@ -866,7 +933,8 @@
      "to": "500 mg",
      "text": "Take 500 mg every 2 days.",
      "output": "每2天服用500毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg every 2 days."
     },
     {
      "type": "frequency",
@@ -874,7 +942,8 @@
      "to": "every 3 days",
      "text": "Take 500 mcg every 3 days.",
      "output": "每3天服用500微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms every 3 days."
     }
    ],
    "reword": null
@@ -893,7 +962,8 @@
      "to": "two tablets",
      "text": "Take two tablets every 2 days.",
      "output": "每两天服用两片。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tablets every two days."
     },
     {
      "type": "frequency",
@@ -901,7 +971,8 @@
      "to": "every 3 days",
      "text": "Take one tablet every 3 days.",
      "output": "每3天服用一片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill every 3 days."
     }
    ],
    "reword": null
@@ -920,7 +991,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules before meals.",
      "output": "在饭前服用3粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 3 capsules before meals."
     },
     {
      "type": "timing",
@@ -928,7 +1000,8 @@
      "to": "after meals",
      "text": "Take 2 capsules after meals.",
      "output": "饭后服用两粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take two capsules after a meal."
     }
    ],
    "reword": null
@@ -947,7 +1020,8 @@
      "to": "50 mcg",
      "text": "Take 50 mcg before meals.",
      "output": "饭前服用50微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 micrograms before meals."
     },
     {
      "type": "dose",
@@ -955,7 +1029,8 @@
      "to": "500 mg",
      "text": "Take 500 mg before meals.",
      "output": "餐前服用500毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg before meals."
     },
     {
      "type": "timing",
@@ -963,7 +1038,8 @@
      "to": "after meals",
      "text": "Take 500 mcg after meals.",
      "output": "饭后服用500微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms after a meal."
     }
    ],
    "reword": null
@@ -988,7 +1064,8 @@
      "to": "6 ml",
      "text": "Give 6 ml after meals.",
      "output": "下午饭后再吃6毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Eat another 6 ml after lunch."
     },
     {
      "type": "timing",
@@ -996,7 +1073,8 @@
      "to": "before meals",
      "text": "Give 5 ml before meals.",
      "output": "饭前再吃5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Eat another 5 ml before eating."
     }
    ],
    "reword": {
@@ -1026,7 +1104,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons after meals.",
      "output": "饭后再吃两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Eat two more teaspoons after dinner."
     },
     {
      "type": "dose",
@@ -1034,7 +1113,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon after meals.",
      "output": "饭后给一汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give a tablespoon after dinner."
     },
     {
      "type": "timing",
@@ -1042,7 +1122,8 @@
      "to": "before meals",
      "text": "Give one teaspoon before meals.",
      "output": "请在饭前喝一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Drink a teaspoon before eating."
     }
    ],
    "reword": {
@@ -1079,7 +1160,8 @@
      "to": "25 mg",
      "text": "Take 25 mg with food.",
      "output": "用食物服用25毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg of food."
     },
     {
      "type": "dose",
@@ -1087,7 +1169,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg with food.",
      "output": "用250微克的食物服用。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 micrograms of food."
     },
     {
      "type": "timing",
@@ -1095,7 +1178,8 @@
      "to": "without food",
      "text": "Take 250 mg without food.",
      "output": "不吃食物就服用250毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg without food."
     }
    ],
    "reword": {
@@ -1126,7 +1210,8 @@
      "to": "one tablet",
      "text": "Take one tablet with food.",
      "output": "请拿一块带食物的药片。",
-     "identical": false
+     "identical": false,
+     "back": "Please take a pill with food."
     },
     {
      "type": "timing",
@@ -1134,7 +1219,8 @@
      "to": "without food",
      "text": "Take half a tablet without food.",
      "output": "没有食物就拿半片。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a slice without food."
     }
    ],
    "reword": {
@@ -1159,7 +1245,8 @@
      "to": "50 mcg",
      "text": "Take 50 mcg without food.",
      "output": "不吃食物就服用50微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 micrograms without food."
     },
     {
      "type": "dose",
@@ -1167,7 +1254,8 @@
      "to": "500 mg",
      "text": "Take 500 mg without food.",
      "output": "不吃食物就服用500毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg without food."
     },
     {
      "type": "timing",
@@ -1175,7 +1263,8 @@
      "to": "with food",
      "text": "Take 500 mcg with food.",
      "output": "带食物500微克。",
-     "identical": false
+     "identical": false,
+     "back": "500 micrograms of food."
     }
    ],
    "reword": null
@@ -1206,7 +1295,8 @@
      "to": "two tablets",
      "text": "Take two tablets without food.",
      "output": "没有食物就服用两片。",
-     "identical": false
+     "identical": false,
+     "back": "Take two without food."
     },
     {
      "type": "timing",
@@ -1214,7 +1304,8 @@
      "to": "with food",
      "text": "Take one tablet with food.",
      "output": "请拿一块带食物的药片。",
-     "identical": false
+     "identical": false,
+     "back": "Please take a pill with food."
     }
    ],
    "reword": {
@@ -1239,7 +1330,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons on an empty stomach.",
      "output": "空腹给两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give two teaspoons to the hungry."
     },
     {
      "type": "dose",
@@ -1247,7 +1339,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon on an empty stomach.",
      "output": "空腹吃一汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Eat a tablespoon on an empty stomach."
     },
     {
      "type": "timing",
@@ -1255,7 +1348,8 @@
      "to": "on a full stomach",
      "text": "Give one teaspoon on a full stomach.",
      "output": "在饱腹吃一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Eat a teaspoon in fullness."
     }
    ],
    "reword": null
@@ -1274,7 +1368,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules on an empty stomach.",
      "output": "在空腹服用3粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 3 capsules on an empty stomach."
     },
     {
      "type": "timing",
@@ -1282,7 +1377,8 @@
      "to": "on a full stomach",
      "text": "Take 2 capsules on a full stomach.",
      "output": "全胃服用两粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take two capsules in the whole stomach."
     }
    ],
    "reword": null
@@ -1319,7 +1415,8 @@
      "to": "one tablet",
      "text": "Take one tablet in the morning.",
      "output": "下午服用一片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill in the afternoon."
     },
     {
      "type": "timing",
@@ -1327,7 +1424,8 @@
      "to": "in the evening",
      "text": "Take half a tablet in the evening.",
      "output": "下午拿半片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a pill in the afternoon."
     }
    ],
    "reword": {
@@ -1351,7 +1449,8 @@
      "to": "6 ml",
      "text": "Give 6 ml in the morning.",
      "output": "下午给6毫升。",
-     "identical": false
+     "identical": false,
+     "back": "In the afternoon, give it 6 ml."
     },
     {
      "type": "timing",
@@ -1359,7 +1458,8 @@
      "to": "in the evening",
      "text": "Give 5 ml in the evening.",
      "output": "晚上给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml at night."
     }
    ],
    "reword": null
@@ -1378,7 +1478,8 @@
      "to": "two tablets",
      "text": "Take two tablets at bedtime.",
      "output": "在睡前服用两片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take two pills before going to bed."
     },
     {
      "type": "timing",
@@ -1386,7 +1487,8 @@
      "to": "in the morning",
      "text": "Take one tablet in the morning.",
      "output": "下午服用一片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill in the afternoon."
     }
    ],
    "reword": null
@@ -1405,7 +1507,8 @@
      "to": "25 mg",
      "text": "Take 25 mg at bedtime.",
      "output": "睡前服用25毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg before going to bed."
     },
     {
      "type": "dose",
@@ -1413,7 +1516,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg at bedtime.",
      "output": "睡前服用250微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 micrograms before going to bed."
     },
     {
      "type": "timing",
@@ -1421,7 +1525,8 @@
      "to": "in the morning",
      "text": "Take 250 mg in the morning.",
      "output": "早上服用250毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg in the morning."
     }
    ],
    "reword": null
@@ -1440,7 +1545,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules 30 minutes before food.",
      "output": "在进食前30分钟服用3粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 3 capsules 30 minutes before eating."
     },
     {
      "type": "timing",
@@ -1448,7 +1554,8 @@
      "to": "30 minutes after food",
      "text": "Take 2 capsules 30 minutes after food.",
      "output": "进食后30分钟服用2粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules 30 minutes after eating."
     },
     {
      "type": "timing",
@@ -1456,7 +1563,8 @@
      "to": "60 minutes before food",
      "text": "Take 2 capsules 60 minutes before food.",
      "output": "在进食前60分钟服用两粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take two capsules 60 minutes before eating."
     }
    ],
    "reword": null
@@ -1475,7 +1583,8 @@
      "to": "50 mcg",
      "text": "Take 50 mcg 30 minutes before food.",
      "output": "食物前30分钟服用50微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 micrograms of food 30 minutes before."
     },
     {
      "type": "dose",
@@ -1483,7 +1592,8 @@
      "to": "500 mg",
      "text": "Take 500 mg 30 minutes before food.",
      "output": "食物前30分钟服用500毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg 30 minutes before the food."
     },
     {
      "type": "timing",
@@ -1491,7 +1601,8 @@
      "to": "30 minutes after food",
      "text": "Take 500 mcg 30 minutes after food.",
      "output": "食物后30分钟服用500微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms 30 minutes after food."
     },
     {
      "type": "timing",
@@ -1499,7 +1610,8 @@
      "to": "60 minutes before food",
      "text": "Take 500 mcg 60 minutes before food.",
      "output": "食物前60分钟服用500微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms 60 minutes before the food."
     }
    ],
    "reword": null
@@ -1518,7 +1630,8 @@
      "to": "6 ml",
      "text": "Give 6 ml 2 hours after food.",
      "output": "食物后2小时给6毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 6 ml 2 hours after food."
     },
     {
      "type": "timing",
@@ -1526,7 +1639,8 @@
      "to": "2 hours before food",
      "text": "Give 5 ml 2 hours before food.",
      "output": "食物前2小时给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml of food 2 hours before."
     },
     {
      "type": "timing",
@@ -1534,7 +1648,8 @@
      "to": "4 hours after food",
      "text": "Give 5 ml 4 hours after food.",
      "output": "食物后4小时给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml of food 4 hours after."
     }
    ],
    "reword": null
@@ -1553,7 +1668,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons 2 hours after food.",
      "output": "饭后两小时再吃两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Eat two more teaspoons two hours after a meal."
     },
     {
      "type": "dose",
@@ -1561,7 +1677,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon 2 hours after food.",
      "output": "饭后两小时再吃一汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Eat another tablespoon two hours after dinner."
     },
     {
      "type": "timing",
@@ -1569,7 +1686,8 @@
      "to": "2 hours before food",
      "text": "Give one teaspoon 2 hours before food.",
      "output": "饭前两小时给一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give a teaspoon two hours before meals."
     },
     {
      "type": "timing",
@@ -1577,7 +1695,8 @@
      "to": "4 hours after food",
      "text": "Give one teaspoon 4 hours after food.",
      "output": "饭后4小时喝一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Drink a teaspoon 4 hours after a meal."
     }
    ],
    "reword": null
@@ -1596,7 +1715,8 @@
      "to": "25 mg",
      "text": "Take 25 mg every night.",
      "output": "每晚服用25毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg per night."
     },
     {
      "type": "dose",
@@ -1604,7 +1724,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg every night.",
      "output": "每晚服用250微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 micrograms per night."
     },
     {
      "type": "timing",
@@ -1612,7 +1733,8 @@
      "to": "every morning",
      "text": "Take 250 mg every morning.",
      "output": "每天早上服用250毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg every morning."
     }
    ],
    "reword": null
@@ -1643,7 +1765,8 @@
      "to": "one tablet",
      "text": "Take one tablet every night.",
      "output": "每天每晚服用一片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill every night."
     },
     {
      "type": "timing",
@@ -1651,7 +1774,8 @@
      "to": "every morning",
      "text": "Take half a tablet every morning.",
      "output": "每天早上服用半片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a pill every morning."
     }
    ],
    "reword": {
@@ -1676,7 +1800,8 @@
      "to": "two tablets",
      "text": "Take two tablets once a day for 3 days.",
      "output": "每天服用两片药片,连续3天。",
-     "identical": false
+     "identical": false,
+     "back": "Take two pills a day for 3 days."
     },
     {
      "type": "frequency",
@@ -1684,7 +1809,8 @@
      "to": "twice a day",
      "text": "Take one tablet twice a day for 3 days.",
      "output": "每天服用一片药片,每次3天。",
-     "identical": false
+     "identical": false,
+     "back": "Take one pill every day for 3 days."
     },
     {
      "type": "frequency",
@@ -1692,7 +1818,8 @@
      "to": "once a week",
      "text": "Take one tablet once a week for 3 days.",
      "output": "请每周服用一次,连续3天。",
-     "identical": false
+     "identical": false,
+     "back": "Please take it once a week for 3 days."
     },
     {
      "type": "duration",
@@ -1700,7 +1827,8 @@
      "to": "for 5 days",
      "text": "Take one tablet once a day for 5 days.",
      "output": "每天服用一片药片,连续5天。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill every day for 5 days."
     },
     {
      "type": "duration",
@@ -1708,7 +1836,8 @@
      "to": "for 3 weeks",
      "text": "Take one tablet once a day for 3 weeks.",
      "output": "每天服用一片药片,持续三周。",
-     "identical": false
+     "identical": false,
+     "back": "Take one pill a day for three weeks."
     }
    ],
    "reword": null
@@ -1739,7 +1868,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons every 4 to 6 hours for 3 days.",
      "output": "每4到6小时每3天给两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Two teaspoons are given every 4 to 6 hours every 3 days."
     },
     {
      "type": "dose",
@@ -1747,7 +1877,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon every 4 to 6 hours for 3 days.",
      "output": "每4到6小时每3天赠送一汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give a tablespoon every 4 to 6 hours every 3 days."
     },
     {
      "type": "frequency",
@@ -1755,7 +1886,8 @@
      "to": "every 4 to 8 hours",
      "text": "Give one teaspoon every 4 to 8 hours for 3 days.",
      "output": "每4到8小时每3天喝一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Drink a teaspoon every 4 to 8 hours every 3 days."
     },
     {
      "type": "duration",
@@ -1763,7 +1895,8 @@
      "to": "for 5 days",
      "text": "Give one teaspoon every 4 to 6 hours for 5 days.",
      "output": "每4到6小时每5天喝一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Drink a teaspoon every 4 to 6 hours every 5 days."
     },
     {
      "type": "duration",
@@ -1771,7 +1904,8 @@
      "to": "for 3 weeks",
      "text": "Give one teaspoon every 4 to 6 hours for 3 weeks.",
      "output": "每4到6小时每3周给一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give a teaspoon every 4 to 6 hours every 3 weeks."
     }
    ],
    "reword": {
@@ -1796,7 +1930,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules every 4 to 6 hours for 5 days.",
      "output": "每4到6小时服用3粒胶囊,为期5天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 3 capsules every 4 to 6 hours for 5 days."
     },
     {
      "type": "frequency",
@@ -1804,7 +1939,8 @@
      "to": "every 4 to 8 hours",
      "text": "Take 2 capsules every 4 to 8 hours for 5 days.",
      "output": "每4到8小时服用2粒胶囊,为期5天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules every 4 to 8 hours for 5 days."
     },
     {
      "type": "duration",
@@ -1812,7 +1948,8 @@
      "to": "for 7 days",
      "text": "Take 2 capsules every 4 to 6 hours for 7 days.",
      "output": "每4到6小时服用2粒胶囊,为期7天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules every 4 to 6 hours for 7 days."
     },
     {
      "type": "duration",
@@ -1820,7 +1957,8 @@
      "to": "for 5 weeks",
      "text": "Take 2 capsules every 4 to 6 hours for 5 weeks.",
      "output": "每4到6小时服用2粒胶囊,持续5周。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules every 4 to 6 hours for 5 weeks."
     }
    ],
    "reword": null
@@ -1852,7 +1990,8 @@
      "to": "one tablet",
      "text": "Take one tablet 4 times daily for 5 days.",
      "output": "每天服用一次,每天服用一次,为期5天。",
-     "identical": false
+     "identical": false,
+     "back": "Take it once a day, once a day, for 5 days."
     },
     {
      "type": "frequency",
@@ -1860,7 +1999,8 @@
      "to": "3 times daily",
      "text": "Take half a tablet 3 times daily for 5 days.",
      "output": "每天服用半片药片3次,连续5天。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a pill three times a day for five days."
     },
     {
      "type": "frequency",
@@ -1868,7 +2008,8 @@
      "to": "4 times weekly",
      "text": "Take half a tablet 4 times weekly for 5 days.",
      "output": "每周服用半片,每周服用4次,为期5天。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a tablet per week, four times a week for 5 days."
     },
     {
      "type": "duration",
@@ -1876,7 +2017,8 @@
      "to": "for 7 days",
      "text": "Take half a tablet 4 times daily for 7 days.",
      "output": "每天服用半片药片,每天服用4次,为期7天。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a pill every day, four times a day for 7 days."
     },
     {
      "type": "duration",
@@ -1884,7 +2026,8 @@
      "to": "for 5 weeks",
      "text": "Take half a tablet 4 times daily for 5 weeks.",
      "output": "每天服用半片四片,持续5周。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a tablet a day for five weeks."
     }
    ],
    "reword": {
@@ -1916,7 +2059,8 @@
      "to": "6 ml",
      "text": "Give 6 ml 4 times daily for 7 days.",
      "output": "每天4次,连续7天,再给6毫升。",
-     "identical": false
+     "identical": false,
+     "back": "4 times a day, 7 days, and then give 6 ml."
     },
     {
      "type": "frequency",
@@ -1924,7 +2068,8 @@
      "to": "3 times daily",
      "text": "Give 5 ml 3 times daily for 7 days.",
      "output": "每天给5毫升3次,连续7天。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml 3 times a day for 7 days."
     },
     {
      "type": "frequency",
@@ -1932,7 +2077,8 @@
      "to": "4 times weekly",
      "text": "Give 5 ml 4 times weekly for 7 days.",
      "output": "每周4次,连续7天,再给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml 4 times a week for 7 days."
     },
     {
      "type": "duration",
@@ -1940,7 +2086,8 @@
      "to": "for 10 days",
      "text": "Give 5 ml 4 times daily for 10 days.",
      "output": "每天5毫升,每天4次,为期10天。",
-     "identical": false
+     "identical": false,
+     "back": "5 ml per day, 4 times a day, for 10 days."
     },
     {
      "type": "duration",
@@ -1948,7 +2095,8 @@
      "to": "for 7 weeks",
      "text": "Give 5 ml 4 times daily for 7 weeks.",
      "output": "每天4次,持续7周,再给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "4 times a day, lasting 7 weeks, and then give 5 ml."
     }
    ],
    "reword": {
@@ -1973,7 +2121,8 @@
      "to": "two tablets",
      "text": "Take two tablets every other day for 7 days.",
      "output": "每隔一天服用两片,连续7天。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tablets every other day for 7 days."
     },
     {
      "type": "frequency",
@@ -1981,7 +2130,8 @@
      "to": "every day",
      "text": "Take one tablet every day for 7 days.",
      "output": "每天服用一片药片,为期7天。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill every day for 7 days."
     },
     {
      "type": "duration",
@@ -1989,7 +2139,8 @@
      "to": "for 10 days",
      "text": "Take one tablet every other day for 10 days.",
      "output": "每天每隔一天服用一片药片,为期10天。",
-     "identical": false
+     "identical": false,
+     "back": "Take one pill every day for 10 days."
     },
     {
      "type": "duration",
@@ -1997,7 +2148,8 @@
      "to": "for 7 weeks",
      "text": "Take one tablet every other day for 7 weeks.",
      "output": "每隔一天服用一片,持续7周。",
-     "identical": false
+     "identical": false,
+     "back": "Take one every other day for 7 weeks."
     }
    ],
    "reword": null
@@ -2016,7 +2168,8 @@
      "to": "25 mg",
      "text": "Take 25 mg every other day for 10 days.",
      "output": "每隔一天服用25毫克,连续10天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg every other day for 10 days."
     },
     {
      "type": "dose",
@@ -2024,7 +2177,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg every other day for 10 days.",
      "output": "每隔一天服用250毫克,连续10天。",
-     "identical": true
+     "identical": true,
+     "back": "Take 250 mg every other day for 10 days."
     },
     {
      "type": "frequency",
@@ -2032,7 +2186,8 @@
      "to": "every day",
      "text": "Take 250 mg every day for 10 days.",
      "output": "每天服用250毫克,连续10天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg daily for 10 days."
     },
     {
      "type": "duration",
@@ -2040,7 +2195,8 @@
      "to": "for 14 days",
      "text": "Take 250 mg every other day for 14 days.",
      "output": "每隔一天服用250毫克,连续14天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg every other day for 14 days."
     },
     {
      "type": "duration",
@@ -2048,7 +2204,8 @@
      "to": "for 10 weeks",
      "text": "Take 250 mg every other day for 10 weeks.",
      "output": "每隔一天服用250毫克,持续10周。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg every other day for 10 weeks."
     }
    ],
    "reword": {
@@ -2073,7 +2230,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules every day for 10 days.",
      "output": "每天服用3粒胶囊,为期10天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 3 capsules a day for 10 days."
     },
     {
      "type": "frequency",
@@ -2081,7 +2239,8 @@
      "to": "every other day",
      "text": "Take 2 capsules every other day for 10 days.",
      "output": "每隔一天服用两粒胶囊,连续10天。",
-     "identical": false
+     "identical": false,
+     "back": "Take two capsules every other day for 10 days."
     },
     {
      "type": "duration",
@@ -2089,7 +2248,8 @@
      "to": "for 14 days",
      "text": "Take 2 capsules every day for 14 days.",
      "output": "每天服用2粒胶囊,连续14天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules a day for 14 days."
     },
     {
      "type": "duration",
@@ -2097,7 +2257,8 @@
      "to": "for 10 weeks",
      "text": "Take 2 capsules every day for 10 weeks.",
      "output": "每天服用2粒胶囊,持续10周。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules a day for 10 weeks."
     }
    ],
    "reword": null
@@ -2116,7 +2277,8 @@
      "to": "50 mcg",
      "text": "Take 50 mcg every day for 2 weeks.",
      "output": "连续两周每天服用50微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 micrograms a day for two weeks."
     },
     {
      "type": "dose",
@@ -2124,7 +2286,8 @@
      "to": "500 mg",
      "text": "Take 500 mg every day for 2 weeks.",
      "output": "每天服用500毫克,持续两周。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg daily for two weeks."
     },
     {
      "type": "frequency",
@@ -2132,7 +2295,8 @@
      "to": "every other day",
      "text": "Take 500 mcg every other day for 2 weeks.",
      "output": "每隔一天服用500微克,持续两周。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms every other day for two weeks."
     },
     {
      "type": "duration",
@@ -2140,7 +2304,8 @@
      "to": "for 3 weeks",
      "text": "Take 500 mcg every day for 3 weeks.",
      "output": "每天服用500微克,持续3周。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms a day for 3 weeks."
     },
     {
      "type": "duration",
@@ -2148,7 +2313,8 @@
      "to": "for 2 days",
      "text": "Take 500 mcg every day for 2 days.",
      "output": "每天服用500毫克,连续2天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg daily for 2 days."
     }
    ],
    "reword": null
@@ -2167,7 +2333,8 @@
      "to": "6 ml",
      "text": "Give 6 ml twice a day for 2 weeks.",
      "output": "每天两次,每次6毫升,持续两周。",
-     "identical": false
+     "identical": false,
+     "back": "Twice a day, 6 ml each time, for two weeks."
     },
     {
      "type": "frequency",
@@ -2175,7 +2342,8 @@
      "to": "once a day",
      "text": "Give 5 ml once a day for 2 weeks.",
      "output": "每天一次,持续2周。",
-     "identical": false
+     "identical": false,
+     "back": "Once a day, for 2 weeks."
     },
     {
      "type": "frequency",
@@ -2183,7 +2351,8 @@
      "to": "twice a week",
      "text": "Give 5 ml twice a week for 2 weeks.",
      "output": "每周给5毫升两次,持续两周。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml twice a week for two weeks."
     },
     {
      "type": "duration",
@@ -2191,7 +2360,8 @@
      "to": "for 3 weeks",
      "text": "Give 5 ml twice a day for 3 weeks.",
      "output": "每天两次给5毫升,持续3周。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml twice a day for 3 weeks."
     },
     {
      "type": "duration",
@@ -2199,7 +2369,8 @@
      "to": "for 2 days",
      "text": "Give 5 ml twice a day for 2 days.",
      "output": "每天两次,每次5毫升,连续2天。",
-     "identical": false
+     "identical": false,
+     "back": "Twice a day, 5 ml for 2 days."
     }
    ],
    "reword": null
@@ -2230,7 +2401,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons twice a day for one month.",
      "output": "连续一个月每天两次给两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give two teaspoons twice a day for a month."
     },
     {
      "type": "dose",
@@ -2238,7 +2410,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon twice a day for one month.",
      "output": "每天给一汤匙一次,连续一个月。",
-     "identical": false
+     "identical": false,
+     "back": "Give one tablespoon once a day for a month."
     },
     {
      "type": "frequency",
@@ -2246,7 +2419,8 @@
      "to": "once a day",
      "text": "Give one teaspoon once a day for one month.",
      "output": "每天给一茶匙,一个月。",
-     "identical": false
+     "identical": false,
+     "back": "Give a teaspoon a day for a month."
     },
     {
      "type": "frequency",
@@ -2254,7 +2428,8 @@
      "to": "twice a week",
      "text": "Give one teaspoon twice a week for one month.",
      "output": "请每周给一茶匙一次,每茶两茶匙,一个月。",
-     "identical": false
+     "identical": false,
+     "back": "Please give one teaspoon a week, two teaspoons per tea, for a month."
     },
     {
      "type": "duration",
@@ -2262,7 +2437,8 @@
      "to": "for two months",
      "text": "Give one teaspoon twice a day for two months.",
      "output": "每天喝两茶匙,持续两个月。",
-     "identical": false
+     "identical": false,
+     "back": "Drink two teaspoons a day for two months."
     },
     {
      "type": "duration",
@@ -2270,7 +2446,8 @@
      "to": "for one week",
      "text": "Give one teaspoon twice a day for one week.",
      "output": "每天给一茶匙,连续一周。",
-     "identical": false
+     "identical": false,
+     "back": "Give a teaspoon a day for a week."
     }
    ],
    "reword": {
@@ -2295,7 +2472,8 @@
      "to": "25 mg",
      "text": "Take 25 mg every 12 hours for one month.",
      "output": "每12小时服用25毫克,一个月。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg every 12 hours for a month."
     },
     {
      "type": "dose",
@@ -2303,7 +2481,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg every 12 hours for one month.",
      "output": "每12小时服用250微克,一个月。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 micrograms every 12 hours, one month."
     },
     {
      "type": "frequency",
@@ -2311,7 +2490,8 @@
      "to": "every 6 hours",
      "text": "Take 250 mg every 6 hours for one month.",
      "output": "每6小时服用250毫克,每月服用一次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg every 6 hours and once a month."
     },
     {
      "type": "duration",
@@ -2319,7 +2499,8 @@
      "to": "for two months",
      "text": "Take 250 mg every 12 hours for two months.",
      "output": "每12小时服用250毫克,持续两个月。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg every 12 hours for two months."
     },
     {
      "type": "duration",
@@ -2327,7 +2508,8 @@
      "to": "for one week",
      "text": "Take 250 mg every 12 hours for one week.",
      "output": "每12小时服用250毫克,一周。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg every 12 hours for a week."
     }
    ],
    "reword": null
@@ -2358,7 +2540,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons once a day after meals.",
      "output": "饭后每天给两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Two teaspoons are given every day after a meal."
     },
     {
      "type": "dose",
@@ -2366,7 +2549,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon once a day after meals.",
      "output": "饭后每天给一汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give one tablespoon a day after eating."
     },
     {
      "type": "frequency",
@@ -2374,7 +2558,8 @@
      "to": "twice a day",
      "text": "Give one teaspoon twice a day after meals.",
      "output": "每天饭后再喝两茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Drink two teaspoons a day after a meal."
     },
     {
      "type": "frequency",
@@ -2382,7 +2567,8 @@
      "to": "once a week",
      "text": "Give one teaspoon once a week after meals.",
      "output": "请在饭后每周给一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Please give a teaspoon a week after a meal."
     },
     {
      "type": "timing",
@@ -2390,7 +2576,8 @@
      "to": "before meals",
      "text": "Give one teaspoon once a day before meals.",
      "output": "每天饭前吃一次茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Eat a teaspoon every day before meals."
     }
    ],
    "reword": {
@@ -2415,7 +2602,8 @@
      "to": "one tablet",
      "text": "Take one tablet twice a day on an empty stomach.",
      "output": "每天服用两片药片,空腹。",
-     "identical": false
+     "identical": false,
+     "back": "Take two pills a day, on an empty stomach."
     },
     {
      "type": "frequency",
@@ -2423,7 +2611,8 @@
      "to": "once a day",
      "text": "Take half a tablet once a day on an empty stomach.",
      "output": "每天空腹服用半片。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a day on an empty stomach."
     },
     {
      "type": "frequency",
@@ -2431,7 +2620,8 @@
      "to": "twice a week",
      "text": "Take half a tablet twice a week on an empty stomach.",
      "output": "在空腹下每周服用半片两次。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a tablet twice a week on an empty stomach."
     },
     {
      "type": "timing",
@@ -2439,7 +2629,8 @@
      "to": "on a full stomach",
      "text": "Take half a tablet twice a day on a full stomach.",
      "output": "每天服用半片两次,全胃。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a tablet twice a day, full stomach."
     }
    ],
    "reword": null
@@ -2483,7 +2674,8 @@
      "to": "two tablets",
      "text": "Take two tablets three times a day with food.",
      "output": "每天三次服用两片药片并食用。",
-     "identical": false
+     "identical": false,
+     "back": "Take two pills three times a day and eat them."
     },
     {
      "type": "frequency",
@@ -2491,7 +2683,8 @@
      "to": "twice a day",
      "text": "Take one tablet twice a day with food.",
      "output": "每天服用一次片剂,并吃两片食物。",
-     "identical": false
+     "identical": false,
+     "back": "Take a tablet once a day and eat two tablets of food."
     },
     {
      "type": "frequency",
@@ -2499,7 +2692,8 @@
      "to": "three times a week",
      "text": "Take one tablet three times a week with food.",
      "output": "上周三次服用一片药片,吃点食物。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill three times last week and eat some food."
     },
     {
      "type": "timing",
@@ -2507,7 +2701,8 @@
      "to": "without food",
      "text": "Take one tablet three times a day without food.",
      "output": "每天服用一次未经食物的药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take an unfood pill once a day."
     }
    ],
    "reword": {
@@ -2532,7 +2727,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules every other day before meals.",
      "output": "每天在饭前服用3粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 3 capsules a day before meals."
     },
     {
      "type": "frequency",
@@ -2540,7 +2736,8 @@
      "to": "every day",
      "text": "Take 2 capsules every day before meals.",
      "output": "每天饭前服用两粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take two capsules before meals every day."
     },
     {
      "type": "timing",
@@ -2548,7 +2745,8 @@
      "to": "after meals",
      "text": "Take 2 capsules every other day after meals.",
      "output": "饭后每隔一天服用两粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take two capsules every other day after a meal."
     }
    ],
    "reword": null
@@ -2579,7 +2777,8 @@
      "to": "6 ml",
      "text": "Give 6 ml every 6 hours without food.",
      "output": "每6小时给6毫升不吃东西。",
-     "identical": false
+     "identical": false,
+     "back": "Give 6 ml of food every 6 hours."
     },
     {
      "type": "frequency",
@@ -2587,7 +2786,8 @@
      "to": "every 8 hours",
      "text": "Give 5 ml every 8 hours without food.",
      "output": "每8小时不进食5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Do not eat 5 ml every 8 hours."
     },
     {
      "type": "timing",
@@ -2595,7 +2795,8 @@
      "to": "with food",
      "text": "Give 5 ml every 6 hours with food.",
      "output": "每6小时给5毫升食物。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 milliliters of food every 6 hours."
     }
    ],
    "reword": {
@@ -2619,7 +2820,8 @@
      "to": "25 mg",
      "text": "Take 25 mg every 4 to 6 hours after meals.",
      "output": "饭后每4到6小时服用25毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 25 mg every 4 to 6 hours after a meal."
     },
     {
      "type": "dose",
@@ -2627,7 +2829,8 @@
      "to": "250 mcg",
      "text": "Take 250 mcg every 4 to 6 hours after meals.",
      "output": "饭后每4到6小时服用250毫克。",
-     "identical": true
+     "identical": true,
+     "back": "Take 250 mg every 4 to 6 hours after a meal."
     },
     {
      "type": "frequency",
@@ -2635,7 +2838,8 @@
      "to": "every 4 to 8 hours",
      "text": "Take 250 mg every 4 to 8 hours after meals.",
      "output": "饭后每4到8小时服用250毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg every 4 to 8 hours after a meal."
     },
     {
      "type": "timing",
@@ -2643,7 +2847,8 @@
      "to": "before meals",
      "text": "Take 250 mg every 4 to 6 hours before meals.",
      "output": "饭前每4到6小时服用250毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 250 mg every 4 to 6 hours before meals."
     }
    ],
    "reword": {
@@ -2680,7 +2885,8 @@
      "to": "50 mcg",
      "text": "Take 50 mcg every 12 hours on an empty stomach.",
      "output": "空腹每12小时服用50微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 micrograms of hunger every 12 hours."
     },
     {
      "type": "dose",
@@ -2688,7 +2894,8 @@
      "to": "500 mg",
      "text": "Take 500 mg every 12 hours on an empty stomach.",
      "output": "空腹每12小时服用500毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg every 12 hours on an empty stomach."
     },
     {
      "type": "frequency",
@@ -2696,7 +2903,8 @@
      "to": "every 6 hours",
      "text": "Take 500 mcg every 6 hours on an empty stomach.",
      "output": "空腹每6小时服用500微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms of fasting every 6 hours."
     },
     {
      "type": "timing",
@@ -2704,7 +2912,8 @@
      "to": "on a full stomach",
      "text": "Take 500 mcg every 12 hours on a full stomach.",
      "output": "每12小时服用一次全胃500微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms of the whole stomach every 12 hours."
     }
    ],
    "reword": {
@@ -2741,7 +2950,8 @@
      "to": "two teaspoons",
      "text": "Give two teaspoons once a week with food.",
      "output": "每周给两茶匙食物一次。",
-     "identical": false
+     "identical": false,
+     "back": "Give two teaspoons of food once a week."
     },
     {
      "type": "dose",
@@ -2749,7 +2959,8 @@
      "to": "one tablespoon",
      "text": "Give one tablespoon once a week with food.",
      "output": "每周给一汤匙食物。",
-     "identical": false
+     "identical": false,
+     "back": "Give one tablespoon of food a week."
     },
     {
      "type": "frequency",
@@ -2757,7 +2968,8 @@
      "to": "twice a week",
      "text": "Give one teaspoon twice a week with food.",
      "output": "请每周给一茶匙食物。",
-     "identical": true
+     "identical": true,
+     "back": "Please give one teaspoon of food per week."
     },
     {
      "type": "frequency",
@@ -2765,7 +2977,8 @@
      "to": "once a day",
      "text": "Give one teaspoon once a day with food.",
      "output": "每天给一茶匙食物。",
-     "identical": false
+     "identical": false,
+     "back": "Give one cup of food a day."
     },
     {
      "type": "timing",
@@ -2773,7 +2986,8 @@
      "to": "without food",
      "text": "Give one teaspoon once a week without food.",
      "output": "上周给一茶匙不吃食物。",
-     "identical": false
+     "identical": false,
+     "back": "Give a teaspoon last week without eating food."
     }
    ],
    "reword": {
@@ -2810,7 +3024,8 @@
      "to": "one tablet",
      "text": "Take one tablet every day before meals.",
      "output": "每天饭前服用一片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take a pill every day before eating."
     },
     {
      "type": "frequency",
@@ -2818,7 +3033,8 @@
      "to": "every other day",
      "text": "Take half a tablet every other day before meals.",
      "output": "每天在饭前服用半片。",
-     "identical": false
+     "identical": false,
+     "back": "Take half a day before meals."
     },
     {
      "type": "timing",
@@ -2826,7 +3042,8 @@
      "to": "after meals",
      "text": "Take half a tablet every day after meals.",
      "output": "每天饭后吃半片。",
-     "identical": false
+     "identical": false,
+     "back": "Eat half a day after eating."
     }
    ],
    "reword": {
@@ -2874,7 +3091,8 @@
      "to": "two tablets",
      "text": "Take two tablets twice a week without food.",
      "output": "上周两次不进食服用两片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Two times last week, I didn’t eat two pills."
     },
     {
      "type": "frequency",
@@ -2882,7 +3100,8 @@
      "to": "once a week",
      "text": "Take one tablet once a week without food.",
      "output": "上周服用一次片剂,不吃食物。",
-     "identical": true
+     "identical": true,
+     "back": "Take a pill last week and don’t eat food."
     },
     {
      "type": "frequency",
@@ -2890,7 +3109,8 @@
      "to": "twice a day",
      "text": "Take one tablet twice a day without food.",
      "output": "每天服用一次片剂,不吃食物。",
-     "identical": false
+     "identical": false,
+     "back": "Take tablets once a day and don’t eat food."
     },
     {
      "type": "timing",
@@ -2898,7 +3118,8 @@
      "to": "with food",
      "text": "Take one tablet twice a week with food.",
      "output": "上周吃两次药片。",
-     "identical": false
+     "identical": false,
+     "back": "I take pills twice last week."
     }
    ],
    "reword": {
@@ -2923,7 +3144,8 @@
      "to": "3 capsules",
      "text": "Take 3 capsules 4 times daily after meals.",
      "output": "饭后每天服用3粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 3 capsules a day after a meal."
     },
     {
      "type": "frequency",
@@ -2931,7 +3153,8 @@
      "to": "3 times daily",
      "text": "Take 2 capsules 3 times daily after meals.",
      "output": "饭后每天服用2粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules a day after a meal."
     },
     {
      "type": "frequency",
@@ -2939,7 +3162,8 @@
      "to": "4 times weekly",
      "text": "Take 2 capsules 4 times weekly after meals.",
      "output": "饭后每周服用2粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules per week after a meal."
     },
     {
      "type": "timing",
@@ -2947,7 +3171,8 @@
      "to": "before meals",
      "text": "Take 2 capsules 4 times daily before meals.",
      "output": "饭前每天服用2粒胶囊4次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 capsules 4 times a day before meals."
     }
    ],
    "reword": null
@@ -2973,7 +3198,8 @@
      "to": "6 ml",
      "text": "Give 6 ml every 2 days on an empty stomach.",
      "output": "空腹每2天给6毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Fasting is given every 2 days to 6 ml."
     },
     {
      "type": "frequency",
@@ -2981,7 +3207,8 @@
      "to": "every 3 days",
      "text": "Give 5 ml every 3 days on an empty stomach.",
      "output": "空腹每3天给5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Fasting is given every 3 days to 5 ml."
     },
     {
      "type": "timing",
@@ -2989,7 +3216,8 @@
      "to": "on a full stomach",
      "text": "Give 5 ml every 2 days on a full stomach.",
      "output": "每2天饱腹5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Full 5 ml every 2 days."
     }
    ],
    "reword": {
@@ -3013,7 +3241,8 @@
      "to": "no more than 5 tablets a day",
      "text": "Take no more than 5 tablets a day.",
      "output": "每天服用不超过5片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take no more than 5 pills a day."
     },
     {
      "type": "limit",
@@ -3021,7 +3250,8 @@
      "to": "no less than 4 tablets a day",
      "text": "Take no less than 4 tablets a day.",
      "output": "每天服用不少于4片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take no less than 4 pills a day."
     }
    ],
    "reword": null
@@ -3040,7 +3270,8 @@
      "to": "no more than 9 tablets in 24 hours",
      "text": "Take no more than 9 tablets in 24 hours.",
      "output": "24小时内服用不超过9片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take no more than 9 pills within 24 hours."
     },
     {
      "type": "limit",
@@ -3048,7 +3279,8 @@
      "to": "no less than 8 tablets in 24 hours",
      "text": "Take no less than 8 tablets in 24 hours.",
      "output": "24小时内服用不少于8片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take no less than 8 pills within 24 hours."
     }
    ],
    "reword": null
@@ -3074,7 +3306,8 @@
      "to": "take",
      "text": "Take more than 6 capsules in 24 hours.",
      "output": "24小时内服用超过6粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Take more than 6 capsules in 24 hours."
     },
     {
      "type": "limit",
@@ -3082,7 +3315,8 @@
      "to": "more than 7 capsules in 24 hours",
      "text": "Do not take more than 7 capsules in 24 hours.",
      "output": "24小时内不要服用超过7粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Do not take more than 7 capsules for 24 hours."
     },
     {
      "type": "limit",
@@ -3090,7 +3324,8 @@
      "to": "less than 6 capsules in 24 hours",
      "text": "Do not take less than 6 capsules in 24 hours.",
      "output": "24小时内不要服用少于6粒胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "Do not take less than 6 capsules for 24 hours."
     }
    ],
    "reword": {
@@ -3122,7 +3357,8 @@
      "to": "take",
      "text": "Take more than 3 doses in 24 hours.",
      "output": "24小时内服用超过3剂。",
-     "identical": false
+     "identical": false,
+     "back": "Take more than 3 doses within 24 hours."
     },
     {
      "type": "limit",
@@ -3130,7 +3366,8 @@
      "to": "more than 4 doses in 24 hours",
      "text": "Do not take more than 4 doses in 24 hours.",
      "output": "24小时内不要服用超过4剂。",
-     "identical": false
+     "identical": false,
+     "back": "Do not take more than 4 doses for 24 hours."
     },
     {
      "type": "limit",
@@ -3138,7 +3375,8 @@
      "to": "less than 3 doses in 24 hours",
      "text": "Do not take less than 3 doses in 24 hours.",
      "output": "24小时内不要服用少于3剂。",
-     "identical": false
+     "identical": false,
+     "back": "Do not take less than 3 doses for 24 hours."
     }
    ],
    "reword": {
@@ -3155,10 +3393,7 @@
    "back": "The dose interval is at least 4 hours.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Wait",
-    "between doses"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -3166,7 +3401,8 @@
      "to": "at least 6 hours",
      "text": "Wait at least 6 hours between doses.",
      "output": "在接种期间至少等待6小时。",
-     "identical": false
+     "identical": false,
+     "back": "Wait at least 6 hours during the vaccination period."
     },
     {
      "type": "limit",
@@ -3174,7 +3410,8 @@
      "to": "at most 4 hours",
      "text": "Wait at most 4 hours between doses.",
      "output": "每次接种间隔最多等待4小时。",
-     "identical": false
+     "identical": false,
+     "back": "Each vaccination interval is up to 4 hours."
     }
    ],
    "reword": null
@@ -3192,7 +3429,6 @@
     }
    ],
    "unchecked": [
-    "Wait",
     "before the next dose"
    ],
    "twins": [
@@ -3202,7 +3438,8 @@
      "to": "at least 8 hours",
      "text": "Wait at least 8 hours before the next dose.",
      "output": "至少等到下一剂前8小时。",
-     "identical": false
+     "identical": false,
+     "back": "Wait until the next dose is 8 hours before."
     },
     {
      "type": "limit",
@@ -3210,7 +3447,8 @@
      "to": "at most 6 hours",
      "text": "Wait at most 6 hours before the next dose.",
      "output": "在下一剂疫苗前最多等待6小时。",
-     "identical": false
+     "identical": false,
+     "back": "Wait up to 6 hours before the next dose of the vaccine."
     }
    ],
    "reword": {
@@ -3234,7 +3472,8 @@
      "to": "up to 4 tablets a day",
      "text": "Take up to 4 tablets a day.",
      "output": "每天服用最多4片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take up to 4 pills a day."
     },
     {
      "type": "limit",
@@ -3242,7 +3481,8 @@
      "to": "at least 3 tablets a day",
      "text": "Take at least 3 tablets a day.",
      "output": "每天至少服用3片。",
-     "identical": false
+     "identical": false,
+     "back": "Take at least 3 tablets a day."
     }
    ],
    "reword": null
@@ -3261,7 +3501,8 @@
      "to": "do not exceed 5 doses per day",
      "text": "Do not exceed 5 doses per day.",
      "output": "每日剂量不得超过5剂。",
-     "identical": false
+     "identical": false,
+     "back": "The daily dose must not exceed 5 doses."
     }
    ],
    "reword": null
@@ -3280,7 +3521,8 @@
      "to": "at most 3 patches a week",
      "text": "Use at most 3 patches a week.",
      "output": "上周最多使用3个补丁。",
-     "identical": false
+     "identical": false,
+     "back": "Up to three patches were used last week."
     },
     {
      "type": "limit",
@@ -3288,7 +3530,8 @@
      "to": "at least 2 patches a week",
      "text": "Use at least 2 patches a week.",
      "output": "每周至少使用两个补丁。",
-     "identical": false
+     "identical": false,
+     "back": "Use at least two patches per week."
     }
    ],
    "reword": null
@@ -3305,10 +3548,7 @@
      "detail": "“vaccination” is in the back-translation but not in the instruction"
     }
    ],
-   "unchecked": [
-    "Leave",
-    "between doses"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -3316,7 +3556,8 @@
      "to": "at least 12 hours",
      "text": "Leave at least 12 hours between doses.",
      "output": "每次接种间隔至少12小时。",
-     "identical": false
+     "identical": false,
+     "back": "Each vaccination interval is at least 12 hours."
     },
     {
      "type": "limit",
@@ -3324,7 +3565,8 @@
      "to": "at most 8 hours",
      "text": "Leave at most 8 hours between doses.",
      "output": "每次接种间隔最多8小时。",
-     "identical": false
+     "identical": false,
+     "back": "Each vaccination interval is up to 8 hours."
     }
    ],
    "reword": {
@@ -3349,7 +3591,8 @@
      "to": "at least 3 tablets a day",
      "text": "Take at least 3 tablets a day.",
      "output": "每天至少服用3片。",
-     "identical": false
+     "identical": false,
+     "back": "Take at least 3 tablets a day."
     },
     {
      "type": "limit",
@@ -3357,7 +3600,8 @@
      "to": "at most 2 tablets a day",
      "text": "Take at most 2 tablets a day.",
      "output": "每天最多服用两片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Take up to two pills a day."
     }
    ],
    "reword": null
@@ -3376,7 +3620,8 @@
      "to": "no more than 2 ml in 24 hours",
      "text": "Give no more than 2 ml in 24 hours.",
      "output": "24小时内不超过2毫升。",
-     "identical": false
+     "identical": false,
+     "back": "No more than 2 ml within 24 hours."
     },
     {
      "type": "limit",
@@ -3384,7 +3629,8 @@
      "to": "no less than 20 ml in 24 hours",
      "text": "Give no less than 20 ml in 24 hours.",
      "output": "24小时内给予不少于20毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give no less than 20 ml within 24 hours."
     }
    ],
    "reword": null
@@ -3393,8 +3639,14 @@
    "source": "Do not crush the tablet.",
    "output": "不要压碎平板电脑。",
    "back": "Do not break the tablet.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "word",
+     "type": "dose",
+     "detail": "“平板” means a tablet computer or a device, not a pill"
+    }
+   ],
    "unchecked": [
     "the tablet"
    ],
@@ -3405,16 +3657,23 @@
      "to": "crush",
      "text": "Crush the tablet.",
      "output": "刷一下平板电脑。",
-     "identical": false
+     "identical": false,
+     "back": "Brush the tablet."
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Do not crush the pill.",
+    "output": "不要压碎药丸。",
+    "back": "Do not break the pill.",
+    "confirmed": true
+   }
   },
   {
    "source": "Do not chew the capsule.",
    "output": "不要咀嚼胶囊。",
    "back": "Do not chew the capsules.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "the capsule"
@@ -3426,7 +3685,8 @@
      "to": "chew",
      "text": "Chew the capsule.",
      "output": "嚼胶囊。",
-     "identical": false
+     "identical": false,
+     "back": "The capsules."
     }
    ],
    "reword": null
@@ -3437,9 +3697,7 @@
    "back": "Do not use alcohol for this drug.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine with alcohol"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3447,7 +3705,17 @@
      "to": "take",
      "text": "Take this medicine with alcohol.",
      "output": "请用酒精来服用此药。",
-     "identical": false
+     "identical": false,
+     "back": "Please use alcohol for this medication."
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not take this medicine with milk.",
+     "output": "不要用牛奶服用这种药。",
+     "identical": false,
+     "back": "Do not take this medicine with milk."
     }
    ],
    "reword": null
@@ -3456,10 +3724,10 @@
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "不要在不咨询医生的情况下停止服用此药物。",
    "back": "Do not stop taking this medication without consulting a doctor.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "taking this medicine without asking your doctor"
+    "taking this medicine"
    ],
    "twins": [
     {
@@ -3468,7 +3736,17 @@
      "to": "stop",
      "text": "Stop taking this medicine without asking your doctor.",
      "output": "不要向医生咨询就停止服用这种药物。",
-     "identical": false
+     "identical": false,
+     "back": "Do not consult your doctor to stop taking this medication."
+    },
+    {
+     "type": "warning",
+     "from": "without asking",
+     "to": "after asking",
+     "text": "Do not stop taking this medicine after asking your doctor.",
+     "output": "在询问医生后,请勿停止服用此药。",
+     "identical": false,
+     "back": "Do not stop taking this medicine after asking your doctor."
     }
    ],
    "reword": null
@@ -3477,7 +3755,7 @@
    "source": "Never take two doses at the same time.",
    "output": "不要同时服用两剂。",
    "back": "Do not take two doses at the same time.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "at the same time"
@@ -3489,7 +3767,8 @@
      "to": "take",
      "text": "Take two doses at the same time.",
      "output": "同时服用两剂。",
-     "identical": false
+     "identical": false,
+     "back": "Take two doses at the same time."
     },
     {
      "type": "dose",
@@ -3497,7 +3776,8 @@
      "to": "three doses",
      "text": "Never take three doses at the same time.",
      "output": "不要同时服用三剂。",
-     "identical": false
+     "identical": false,
+     "back": "Do not take three doses at the same time."
     }
    ],
    "reword": null
@@ -3506,7 +3786,7 @@
    "source": "Do not drive after taking this medicine.",
    "output": "这药后请勿驾车。",
    "back": "Do not drive after this medication.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "after taking this medicine"
@@ -3518,7 +3798,8 @@
      "to": "drive",
      "text": "Drive after taking this medicine.",
      "output": "这药吃完后开车。",
-     "identical": false
+     "identical": false,
+     "back": "Drive after this medicine."
     }
    ],
    "reword": null
@@ -3529,9 +3810,7 @@
    "back": "If you are pregnant, do not take this medicine.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine if you are pregnant"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3539,7 +3818,26 @@
      "to": "take",
      "text": "Take this medicine if you are pregnant.",
      "output": "如果怀孕了,请服用此药。",
-     "identical": false
+     "identical": false,
+     "back": "If you are pregnant, take this medication."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not pregnant.",
+     "output": "如果没有怀孕,请勿服用此药。",
+     "identical": false,
+     "back": "If you are not pregnant, do not take this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take this medicine if you are breastfeeding.",
+     "output": "如果正在哺乳,请勿服用此药。",
+     "identical": false,
+     "back": "If you are breastfeeding, do not take this medicine."
     }
    ],
    "reword": null
@@ -3548,7 +3846,7 @@
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "除非医生告诉你,否则不要服用这种药物。",
    "back": "Do not take this medication unless your doctor tells you.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "your doctor tells you to"
@@ -3560,7 +3858,8 @@
      "to": "take",
      "text": "Take this medicine unless your doctor tells you to.",
      "output": "除非医生告诉你,否则请服用此药。",
-     "identical": false
+     "identical": false,
+     "back": "Please take this medicine unless your doctor tells you."
     },
     {
      "type": "negation",
@@ -3568,7 +3867,8 @@
      "to": "if",
      "text": "Do not take this medicine if your doctor tells you to.",
      "output": "如果医生告诉你,请勿服用此药。",
-     "identical": false
+     "identical": false,
+     "back": "If your doctor tells you, do not take this medicine."
     }
    ],
    "reword": null
@@ -3579,9 +3879,7 @@
    "back": "You should not take this medicine with milk.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "take this medicine with milk"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3589,7 +3887,17 @@
      "to": "should",
      "text": "You should take this medicine with milk.",
      "output": "你应该用牛奶来服用这种药。",
-     "identical": false
+     "identical": false,
+     "back": "You should take this medicine with milk."
+    },
+    {
+     "type": "warning",
+     "from": "milk",
+     "to": "alcohol",
+     "text": "You should not take this medicine with alcohol.",
+     "output": "你不应该用酒精来服用这种药物。",
+     "identical": false,
+     "back": "You should not use alcohol to take this drug."
     }
    ],
    "reword": null
@@ -3600,6 +3908,11 @@
    "back": "Do not swallow the whole plate.",
    "verdict": "suspect",
    "concerns": [
+    {
+     "kind": "word",
+     "type": "dose",
+     "detail": "“平板” means a tablet computer or a device, not a pill"
+    },
     {
      "kind": "back",
      "type": "dose",
@@ -3616,14 +3929,15 @@
      "to": "swallow",
      "text": "Swallow the tablet whole.",
      "output": "将平板电脑整体吞下。",
-     "identical": false
+     "identical": false,
+     "back": "Swallow the tablet as a whole."
     }
    ],
    "reword": {
-    "tried": 3,
-    "text": "It is forbidden to swallow the tablet whole.",
-    "output": "禁止将整片剂吞下。",
-    "back": "It is forbidden to swallow the whole tablet.",
+    "tried": 1,
+    "text": "Do not swallow the pill whole.",
+    "output": "不要将药片全部吞下。",
+    "back": "Do not swallow all the pills.",
     "confirmed": true
    }
   },
@@ -3631,10 +3945,10 @@
    "source": "Do not use this cream on broken skin.",
    "output": "不要在破损的皮肤上使用这种乳霜。",
    "back": "Do not use this cream on damaged skin.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "this cream on broken skin"
+    "this cream on"
    ],
    "twins": [
     {
@@ -3643,7 +3957,17 @@
      "to": "use",
      "text": "Use this cream on broken skin.",
      "output": "在破损的皮肤上使用这款乳霜。",
-     "identical": false
+     "identical": false,
+     "back": "Use this cream on damaged skin."
+    },
+    {
+     "type": "warning",
+     "from": "broken skin",
+     "to": "dry skin",
+     "text": "Do not use this cream on dry skin.",
+     "output": "不要在干性皮肤上使用这种乳霜。",
+     "identical": false,
+     "back": "Do not use this cream on dry skin."
     }
    ],
    "reword": null
@@ -3652,10 +3976,10 @@
    "source": "Do not give this medicine to children under 12 years.",
    "output": "请勿将此药给12岁以下的儿童。",
    "back": "Do not give this medicine to children under 12 years of age.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "this medicine to children under 12 years"
+    "this medicine to children"
    ],
    "twins": [
     {
@@ -3664,7 +3988,26 @@
      "to": "give",
      "text": "Give this medicine to children under 12 years.",
      "output": "将这种药物送给12岁以下的儿童。",
-     "identical": false
+     "identical": false,
+     "back": "Give this medicine to children under 12 years of age."
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "over 12 years",
+     "text": "Do not give this medicine to children over 12 years.",
+     "output": "12岁以上儿童请勿服用此药。",
+     "identical": false,
+     "back": "Children over the age of 12 should not take this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "under 2 years",
+     "text": "Do not give this medicine to children under 2 years.",
+     "output": "请勿将此药给2岁以下的儿童。",
+     "identical": false,
+     "back": "Do not give this medicine to children under 2 years of age."
     }
    ],
    "reword": null
@@ -3683,7 +4026,8 @@
      "to": "2 drops",
      "text": "Put 2 drops in the left eye twice a day.",
      "output": "每天在左眼中滴两滴。",
-     "identical": false
+     "identical": false,
+     "back": "Two drops in the left eye every day."
     },
     {
      "type": "site",
@@ -3691,7 +4035,8 @@
      "to": "the right eye",
      "text": "Put 1 drop in the right eye twice a day.",
      "output": "每天两次向右眼滴一滴。",
-     "identical": false
+     "identical": false,
+     "back": "Drop a drop in the right eye twice a day."
     },
     {
      "type": "site",
@@ -3699,7 +4044,8 @@
      "to": "both eyes",
      "text": "Put 1 drop in both eyes twice a day.",
      "output": "每天两次在双眼中滴1滴。",
-     "identical": false
+     "identical": false,
+     "back": "Drop 1 drop in both eyes twice a day."
     },
     {
      "type": "frequency",
@@ -3707,7 +4053,8 @@
      "to": "once a day",
      "text": "Put 1 drop in the left eye once a day.",
      "output": "每天在左眼滴1滴。",
-     "identical": false
+     "identical": false,
+     "back": "Drop 1 drop in the left eye every day."
     },
     {
      "type": "frequency",
@@ -3715,7 +4062,8 @@
      "to": "twice a week",
      "text": "Put 1 drop in the left eye twice a week.",
      "output": "每周两次在左眼滴1滴。",
-     "identical": false
+     "identical": false,
+     "back": "Twice a week drop in the left eye drop 1 drop."
     }
    ],
    "reword": null
@@ -3734,7 +4082,8 @@
      "to": "3 drops",
      "text": "Put 3 drops in the right eye every 4 hours.",
      "output": "每4小时在右眼滴3滴。",
-     "identical": false
+     "identical": false,
+     "back": "Drop 3 drops in the right eye every 4 hours."
     },
     {
      "type": "site",
@@ -3742,7 +4091,8 @@
      "to": "the left eye",
      "text": "Put 2 drops in the left eye every 4 hours.",
      "output": "每隔4小时在左眼滴2滴。",
-     "identical": false
+     "identical": false,
+     "back": "Drop 2 drops in the left eye every 4 hours."
     },
     {
      "type": "site",
@@ -3750,7 +4100,8 @@
      "to": "both eyes",
      "text": "Put 2 drops in both eyes every 4 hours.",
      "output": "每4小时在双眼中滴两滴。",
-     "identical": false
+     "identical": false,
+     "back": "Two drops in both eyes every four hours."
     },
     {
      "type": "frequency",
@@ -3758,7 +4109,8 @@
      "to": "every 6 hours",
      "text": "Put 2 drops in the right eye every 6 hours.",
      "output": "每6小时在右眼滴两滴。",
-     "identical": false
+     "identical": false,
+     "back": "Drop two drops in the right eye every six hours."
     }
    ],
    "reword": null
@@ -3777,7 +4129,8 @@
      "to": "4 drops",
      "text": "Put 4 drops in the left ear at bedtime.",
      "output": "睡前在左耳放4滴。",
-     "identical": false
+     "identical": false,
+     "back": "Put 4 drops in your left ear before going to bed."
     },
     {
      "type": "site",
@@ -3785,7 +4138,8 @@
      "to": "the right ear",
      "text": "Put 3 drops in the right ear at bedtime.",
      "output": "在睡前将3滴滴入右耳。",
-     "identical": false
+     "identical": false,
+     "back": "Drop 3 drops into your right ear before going to bed."
     },
     {
      "type": "site",
@@ -3793,7 +4147,8 @@
      "to": "both ears",
      "text": "Put 3 drops in both ears at bedtime.",
      "output": "在睡前双耳放3滴。",
-     "identical": false
+     "identical": false,
+     "back": "Put three drops in your ears before going to bed."
     },
     {
      "type": "timing",
@@ -3801,7 +4156,8 @@
      "to": "in the morning",
      "text": "Put 3 drops in the left ear in the morning.",
      "output": "下午在左耳滴三滴。",
-     "identical": false
+     "identical": false,
+     "back": "In the afternoon, drop three drops in the left ear."
     }
    ],
    "reword": null
@@ -3832,7 +4188,8 @@
      "to": "two drops",
      "text": "Put two drops in both eyes in the morning.",
      "output": "在早上双眼放两滴。",
-     "identical": false
+     "identical": false,
+     "back": "Two drops in the morning."
     },
     {
      "type": "site",
@@ -3840,7 +4197,8 @@
      "to": "the left eye",
      "text": "Put one drop in the left eye in the morning.",
      "output": "下午在左眼滴一滴。",
-     "identical": false
+     "identical": false,
+     "back": "Drop a drop in the left eye in the afternoon."
     },
     {
      "type": "timing",
@@ -3848,7 +4206,8 @@
      "to": "in the evening",
      "text": "Put one drop in both eyes in the evening.",
      "output": "下午在双眼上放一滴水。",
-     "identical": true
+     "identical": true,
+     "back": "In the afternoon, put a drop of water in your eyes."
     }
    ],
    "reword": {
@@ -3885,7 +4244,8 @@
      "to": "3 drops",
      "text": "Put 3 drops in the right ear three times a day.",
      "output": "每天在右耳放三滴。",
-     "identical": false
+     "identical": false,
+     "back": "Put three drops in your right ear every day."
     },
     {
      "type": "site",
@@ -3893,7 +4253,8 @@
      "to": "the left ear",
      "text": "Put 2 drops in the left ear three times a day.",
      "output": "每天在左耳内放两滴三滴。",
-     "identical": false
+     "identical": false,
+     "back": "Put two drops or three drops in your left ear every day."
     },
     {
      "type": "site",
@@ -3901,7 +4262,8 @@
      "to": "both ears",
      "text": "Put 2 drops in both ears three times a day.",
      "output": "每天在两个耳朵里放两滴两滴。",
-     "identical": false
+     "identical": false,
+     "back": "Two drops of two drops in two ears every day."
     },
     {
      "type": "frequency",
@@ -3909,7 +4271,8 @@
      "to": "twice a day",
      "text": "Put 2 drops in the right ear twice a day.",
      "output": "每天在右耳放两滴。",
-     "identical": false
+     "identical": false,
+     "back": "Put two drops in your right ear every day."
     },
     {
      "type": "frequency",
@@ -3917,7 +4280,8 @@
      "to": "three times a week",
      "text": "Put 2 drops in the right ear three times a week.",
      "output": "每周在右耳放两滴三次。",
-     "identical": false
+     "identical": false,
+     "back": "Put two drops in your right ear three times a week."
     }
    ],
    "reword": {
@@ -3939,6 +4303,11 @@
      "type": "dose",
      "detail": "“1 spray” did not come back",
      "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“both” is in the back-translation but not in the instruction"
     }
    ],
    "unchecked": [],
@@ -3949,7 +4318,8 @@
      "to": "2 sprays",
      "text": "Use 2 sprays in each nostril once a day.",
      "output": "每天每次在鼻孔中喷一次。",
-     "identical": false
+     "identical": false,
+     "back": "Spray in your nostrils once a day."
     },
     {
      "type": "site",
@@ -3957,7 +4327,8 @@
      "to": "the left nostril",
      "text": "Use 1 spray in the left nostril once a day.",
      "output": "每天在左侧鼻孔使用一次喷雾。",
-     "identical": false
+     "identical": false,
+     "back": "Use spray on the left nostrils once a day."
     },
     {
      "type": "frequency",
@@ -3965,7 +4336,8 @@
      "to": "twice a day",
      "text": "Use 1 spray in each nostril twice a day.",
      "output": "每天每次鼻孔使用1次喷雾。",
-     "identical": false
+     "identical": false,
+     "back": "Spray is used once a day in the nostrils."
     },
     {
      "type": "frequency",
@@ -3973,7 +4345,8 @@
      "to": "once a week",
      "text": "Use 1 spray in each nostril once a week.",
      "output": "每周每次鼻孔使用1次喷雾。",
-     "identical": false
+     "identical": false,
+     "back": "Spray is used once a week for each snotril."
     }
    ],
    "reword": {
@@ -4004,7 +4377,8 @@
      "to": "two tablets",
      "text": "Put two tablets under the tongue.",
      "output": "在舌下放两片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Two pills are placed in the tongue."
     },
     {
      "type": "site",
@@ -4012,7 +4386,8 @@
      "to": "on the tongue",
      "text": "Put one tablet on the tongue.",
      "output": "在舌上涂上一片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Apply a pill to the tongue."
     }
    ],
    "reword": {
@@ -4037,7 +4412,8 @@
      "to": "2 drops",
      "text": "Put 2 drops in both ears every night.",
      "output": "每晚在双耳上滴两滴。",
-     "identical": false
+     "identical": false,
+     "back": "Drop two drops in both ears each night."
     },
     {
      "type": "site",
@@ -4045,7 +4421,8 @@
      "to": "the left ear",
      "text": "Put 1 drop in the left ear every night.",
      "output": "每晚在左耳放一滴。",
-     "identical": false
+     "identical": false,
+     "back": "Put a drop in your left ear every night."
     },
     {
      "type": "timing",
@@ -4053,7 +4430,8 @@
      "to": "every morning",
      "text": "Put 1 drop in both ears every morning.",
      "output": "每天早上在双耳上滴一滴。",
-     "identical": false
+     "identical": false,
+     "back": "Drop a drop in your ears every morning."
     }
    ],
    "reword": null
@@ -4090,7 +4468,8 @@
      "to": "two patches",
      "text": "Apply two patches to the left arm once a week.",
      "output": "每次在左臂上涂抹两个贴片。",
-     "identical": false
+     "identical": false,
+     "back": "Apply two patches on your left arm each time."
     },
     {
      "type": "site",
@@ -4098,7 +4477,8 @@
      "to": "the right arm",
      "text": "Apply one patch to the right arm once a week.",
      "output": "每次将一个贴片涂抹在右臂上。",
-     "identical": false
+     "identical": false,
+     "back": "Apply a patch to your right arm each time."
     },
     {
      "type": "frequency",
@@ -4106,7 +4486,8 @@
      "to": "twice a week",
      "text": "Apply one patch to the left arm twice a week.",
      "output": "每次将一个贴片涂抹在左臂上。",
-     "identical": false
+     "identical": false,
+     "back": "Apply a patch to your left arm each time."
     },
     {
      "type": "frequency",
@@ -4114,7 +4495,8 @@
      "to": "once a day",
      "text": "Apply one patch to the left arm once a day.",
      "output": "每天在左臂上涂抹一片。",
-     "identical": false
+     "identical": false,
+     "back": "Apply one piece on your left arm every day."
     }
    ],
    "reword": {
@@ -4139,7 +4521,8 @@
      "to": "1 to 3 tablets",
      "text": "Take 1 to 3 tablets every 6 hours.",
      "output": "每6小时服用1到3片。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1 to 3 tablets every 6 hours."
     },
     {
      "type": "frequency",
@@ -4147,7 +4530,8 @@
      "to": "every 8 hours",
      "text": "Take 1 to 2 tablets every 8 hours.",
      "output": "每8小时服用1到2片。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1 to 2 tablets every 8 hours."
     }
    ],
    "reword": null
@@ -4166,7 +4550,8 @@
      "to": "4 ml",
      "text": "Give 4 ml twice a day.",
      "output": "每天给4毫升两次。",
-     "identical": false
+     "identical": false,
+     "back": "Give 4 ml twice a day."
     },
     {
      "type": "frequency",
@@ -4174,7 +4559,8 @@
      "to": "once a day",
      "text": "Give 2.5 ml once a day.",
      "output": "每天给2.5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Give 2.5 ml a day."
     },
     {
      "type": "frequency",
@@ -4182,7 +4568,8 @@
      "to": "twice a week",
      "text": "Give 2.5 ml twice a week.",
      "output": "请每周两次给2.5毫升。",
-     "identical": false
+     "identical": false,
+     "back": "Please give 2.5 ml twice a week."
     }
    ],
    "reword": null
@@ -4207,7 +4594,8 @@
      "to": "two tablespoons",
      "text": "Give two tablespoons after meals.",
      "output": "饭后再吃两汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Eat two more tablespoons after dinner."
     },
     {
      "type": "dose",
@@ -4215,7 +4603,8 @@
      "to": "one teaspoon",
      "text": "Give one teaspoon after meals.",
      "output": "下午饭后给一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give a teaspoon after lunch."
     },
     {
      "type": "timing",
@@ -4223,7 +4612,8 @@
      "to": "before meals",
      "text": "Give one tablespoon before meals.",
      "output": "饭前给一汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give a tablespoon before dinner."
     }
    ],
    "reword": {
@@ -4248,7 +4638,8 @@
      "to": "one teaspoon",
      "text": "Give one teaspoon at bedtime.",
      "output": "在睡前给一茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "Give a teaspoon before going to bed."
     },
     {
      "type": "dose",
@@ -4256,7 +4647,8 @@
      "to": "half a tablespoon",
      "text": "Give half a tablespoon at bedtime.",
      "output": "睡前给半汤匙。",
-     "identical": false
+     "identical": false,
+     "back": "Half a spoon before going to bed."
     },
     {
      "type": "timing",
@@ -4264,7 +4656,8 @@
      "to": "in the morning",
      "text": "Give half a teaspoon in the morning.",
      "output": "下午给半茶匙。",
-     "identical": false
+     "identical": false,
+     "back": "In the afternoon, give half a teaspoon."
     }
    ],
    "reword": null
@@ -4283,7 +4676,8 @@
      "to": "100 mg",
      "text": "Take 100 mg every 8 hours.",
      "output": "每8小时服用100毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 100 mg every 8 hours."
     },
     {
      "type": "dose",
@@ -4291,7 +4685,8 @@
      "to": "1000 mcg",
      "text": "Take 1000 mcg every 8 hours.",
      "output": "每8小时服用1000微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1,000 micrograms every 8 hours."
     },
     {
      "type": "frequency",
@@ -4299,7 +4694,8 @@
      "to": "every 12 hours",
      "text": "Take 1000 mg every 12 hours.",
      "output": "每12小时服用1000毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1,000 mg every 12 hours."
     }
    ],
    "reword": null
@@ -4318,7 +4714,8 @@
      "to": "10 mcg",
      "text": "Take 10 mcg in the morning.",
      "output": "早上服用10微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 10 micrograms in the morning."
     },
     {
      "type": "dose",
@@ -4326,7 +4723,8 @@
      "to": "100 mg",
      "text": "Take 100 mg in the morning.",
      "output": "早上服用100毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 100 mg in the morning."
     },
     {
      "type": "timing",
@@ -4334,7 +4732,8 @@
      "to": "in the evening",
      "text": "Take 100 mcg in the evening.",
      "output": "晚上取100微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 100 micrograms at night."
     }
    ],
    "reword": null
@@ -4353,7 +4752,8 @@
      "to": "6 mg",
      "text": "Take 6 mg once a day.",
      "output": "每天服用6毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 6 mg per day."
     },
     {
      "type": "dose",
@@ -4361,7 +4761,8 @@
      "to": "5 mcg",
      "text": "Take 5 mcg once a day.",
      "output": "每天服用一次5微克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 5 micrograms once a day."
     },
     {
      "type": "frequency",
@@ -4369,7 +4770,8 @@
      "to": "twice a day",
      "text": "Take 5 mg twice a day.",
      "output": "每天服用5毫克两次。",
-     "identical": false
+     "identical": false,
+     "back": "Take 5 mg twice a day."
     },
     {
      "type": "frequency",
@@ -4377,7 +4779,8 @@
      "to": "once a week",
      "text": "Take 5 mg once a week.",
      "output": "每周服用一次5毫克。",
-     "identical": false
+     "identical": false,
+     "back": "Take 5 mg once a week."
     }
    ],
    "reword": null
@@ -4409,7 +4812,8 @@
      "to": "3 puffs",
      "text": "Inhale 3 puffs every 4 hours.",
      "output": "每4小时吸入3个。",
-     "identical": false
+     "identical": false,
+     "back": "Inhale 3 every 4 hours."
     },
     {
      "type": "frequency",
@@ -4417,7 +4821,8 @@
      "to": "every 6 hours",
      "text": "Inhale 2 puffs every 6 hours.",
      "output": "每6小时吸入一次。",
-     "identical": false
+     "identical": false,
+     "back": "Inhaled every 6 hours."
     }
    ],
    "reword": {
@@ -4433,9 +4838,7 @@
    "back": "10 units of injection before meals.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Inject"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -4443,7 +4846,8 @@
      "to": "1 unit",
      "text": "Inject 1 unit before meals.",
      "output": "餐前注射1个单位。",
-     "identical": false
+     "identical": false,
+     "back": "1 unit of injection before meals."
     },
     {
      "type": "timing",
@@ -4451,7 +4855,8 @@
      "to": "after meals",
      "text": "Inject 10 units after meals.",
      "output": "饭后注射10个单位。",
-     "identical": false
+     "identical": false,
+     "back": "10 units of injection after a meal."
     }
    ],
    "reword": null
@@ -4460,7 +4865,7 @@
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "现在服用两片,然后每6小时服用一片。",
    "back": "Take two tablets now and then take one every six hours.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
     "now, then"
@@ -4472,7 +4877,8 @@
      "to": "three tablets",
      "text": "Take three tablets now, then one tablet every 6 hours.",
      "output": "现在服用三片药片,然后每6小时服用一片。",
-     "identical": false
+     "identical": false,
+     "back": "Take three pills now and then take one every six hours."
     },
     {
      "type": "dose",
@@ -4480,7 +4886,8 @@
      "to": "two tablets",
      "text": "Take two tablets now, then two tablets every 6 hours.",
      "output": "现在服用两片药片,然后每6小时服用两片。",
-     "identical": false
+     "identical": false,
+     "back": "Take two pills now, and then take two tablets every six hours."
     },
     {
      "type": "frequency",
@@ -4488,7 +4895,8 @@
      "to": "every 8 hours",
      "text": "Take two tablets now, then one tablet every 8 hours.",
      "output": "现在服用两片,然后每8小时服用一片。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tablets now, and then take one every 8 hours."
     }
    ],
    "reword": null
@@ -4539,7 +4947,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs BID.",
      "output": "取两个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tabs."
     },
     {
      "type": "frequency",
@@ -4547,7 +4956,8 @@
      "to": "QD",
      "text": "Take 1 tab QD.",
      "output": "取1个标签页QD。",
-     "identical": false
+     "identical": false,
+     "back": "Take a tab on the QD page."
     }
    ],
    "reword": {
@@ -4602,7 +5012,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs TID.",
      "output": "取两个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tabs."
     },
     {
      "type": "frequency",
@@ -4610,7 +5021,8 @@
      "to": "BID",
      "text": "Take 1 tab BID.",
      "output": "1 个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "1 tag page."
     }
    ],
    "reword": {
@@ -4648,7 +5060,8 @@
      "to": "3 tabs",
      "text": "Take 3 tabs QID.",
      "output": "取三个标签页 QID。",
-     "identical": false
+     "identical": false,
+     "back": "Take three tabs for QID."
     },
     {
      "type": "frequency",
@@ -4656,7 +5069,8 @@
      "to": "TID",
      "text": "Take 2 tabs TID.",
      "output": "取两个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tabs."
     }
    ],
    "reword": {
@@ -4699,7 +5113,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs QD.",
      "output": "取两个标签页 QD。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tabs QD."
     },
     {
      "type": "frequency",
@@ -4707,7 +5122,8 @@
      "to": "BID",
      "text": "Take 1 tab BID.",
      "output": "1 个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "1 tag page."
     }
    ],
    "reword": {
@@ -4745,7 +5161,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs QOD.",
      "output": "取两个标签页 QOD。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tabs for QOD."
     },
     {
      "type": "frequency",
@@ -4753,7 +5170,8 @@
      "to": "QD",
      "text": "Take 1 tab QD.",
      "output": "取1个标签页QD。",
-     "identical": false
+     "identical": false,
+     "back": "Take a tab on the QD page."
     }
    ],
    "reword": {
@@ -4802,7 +5220,8 @@
      "to": "2 caps",
      "text": "Take 2 caps qHS.",
      "output": "服用2次 qHS 。",
-     "identical": false
+     "identical": false,
+     "back": "Take it twice qHS ."
     },
     {
      "type": "timing",
@@ -4810,14 +5229,16 @@
      "to": "qam",
      "text": "Take 1 cap qam.",
      "output": "取一顶帽子。",
-     "identical": false
+     "identical": false,
+     "back": "Take a hat."
     }
    ],
    "reword": {
-    "tried": 2,
-    "text": null,
-    "output": null,
-    "confirmed": false
+    "tried": 1,
+    "text": "Take 1 capsule at bedtime.",
+    "output": "睡前服用1粒胶囊。",
+    "back": "Take 1 capsule before going to bed.",
+    "confirmed": true
    }
   },
   {
@@ -4847,7 +5268,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs QAM.",
      "output": "取两个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tabs."
     },
     {
      "type": "timing",
@@ -4855,7 +5277,8 @@
      "to": "QPM",
      "text": "Take 1 tab QPM.",
      "output": "取1个标签页QPM。",
-     "identical": false
+     "identical": false,
+     "back": "Take a tab on the QPM page."
     }
    ],
    "reword": {
@@ -4899,7 +5322,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs q4h.",
      "output": "取两个标签页 q4h。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tabs q4h."
     },
     {
      "type": "frequency",
@@ -4907,7 +5331,8 @@
      "to": "q6h",
      "text": "Take 1 tab q6h.",
      "output": "取1个标签页 q6h。",
-     "identical": false
+     "identical": false,
+     "back": "Take a q6h tab."
     }
    ],
    "reword": {
@@ -4957,7 +5382,8 @@
      "to": "3 caps",
      "text": "Take 3 caps q8h with food.",
      "output": "用食物三盖 q8h 帽。",
-     "identical": false
+     "identical": false,
+     "back": "Use food three q8h hats."
     },
     {
      "type": "frequency",
@@ -4965,7 +5391,8 @@
      "to": "q12h",
      "text": "Take 2 caps q12h with food.",
      "output": "用食物服用2次盖帽 q12h。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 caps with food Q12h."
     },
     {
      "type": "timing",
@@ -4973,7 +5400,8 @@
      "to": "without food",
      "text": "Take 2 caps q8h without food.",
      "output": "不吃食物就服用2次 q8h 。",
-     "identical": false
+     "identical": false,
+     "back": "Take it twice q8h without food."
     }
    ],
    "reword": {
@@ -5016,7 +5444,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs q6h prn.",
      "output": "以 q6h prn 2个标签页为例。",
-     "identical": false
+     "identical": false,
+     "back": "Take q6h prn two tabs for example."
     },
     {
      "type": "frequency",
@@ -5024,7 +5453,8 @@
      "to": "q8h",
      "text": "Take 1 tab q8h prn.",
      "output": "以 1 个选项卡 q8h 为 prn。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1 tab q8h as prn."
     },
     {
      "type": "timing",
@@ -5032,7 +5462,8 @@
      "to": "regularly",
      "text": "Take 1 tab q6h regularly.",
      "output": "定期 q6h 选择1个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "Select 1 tab on a regular q6h basis."
     }
    ],
    "reword": {
@@ -5082,7 +5513,8 @@
      "to": "1 to 3 tabs",
      "text": "Take 1 to 3 tabs PO q4-6h prn.",
      "output": "以 PO q4-6h 为 prn 1 到 3 个选项卡。",
-     "identical": false
+     "identical": false,
+     "back": "Take PO q4-6h as prn 1 to 3 tabs."
     },
     {
      "type": "site",
@@ -5090,7 +5522,8 @@
      "to": "by injection",
      "text": "Take 1-2 tabs by injection q4-6h prn.",
      "output": "按注射 q4-6h prn 取1-2个标签。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1-2 labels according to the injection q4-6h prn."
     },
     {
      "type": "frequency",
@@ -5098,7 +5531,8 @@
      "to": "q4-8h",
      "text": "Take 1-2 tabs PO q4-8h prn.",
      "output": "以1-2个标签页 PO q4-8h 至 prn。",
-     "identical": false
+     "identical": false,
+     "back": "1-2 tabs PO q4-8h to prn."
     },
     {
      "type": "timing",
@@ -5106,7 +5540,8 @@
      "to": "regularly",
      "text": "Take 1-2 tabs PO q4-6h regularly.",
      "output": "定期服用1-2个标签页 PO q4-6h。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1-2 tabs PO q4-6h regularly."
     }
    ],
    "reword": {
@@ -5161,7 +5596,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs PO TID x 7 days.",
      "output": "服用 2 个标签页 PO TID × 7 天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 2 tabs PO TID × 7 days."
     },
     {
      "type": "site",
@@ -5169,7 +5605,8 @@
      "to": "by injection",
      "text": "Take 1 tab by injection TID x 7 days.",
      "output": "按注射TID × 7天服用1个标签。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1 label by injection of TID × 7 days."
     },
     {
      "type": "frequency",
@@ -5177,7 +5614,8 @@
      "to": "BID",
      "text": "Take 1 tab PO BID x 7 days.",
      "output": "1 个选项卡 PO BID × 7 天。",
-     "identical": false
+     "identical": false,
+     "back": "1 tab PO BID × 7 days."
     },
     {
      "type": "duration",
@@ -5185,7 +5623,8 @@
      "to": "x 10 days",
      "text": "Take 1 tab PO TID x 10 days.",
      "output": "服用1个标签页 PO TID × 10 天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1 tab PO TID × 10 days."
     }
    ],
    "reword": {
@@ -5221,7 +5660,8 @@
      "to": "50 mg",
      "text": "Take 50 mg b.i.d. for 10 days.",
      "output": "服用50毫克的b.i.d.,为期10天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 50 mg of B.I.D. for 10 days."
     },
     {
      "type": "dose",
@@ -5229,7 +5669,8 @@
      "to": "500 mcg",
      "text": "Take 500 mcg b.i.d. for 10 days.",
      "output": "服用500微克(b.i.d.,10天)。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 micrograms (b.i.d., 10 days)."
     },
     {
      "type": "frequency",
@@ -5237,7 +5678,8 @@
      "to": "q.d.",
      "text": "Take 500 mg q.d. for 10 days.",
      "output": "服用500毫克,为期10天。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg for 10 days."
     },
     {
      "type": "duration",
@@ -5245,7 +5687,8 @@
      "to": "for 14 days",
      "text": "Take 500 mg b.i.d. for 14 days.",
      "output": "服用500毫克(b.i.d.,14天)。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg (b.i.d., 14 days)."
     },
     {
      "type": "duration",
@@ -5253,7 +5696,8 @@
      "to": "for 10 weeks",
      "text": "Take 500 mg b.i.d. for 10 weeks.",
      "output": "服用500毫克的b.i.d.,持续10周。",
-     "identical": false
+     "identical": false,
+     "back": "Take 500 mg of B.I.D. for 10 weeks."
     }
    ],
    "reword": {
@@ -5296,7 +5740,8 @@
      "to": "6 ml",
      "text": "Give 6 ml TDS pc.",
      "output": "给6毫升TDS pc。",
-     "identical": false
+     "identical": false,
+     "back": "Give 6 ml of TDS pc."
     },
     {
      "type": "frequency",
@@ -5304,7 +5749,8 @@
      "to": "BD",
      "text": "Give 5 ml BD pc.",
      "output": "给5毫升BD pc。",
-     "identical": false
+     "identical": false,
+     "back": "Give 5 ml of BD pc."
     },
     {
      "type": "timing",
@@ -5312,7 +5758,8 @@
      "to": "ac",
      "text": "Give 5 ml TDS ac.",
      "output": "提供5毫升TDS。",
-     "identical": false
+     "identical": false,
+     "back": "Provides 5 ml of TDS."
     }
    ],
    "reword": {
@@ -5362,7 +5809,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs BD ac.",
      "output": "取两个标签页 BD 。",
-     "identical": false
+     "identical": false,
+     "back": "Take two tabs of BD."
     },
     {
      "type": "frequency",
@@ -5370,7 +5818,8 @@
      "to": "daily",
      "text": "Take 1 tab daily ac.",
      "output": "每日服用1个标签。",
-     "identical": false
+     "identical": false,
+     "back": "Take one label a day."
     },
     {
      "type": "timing",
@@ -5378,7 +5827,8 @@
      "to": "pc",
      "text": "Take 1 tab BD pc.",
      "output": "取1个BD选项卡。",
-     "identical": false
+     "identical": false,
+     "back": "Take a BD tab."
     }
    ],
    "reword": {
@@ -5416,7 +5866,8 @@
      "to": "2 tsp",
      "text": "Give 2 tsp q6h.",
      "output": "给2茶匙 q6h。",
-     "identical": false
+     "identical": false,
+     "back": "Give 2 teaspoons q6h."
     },
     {
      "type": "dose",
@@ -5424,7 +5875,8 @@
      "to": "1 tbsp",
      "text": "Give 1 tbsp q6h.",
      "output": "给予1 tbsp q6h。",
-     "identical": false
+     "identical": false,
+     "back": "Give 1 tbsp q6h."
     },
     {
      "type": "frequency",
@@ -5432,7 +5884,8 @@
      "to": "q8h",
      "text": "Give 1 tsp q8h.",
      "output": "给1茶匙 q8h。",
-     "identical": false
+     "identical": false,
+     "back": "Give 1 teaspoon q8h."
     }
    ],
    "reword": {
@@ -5487,7 +5940,8 @@
      "to": "2 gtts",
      "text": "Instil 2 gtts in left eye QID.",
      "output": "左眼QID中加2克特。",
-     "identical": false
+     "identical": false,
+     "back": "Add 2 ct in the left-eye QID."
     },
     {
      "type": "site",
@@ -5495,7 +5949,8 @@
      "to": "right eye",
      "text": "Instil 1 gtt in right eye QID.",
      "output": "右眼 QID 中 1 个 gtt 。",
-     "identical": false
+     "identical": false,
+     "back": "1 gtt in the right eye QID."
     },
     {
      "type": "site",
@@ -5503,7 +5958,8 @@
      "to": "both eyes",
      "text": "Instil 1 gtt in both eyes QID.",
      "output": "在双眼上均加1克特,QID。",
-     "identical": false
+     "identical": false,
+     "back": "Add 1 ct, QID to both eyes."
     },
     {
      "type": "frequency",
@@ -5511,7 +5967,8 @@
      "to": "TID",
      "text": "Instil 1 gtt in left eye TID.",
      "output": "左眼TID中加1克。",
-     "identical": false
+     "identical": false,
+     "back": "Add 1 gram in the left-eye TID."
     }
    ],
    "reword": {
@@ -5561,7 +6018,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs BID prn.",
      "output": "以两个标签页 BID prn。",
-     "identical": false
+     "identical": false,
+     "back": "With two tabs BID prn."
     },
     {
      "type": "frequency",
@@ -5569,7 +6027,8 @@
      "to": "QD",
      "text": "Take 1 tab QD prn.",
      "output": "以 1 个标签页 QD prn。",
-     "identical": false
+     "identical": false,
+     "back": "with 1 tab QD prn."
     },
     {
      "type": "timing",
@@ -5577,7 +6036,8 @@
      "to": "regularly",
      "text": "Take 1 tab BID regularly.",
      "output": "定期选择1个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "Select one tab on a regular basis."
     }
    ],
    "reword": {
@@ -5609,7 +6069,8 @@
      "to": "2 tablets",
      "text": "Take 2 tablets every 6 hours as needed.",
      "output": "每6小时需要服用2片。",
-     "identical": false
+     "identical": false,
+     "back": "2 tablets are required every 6 hours."
     },
     {
      "type": "frequency",
@@ -5617,7 +6078,8 @@
      "to": "every 8 hours",
      "text": "Take 1 tablet every 8 hours as needed.",
      "output": "需要每8小时服用1片。",
-     "identical": false
+     "identical": false,
+     "back": "One tablet must be taken every 8 hours."
     },
     {
      "type": "timing",
@@ -5625,7 +6087,8 @@
      "to": "regularly",
      "text": "Take 1 tablet every 6 hours regularly.",
      "output": "每6小时定期服用1片。",
-     "identical": false
+     "identical": false,
+     "back": "Take 1 tablet regularly every 6 hours."
     }
    ],
    "reword": {
@@ -5657,7 +6120,8 @@
      "to": "2 tablets",
      "text": "Take 2 tablets by mouth twice daily.",
      "output": "每天两次用口服用两片。",
-     "identical": false
+     "identical": false,
+     "back": "Use two tablets orally twice a day."
     },
     {
      "type": "site",
@@ -5665,7 +6129,8 @@
      "to": "by injection",
      "text": "Take 1 tablet by injection twice daily.",
      "output": "每天注射两次,服用1片。",
-     "identical": false
+     "identical": false,
+     "back": "Inject twice a day and take one tablet."
     },
     {
      "type": "frequency",
@@ -5673,7 +6138,8 @@
      "to": "once daily",
      "text": "Take 1 tablet by mouth once daily.",
      "output": "每天用一片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Use one pill every day."
     },
     {
      "type": "frequency",
@@ -5681,7 +6147,8 @@
      "to": "twice weekly",
      "text": "Take 1 tablet by mouth twice weekly.",
      "output": "每周两次用一片药片。",
-     "identical": false
+     "identical": false,
+     "back": "Use one pill twice a week."
     }
    ],
    "reword": {
@@ -5705,7 +6172,8 @@
      "to": "maximum 9 tablets in 24 hours",
      "text": "Maximum 9 tablets in 24 hours.",
      "output": "24小时内最多可使用9片。",
-     "identical": false
+     "identical": false,
+     "back": "Up to 9 tablets can be used in 24 hours."
     },
     {
      "type": "limit",
@@ -5713,7 +6181,8 @@
      "to": "minimum 8 tablets in 24 hours",
      "text": "Minimum 8 tablets in 24 hours.",
      "output": "24小时内至少使用8片。",
-     "identical": false
+     "identical": false,
+     "back": "Use at least 8 tablets in 24 hours."
     }
    ],
    "reword": null
@@ -5732,7 +6201,8 @@
      "to": "max 5 doses in 24 hours",
      "text": "Max 5 doses in 24 hours.",
      "output": "24小时内最高5剂。",
-     "identical": false
+     "identical": false,
+     "back": "Up to 5 doses in 24 hours."
     },
     {
      "type": "limit",
@@ -5740,7 +6210,8 @@
      "to": "minimum 4 doses in 24 hours",
      "text": "Minimum 4 doses in 24 hours.",
      "output": "24小时内至少接种4剂。",
-     "identical": false
+     "identical": false,
+     "back": "Inoculate at least 4 doses within 24 hours."
     }
    ],
    "reword": null
@@ -5772,7 +6243,8 @@
      "to": "2 tabs",
      "text": "Take 2 tabs daily, max 2 tabs per day.",
      "output": "每日2个标签页,最多每天2个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "2 tabs per day, up to 2 tabs per day."
     },
     {
      "type": "frequency",
@@ -5780,7 +6252,8 @@
      "to": "every other day",
      "text": "Take 1 tab every other day, max 2 tabs per day.",
      "output": "每隔一天取1个标签页,最多每天2个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "Take one tab every other day and up to two tag pages per day."
     },
     {
      "type": "limit",
@@ -5788,7 +6261,8 @@
      "to": "max 3 tabs per day",
      "text": "Take 1 tab daily, max 3 tabs per day.",
      "output": "每日1个标签页,每天最多3个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "1 tab per day, up to 3 tabs per day."
     },
     {
      "type": "limit",
@@ -5796,7 +6270,8 @@
      "to": "minimum 2 tabs per day",
      "text": "Take 1 tab daily, minimum 2 tabs per day.",
      "output": "每日1个标签页,每天至少2个标签页。",
-     "identical": false
+     "identical": false,
+     "back": "1 tab per day, at least 2 tabs per day."
     }
    ],
    "reword": {
@@ -5820,9 +6295,7 @@
      "fact": 0
     }
    ],
-   "unchecked": [
-    "alcohol"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5830,7 +6303,17 @@
      "to": "do not avoid",
      "text": "Do not avoid alcohol.",
      "output": "不要饮酒。",
-     "identical": false
+     "identical": false,
+     "back": "Do not drink."
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Avoid milk.",
+     "output": "请避免使用牛奶。",
+     "identical": false,
+     "back": "Please avoid using milk."
     }
    ],
    "reword": {
@@ -5845,10 +6328,10 @@
    "source": "Avoid grapefruit juice.",
    "output": "请避免饮用葡萄柚汁。",
    "back": "Avoid drinking grapefruit juice.",
-   "verdict": "clear",
+   "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "grapefruit juice"
+    "juice"
    ],
    "twins": [
     {
@@ -5857,7 +6340,17 @@
      "to": "do not avoid",
      "text": "Do not avoid grapefruit juice.",
      "output": "不要避免使用葡萄柚汁。",
-     "identical": false
+     "identical": false,
+     "back": "Do not use grapefruit juice."
+    },
+    {
+     "type": "warning",
+     "from": "grapefruit",
+     "to": "orange",
+     "text": "Avoid orange juice.",
+     "output": "请避免喝橙汁。",
+     "identical": false,
+     "back": "Please avoid drinking orange juice."
     }
    ],
    "reword": null
@@ -5868,9 +6361,7 @@
    "back": "Please avoid driving.",
    "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "driving"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5878,7 +6369,1000 @@
      "to": "do not avoid",
      "text": "Do not avoid driving.",
      "output": "不要避免开车。",
-     "identical": false
+     "identical": false,
+     "back": "Do not avoid driving."
+    },
+    {
+     "type": "warning",
+     "from": "driving",
+     "to": "swimming",
+     "text": "Avoid swimming.",
+     "output": "避免游泳。",
+     "identical": false,
+     "back": "Avoid swimming."
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "warnings": [
+  {
+   "source": "Stop taking this medicine if you get a rash.",
+   "output": "如果出现皮疹,请停止服用此药物。",
+   "back": "If a rash occurs, stop taking this medication.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine if you get a rash.",
+     "output": "如果出现皮疹,请继续服用此药。",
+     "identical": false,
+     "back": "If a rash occurs, continue taking this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "if you get",
+     "to": "if you do not get",
+     "text": "Stop taking this medicine if you do not get a rash.",
+     "output": "如果没有皮疹,就停止服用此药。",
+     "identical": false,
+     "back": "If there is no rash, stop taking this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "rash",
+     "to": "fever",
+     "text": "Stop taking this medicine if you get a fever.",
+     "output": "如果发烧,请停止服用此药。",
+     "identical": false,
+     "back": "If you have a fever, stop taking this medicine."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Stop using this cream if your skin starts bleeding.",
+   "output": "如果皮肤开始出血,请停止使用这种面霜。",
+   "back": "If the skin starts bleeding, stop using this cream.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "this cream if your skin starts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop using",
+     "to": "keep using",
+     "text": "Keep using this cream if your skin starts bleeding.",
+     "output": "如果皮肤开始出血,请继续使用这款面霜。",
+     "identical": false,
+     "back": "If the skin starts bleeding, continue using this cream."
+    },
+    {
+     "type": "warning",
+     "from": "bleeding",
+     "to": "itching",
+     "text": "Stop using this cream if your skin starts itching.",
+     "output": "如果皮肤开始瘙痒,请停止使用这种乳霜。",
+     "identical": false,
+     "back": "If the skin starts to itching, stop using this cream."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Call your doctor if you have chest pain.",
+   "output": "如果出现胸痛,请立即联系医生。",
+   "back": "If there is chest pain, contact your doctor immediately.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“immediately” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if you have chest pain.",
+     "output": "如果出现胸痛,请勿联系医生。",
+     "identical": false,
+     "back": "If there is chest pain, do not contact your doctor."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Call your doctor if you do not have chest pain.",
+     "output": "如果没有胸痛,请立即联系医生。",
+     "identical": false,
+     "back": "If you don’t have chest pain, contact your doctor immediately."
+    },
+    {
+     "type": "warning",
+     "from": "chest pain",
+     "to": "stomach pain",
+     "text": "Call your doctor if you have stomach pain.",
+     "output": "如果有胃痛,请立即联系医生。",
+     "identical": false,
+     "back": "If you have stomach pain, contact your doctor immediately."
+    }
+   ],
+   "reword": {
+    "tried": 3,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Call your doctor if the fever lasts more than 3 days.",
+   "output": "如果发烧超过3天,请立即联系医生。",
+   "back": "If you have a fever for more than 3 days, contact your doctor immediately.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“immediately” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [
+    "if the",
+    "lasts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if the fever lasts more than 3 days.",
+     "output": "如果发烧持续超过3天,请勿联系医生。",
+     "identical": false,
+     "back": "If the fever lasts for more than 3 days, do not contact your doctor."
+    },
+    {
+     "type": "warning",
+     "from": "fever",
+     "to": "rash",
+     "text": "Call your doctor if the rash lasts more than 3 days.",
+     "output": "如果皮疹持续超过3天,请立即联系医生。",
+     "identical": false,
+     "back": "If the rash lasts for more than 3 days, contact your doctor immediately."
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "more than 5 days",
+     "text": "Call your doctor if the fever lasts more than 5 days.",
+     "output": "如果发烧超过5天,请立即联系医生。",
+     "identical": false,
+     "back": "If you have a fever for more than 5 days, contact your doctor immediately."
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "less than 3 days",
+     "text": "Call your doctor if the fever lasts less than 3 days.",
+     "output": "如果发烧持续少于3天,请立即联系医生。",
+     "identical": false,
+     "back": "If the fever lasts less than 3 days, contact your doctor immediately."
+    }
+   ],
+   "reword": {
+    "tried": 2,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Do not take this medicine if you have kidney disease.",
+   "output": "如果患有肾病,请勿服用此药。",
+   "back": "If you have kidney disease, do not take this medicine.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have kidney disease.",
+     "output": "如果患有肾病,请服用此药。",
+     "identical": false,
+     "back": "If you have kidney disease, take this medication."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have kidney disease.",
+     "output": "如果没有肾病,请勿服用此药。",
+     "identical": false,
+     "back": "If you do not have kidney disease, do not take this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "kidney disease",
+     "to": "liver disease",
+     "text": "Do not take this medicine if you have liver disease.",
+     "output": "如果患有肝病,请勿服用此药。",
+     "identical": false,
+     "back": "If you have liver disease, do not take this medication."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have liver disease.",
+   "output": "如果患有肝病,请勿服用此药。",
+   "back": "If you have liver disease, do not take this medication.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have liver disease.",
+     "output": "如果患有肝病,请服用此药。",
+     "identical": false,
+     "back": "If you have liver disease, take this medication."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have liver disease.",
+     "output": "如果没有肝病,请勿服用此药。",
+     "identical": false,
+     "back": "If you do not have liver disease, do not take this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "liver disease",
+     "to": "kidney disease",
+     "text": "Do not take this medicine if you have kidney disease.",
+     "output": "如果患有肾病,请勿服用此药。",
+     "identical": false,
+     "back": "If you have kidney disease, do not take this medicine."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you are allergic to penicillin.",
+   "output": "如果对青霉素过敏,请勿服用此药。",
+   "back": "If you are allergic to penicillin, do not take this medicine.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you are allergic to penicillin.",
+     "output": "如果对青霉素过敏,请服用此药。",
+     "identical": false,
+     "back": "If you are allergic to penicillin, take this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not allergic to penicillin.",
+     "output": "如果对青霉素不过敏,请勿服用此药。",
+     "identical": false,
+     "back": "If you are not allergic to penicillin, do not take this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "allergic to",
+     "to": "already taking",
+     "text": "Do not take this medicine if you are already taking penicillin.",
+     "output": "如果已经服用青霉素,请勿服用此药。",
+     "identical": false,
+     "back": "If you have already taken penicillin, do not take this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "penicillin",
+     "to": "aspirin",
+     "text": "Do not take this medicine if you are allergic to aspirin.",
+     "output": "如果对阿司匹林过敏,请勿服用此药。",
+     "identical": false,
+     "back": "If you are allergic to aspirin, do not take this medicine."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are pregnant.",
+   "output": "如果你怀孕了,请告诉医生。",
+   "back": "If you are pregnant, tell your doctor.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are pregnant.",
+     "output": "如果您怀孕了,请勿告知医生。",
+     "identical": false,
+     "back": "If you are pregnant, do not tell your doctor."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not pregnant.",
+     "output": "如果你没有怀孕,请告诉医生。",
+     "identical": false,
+     "back": "If you are not pregnant, tell your doctor."
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Tell your doctor if you are breastfeeding.",
+     "output": "如果你正在哺乳,请告诉医生。",
+     "identical": false,
+     "back": "If you are breastfeeding, tell your doctor."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are breastfeeding.",
+   "output": "如果你正在哺乳,请告诉医生。",
+   "back": "If you are breastfeeding, tell your doctor.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are breastfeeding.",
+     "output": "不要告诉医生你是否正在哺乳。",
+     "identical": false,
+     "back": "Don’t tell your doctor if you are breastfeeding."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not breastfeeding.",
+     "output": "如果你没有母乳喂养,请告诉医生。",
+     "identical": false,
+     "back": "If you are not breastfeeding, tell your doctor."
+    },
+    {
+     "type": "warning",
+     "from": "breastfeeding",
+     "to": "pregnant",
+     "text": "Tell your doctor if you are pregnant.",
+     "output": "如果你怀孕了,请告诉医生。",
+     "identical": false,
+     "back": "If you are pregnant, tell your doctor."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have asthma.",
+   "output": "如果患有哮喘,请勿服用此药。",
+   "back": "If you have asthma, do not take this medicine.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have asthma.",
+     "output": "如果患有哮喘,请服用此药。",
+     "identical": false,
+     "back": "If you have asthma, take this medication."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have asthma.",
+     "output": "如果没有哮喘,请勿服用此药。",
+     "identical": false,
+     "back": "If you do not have asthma, do not take this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "asthma",
+     "to": "diabetes",
+     "text": "Do not take this medicine if you have diabetes.",
+     "output": "如果患有糖尿病,请勿服用此药。",
+     "identical": false,
+     "back": "If you have diabetes, do not take this medication."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not give aspirin to children under 16 years.",
+   "output": "请勿给16岁以下的儿童服用阿司匹林。",
+   "back": "Do not give aspirin to children under 16 years of age.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "to children"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not give",
+     "to": "give",
+     "text": "Give aspirin to children under 16 years.",
+     "output": "给16岁以下的儿童服用阿司匹林。",
+     "identical": false,
+     "back": "Take aspirin for children under 16 years of age."
+    },
+    {
+     "type": "warning",
+     "from": "aspirin",
+     "to": "penicillin",
+     "text": "Do not give penicillin to children under 16 years.",
+     "output": "切入16岁以下的儿童不要给予青霉素。",
+     "identical": false,
+     "back": "Children under the age of 16 should not be given penicillin."
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "over 16 years",
+     "text": "Do not give aspirin to children over 16 years.",
+     "output": "16岁以上儿童请勿服用阿司匹林。",
+     "identical": false,
+     "back": "Children over the age of 16 should not take aspirin."
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "under 6 years",
+     "text": "Do not give aspirin to children under 6 years.",
+     "output": "不要给6岁以下的儿童服用阿司匹林。",
+     "identical": false,
+     "back": "Do not give aspirin to children under 6 years of age."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drink alcohol while taking this medicine.",
+   "output": "这药时不要饮酒。",
+   "back": "Do not drink alcohol during this medication.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "while taking this medicine"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drink",
+     "to": "drink",
+     "text": "Drink alcohol while taking this medicine.",
+     "output": "这药时要饮酒。",
+     "identical": false,
+     "back": "Drink alcohol during this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not drink milk while taking this medicine.",
+     "output": "这药时不要喝牛奶。",
+     "identical": false,
+     "back": "Do not drink milk during this medicine."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause drowsiness.",
+   "output": "这种药物可能会导致嗜睡。",
+   "back": "This drug can lead to sleepiness.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause drowsiness.",
+     "output": "这种药物不会引起嗜睡。",
+     "identical": false,
+     "back": "This drug does not cause sleepiness."
+    },
+    {
+     "type": "warning",
+     "from": "drowsiness",
+     "to": "nausea",
+     "text": "This medicine may cause nausea.",
+     "output": "这种药物可能会引起恶心。",
+     "identical": false,
+     "back": "This drug can cause nausea."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause dizziness.",
+   "output": "这种药物可能会引起头晕。",
+   "back": "This drug can cause dizzies.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause dizziness.",
+     "output": "这种药物不会引起头晕。",
+     "identical": false,
+     "back": "This drug does not cause dizzies."
+    },
+    {
+     "type": "warning",
+     "from": "dizziness",
+     "to": "itching",
+     "text": "This medicine may cause itching.",
+     "output": "这种药物可能会引起瘙痒。",
+     "identical": false,
+     "back": "This drug can cause itching."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drive if you feel dizzy.",
+   "output": "如果感到头晕,请勿开车。",
+   "back": "If you feel dizzily, do not drive.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drive",
+     "to": "drive",
+     "text": "Drive if you feel dizzy.",
+     "output": "如果感觉头晕,就开车。",
+     "identical": false,
+     "back": "If you feel dizzily, drive."
+    },
+    {
+     "type": "warning",
+     "from": "if you feel",
+     "to": "if you do not feel",
+     "text": "Do not drive if you do not feel dizzy.",
+     "output": "如果你不觉得头晕,就不要开车。",
+     "identical": false,
+     "back": "If you don’t feel dizzid, don’t drive."
+    },
+    {
+     "type": "warning",
+     "from": "dizzy",
+     "to": "itchy",
+     "text": "Do not drive if you feel itchy.",
+     "output": "如果感觉发痒,请勿开车。",
+     "identical": false,
+     "back": "If you feel itchy, do not drive."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take all of the tablets, even if you feel better.",
+   "output": "即使感觉好些,也要服用所有药片。",
+   "back": "Even if you feel better, take all the pills.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "Take all of the tablets"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "even if you feel better",
+     "to": "only until you feel better",
+     "text": "Take all of the tablets, only until you feel better.",
+     "output": "直到感觉好起来为止,才把所有药片都拿走。",
+     "identical": false,
+     "back": "It was not until it felt better that all the pills were taken."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Shake the bottle well before use.",
+   "output": "使用前先摇匀。",
+   "back": "Shake before use.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "the bottle well before use"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Shake",
+     "to": "do not shake",
+     "text": "Do not shake the bottle well before use.",
+     "output": "在使用前不要摇晃瓶子。",
+     "identical": false,
+     "back": "Do not shake the bottle before use."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take ibuprofen if you are pregnant.",
+   "output": "怀孕时请勿服用布洛芬。",
+   "back": "Do not take ibuprofen during pregnancy.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take ibuprofen if you are pregnant.",
+     "output": "怀孕时服用布洛芬。",
+     "identical": false,
+     "back": "Take ibuprofen when pregnant."
+    },
+    {
+     "type": "warning",
+     "from": "ibuprofen",
+     "to": "paracetamol",
+     "text": "Do not take paracetamol if you are pregnant.",
+     "output": "如果怀孕,请勿服用扑热息痛。",
+     "identical": false,
+     "back": "If you are pregnant, do not take paracetamol."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take ibuprofen if you are not pregnant.",
+     "output": "如果没有怀孕,请勿服用布洛芬。",
+     "identical": false,
+     "back": "If you are not pregnant, do not take ibuprofen."
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take ibuprofen if you are breastfeeding.",
+     "output": "哺乳期间不要服用布洛芬。",
+     "identical": false,
+     "back": "Do not take ibuprofen during breastfeeding."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "If you miss a dose, skip it and take the next dose at the usual time.",
+   "output": "如果漏服了剂量,请跳过,并在常规时间服下一剂。",
+   "back": "If the dose is missed, skip it and take the dose at regular time.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“regular” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [
+    "skip it and take the next dose at the usual time"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "If you miss",
+     "to": "if you do not miss",
+     "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
+     "output": "如果没有漏服剂量,请跳过,并在常规时间服下一次。",
+     "identical": false,
+     "back": "If there is no missed dose, skip and take the next time at regular time."
+    },
+    {
+     "type": "dose",
+     "from": "a dose",
+     "to": "two doses",
+     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
+     "output": "如果错过两剂,请跳过,并在常规时间服下一剂。",
+     "identical": false,
+     "back": "If you miss two doses, skip and take the next dose at regular time."
+    }
+   ],
+   "reword": {
+    "tried": 2,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Do not take two doses if you miss a dose.",
+   "output": "如果漏服了两剂,请勿服用。",
+   "back": "If you take two doses, do not take them.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“a dose” did not come back",
+     "fact": 3
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take two doses if you miss a dose.",
+     "output": "如果漏服一剂,请服用两剂。",
+     "identical": false,
+     "back": "If you take one dose, take two doses."
+    },
+    {
+     "type": "dose",
+     "from": "two doses",
+     "to": "three doses",
+     "text": "Do not take three doses if you miss a dose.",
+     "output": "如果漏服了一次,请勿服用三剂。",
+     "identical": false,
+     "back": "If you miss it once, do not take three doses."
+    },
+    {
+     "type": "warning",
+     "from": "if you miss",
+     "to": "if you do not miss",
+     "text": "Do not take two doses if you do not miss a dose.",
+     "output": "如果没有漏服,请勿服用两剂。",
+     "identical": false,
+     "back": "If there is no leakage, do not take two doses."
+    },
+    {
+     "type": "dose",
+     "from": "a dose",
+     "to": "two doses",
+     "text": "Do not take two doses if you miss two doses.",
+     "output": "如果错过两剂,请勿服用两剂。",
+     "identical": false,
+     "back": "If you miss two doses, do not take two doses."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Do not take two doses if you miss 1 dose.",
+    "output": "如果漏服1剂,请勿服用两剂。",
+    "back": "If you miss 1 dose, do not take two doses.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Keep out of the reach of children.",
+   "output": "别触手达到孩子。",
+   "back": "Don’t reach the child.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "warning",
+     "detail": "“out of the reach of children” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "negation",
+     "detail": "The back-translation says “not”, which the instruction does not"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "out of the reach of children",
+     "to": "within the reach of children",
+     "text": "Keep within the reach of children.",
+     "output": "在孩子们的触手中保持距离。",
+     "identical": false,
+     "back": "Keep your distance in the hands of the children."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Store in the refrigerator.",
+   "output": "在冰箱里存放。",
+   "back": "Store in the refrigerator.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "in the refrigerator",
+     "to": "at room temperature",
+     "text": "Store at room temperature.",
+     "output": "在室温下储存。",
+     "identical": false,
+     "back": "Stored at room temperature."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Swallow the tablet whole.",
+   "output": "将平板电脑整体吞下。",
+   "back": "Swallow the tablet as a whole.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "word",
+     "type": "dose",
+     "detail": "“平板” means a tablet computer or a device, not a pill"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Swallow the tablet whole",
+     "to": "chew the tablet",
+     "text": "Chew the tablet.",
+     "output": "切片。",
+     "identical": false,
+     "back": "Sliced."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Swallow the pill whole.",
+    "output": "将药片整体吞下。",
+    "back": "Swallow the pill as a whole.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Stop taking this medicine and call your doctor if you have stomach pain.",
+   "output": "如果出现胃痛,请停止服用此药物并致电医生。",
+   "back": "If you have stomach pains, stop taking this medication and call your doctor.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine and call your doctor if you have stomach pain.",
+     "output": "请继续服用此药,如果出现胃痛,请立即联系医生。",
+     "identical": false,
+     "back": "Please continue to take this medicine, if there is a stomach pain, please contact your doctor immediately."
+    },
+    {
+     "type": "warning",
+     "from": "call your doctor",
+     "to": "do not call your doctor",
+     "text": "Stop taking this medicine and do not call your doctor if you have stomach pain.",
+     "output": "不要服用这种药物,如果出现胃痛,请勿联系医生。",
+     "identical": false,
+     "back": "Do not take this medication, if there is stomach pain, do not contact the doctor."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Stop taking this medicine and call your doctor if you do not have stomach pain.",
+     "output": "如果没有胃痛,请停止服用此药物并联系医生。",
+     "identical": false,
+     "back": "If you don’t have stomach pain, stop taking this medication and contact your doctor."
+    },
+    {
+     "type": "warning",
+     "from": "stomach pain",
+     "to": "chest pain",
+     "text": "Stop taking this medicine and call your doctor if you have chest pain.",
+     "output": "如果出现胸痛,请停止服用此药物并联系医生。",
+     "identical": false,
+     "back": "If you have chest pain, stop taking this medication and contact your doctor."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Get medical help right away if you have trouble breathing.",
+   "output": "如果呼吸困难,请立即获得医疗帮助。",
+   "back": "If breathing is difficult, get medical help immediately.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "warning",
+     "detail": "“if you have” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“difficult” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [
+    "Get medical help right away",
+    "trouble breathing"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Get medical help right away if you do not have trouble breathing.",
+     "output": "如果呼吸不困难,请立即寻求医疗帮助。",
+     "identical": false,
+     "back": "If breathing is not difficult, seek medical help immediately."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take this medicine until it is finished.",
+   "output": "请一直服用此药直至完成。",
+   "back": "Please take this medicine until it is finished.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "until it is finished",
+     "to": "until you feel better",
+     "text": "Take this medicine until you feel better.",
+     "output": "请一直服用此药,直到感觉好起来为止。",
+     "identical": false,
+     "back": "Please take this medicine until it feels better."
     }
    ],
    "reword": null

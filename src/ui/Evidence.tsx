@@ -2,9 +2,10 @@ import { BatchResult } from "./Batch.tsx";
 import { useEffect, useMemo, useState } from "react";
 import { FACT_LABEL, type FactType } from "../core/facts.ts";
 import { LANGUAGES, language } from "../core/languages.ts";
-import type { Raw, Summary } from "../core/summary.ts";
+import { distinctPairs, type Raw, type Summary } from "../core/summary.ts";
 import type { Outside, Review } from "../core/outside.ts";
-import { loadOutside, loadRaw, loadReview, loadSummary } from "./data.ts";
+import type { UnseenScore } from "../core/unseen.ts";
+import { loadOutside, loadRaw, loadReview, loadSummary, loadUnseen } from "./data.ts";
 import { problem } from "./parts.tsx";
 
 const pct = (a: number, b: number) => (b ? `${((100 * a) / b).toFixed(1)}%` : "–");
@@ -15,17 +16,18 @@ export function Evidence() {
   const [raw, setRaw] = useState<Raw[]>([]);
   const [outside, setOutside] = useState<Outside[]>([]);
   const [review, setReview] = useState<Review[]>([]);
+  const [unseen, setUnseen] = useState<UnseenScore | null>(null);
   const [error, setError] = useState("");
   const [lang, setLang] = useState("");
   const [type, setType] = useState("");
   const [only, setOnly] = useState(true);
   const [show, setShow] = useState(PAGE);
   useEffect(() => {
-    Promise.all([loadSummary().then(setS), loadOutside().then(setOutside), loadReview().then(setReview)]).catch((e) => setError(problem(e)));
+    Promise.all([loadSummary().then(setS), loadOutside().then(setOutside), loadReview().then(setReview), loadUnseen().then(setUnseen)]).catch((e) => setError(problem(e)));
     Promise.all(LANGUAGES.map((l) => loadRaw(l.code))).then(setRaw, (e) => setError(problem(e)));
   }, []);
-  const rows = useMemo(() => raw.filter((r) => !lang || r.lang === lang).flatMap((r) => r.items.flatMap((i) =>
-    i.twins.filter((t) => (!type || t.type === type) && (!only || t.identical)).map((t) => ({ lang: r.lang, source: i.source, output: i.output, t })))), [raw, lang, type, only]);
+  const rows = useMemo(() => raw.filter((r) => !lang || r.lang === lang).flatMap((r) => distinctPairs(r.items)
+    .filter(({ t }) => (!type || t.type === type) && (!only || t.identical)).map((p) => ({ lang: r.lang, ...p }))), [raw, lang, type, only]);
 
   if (error) return <p role="alert" className="error">{error}. Run “npm run benchmark” to create the results.</p>;
   if (!s) return <p>Loading the saved results…</p>;
@@ -34,7 +36,7 @@ export function Evidence() {
     setLang(l); setType(t); setOnly(true); setShow(PAGE);
     document.getElementById("pairs")?.scrollIntoView({ behavior: "smooth" });
   };
-  const top = s.phrases[0], w = s.rewords, lab = s.labels;
+  const top = s.phrases[0], w = s.rewords, lab = s.labels, warn = s.warnings, plant = s.planted;
   const sum = (f: (r: Review) => number) => review.reduce((n, r) => n + f(r), 0);
   const read = sum((r) => r.read);
   const reset = <T,>(f: (v: T) => void) => (v: T) => { f(v); setShow(PAGE); };
@@ -43,7 +45,7 @@ export function Evidence() {
       <section className="intro">
         <h1>What we measured</h1>
         <p>
-          {s.instructions} made-up instructions, {s.languages.length} languages, one detail changed at a time. Saved results
+          {s.instructions} made-up instructions, {s.languages.length} languages, one detail changed at a time, each pair counted once. Saved results
           from the same Firefox Translations models as the live test.
         </p>
       </section>
@@ -91,6 +93,42 @@ export function Evidence() {
         Open <a href="#any">Other translators</a> to rescore the responses.</p>
       {outside.map((o) => <BatchResult key={o.translator + o.lang} result={o}/>)}
 
+      <h2>How far to trust the back-translation check</h2>
+      <p>It works for {s.languages.filter((l) => language(l.lang)?.back).map((l) => language(l.lang)!.name).join(", ")} only. We found no reverse model for the other five languages that we could include.</p>
+      <ul className="outcomes">
+        {unseen && <li><b>{unseen.falseAlarms} of {unseen.same}</b> false alarms on new sentences whose meaning came back intact.</li>}
+        {unseen && <li><b>{unseen.caught} of {unseen.different}</b> new sentences whose meaning did change were flagged.</li>}
+        <li><b>{plant.caught} of {plant.planted}</b> planted errors were flagged. We gave it the translation of the changed version in place of the right one.</li>
+      </ul>
+      {unseen && <>
+        <p>The new sentences are {unseen.instructions} instructions written after the last change to the rules, giving {unseen.checks} translations.
+          Whether the English that came back means the same was judged by {unseen.judge}, before seeing the flags. You can check it, because both sides are in English.
+          It says nothing about errors that only show in the other language. The planted errors are the kinds the rules know, so that rate is a best case.</p>
+        <details>
+          <summary>All {unseen.checks} judgements</summary>
+          <div className="scroll"><table>
+            <thead><tr><th>Language</th><th>English</th><th>Came back as</th><th>Judged</th><th>Flagged</th></tr></thead>
+            <tbody>{[...unseen.rows].sort((a, b) => Number(a.same) - Number(b.same) || Number(!!b.flagged) - Number(!!a.flagged)).map((r) => (
+              <tr key={r.lang + r.source}><td>{language(r.lang)?.name}</td><td>{r.source}</td><td>{r.back}</td>
+                <td>{r.same ? "Same" : <b className="lost-text">Different</b>}{r.why && <small className="why">{r.why}</small>}</td>
+                <td>{r.flagged ? "Yes" : "No"}{!!r.flagged === r.same && <small className="why">{r.same ? "False alarm" : "Missed"}</small>}</td></tr>))}</tbody>
+          </table></div>
+        </details>
+      </>}
+
+      <h2>Warnings and stop-if sentences</h2>
+      <p>
+        A separate set of {warn.instructions} sentences such as “Stop taking this medicine if you get a rash”. {warn.identical} of {warn.pairs} pairs
+        were identical, and the back-translation check flagged {warn.backChecked.flagged} of {warn.backChecked.checks} translations. In {warn.partial} of {warn.checks},
+        nothing was found but part of the sentence had no rule, so the verdict is Partly checked.
+      </p>
+      <div className="scroll">
+        <table>
+          <thead><tr><th>Language</th><th>Lost</th><th>Suspect</th><th>Partly checked</th><th>No loss found</th></tr></thead>
+          <tbody>{warn.languages.map((l) => <tr key={l.lang}><td>{language(l.lang)?.name}</td><td>{l.lost}</td><td>{l.suspect}</td><td>{l.partial}</td><td>{l.clear}</td></tr>)}</tbody>
+        </table>
+      </div>
+
       <h2>Rewordings awaiting review</h2>
       <p>
         {w.needed} translations were marked Lost or Suspect. A wording that differs from its twins can still be a bad translation,
@@ -103,7 +141,8 @@ export function Evidence() {
       </ul>
       <p>
         <strong>Read by a fluent reader: {read} of {sum((r) => r.listed)}.</strong>{" "}
-        {read ? `${sum((r) => r.correct)} of those were judged correct.` : "So we cannot say how many are right. The sheets for readers are in data/review."}
+        {read ? `${sum((r) => r.correct)} of those were judged correct.` : "So we cannot say how many are right. "}
+        {" "}<a href="#review">Read one of these languages? Help check them.</a>
       </p>
 
       <h2>Label shorthand</h2>
@@ -114,16 +153,16 @@ export function Evidence() {
       </p>
       <div className="scroll">
         <table>
-          <thead><tr><th>Language</th><th>Lost</th><th>Suspect</th><th>No loss found</th><th>English left in the translation</th></tr></thead>
-          <tbody>{lab.languages.map((l) => <tr key={l.lang}><td>{language(l.lang)?.name}</td><td>{l.lost}</td><td>{l.suspect}</td><td>{l.clear}</td><td>{l.leftInEnglish} of {lab.instructions}</td></tr>)}</tbody>
+          <thead><tr><th>Language</th><th>Lost</th><th>Suspect</th><th>Partly checked</th><th>No loss found</th><th>English left in the translation</th></tr></thead>
+          <tbody>{lab.languages.map((l) => <tr key={l.lang}><td>{language(l.lang)?.name}</td><td>{l.lost}</td><td>{l.suspect}</td><td>{l.partial}</td><td>{l.clear}</td><td>{l.leftInEnglish} of {lab.instructions}</td></tr>)}</tbody>
         </table>
       </div>
 
       <h2>Verdicts by language</h2>
       <div className="scroll">
         <table>
-          <thead><tr><th>Language</th><th>Lost</th><th>Suspect</th><th>No loss found</th><th>Back-translation check</th></tr></thead>
-          <tbody>{s.languages.map((l) => <tr key={l.lang}><td>{language(l.lang)?.name}</td><td>{l.lost}</td><td>{l.suspect}</td><td>{l.clear}</td><td>{language(l.lang)?.back ? "Yes" : "No model included"}</td></tr>)}</tbody>
+          <thead><tr><th>Language</th><th>Lost</th><th>Suspect</th><th>Partly checked</th><th>No loss found</th><th>Back-translation check</th></tr></thead>
+          <tbody>{s.languages.map((l) => <tr key={l.lang}><td>{language(l.lang)?.name}</td><td>{l.lost}</td><td>{l.suspect}</td><td>{l.partial}</td><td>{l.clear}</td><td>{language(l.lang)?.back ? "Yes" : "No model included"}</td></tr>)}</tbody>
         </table>
       </div>
       <p className="hint">Languages without a back-translation model get fewer Suspect flags. That does not mean they do better.</p>

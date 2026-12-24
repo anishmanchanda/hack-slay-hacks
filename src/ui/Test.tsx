@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from "react";
-import type { Result, Rewording } from "../core/check.ts";
+import { inTrouble, type Result, type Rewording } from "../core/check.ts";
+import { noteFor } from "../core/note.ts";
 import { LANGUAGES, language } from "../core/languages.ts";
 import { EXAMPLES, loadRaw, MODEL_MB, savedItem, savedResult } from "./data.ts";
 import { ask, type Progress } from "./engine-client.ts";
-import { Badge, Facts, headline, problem, Proof, RoundTrip, TwinTable } from "./parts.tsx";
+import { Badge, Facts, headline, NotChecked, problem, Proof, RoundTrip, TwinTable } from "./parts.tsx";
 
 interface Shown { result: Result; lang: string; live: boolean; ms?: number }
 
@@ -94,17 +95,40 @@ export function Test() {
       {shown && !(busy === "check") && (
         <section className={`result ${stale ? "stale" : ""}`} ref={resultRef} aria-label="Result">
           <ResultView shown={shown} />
-          {shown.result.verdict !== "clear" && shown.result.twins.length > 0 && (
+          {inTrouble(shown.result.verdict) && shown.result.twins.length > 0 && (
             <div className="reword">
               {!rewording && <button className="primary" onClick={() => void reword()} disabled={!!busy}>{busy === "reword" ? "Trying…" : "Reword and retest"}</button>}
               {!rewording && <p className="hint">Tests new wording against its twins and looks for missing numbers. The number check skips one and half.{" "}
                 {language(shown.lang)?.back ? "A reverse model also checks for changes the rules can spot." : "This language has no reverse model. Meaning is unchecked."} A qualified reader must review any candidate.</p>}
-              {rewording && <RewordView r={rewording} lang={shown.lang} onUse={(t) => void check(t, shown.lang)} />}
+              {rewording && <RewordView r={rewording} lang={shown.lang} unchecked={shown.result.parsed.unchecked} onUse={(t) => void check(t, shown.lang)} />}
             </div>
           )}
+          {shown.result.twins.length > 0 && <Note text={noteFor(shown.result, language(shown.lang), rewording)} />}
         </section>
       )}
+      <section className="use">
+        <h2>Where this fits</h2>
+        <p>For staff who hand out written instructions and use machine translation when no interpreter is there: a clinic
+          nurse, a community pharmacist, a carer.</p>
+        <ol>
+          <li><b>Before printing or sending,</b> check each English sentence on its own.</li>
+          <li><b>Lost or Suspect:</b> do not use the translation. Try the new wording, or stop here if none is offered.</li>
+          <li><b>In every case,</b> copy the note and send it to an interpreter, a bilingual colleague or a pharmacist. They decide.</li>
+        </ol>
+        <p className="hint">This is our proposal. No clinic, pharmacist or carer has tried it yet.</p>
+      </section>
     </>
+  );
+}
+
+function Note({ text }: { text: string }) {
+  const [copied, setCopied] = useState("");
+  return (
+    <details className="note">
+      <summary>Note for the person who checks it</summary>
+      <pre>{text}</pre>
+      <button onClick={() => { navigator.clipboard?.writeText(text).then(() => setCopied(text), () => {}); }}>{copied === text ? "Copied" : "Copy note"}</button>
+    </details>
   );
 }
 
@@ -125,7 +149,7 @@ function ResultView({ shown: { result: r, lang: code, live, ms } }: { shown: Sho
     return (
       <>
         <h2>No detail here that Lost Dose can test</h2>
-        <p>The rules found no dose, frequency, duration, timing, limit, negation or body side in this text. That is not a sign that it is safe.</p>
+        <p>The rules found no dose, frequency, duration, timing, limit, negation, body side or warning in this text. That is not a sign that it is safe.</p>
         <Facts parsed={r.parsed} />
       </>
     );
@@ -142,22 +166,23 @@ function ResultView({ shown: { result: r, lang: code, live, ms } }: { shown: Sho
     <>
       <p className="meta"><Badge v={r.verdict} /> <span>{live ? `Live result, ${(ms! / 1000).toFixed(1)} s` : "Saved benchmark result. Press “Check live” to run it here."}</span></p>
       <h2>{headline(r, lang)}</h2>
+      {r.verdict === "partial" && <NotChecked parsed={r.parsed} />}
       {!lost.length && trip}
       {!lost.length && worries}
       {(lost.length ? lost : r.twins.slice(0, 1)).map((t) => <Proof key={t.text} result={r} twin={t} lang={lang} />)}
       {lost.length > 0 && trip}
       {lost.length > 0 && worries}
       <h3>What was checked</h3>
-      <Facts parsed={r.parsed} />
+      <Facts parsed={r.parsed} brief={r.verdict === "partial"} />
       <details>
-        <summary>All {r.twins.length} changes tried</summary>
+        <summary>{r.twins.length === 1 ? "The one change tried" : `All ${r.twins.length} changes tried`}</summary>
         <TwinTable twins={r.twins} lang={lang} />
       </details>
     </>
   );
 }
 
-function RewordView({ r, lang: code, onUse }: { r: Rewording; lang: string; onUse: (t: string) => void }) {
+function RewordView({ r, lang: code, unchecked, onUse }: { r: Rewording; lang: string; unchecked: string[]; onUse: (t: string) => void }) {
   const lang = language(code);
   const [copied, setCopied] = useState(false);
   return (
@@ -170,9 +195,10 @@ function RewordView({ r, lang: code, onUse }: { r: Rewording; lang: string; onUs
             <p lang={code} dir={lang?.dir}>{r.found.output}</p>
           </blockquote>
           <p>
-            All {r.found.twins.length} changed versions differ from this translation. The number check raised no flags.
+            {r.found.twins.length === 1 ? "The changed version differs" : `All ${r.found.twins.length} changed versions differ`} from this translation. The number check raised no flags.
             {" "}This is not proof that the translation is correct. Have a qualified person read it.
           </p>
+          {unchecked.length > 0 && <p className="unchecked"><strong>Still not checked:</strong> {unchecked.map((u) => `“${u}”`).join(", ")}.</p>}
           <RoundTrip source={r.found.text} back={r.found.back} different={false} lang={lang} />
           <p className="actions">
             <button onClick={() => { navigator.clipboard?.writeText(r.found!.text).then(() => setCopied(true), () => {}); }}>{copied ? "Copied" : "Copy English for review"}</button>

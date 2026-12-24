@@ -1,5 +1,6 @@
 // Results that people bring in: another translator's output, and fluent readers' answers.
 import { compareLines, sentences as sourceLines } from "./paste.ts";
+import { inTrouble } from "./check.ts";
 import { parse, twins } from "./facts.ts";
 import type { Language } from "./languages.ts";
 import type { Raw } from "./summary.ts";
@@ -36,28 +37,38 @@ export function scoreOutside(instructions: string[], outputs: string[], lang: La
     pairs: 0, identical: 0, lost: 0, suspect: 0, examples: [], outputs, missingNumber: 0,
     ...(lang?.code === "zh" && { noHan: outputs.filter((s) => !/\p{Script=Han}/u.test(s)).length }),
   };
+  const seen = new Set<string>();
   for (const s of instructions) {
     const result = compareLines(s, sourceLines(s).map((line) => out.get(line)!), lang);
-    r.pairs += result.twins.length;
-    for (const t of result.twins.filter((x) => x.identical)) {
+    const fresh = result.twins.filter((t) => { // the same two sentences count once
+      const key = [s, t.text].sort().join("\n");
+      return seen.has(key) ? false : (seen.add(key), true);
+    });
+    r.pairs += fresh.length;
+    for (const t of fresh.filter((x) => x.identical)) {
       r.identical++;
       r.examples.push({ a: s, b: t.text, output: result.output });
     }
     if (result.concerns.some((c) => c.kind === "number")) r.missingNumber++;
-    if (result.verdict !== "clear") r[result.verdict]++;
+    if (inTrouble(result.verdict)) r[result.verdict as "lost" | "suspect"]++;
   }
   return r;
 }
 
-export type Kind = "first page" | "rewording";
+export type Kind = "flagged" | "first page" | "rewording";
+export const KINDS: Kind[] = ["flagged", "first page", "rewording"];
 export interface ReviewRow { kind: Kind; english: string; translation: string; correct: string; note: string }
 export interface Review { lang: string; kind: Kind; listed: number; read: number; correct: number }
 
-/** What a fluent reader should check: the first-page examples and every rewording the tool offered. */
+/**
+ * What a fluent reader should check: every translation the back-translation check flagged, the first-page examples
+ * and every rewording the tool offered. A flagged translation that the reader calls correct is a false alarm.
+ */
 export function reviewRows(raw: Raw, featured: string[]): ReviewRow[] {
-  const all = [...raw.items, ...raw.labels];
+  const all = [...raw.items, ...raw.labels, ...raw.warnings];
   const row = (kind: Kind, english: string, translation: string): ReviewRow => ({ kind, english, translation, correct: "", note: "" });
   const rows = [
+    ...all.filter((i) => i.concerns.some((c) => c.kind === "back")).map((i) => row("flagged", i.source, i.output)),
     ...all.filter((i) => featured.includes(i.source)).map((i) => row("first page", i.source, i.output)),
     ...all.flatMap((i) => (i.reword?.text ? [row("rewording", i.reword.text, i.reword.output!)] : [])),
   ];
@@ -65,7 +76,7 @@ export function reviewRows(raw: Raw, featured: string[]): ReviewRow[] {
 }
 
 export function tally(lang: string, rows: ReviewRow[]): Review[] {
-  return (["first page", "rewording"] as const).map((kind) => {
+  return KINDS.map((kind) => {
     const own = rows.filter((r) => r.kind === kind), said = (w: string) => own.filter((r) => r.correct.trim().toLowerCase() === w).length;
     return { lang, kind, listed: own.length, read: said("yes") + said("no"), correct: said("yes") };
   });

@@ -82,7 +82,7 @@ export function AnyTranslator() {
           <h2>{headline(result, lang)}</h2>
           {result.twins.filter((t) => t.identical).map((t) => <Proof key={t.text} result={result} twin={t} lang={lang} />)}
           {result.concerns.length > 0 && <ul>{result.concerns.map((c) => <li key={c.detail}>{c.detail}.</li>)}</ul>}
-          {result.verdict === "clear" && <p>This does not mean the translation is correct.{!lang && " Numbers were not checked, because the language is not one we know."}</p>}
+          {(result.verdict === "clear" || result.verdict === "partial") && <p>This does not mean the translation is correct.{!lang && " Numbers were not checked, because the language is not one we know."}</p>}
           <Facts parsed={result.parsed} />
           <TwinTable twins={result.twins} lang={lang} />
           {more.length > 0 && (

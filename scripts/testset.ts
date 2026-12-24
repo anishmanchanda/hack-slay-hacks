@@ -49,9 +49,91 @@ export const LABELS = [
   "Max 4 doses in 24 hours.", "Take 1 tab daily, max 2 tabs per day.", "Avoid alcohol.", "Avoid grapefruit juice.", "Avoid driving.",
 ];
 
+/**
+ * Warnings, conditions and handling. The back-translation check was adjusted once after reading the results for this set.
+ * Some parts have no rule on purpose, as in real leaflets.
+ */
+export const WARNINGS = [
+  "Stop taking this medicine if you get a rash.",
+  "Stop using this cream if your skin starts bleeding.",
+  "Call your doctor if you have chest pain.",
+  "Call your doctor if the fever lasts more than 3 days.",
+  "Do not take this medicine if you have kidney disease.",
+  "Do not take this medicine if you have liver disease.",
+  "Do not take this medicine if you are allergic to penicillin.",
+  "Tell your doctor if you are pregnant.",
+  "Tell your doctor if you are breastfeeding.",
+  "Do not take this medicine if you have asthma.",
+  "Do not give aspirin to children under 16 years.",
+  "Do not drink alcohol while taking this medicine.",
+  "This medicine may cause drowsiness.",
+  "This medicine may cause dizziness.",
+  "Do not drive if you feel dizzy.",
+  "Take all of the tablets, even if you feel better.",
+  "Shake the bottle well before use.",
+  "Do not take ibuprofen if you are pregnant.",
+  "If you miss a dose, skip it and take the next dose at the usual time.",
+  "Do not take two doses if you miss a dose.",
+  "Keep out of the reach of children.",
+  "Store in the refrigerator.",
+  "Swallow the tablet whole.",
+  "Stop taking this medicine and call your doctor if you have stomach pain.",
+  "Get medical help right away if you have trouble breathing.",
+  "Take this medicine until it is finished.",
+];
+
+/**
+ * Kept back to measure the back-translation check. Written after the last change to its rules, and translated only then.
+ * If the rules change because of these results, this set stops being a fair test and needs replacing.
+ */
+export const UNSEEN = [
+  "Take 3 capsules twice a day with food.",
+  "Take one tablet every 3 days.",
+  "Give 10 ml three times a day for 5 days.",
+  "Take 100 mg once a week before breakfast.",
+  "Take 2 tablets every 8 hours.",
+  "Put 1 drop in the right eye at bedtime.",
+  "Take no more than 2 tablets in 24 hours.",
+  "Wait at least 12 hours between doses.",
+  "Do not break the capsule.",
+  "Take 4 tablets on the first day, then 2 tablets every day.",
+  "Give 2 teaspoons every morning.",
+  "Stop taking this medicine if you get a fever.",
+  "Do not take this medicine if you have diabetes.",
+  "Do not take this medicine if you are breastfeeding.",
+  "Tell your doctor if you have kidney problems.",
+  "Call your doctor if you have stomach pain.",
+  "Do not give this medicine to children under 6 years.",
+  "This medicine may cause bleeding.",
+  "Do not drink grapefruit juice with this medicine.",
+  "Shake before use.",
+  "Do not swim if you feel dizzy.",
+  "Do not take this medicine with ibuprofen.",
+  "Keep using this cream even if you feel better.",
+  "Take one capsule every other day with food.",
+  "Give half a tablet twice a day for 4 days.",
+  "Take 2 capsules one hour before dinner.",
+  "Put 4 drops in the left ear three times a day.",
+  "Take one tablet at night on an empty stomach.",
+  "Inhale 1 puff twice a day.",
+  "Take up to 6 tablets a day.",
+  "Do not exceed 3 doses in 24 hours.",
+  "Apply one patch every 7 days.",
+  "Take 1.5 ml every 12 hours.",
+  "Stop using these drops if you have eye pain.",
+  "Do not take this medicine if you are allergic to aspirin.",
+  "Ask your pharmacist if you have asthma.",
+  "This medicine may cause nausea.",
+  "Do not chew the tablet.",
+  "Do not take this medicine after dinner.",
+  "Take the last dose at least 2 hours before bedtime.",
+];
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const list = buildTestset();
   writeFileSync(new URL("../data/testset.json", import.meta.url), JSON.stringify(list, null, 1) + "\n");
   writeFileSync(new URL("../data/labels.json", import.meta.url), JSON.stringify(LABELS, null, 1) + "\n");
-  console.log(`${list.length} instructions and ${LABELS.length} in label style`);
+  writeFileSync(new URL("../data/warnings.json", import.meta.url), JSON.stringify(WARNINGS, null, 1) + "\n");
+  writeFileSync(new URL("../data/unseen.json", import.meta.url), JSON.stringify(UNSEEN, null, 1) + "\n");
+  console.log(`${list.length} instructions, ${WARNINGS.length} warnings, ${UNSEEN.length} unseen and ${LABELS.length} in label style`);
 }

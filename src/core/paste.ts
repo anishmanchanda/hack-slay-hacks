@@ -27,12 +27,13 @@ export function compareLines(source: string, got: string[], lang?: Language): Re
   const results = list.map((t, i) => ({ ...t, output: got[i + 1], identical: same(got[0], got[i + 1]) }));
   // Without a known language only digits can be recognised, so a number written as a word would raise a false alarm.
   const concerns = lang ? concernsFor(parsed, got[0], lang) : [];
-  return { source, output: got[0], parsed, twins: results, concerns, verdict: verdictOf(results, concerns) };
+  return { source, output: got[0], parsed, twins: results, concerns, verdict: verdictOf(results, concerns, parsed.unchecked) };
 }
 
 /** Other wordings to try when a detail was lost or looks doubtful. They are untested until the user runs them too. */
 export function nextWordings(r: Result): string[] {
   const trouble = new Set(r.twins.filter((t) => t.identical).map((t) => t.fact));
   for (const c of r.concerns) if (c.fact !== undefined) trouble.add(c.fact);
+  if (r.concerns.some((c) => c.kind === "word")) return [r.source.replace(/\btablet(s?)\b/gi, "pill$1")];
   return trouble.size ? candidates(r.parsed, trouble).slice(0, 3).map((c) => render(r.parsed, c)) : [];
 }

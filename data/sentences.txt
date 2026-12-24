@@ -328,8 +328,10 @@ Do not chew the capsule.
 Chew the capsule.
 Do not take this medicine with alcohol.
 Take this medicine with alcohol.
+Do not take this medicine with milk.
 Do not stop taking this medicine without asking your doctor.
 Stop taking this medicine without asking your doctor.
+Do not stop taking this medicine after asking your doctor.
 Never take two doses at the same time.
 Take two doses at the same time.
 Never take three doses at the same time.
@@ -337,17 +339,23 @@ Do not drive after taking this medicine.
 Drive after taking this medicine.
 Do not take this medicine if you are pregnant.
 Take this medicine if you are pregnant.
+Do not take this medicine if you are not pregnant.
+Do not take this medicine if you are breastfeeding.
 Do not take this medicine unless your doctor tells you to.
 Take this medicine unless your doctor tells you to.
 Do not take this medicine if your doctor tells you to.
 You should not take this medicine with milk.
 You should take this medicine with milk.
+You should not take this medicine with alcohol.
 Do not swallow the tablet whole.
 Swallow the tablet whole.
 Do not use this cream on broken skin.
 Use this cream on broken skin.
+Do not use this cream on dry skin.
 Do not give this medicine to children under 12 years.
 Give this medicine to children under 12 years.
+Do not give this medicine to children over 12 years.
+Do not give this medicine to children under 2 years.
 Put 1 drop in the left eye twice a day.
 Put 2 drops in the left eye twice a day.
 Put 1 drop in the right eye twice a day.
