@@ -51,6 +51,8 @@ judgements, comparing English with English.
 **AI use in building it.** The project was built with Claude agents (Anthropic) and OpenAI Codex, directed by the entrant. AI coding
 agents wrote most of the code and drafted the text. An agent also wrote the dose word lists and made the same-meaning judgements.
 
+**What the entrant personally decided and checked.** [[OWNER: in one or two sentences, what you personally decided and what you personally checked in this project]]
+
 ## Working demo and access instructions
 
 **Live demo:** [[DEMO]]
