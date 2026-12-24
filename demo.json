@@ -1,0 +1,11 @@
+{"steps": [
+  {"say": "Machine translation can drop a detail from a medicine instruction, and you may not be able to read the result. Lost Dose tests for that.", "do": "goto", "text": "/"},
+  {"say": "This one says every other day. Check live translates it in the browser, next to copies with one detail changed.", "do": "click", "selector": "form.ask button.primary"},
+  {"say": "Every other day and every day give the same Vietnamese. You do not need to read Vietnamese to see that the difference is gone.", "do": "wait", "selector": "section.result .proof.same"},
+  {"say": "Reword and retest looks for English wording whose changed versions all translate differently.", "do": "click", "selector": ".reword > button.primary"},
+  {"say": "It offers a candidate. Nothing here checks the meaning in Vietnamese, and the app says so. A qualified reader still has to check it.", "do": "wait", "selector": ".reword h3"},
+  {"say": "This is a saved Chinese result. Translated back, five millilitres without food has become five millilitres of food.", "do": "click", "selector": ".examples button:nth-of-type(3)"},
+  {"say": "Now try to reword it, live. Each wording is translated, compared, and translated back to English.", "do": "click", "selector": ".reword > button.primary"},
+  {"say": "No wording passes, so the tool offers none. It says not to use this translation, and to ask a pharmacist or a qualified translator.", "do": "wait", "selector": ".reword h3"},
+  {"say": "The evidence page has the saved benchmark. The instructions are made up, and no fluent reader has checked the translations.", "do": "click", "selector": "nav a[href='#evidence']"}
+]}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lost Dose</title>
+<style>
+@page{size:1280px 720px;margin:0}*{box-sizing:border-box;margin:0;padding:0}
+body{background:#777;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#10262e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:1280px;height:720px;overflow:hidden;background:#eaf1f2;padding:56px 72px;position:relative;break-after:page;page-break-after:always;margin:0 auto}
+@media screen{section{margin-bottom:16px}}
+h1{font-size:88px;margin-bottom:32px}h2{font-size:44px;margin-bottom:34px;line-height:1.15}
+p,li,td,th{font-size:27px;line-height:1.45}p{margin-bottom:22px}ul,ol{padding-left:34px}li{margin-bottom:16px}
+.lead{font-size:36px}.small{font-size:20px;color:#47606a;margin-top:18px}.title{padding-top:80px}
+.eq{display:inline-block;background:#bd2f18;color:#fff;border-radius:14px;padding:0 20px}
+.shot{overflow:hidden;background:#fff;border-radius:10px}.shot img{display:block;max-width:none}
+.cols{display:flex;gap:16px;align-items:flex-start}
+table{border-collapse:collapse;width:100%;background:#fff;margin-bottom:26px}td,th{text-align:left;padding:10px 18px;border-bottom:1px solid #cbd8da;font-size:23px}
+.nums{display:flex;gap:24px;margin-bottom:40px}.nums div{flex:1;background:#fff;border-radius:12px;padding:28px}.nums b{display:block;font-size:52px;color:#bd2f18;margin-bottom:12px}.nums span{font-size:23px;line-height:1.4;display:block}
+code{font-family:ui-monospace,Menlo,monospace}
+</style>
+</head>
+<body>
+<section><div class="title"><h1><span class="eq">=</span> Lost Dose</h1><p class="lead">Did the translation keep the dose?</p><p>Shows when machine translation has dropped a detail from a medicine instruction, even if you cannot read the language.</p><p class="small">[[NAME]] · solo entry · team Lost Dose</p></div></section>
+<section><h2>A dropped detail is invisible to the sender</h2><p class="lead">People use machine translation for medicine instructions in languages they cannot check.</p><p>A translation can read smoothly and still have dropped “every other day”.</p><p>Intended users: a clinic nurse, a community pharmacist or a carer with no interpreter at hand. This is a proposal; nobody in those jobs has tried it.</p></section>
+<section><h2>Change one detail, translate both</h2><ol><li>Change one detail in the English: “every other day” to “every day”.</li><li>Translate both versions with the same settings.</li><li>Identical translations mean the detail is gone. You can see that by eye.</li><li>Translate back where possible, try other wordings, and decline when none passes.</li></ol></section>
+<section><h2>Demo: two instructions, one translation</h2><div class="shot" style="width:1040px;height:376px"><img src="docs/screenshots/1-lost.png" alt="" style="width:1156px;margin:-549px 0 0 -58px"></div><p class="small">Live result in Vietnamese. Video: [[VIDEO]] · Live demo: [[DEMO]]</p></section>
+<section><h2>Demo: translated back, then declined</h2><div class="shot" style="width:1080px;height:160px"><img src="docs/screenshots/7-back-translation.png" alt="" style="width:1200px;margin:-940px 0 0 -60px"></div><p class="small">Saved result: “twice a week without food” came back as “last week and don’t eat food”.</p><br><div class="shot" style="width:1080px;height:100px"><img src="docs/screenshots/3-declined.png" alt="" style="width:1200px;margin:-1475px 0 0 -60px"></div><p class="small">“5 ml without food”: no wording passed, so none is offered.</p></section>
+<section><h2>How it works</h2><table><tr><th>Step</th><th>What does it</th></tr><tr><td>Find dose, frequency, timing, limits, negation, body site, warnings</td><td>Fixed rules</td></tr><tr><td>Translate the original and each one-detail change</td><td>Firefox Translations models on Bergamot</td></tr><tr><td>Translate back (Arabic, Spanish, Chinese) and compare</td><td>Reverse models, then fixed rules</td></tr><tr><td>Verdict: Lost, Suspect, Partly checked, No loss found</td><td>Fixed rules</td></tr><tr><td>Reword, retest, or decline</td><td>Up to 24 wordings through the same checks</td></tr></table><p>Runs in the browser. No API key. Built with Claude agents and OpenAI Codex, directed by the entrant.</p></section>
+<section><h2>Evidence: identical translations</h2><div class="nums"><div><b>30 of 2,696</b><span>pairs identical (1.1%), 111 instructions, 8 languages</span></div><div><b>23 of 80</b><span>“every day” vs “every other day” identical</span></div><div><b>0 of 600</b><span>identical for duration, limit, do/do not, body site</span></div></div><p>Qwen3-0.6B, a small language model, English to Chinese: 10 of 337 pairs identical.</p><p class="small">Generated sentences. Reproduce with <code>npm run benchmark</code>.</p></section>
+<section><h2>Evidence: how far to trust the back-translation check</h2><div class="nums"><div><b>19 of 22</b><span>changed meanings flagged</span></div><div><b>27 of 113</b><span>intact meanings flagged (false alarms)</span></div><div><b>0 of 325</b><span>items checked by a fluent reader</span></div></div><p>45 new sentences. The AI coding agent that built the project judged the meaning, comparing English with English, before seeing the flags.</p><p class="small">Reproduce the scoring with <code>npm run unseen</code>.</p></section>
+<section><h2>Limits</h2><ul><li>Identical outputs prove a distinction was lost, not which version is wrong.</li><li>Different outputs do not prove either is correct.</li><li>Five of 8 languages have no meaning check.</li><li>Sentences are generated, not real prescriptions or patient data. No clinical or user study.</li><li>Results apply only to the models, versions and languages tested. Google Translate was not tested.</li></ul></section>
+<section><h2>What’s next</h2><ul><li>Fluent readers check the flagged items, rewordings and word lists.</li><li>Show the workflow to a pharmacist, nurse or carer.</li><li>Score a widely used translation service with the paste-in checker.</li><li>Reduce false alarms and add a meaning check for the other five languages.</li></ul><p class="small">Source: [[REPO]] · Live demo: [[DEMO]]</p></section>
+</body>
+</html>

@@ -7,6 +7,8 @@ It changes one detail in the English, such as "every other day" to "every day", 
 translations are identical, the detail is gone, and the matching text proves it. Where it can, it also translates the result back
 and compares the meaning. It then looks for a wording that survives both tests.
 
+By [[NAME]] (solo entry, team Lost Dose). [Live demo]([[DEMO]]) · [Demo video](media/demo.mp4) · [Source]([[REPO]]) · [Slides](deck.html)
+
 ![Two different instructions, one identical Chinese translation, and what it says when translated back](docs/screenshots/7-back-translation.png)
 
 ## Run it
@@ -20,6 +22,15 @@ PORT=9000 ./run.sh    # another port
 
 The first run downloads about 400 MB of translation models from the npm registry. After that it works offline. There is no
 API key and no account. Everything is installed inside this folder.
+
+### What is live and what is saved
+
+| In the demo | Source |
+| --- | --- |
+| **Check live**, **Reword and retest**, **Check this wording** | Live. The models run in your browser |
+| **Compare** and **Score benchmark** on pasted translations | Scored in your browser, on the text you give it |
+| The result shown when you open the page or press an example button | Saved benchmark result, labelled as such |
+| The Evidence page and the Qwen responses | Saved |
 
 ## Who it is for
 
@@ -50,6 +61,16 @@ This is a proposal. No clinic, pharmacist or carer has tried it yet.
 
 The benchmark has 111 made-up instructions in 8 languages, which gives 2,696 pairs of instructions that differ in one detail.
 Each pair of English sentences is counted once for each language.
+
+To reproduce, run `./run.sh` once to install, stop it, and then use these commands. `npm run benchmark` overwrites the saved files in
+`public/results`. `./test.sh` checks that the real models reproduce saved results.
+
+| Figures | Command |
+| --- | --- |
+| Identical pairs, verdicts, back-translation flags, rewordings, planted errors, warnings, label shorthand | `npm run benchmark` |
+| False alarms and catches on the 45 new sentences (scores the saved translations and judgements) | `npm run unseen` |
+| Fluent reader counts | `npm run review` |
+| Qwen3-0.6B | The three commands under [Add your own evidence](#add-your-own-evidence) |
 
 | Result | Count |
 | --- | --- |
@@ -119,8 +140,7 @@ We also ran the same 111 instructions through Qwen3-0.6B, a general language mod
 This is a very small, compressed model with one plain prompt. It says nothing about larger models or about popular services such as
 Google Translate, which we have not tested. The Suspect count uses no back-translation, so do not compare it with the table above.
 
-The raw data is in `public/results`, and `pairs.csv` has every pair. `npm run benchmark` repeats the run in a few minutes and
-overwrites those files.
+The raw data is in `public/results`, and `pairs.csv` has every pair.
 
 ## How it works
 
@@ -162,7 +182,7 @@ npm run outside -- add zh .cache/qwen/zh.txt "Qwen3-0.6B Q4_K_M"
 "Same meaning" or "Not the same", then download a sheet. Put it in `data/review` in place of the empty one and run `npm run review`.
 The sheets start with the translations the back-translation check flagged, so a "yes" there is a false alarm.
 
-## AI and other components
+## Reused components
 
 | Part | What it does | Licence |
 | --- | --- | --- |
@@ -174,9 +194,18 @@ The sheets start with the translations the back-translation check flagged, so a 
 | React, Vite, TypeScript, Vitest | Interface, build and tests | MIT, Apache 2.0 |
 | Atkinson Hyperlegible Next and Noto Sans, from Fontsource | Fonts | OFL 1.1 |
 | PyQt6 WebEngine (tests only, not shipped) | Browser for the automated tests | GPL 3 |
+| GitHub and GitHub Pages | Hosting for the source and the static demo | GitHub's terms of service |
+| Synthetic voice (Kokoro or macOS text to speech) | Narration of the demo video | Kokoro: Apache 2.0. macOS voices: Apple's licence |
 
 The models are both the thing being tested and part of the repair. The fact finder and the comparison use no AI, so they give the
-same answer every time. AI coding agents wrote most of the code and text in this repository. No earlier project code was reused.
+same answer every time. No earlier project code was reused.
+
+## AI use
+
+This project was built with Claude agents (Anthropic) and OpenAI Codex, directed by the entrant, [[NAME]]. AI coding agents wrote most
+of the code and drafted the text, including this file. An agent also wrote the dose word lists and made the 135 same-meaning
+judgements on the new sentences. No person has checked either yet. Claude and Codex were used to build the project; the demo does
+not call them.
 
 ## Limits
 
@@ -208,7 +237,11 @@ first run. It uses ports 13570 and 13571. Set `TEST_PORT` if they are taken, or 
 ## Hosting
 
 `npm run build` writes a static site to `dist`, about 400 MB with the models included. No file is over 8.4 MB. The tests also run it
-from a sub-folder on a plain file server, which is how GitHub Pages serves a project. It has not been tried on a public host.
+from a sub-folder on a plain file server, which is how GitHub Pages serves a project.
 
 `.github/workflows/pages.yml` publishes it to GitHub Pages. In the repository settings, set the Pages source to GitHub Actions, then
-start the workflow by hand from the Actions tab. The workflow has not been run yet.
+start the workflow by hand from the Actions tab.
+
+## Licence
+
+The code is under the MIT licence (`LICENSE`). The components above keep their own licences.
