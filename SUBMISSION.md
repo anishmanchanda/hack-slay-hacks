@@ -51,11 +51,9 @@ judgements, comparing English with English.
 **AI use in building it.** The project was built with Claude agents (Anthropic) and OpenAI Codex, directed by the entrant. AI coding
 agents wrote most of the code and drafted the text. An agent also wrote the dose word lists and made the same-meaning judgements.
 
-**What the entrant personally decided and checked.** [[OWNER: in one or two sentences, what you personally decided and what you personally checked in this project]]
-
 ## Working demo and access instructions
 
-**Live demo:** [[DEMO]]
+**Live demo:** https://anishmanchanda.github.io/hack-slay-hacks/
 
 No account or key is needed. Use a current desktop browser.
 
@@ -83,18 +81,18 @@ To run it locally: Node.js 22.18 or newer, about 1.5 GB of disk, then `./run.sh`
 
 ## Source code repository
 
-[[REPO]]
+https://github.com/anishmanchanda/hack-slay-hacks
 
 The README has setup instructions, how it works, the command for each measured result, limits and reused components. `./test.sh` runs
 the unit tests, the model reproduction check and the browser tests. MIT licence.
 
 ## Demonstration video
 
-[[VIDEO]]
+https://anishmanchanda.github.io/hack-slay-hacks/demo.mp4
 
 ## Team information
 
-[[NAME]], solo entry. Team name: Lost Dose.
+Anish Manchanda, solo entry. Team name: Lost Dose.
 
 ## Disclosures and limits
 
