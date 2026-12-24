@@ -46,10 +46,13 @@ class Browser:
 
     def js(self, code):
         """Evaluates an expression and returns its JSON value."""
-        loop, out = QEventLoop(), []
+        # Chromium runs in this one process, so loading a 100 MB model on a busy machine can hold up a reply.
+        loop, out, started = QEventLoop(), [], time.time()
         self.page.runJavaScript(f"JSON.stringify((() => ({code}))() ?? null)", lambda r: (out.append(r), loop.quit()))
-        QTimer.singleShot(10000, loop.quit)
+        QTimer.singleShot(60000, loop.quit)
         loop.exec()
+        if time.time() - started > 5:
+            print(f"slow reply: {time.time() - started:.1f} s for {code[:80]}", flush=True)
         assert out and out[0], f"script failed: {code}"
         return json.loads(out[0])
 
@@ -75,6 +78,7 @@ class Browser:
 
     def fill(self, label, value):
         """Types into the visible field whose label starts with the text, the way React expects."""
+        self.wait("[...document.querySelectorAll('label')].some((x) => x.offsetParent && x.innerText.startsWith(%s))" % json.dumps(label))
         self.js("""(() => {
             const l = [...document.querySelectorAll('label')].find((x) => x.offsetParent && x.innerText.startsWith(%s));
             const e = l.querySelector('textarea,select');

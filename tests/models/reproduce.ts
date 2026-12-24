@@ -12,7 +12,7 @@ export const reproduce = (codes: Lang[]) => it.each(codes)("%s: every lost pair 
   const raw = JSON.parse(readFileSync(new URL(`../../public/results/${code}.json`, import.meta.url), "utf8")) as Raw;
   const t = await nodeTranslator(`en-${code}`);
   const lost = raw.items.filter((i) => i.verdict === "lost");
-  for (const i of [...lost, ...raw.items.filter((_, n) => n % 20 === 0)]) {
+  for (const i of [...lost, ...[...raw.items, ...raw.labels].filter((_, n) => n % 20 === 0)]) {
     expect(t.translate(i.source)).toBe(i.output);
     for (const x of i.twins.filter((x) => x.identical)) expect(t.translate(x.text)).toBe(i.output);
   }

@@ -1,0 +1,114 @@
+[
+ {
+  "lang": "hi",
+  "kind": "first page",
+  "listed": 1,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "hi",
+  "kind": "rewording",
+  "listed": 22,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "bn",
+  "kind": "first page",
+  "listed": 0,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "bn",
+  "kind": "rewording",
+  "listed": 28,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "ta",
+  "kind": "first page",
+  "listed": 0,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "ta",
+  "kind": "rewording",
+  "listed": 20,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "ur",
+  "kind": "first page",
+  "listed": 0,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "ur",
+  "kind": "rewording",
+  "listed": 19,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "ar",
+  "kind": "first page",
+  "listed": 1,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "ar",
+  "kind": "rewording",
+  "listed": 28,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "es",
+  "kind": "first page",
+  "listed": 2,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "es",
+  "kind": "rewording",
+  "listed": 20,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "vi",
+  "kind": "first page",
+  "listed": 1,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "vi",
+  "kind": "rewording",
+  "listed": 28,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "zh",
+  "kind": "first page",
+  "listed": 2,
+  "read": 0,
+  "correct": 0
+ },
+ {
+  "lang": "zh",
+  "kind": "rewording",
+  "listed": 44,
+  "read": 0,
+  "correct": 0
+ }
+]

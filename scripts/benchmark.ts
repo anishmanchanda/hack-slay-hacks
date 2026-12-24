@@ -1,7 +1,8 @@
 // Runs the twin test over data/testset.json. Usage: node scripts/benchmark.ts [language ...]
 // Each language runs in its own process, at most JOBS (default 3) at a time.
+// CACHE=1 keeps translations in .cache, so that a change to the rules does not need the models again.
 import { spawn } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { check, reword } from "../src/core/check.ts";
 import { LANGUAGES, language } from "../src/core/languages.ts";
@@ -18,20 +19,29 @@ async function runLanguage(code: string) {
   const started = Date.now();
   const forward = await nodeTranslator(`en-${code}`);
   const backward = lang.back ? await nodeTranslator(`${code}-en`) : undefined;
-  const memo = new Map<string, string>();
-  const translate = (t: string) => memo.get(t) ?? (memo.set(t, forward.translate(t)), memo.get(t)!);
-  const o = { lang, back: backward ? (t: string) => backward.translate(t) : undefined };
-  const raw: Raw = { lang: code, items: [] };
-  for (const source of JSON.parse(readFileSync(new URL("../data/testset.json", import.meta.url), "utf8")) as string[]) {
+  const store = new URL(`../.cache/translations-${code}.json`, import.meta.url);
+  const kept = process.env.CACHE && existsSync(store) ? JSON.parse(readFileSync(store, "utf8")) : { there: [], back: [] };
+  const remember = (saved: [string, string][], f: (t: string) => string) => {
+    const memo = new Map(saved);
+    return { memo, run: (t: string) => { let v = memo.get(t); if (v === undefined) memo.set(t, (v = f(t))); return v; } };
+  };
+  const there = remember(kept.there, forward.translate), home = backward && remember(kept.back, backward.translate);
+  const translate = there.run, memo = there.memo;
+  const o = { lang, back: home?.run };
+  const raw: Raw = { lang: code, items: [], labels: [] };
+  const list = (n: string) => JSON.parse(readFileSync(new URL(`../data/${n}.json`, import.meta.url), "utf8")) as string[];
+  const all = [...list("testset").map((s) => [raw.items, s] as const), ...list("labels").map((s) => [raw.labels, s] as const)];
+  for (const [into, source] of all) {
     const r = await check(source, translate, o);
     const fix = r.verdict === "clear" ? null : await reword(r, translate, o);
-    raw.items.push({
+    into.push({
       source, output: r.output, back: r.back, verdict: r.verdict, concerns: r.concerns, unchecked: r.parsed.unchecked,
       twins: r.twins.map(({ type, from, to, text, output, identical }) => ({ type, from, to, text, output, identical })),
-      reword: fix && { tried: fix.attempts.length, text: fix.found?.text ?? null, output: fix.found?.output ?? null },
+      reword: fix && { tried: fix.attempts.length, text: fix.found?.text ?? null, output: fix.found?.output ?? null, back: fix.found?.back, confirmed: fix.found?.confirmed ?? false },
     });
   }
   mkdirSync(out, { recursive: true });
+  if (process.env.CACHE) writeFileSync(store, JSON.stringify({ there: [...there.memo], back: home ? [...home.memo] : [] }));
   writeFileSync(file(`${code}.json`), JSON.stringify(raw, null, 1) + "\n");
   console.log(`${lang.name}: ${memo.size} translations in ${Math.round((Date.now() - started) / 1000)} s`);
 }
@@ -52,9 +62,10 @@ if (args[0] === "--one") {
   const summary = summarise(all);
   writeFileSync(file("summary.json"), JSON.stringify(summary, null, 1) + "\n");
   const cell = (v: unknown) => `"${String(v).replaceAll('"', '""')}"`;
-  const rows = all.flatMap((r) => r.items.flatMap((i) => i.twins.map((t) =>
-    [r.lang, t.type, t.from, t.to, i.source, t.text, i.output, t.output, t.identical].map(cell).join(","))));
-  writeFileSync(file("pairs.csv"), ["language,fact,from,to,english_a,english_b,translation_a,translation_b,identical", ...rows].join("\r\n") + "\r\n");
-  console.table(summary.languages.map(({ byType, ...rest }) => rest));
+  const rows = all.flatMap((r) => ([["plain", r.items], ["label", r.labels]] as const).flatMap(([set, items]) => items.flatMap((i) => i.twins.map((t) =>
+    [set, r.lang, t.type, t.from, t.to, i.source, t.text, i.output, t.output, t.identical].map(cell).join(",")))));
+  writeFileSync(file("pairs.csv"), ["set,language,fact,from,to,english_a,english_b,translation_a,translation_b,identical", ...rows].join("\r\n") + "\r\n");
+  console.table(summary.languages.map(({ byType, reasons, ...rest }) => rest));
+  console.log({ ...summary.rewords, labels: { ...summary.labels, languages: undefined } });
   console.table(Object.fromEntries(Object.entries(summary.byType).map(([k, v]) => [k, `${v.identical}/${v.pairs}`])));
 }

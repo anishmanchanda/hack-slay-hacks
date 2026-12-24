@@ -40,8 +40,18 @@ export function buildTestset(): string[] {
   return [...new Set([...out, ...limits, ...nots, ...sites, ...doses])];
 }
 
+/** The way labels and prescriptions are often written. A separate set, so the first one stays as it was frozen. */
+export const LABELS = [
+  "Take 1 tab BID.", "Take 1 tab TID.", "Take 2 tabs QID.", "Take 1 tab QD.", "Take 1 tab QOD.", "Take 1 cap qHS.", "Take 1 tab QAM.",
+  "Take 1 tab q4h.", "Take 2 caps q8h with food.", "Take 1 tab q6h prn.", "Take 1-2 tabs PO q4-6h prn.", "Take 1 tab PO TID x 7 days.",
+  "Take 500 mg b.i.d. for 10 days.", "Give 5 ml TDS pc.", "Take 1 tab BD ac.", "Give 1 tsp q6h.", "Instil 1 gtt in left eye QID.",
+  "Take 1 tab BID prn.", "Take 1 tablet every 6 hours as needed.", "Take 1 tablet by mouth twice daily.", "Maximum 8 tablets in 24 hours.",
+  "Max 4 doses in 24 hours.", "Take 1 tab daily, max 2 tabs per day.", "Avoid alcohol.", "Avoid grapefruit juice.", "Avoid driving.",
+];
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const list = buildTestset();
   writeFileSync(new URL("../data/testset.json", import.meta.url), JSON.stringify(list, null, 1) + "\n");
-  console.log(`${list.length} instructions`);
+  writeFileSync(new URL("../data/labels.json", import.meta.url), JSON.stringify(LABELS, null, 1) + "\n");
+  console.log(`${list.length} instructions and ${LABELS.length} in label style`);
 }

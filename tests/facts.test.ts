@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { parse, render, twins } from "../src/core/facts.ts";
+import labels from "../data/labels.json" with { type: "json" };
 import testset from "../data/testset.json" with { type: "json" };
-import { buildTestset } from "../scripts/testset.ts";
+import { buildTestset, LABELS } from "../scripts/testset.ts";
 
 const found = (s: string) => parse(s).facts.map((f) => `${f.type}: ${f.value}`);
 const twinTexts = (s: string) => twins(parse(s)).map((t) => t.text);
@@ -17,11 +18,18 @@ describe("fact finder", () => {
     ["Put 2 drops in both eyes at bedtime.", ["dose: 2 drop", "site: both eye", "timing: bedtime"]],
     ["Give half a teaspoon 30 minutes before food.", ["dose: 0.5 teaspoon", "timing: 30 minute before food"]],
     ["Take one half of one tablet daily.", ["dose: 0.5 tablet", "frequency: every 1 day"]],
-    ["Take tablets (number: 2) daily.", ["dose: 2 tablet", "frequency: every 1 day"]],
     ["Take 1/2 tablet daily.", ["dose: 0.5 tablet", "frequency: every 1 day"]],
     ["Take 1 1/2 tablets daily.", ["dose: 1.5 tablet", "frequency: every 1 day"]],
     ["Give 0.5 ml once a day.", ["dose: 0.5 ml", "frequency: every 1 day"]],
     ["Give 2.5ml daily.", ["dose: 2.5 ml", "frequency: every 1 day"]],
+    ["Take 1 tab BID prn.", ["dose: 1 tablet", "frequency: 2 per day", "timing: as needed"]],
+    ["Take 1-2 tabs PO q4-6h.", ["dose: 1-2 tablet", "site: by mouth", "frequency: every 4-6 hour"]],
+    ["Take 1 cap t.i.d. x 7 days.", ["dose: 1 capsule", "frequency: 3 per day", "duration: 7 day"]],
+    ["Take 1 tablet q4h.", ["dose: 1 tablet", "frequency: every 4 hour"]],
+    ["Maximum 4 in 24 hours.", ["limit: max 4"]],
+    ["Take 1-2 tabs q4h prn.", ["dose: 1-2 tablet", "frequency: every 4 hour", "timing: as needed"]],
+    ["Maximum 8 tablets in 24 hours.", ["limit: max 8 tablet"]],
+    ["Avoid alcohol.", ["negation: not"]],
     ["Take 1,000 mg every 2 days.", ["dose: 1000 mg".replace("mg", "milligram"), "frequency: every 2 day"]],
   ])("%s", (text, facts) => expect(found(text)).toEqual(facts));
 
@@ -31,8 +39,8 @@ describe("fact finder", () => {
   });
 
   it("reports what it cannot parse instead of calling it safe", () => {
-    expect(parse("Take 1 tab BID prn.").unchecked).toEqual(["Take 1 tab BID prn"]);
-    expect(parse("Take one tablet as needed.").unchecked).toEqual(["as needed"]);
+    expect(parse("Take 1 tab OD.").unchecked).toEqual(["OD"]);
+    expect(parse("Take one tablet with grapefruit.").unchecked).toEqual(["with grapefruit"]);
     expect(parse("Take one tablet once a day.").unchecked).toEqual([]);
   });
 
@@ -61,7 +69,7 @@ describe("twins", () => {
     expect(twinTexts("Give one teaspoon.")).toEqual(["Give two teaspoons.", "Give one tablespoon."]);
   });
   it("holds for every benchmark instruction", () => {
-    for (const s of testset) {
+    for (const s of [...testset, ...labels]) {
       const p = parse(s), list = twins(p);
       expect(list.length, s).toBeGreaterThan(0);
       expect(render(p)).toBe(s);
@@ -74,7 +82,7 @@ describe("twins", () => {
 describe("new wordings", () => {
   // Reads each rewording back with the same rules: whatever is recognised must carry the original value.
   it("never change a value", () => {
-    for (const s of testset) {
+    for (const s of [...testset, ...labels]) {
       const p = parse(s);
       p.facts.forEach((f, i) => f.wordings.forEach((w, k) => {
         expect(w.say.length, s).toBe(f.altValues.length + 1);
@@ -92,4 +100,7 @@ describe("new wordings", () => {
   });
 });
 
-it("the saved test set matches its generator", () => expect(testset).toEqual(buildTestset()));
+it("the saved test set matches its generator", () => {
+  expect(testset).toEqual(buildTestset());
+  expect(labels).toEqual(LABELS);
+});

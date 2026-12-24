@@ -1,11 +1,13 @@
 # Lost Dose
 
-Lost Dose finds medicine instructions that machine translation has broken, even if you cannot read the translation.
+Lost Dose tests whether machine translation has dropped a detail from a medicine instruction, even if you cannot read the
+translation.
 
 It changes one detail in the English, such as "every other day" to "every day", and translates both versions. If the two
-translations are identical, the detail is gone, and the matching text proves it. It then looks for a wording that keeps the detail.
+translations are identical, the detail is gone, and the matching text proves it. Where it can, it also translates the result back
+and compares the meaning. It then looks for a wording that survives both tests.
 
-![Two different instructions, one identical Vietnamese translation](docs/screenshots/1-lost.png)
+![Two different instructions, one identical Chinese translation, and what it says when translated back](docs/screenshots/7-back-translation.png)
 
 ## Run it
 
@@ -22,10 +24,11 @@ API key and no account. Everything is installed inside this folder.
 ## Try this
 
 1. The first page opens on a saved result. Press **Check live** to run the model in your browser.
-2. Press **Reword and retest**. It offers a wording only if every changed version now translates differently.
-3. Choose **Weekly teaspoon, Chinese** and press **Reword and retest**. Nothing passes, so it says to ask a pharmacist.
-4. Open **Other translators** to test any app or website by copy and paste.
-5. Open **Evidence** for the measured results and every sentence pair.
+2. Press **Reword and retest**. It offers a wording whose changed versions all translate differently.
+3. Choose **Twice a week, Chinese**. Translated back, it says "Take a pill last week and don't eat food".
+4. Choose **5 ml without food, Chinese** and press **Reword and retest**. Nothing passes, so it says to ask a pharmacist.
+5. Choose **Label shorthand, Spanish**. "2 tabs" comes back as "eyelashes". Rewording writes the shorthand out in full.
+6. Open **Other translators** to test any app or website by copy and paste, and **Evidence** for every measured pair.
 
 ## What we measured
 
@@ -35,26 +38,76 @@ The benchmark has 111 made-up instructions in 8 languages, which gives 2,632 pai
 | --- | --- |
 | Pairs with identical translations | 30 of 2,632 (1.1%) |
 | "Every day" swapped with "every other day" | 23 of 80 identical (28.8%) |
+| "Once a week" swapped with "twice a week" | 2 of 56 identical, both in Chinese |
 | Pairs that differ in duration, limit, do/do not, or body site | 0 of 600 identical |
-| Instructions with a lost detail that got a wording that passed | 29 of 30 |
+| Translations flagged by the back-translation check (Arabic, Spanish, Chinese) | 48 of 333. 43 of them had no identical pair |
 
-Losses are rare overall and concentrated in a few phrases. Hindi, Bengali, Tamil, Arabic, Vietnamese and Chinese had at least
-one. Urdu and Spanish had none. The raw data is in `public/results`, and `pairs.csv` has every pair.
+73 of the 888 translations were marked Lost or Suspect. The reword search gave these results:
 
-`npm run benchmark` repeats the whole run in about two minutes on an Apple M2 and overwrites those files.
+| Result | Count |
+| --- | --- |
+| A wording with no difference flagged when translated back | 39 |
+| A wording with no check of its meaning, because the language has no reverse model | 21 |
+| Declined | 13 |
+
+**These are not counts of correct translations.** No fluent reader has checked any of them yet (0 of 216, including the first-page examples).
+
+A second set of 26 instructions uses label shorthand, such as "Take 1 tab BID". In 115 of 208 translations some English was left
+standing. Every instruction with shorthand is marked Suspect by rule, so the Suspect count for that set is not a finding.
+
+### A second translator: a small language model
+
+We also ran the same 111 instructions through Qwen3-0.6B, a general language model, from English to Chinese only.
+
+| Result, English to Chinese | Qwen3-0.6B |
+| --- | --- |
+| Pairs with identical translations | 10 of 329 (3.0%) |
+| Instructions marked Lost | 9 of 111 |
+| Instructions marked Suspect | 13 of 111 |
+| Responses with no Chinese characters at all | 29 of 429 |
+
+This is a very small, compressed model with one plain prompt. It says nothing about larger models or about popular services such as
+Google Translate, which we have not tested. The Suspect count uses no back-translation, so do not compare it with the table above.
+
+The raw data is in `public/results`, and `pairs.csv` has every pair. `npm run benchmark` repeats the run in a few minutes and
+overwrites those files.
 
 ## How it works
 
-1. **Fact finder** (`src/core/facts.ts`). Fixed rules mark dose, frequency, duration, timing, limits, negation and body site.
-   Wording that no rule covers is shown as "Not checked", never as safe.
+1. **Fact finder** (`src/core/facts.ts`). Fixed rules mark dose, frequency, duration, timing, limits, negation and body site. They
+   read common label shorthand such as BID, q4h, prn and "1-2 tabs". Wording that no rule covers is shown as "Not checked".
 2. **Twin test** (`src/core/check.ts`). It changes one fact at a time and translates each version separately with the same settings.
    Only Unicode form and spacing are normalised before comparing.
-3. **Verdict**.
+3. **Back-translation check** (`src/core/back.ts`). Fixed rules compare the English that comes back with the original. They report
+   facts that vanished or changed, and words that came from nowhere, such as "5 ml of food".
+4. **Verdict**.
    - **Lost**: two different instructions gave the same translation.
-   - **Suspect**: a number is missing, or the back-translation disagrees.
-   - **No loss found**: neither happened. This does not mean the translation is correct.
-4. **Reword and retest**. It tries up to 24 wordings. One is offered only if all its twins differ, its numbers survive and, where
-   a reverse model exists, the back-translation confirms the details it can compare. Otherwise it declines.
+   - **Suspect**: a number is missing, English was left standing, the instruction uses shorthand, or the back-translation differs.
+   - **No loss found**: none of these happened. This does not mean the translation is correct.
+5. **Reword and retest**. It tries up to 24 wordings. One is offered only if all its twins differ, its numbers survive, its
+   shorthand is written out and, where a reverse model exists, the back-translation matches. Otherwise it declines.
+
+## Add your own evidence
+
+**Score another translator.** `data/sentences.txt` has all 429 benchmark sentences, one on each line. Translate the file with any
+tool, keep one sentence on each line, and save the output. Then run:
+
+```
+npm run outside -- add hi output.txt "Name of translator"
+```
+
+The counts appear on the Evidence page. You can also paste the output into **Other translators**, under "Test the full benchmark".
+
+The saved Qwen run was made this way. To repeat it (about 900 MB of downloads and files, and a minute or two of computing):
+
+```
+npm install --prefix .cache/qwen node-llama-cpp@3.22.5 tripilot-model-qwen@0.1.0-alpha.1
+node scripts/qwen.mjs
+npm run outside -- add zh .cache/qwen/zh.txt "Qwen3-0.6B Q4_K_M"
+```
+
+**Have a fluent reader check the results.** `data/review` has one sheet for each language. The reader puts "yes" or "no" in the
+"correct" column. Then run `npm run review` to update the count on the Evidence page.
 
 ## AI and other components
 
@@ -62,6 +115,8 @@ one. Urdu and Spanish had none. The raw data is in `public/results`, and `pairs.
 | --- | --- | --- |
 | [Firefox Translations models](https://github.com/mozilla/translations) by Mozilla, from the `@langle/mt-*` npm packages | Neural translation from English to 8 languages, and back from Arabic, Spanish and Chinese | MPL 2.0 |
 | Bergamot translator, from `@anylang/bergamot-wasm` | Runs the models in the browser and in Node | MPL 2.0 |
+| Qwen3-0.6B (Q4_K_M), from the `tripilot-model-qwen` npm package | The second translator tested. Only its saved responses ship with the demo | Apache 2.0 |
+| node-llama-cpp | Runs Qwen for that test. Not needed for the demo | MIT |
 | React, Vite, TypeScript, Vitest | Interface, build and tests | MIT, Apache 2.0 |
 | Atkinson Hyperlegible Next and Noto Sans, from Fontsource | Fonts | OFL 1.1 |
 | PyQt6 WebEngine (tests only, not shipped) | Browser for the automated tests | GPL 3 |
@@ -71,13 +126,17 @@ same answer every time. AI coding agents wrote most of the code and text in this
 
 ## Limits
 
+- It finds lost and changed details. It does not find every bad translation, and it cannot say that one is right.
 - Identical translations prove that a distinction was lost. They do not show which version is wrong. In some pairs the original
   was translated acceptably and only the changed version was not.
-- Different translations do not prove that either is right. Some wordings that passed may still read badly or be wrong.
+- The back-translation check has false alarms, for example "after meals" that comes back as "after lunch". It also misses words
+  with two meanings. The Arabic wording offered for "Do not crush the tablet" appears to mean a tablet computer, and passed.
+- Hindi, Bengali, Tamil, Urdu and Vietnamese have no reverse model here, so nothing checks the meaning in those languages.
+- The word lists in the back-translation check were adjusted after seeing results from this benchmark, so its counts may look better
+  than they would on new sentences. The identical-pair counts do not depend on those lists.
 - The sentences are generated from templates. The rates are not estimates for real prescriptions.
 - Results apply only to these models and versions, not to other translators.
-- There is no reverse model for Hindi, Bengali, Tamil, Urdu or Vietnamese, so those languages get fewer Suspect flags.
-- The rules read English only and cover common phrasings. Abbreviations such as "BID" are reported as not checked.
+- The rules read English only. Shorthand with two meanings, such as "OD", is reported as not checked.
 - No clinician or fluent reader has reviewed the results, and there was no user study. This is not a medical device.
 
 ## Tests
@@ -88,9 +147,12 @@ same answer every time. AI coding agents wrote most of the code and text in this
 
 It installs what is missing, builds the site, and runs the unit tests, a check that the real models reproduce the saved results,
 and browser tests of the whole demo. The browser tests also need Python 3.10 or newer, and download a test browser on the
-first run. Set `TEST_PORT` if port 13570 is taken, or `PYTHON` to choose an interpreter.
+first run. It uses ports 13570 and 13571. Set `TEST_PORT` if they are taken, or `PYTHON` to choose an interpreter.
 
 ## Hosting
 
-`npm run build` writes a static site to `dist`, with the models included. Any static host that allows files of 8 MB and about
-420 MB in total will do.
+`npm run build` writes a static site to `dist`, about 400 MB with the models included. No file is over 8.4 MB. The tests also run it
+from a sub-folder on a plain file server, which is how GitHub Pages serves a project. It has not been tried on a public host.
+
+`.github/workflows/pages.yml` publishes it to GitHub Pages. In the repository settings, set the Pages source to GitHub Actions, then
+start the workflow by hand from the Actions tab. The workflow has not been run yet.

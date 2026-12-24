@@ -34,7 +34,94 @@
   }
  },
  "lost": 30,
- "lostReworded": 29,
+ "suspect": 43,
+ "clear": 815,
+ "backChecked": {
+  "checks": 333,
+  "flagged": 48,
+  "flaggedNotLost": 43
+ },
+ "rewords": {
+  "needed": 73,
+  "confirmed": 39,
+  "unconfirmed": 21,
+  "declined": 13
+ },
+ "labels": {
+  "instructions": 26,
+  "checks": 208,
+  "pairs": 552,
+  "identical": 2,
+  "lost": 2,
+  "suspect": 155,
+  "clear": 51,
+  "shorthand": 152,
+  "leftInEnglish": 115,
+  "rewords": {
+   "needed": 157,
+   "confirmed": 54,
+   "unconfirmed": 96,
+   "declined": 7
+  },
+  "languages": [
+   {
+    "lang": "hi",
+    "lost": 1,
+    "suspect": 19,
+    "clear": 6,
+    "leftInEnglish": 11
+   },
+   {
+    "lang": "bn",
+    "lost": 0,
+    "suspect": 19,
+    "clear": 7,
+    "leftInEnglish": 11
+   },
+   {
+    "lang": "ta",
+    "lost": 0,
+    "suspect": 19,
+    "clear": 7,
+    "leftInEnglish": 17
+   },
+   {
+    "lang": "ur",
+    "lost": 1,
+    "suspect": 18,
+    "clear": 7,
+    "leftInEnglish": 6
+   },
+   {
+    "lang": "ar",
+    "lost": 0,
+    "suspect": 19,
+    "clear": 7,
+    "leftInEnglish": 17
+   },
+   {
+    "lang": "es",
+    "lost": 0,
+    "suspect": 20,
+    "clear": 6,
+    "leftInEnglish": 18
+   },
+   {
+    "lang": "vi",
+    "lost": 0,
+    "suspect": 19,
+    "clear": 7,
+    "leftInEnglish": 19
+   },
+   {
+    "lang": "zh",
+    "lost": 0,
+    "suspect": 22,
+    "clear": 4,
+    "leftInEnglish": 16
+   }
+  ]
+ },
  "languages": [
   {
    "lang": "hi",
@@ -74,7 +161,12 @@
    "lost": 2,
    "suspect": 0,
    "clear": 109,
-   "lostReworded": 2
+   "reasons": {
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
   },
   {
    "lang": "bn",
@@ -114,7 +206,12 @@
    "lost": 9,
    "suspect": 0,
    "clear": 102,
-   "lostReworded": 9
+   "reasons": {
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
   },
   {
    "lang": "ta",
@@ -154,7 +251,12 @@
    "lost": 1,
    "suspect": 0,
    "clear": 110,
-   "lostReworded": 1
+   "reasons": {
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
   },
   {
    "lang": "ur",
@@ -194,7 +296,12 @@
    "lost": 0,
    "suspect": 0,
    "clear": 111,
-   "lostReworded": 0
+   "reasons": {
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
   },
   {
    "lang": "ar",
@@ -232,9 +339,14 @@
     }
    },
    "lost": 4,
-   "suspect": 6,
-   "clear": 101,
-   "lostReworded": 4
+   "suspect": 9,
+   "clear": 98,
+   "reasons": {
+    "number": 4,
+    "back": 11,
+    "english": 0,
+    "abbr": 0
+   }
   },
   {
    "lang": "es",
@@ -272,9 +384,14 @@
     }
    },
    "lost": 0,
-   "suspect": 0,
-   "clear": 111,
-   "lostReworded": 0
+   "suspect": 2,
+   "clear": 109,
+   "reasons": {
+    "number": 0,
+    "back": 2,
+    "english": 0,
+    "abbr": 0
+   }
   },
   {
    "lang": "vi",
@@ -314,7 +431,12 @@
    "lost": 9,
    "suspect": 0,
    "clear": 102,
-   "lostReworded": 9
+   "reasons": {
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
   },
   {
    "lang": "zh",
@@ -352,9 +474,14 @@
     }
    },
    "lost": 5,
-   "suspect": 6,
-   "clear": 100,
-   "lostReworded": 4
+   "suspect": 32,
+   "clear": 74,
+   "reasons": {
+    "number": 3,
+    "back": 35,
+    "english": 0,
+    "abbr": 0
+   }
   }
  ],
  "phrases": [

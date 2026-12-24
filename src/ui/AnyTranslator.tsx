@@ -1,3 +1,4 @@
+import { Batch } from "./Batch.tsx";
 import { useMemo, useState } from "react";
 import type { Result } from "../core/check.ts";
 import { LANGUAGES, language } from "../core/languages.ts";
@@ -39,6 +40,7 @@ export function AnyTranslator() {
         <h1>Test any translator</h1>
         <p>Use the app, website or chatbot you already have. Copy these sentences into it, then paste its answer back here.</p>
       </section>
+      <Batch />
       <ol className="steps">
         <li>
           <label>Instruction in English

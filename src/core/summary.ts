@@ -11,9 +11,10 @@ export interface RawItem {
   concerns: Concern[];
   unchecked: string[];
   twins: RawTwin[];
-  reword: { tried: number; text: string | null; output: string | null } | null;
+  reword: { tried: number; text: string | null; output: string | null; back?: string; confirmed: boolean } | null;
 }
-export interface Raw { lang: string; items: RawItem[] }
+/** `labels` holds the label-style instructions, which are counted separately. */
+export interface Raw { lang: string; items: RawItem[]; labels: RawItem[] }
 
 export interface Count { pairs: number; identical: number }
 export interface LanguageSummary extends Count {
@@ -22,17 +23,44 @@ export interface LanguageSummary extends Count {
   lost: number;
   suspect: number;
   clear: number;
-  /** Instructions with a lost fact for which the search found a wording that passed. */
-  lostReworded: number;
+  /** Instructions with each reason for concern. One instruction can have several. */
+  reasons: Record<Concern["kind"], number>;
   byType: Partial<Record<FactType, Count>>;
 }
 /** A pair of values, in either direction, across all languages. */
 export interface PhraseCount extends Count { type: FactType; a: string; b: string; languages: string[] }
+/** What the reword search did for instructions whose first translation was Lost or Suspect. */
+export interface Rewords {
+  needed: number;
+  /** Twins differ, numbers survive, and a reverse model gave the same meaning back. */
+  confirmed: number;
+  /** Twins differ and numbers survive, but no reverse model exists, so nothing checked the meaning. */
+  unconfirmed: number;
+  declined: number;
+}
+export interface LabelSummary extends Count {
+  instructions: number;
+  checks: number;
+  lost: number;
+  suspect: number;
+  clear: number;
+  /** Instructions written with shorthand, such as "tab" or "BID". All of these are marked Suspect by rule. */
+  shorthand: number;
+  /** Translations that still had an English abbreviation or word in them. */
+  leftInEnglish: number;
+  rewords: Rewords;
+  languages: { lang: string; lost: number; suspect: number; clear: number; leftInEnglish: number }[];
+}
 export interface Summary extends Count {
   instructions: number;
   checks: number;
   lost: number;
-  lostReworded: number;
+  suspect: number;
+  clear: number;
+  /** Suspect instructions in languages with a reverse model, out of the instructions checked there. */
+  backChecked: { checks: number; flagged: number; flaggedNotLost: number };
+  rewords: Rewords;
+  labels: LabelSummary;
   languages: LanguageSummary[];
   /** Pairs of values that collided at least once, most collisions first. */
   phrases: PhraseCount[];
@@ -62,19 +90,41 @@ function phrases(all: Raw[]): PhraseCount[] {
   return [...seen.values()].filter((c) => c.identical).sort((x, y) => y.identical - x.identical || x.pairs - y.pairs);
 }
 
-export function summarise(all: Raw[]): Summary {
-  const languages = all.map(({ lang, items }): LanguageSummary => {
-    const n = (v: Verdict) => items.filter((i) => i.verdict === v).length;
-    return {
-      lang, instructions: items.length, ...count(items.flatMap((i) => i.twins)),
-      lost: n("lost"), suspect: n("suspect"), clear: n("clear"),
-      lostReworded: items.filter((i) => i.verdict === "lost" && i.reword?.text).length,
-    };
-  });
-  const sum = (k: "lost" | "lostReworded" | "instructions") => languages.reduce((t, l) => t + l[k], 0);
+const has = (i: RawItem, kind: Concern["kind"]) => i.concerns.some((c) => c.kind === kind);
+const verdicts = (items: RawItem[]) => {
+  const n = (v: Verdict) => items.filter((i) => i.verdict === v).length;
+  return { lost: n("lost"), suspect: n("suspect"), clear: n("clear") };
+};
+function rewords(items: RawItem[]): Rewords {
+  const all = items.flatMap((i) => (i.reword ? [i.reword] : []));
   return {
-    instructions: all[0]?.items.length ?? 0, checks: sum("instructions"),
-    ...count(all.flatMap((r) => r.items.flatMap((i) => i.twins))),
-    lost: sum("lost"), lostReworded: sum("lostReworded"), languages, phrases: phrases(all),
+    needed: all.length, confirmed: all.filter((r) => r.text && r.confirmed).length,
+    unconfirmed: all.filter((r) => r.text && !r.confirmed).length, declined: all.filter((r) => !r.text).length,
+  };
+}
+
+export function summarise(all: Raw[]): Summary {
+  const items = all.flatMap((r) => r.items), labels = all.flatMap((r) => r.labels);
+  const withBack = items.filter((i) => i.back !== undefined);
+  const { byType: _, ...labelCount } = count(labels.flatMap((i) => i.twins));
+  return {
+    instructions: all[0]?.items.length ?? 0, checks: items.length,
+    ...count(items.flatMap((i) => i.twins)), ...verdicts(items),
+    backChecked: {
+      checks: withBack.length, flagged: withBack.filter((i) => has(i, "back")).length,
+      flaggedNotLost: withBack.filter((i) => has(i, "back") && i.verdict !== "lost").length,
+    },
+    rewords: rewords(items),
+    labels: {
+      instructions: all[0]?.labels.length ?? 0, checks: labels.length, ...labelCount, ...verdicts(labels),
+      shorthand: labels.filter((i) => has(i, "abbr") || has(i, "english")).length,
+      leftInEnglish: labels.filter((i) => has(i, "english")).length, rewords: rewords(labels),
+      languages: all.map((r) => ({ lang: r.lang, ...verdicts(r.labels), leftInEnglish: r.labels.filter((i) => has(i, "english")).length })),
+    },
+    languages: all.map(({ lang, items: own }): LanguageSummary => ({
+      lang, instructions: own.length, ...count(own.flatMap((i) => i.twins)), ...verdicts(own),
+      reasons: { number: own.filter((i) => has(i, "number")).length, back: own.filter((i) => has(i, "back")).length, english: own.filter((i) => has(i, "english")).length, abbr: own.filter((i) => has(i, "abbr")).length },
+    })),
+    phrases: phrases(all),
   };
 }

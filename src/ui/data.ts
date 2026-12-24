@@ -1,5 +1,6 @@
 import { parse, twins } from "../core/facts.ts";
 import type { Result } from "../core/check.ts";
+import type { Outside, Review } from "../core/outside.ts";
 import type { Raw, RawItem, Summary } from "../core/summary.ts";
 
 const cache = new Map<string, Promise<unknown>>();
@@ -16,6 +17,9 @@ function getJson<T>(name: string): Promise<T> {
   return p as Promise<T>;
 }
 export const loadRaw = (lang: string) => getJson<Raw>(`${lang}.json`);
+export const savedItem = (raw: Raw, text: string) => [...raw.items, ...raw.labels].find((i) => i.source === text);
+export const loadOutside = () => getJson<Outside[]>("outside.json");
+export const loadReview = () => getJson<Review[]>("review.json");
 export const loadSummary = () => getJson<Summary>("summary.json");
 
 /** Turns a saved benchmark item back into a full result, using the saved translations. */
@@ -31,13 +35,14 @@ export function savedResult(item: RawItem): Result {
   };
 }
 
-/** Examples all come from the benchmark set, so each has a saved result. */
+/** Examples all come from the benchmark sets, so each has a saved result. */
 export const EXAMPLES: { lang: string; text: string; label: string }[] = [
   { lang: "vi", text: "Take one tablet every other day for 7 days.", label: "Every other day, Vietnamese" },
-  { lang: "zh", text: "Put one drop in both eyes in the morning.", label: "Eye drops, Chinese" },
-  { lang: "zh", text: "Give one teaspoon once a week with food.", label: "Weekly teaspoon, Chinese" },
-  { lang: "hi", text: "Give half a teaspoon at bedtime.", label: "Teaspoon, Hindi" },
+  { lang: "zh", text: "Take one tablet twice a week without food.", label: "Twice a week, Chinese" },
+  { lang: "zh", text: "Give 5 ml every 6 hours without food.", label: "5 ml without food, Chinese" },
+  { lang: "es", text: "Take 2 tabs QID.", label: "Label shorthand, Spanish" },
   { lang: "ar", text: "Take 2 capsules 30 minutes before food.", label: "2 capsules, Arabic" },
+  { lang: "hi", text: "Give half a teaspoon at bedtime.", label: "Teaspoon, Hindi" },
   { lang: "es", text: "Do not take more than 6 capsules in 24 hours.", label: "Daily maximum, Spanish" },
 ];
 

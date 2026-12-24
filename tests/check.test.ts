@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { backDisagrees, check, MAX_ATTEMPTS, reword, same, showsNumber, whyNot } from "../src/core/check.ts";
+import { differences } from "../src/core/back.ts";
+import { check, MAX_ATTEMPTS, reword, same, showsNumber, whyNot } from "../src/core/check.ts";
 import { parse } from "../src/core/facts.ts";
 import { language } from "../src/core/languages.ts";
 import { compare, nextWordings, sentences } from "../src/core/paste.ts";
@@ -44,26 +45,78 @@ describe("numbers", () => {
   it("does not find a number inside a longer one", () => expect(showsNumber("24 horas", 4)).toBe(false));
 });
 
+const diff = (source: string, back: string) => differences(parse(source), back).map((d) => d.detail);
 describe("back-translation", () => {
+  it.each([
+    ["a new thing being measured", "Give 5 ml twice a day after food.", "Give 5 ml of food twice a day.", /ml of food/],
+    ["a fact that vanished", "Give 5 ml twice a day after food.", "Give 5 ml twice a day.", /“after food” did not come back/],
+    ["a changed frequency", "Take one tablet every other day.", "Take one tablet every day.", /came back as “every day”/],
+    ["a lost dose count", "Take 2 capsules before meals.", "Take a capsule before meals.", /came back as “a capsule”/],
+    ["a lost “not”", "Do not crush the tablet.", "Crush the tablet.", /did not come back/],
+    ["an added “not”", "Take 2 capsules with milk.", "Do not take 2 capsules with milk.", /says “not”/],
+    ["an unrelated noun", "Do not crush the tablet.", "Don't crush the board.", /“board”/],
+    ["a frequency that became a deadline", "Take one tablet once a week.", "Take one tablet within a week.", /once a week/],
+    ["a dropped warning target", "Avoid alcohol.", "Avoid drinking.", /avoid “alcohol”/],
+    ["a dropped limit window", "Maximum 4 in 24 hours.", "Maximum 4.", /24-hour limit/],
+    ["a limit turned into a duration", "Maximum 4 tablets in 24 hours.", "Maximum 4 tablets for 24 hours.", /24-hour limit/],
+    ["a changed limit", "Take no more than 4 tablets a day.", "Take at least 4 tablets a day.", /limit/],
+  ])("flags %s", (_, source, back, why) => expect(diff(source, back).join("; ")).toMatch(why));
+  it.each([
+    ["Take no more than 4 tablets a day.", "Do not take more than 4 tablets a day."],
+    ["Take 500 mcg every 2 days.", "Take 500 micrograms every two days."],
+    ["Give one teaspoon once a day after meals.", "Give a teaspoon once a day after eating."],
+    ["Take one tablet every night.", "Take one tablet per night."],
+    ["Do not swallow the tablet whole.", "Don't swallow the entire tablet."],
+  ])("accepts %s as %s", (source, back) => expect(diff(source, back)).toEqual([]));
   it("does not flag a value that belongs to another part of the instruction", () => {
-    expect(backDisagrees(parse("Take two tablets now, then one tablet every 6 hours."), "Take two tablets now, then one every 6 hours.")).toEqual([]);
+    expect(diff("Take two tablets now, then one tablet every 6 hours.", "Take two tablets now, then one every 6 hours.")).toEqual([]);
   });
   it("accepts another way of saying the same thing", () => {
     const p = parse("Put one drop in both eyes in the morning.");
     const why = (back: string) => whyNot(p, "Put 1 drop in both eyes in the morning.", "1", undefined, back);
     expect(why("One drop in both eyes. Time: Morning.")).toBeNull();
     expect(why("In the morning, put a drop in the left and right eye.")).toBeNull();
-    expect(why("One drop in the left eye. Time: Morning.")).toMatch(/both eyes/);
+    expect(why("One drop in the left eye. Time: Morning.")).toMatch(/eye/);
     expect(why("One drop in both eyes. Time: Evening.")).toMatch(/in the morning/);
+  });
+  it("rejects a known ambiguous food instruction even if the reverse translation matches", () => {
+    const p = parse("Take one tablet twice a week without food.");
+    expect(whyNot(p, p.text, "服用1片不含食物。 每周做两次。", language("zh"), p.text)).toMatch(/contains/);
   });
   it("must confirm a new wording, not just fail to contradict it", () => {
     const p = parse("Take 250 mg every other day.");
-    expect(whyNot(p, "Take 250 mg every other day.", "250", undefined, "Take 250 mg.")).toMatch(/did not confirm/);
+    expect(whyNot(p, "Take 250 mg every other day.", "250", undefined, "Take 250 mg.")).toMatch(/did not come back/);
     expect(whyNot(p, "Take 250 mg every 2 days.", "250 / 2", undefined, "Take 250 mg every 2 days.")).toBeNull();
   });
 });
 
+describe("label shorthand", () => {
+  const hindi = language("hi");
+  it("is suspect even when the translation shows no sign of it", async () => {
+    const r = await check("Take 2 caps q8h.", (s) => `अ ${s.replace(/[a-z]+/gi, "")} ${s.length}`, { lang: hindi });
+    expect(r.verdict).toBe("suspect");
+    expect(r.concerns.filter((c) => c.kind === "abbr").map((c) => c.fact)).toEqual([0, 1]);
+  });
+  it("notices shorthand left in the translation, digits included", async () => {
+    const r = await check("Take 1 tablet q4h.", () => "1 टैबलेट q4h लें।", { lang: hindi });
+    expect(r.concerns.filter((c) => c.kind === "english").map((c) => c.detail)).toEqual(["“q4h” was left in English"]);
+  });
+  it("is written out in full in every new wording", async () => {
+    const t = (s: string) => `T ${s}`;
+    const r = await reword(await check("Take 1-2 tabs PO q4-6h prn x 7 days.", t), t);
+    expect(r.found?.text).toBe("Take 1 to 2 tablets by mouth every 4 to 6 hours as needed for 7 days.");
+    const limit = await reword(await check("Take 1 tab daily, max 2 tabs per day.", t), t);
+    expect(limit.found?.text).toBe("Take 1 tablet daily, max 2 tablets per day.");
+  });
+});
+
 describe("reword and retest", () => {
+  it("says whether a reverse model confirmed the meaning", async () => {
+    const t = loses(/every other day/, "every day"), r = await check("Take one tablet every other day.", t);
+    expect((await reword(r, t)).found?.confirmed).toBe(false);
+    expect((await reword(r, t, { back: (s) => s.slice(2) })).found?.confirmed).toBe(true);
+    expect((await reword(r, t, { back: () => "Take one tablet of food." })).found).toBeNull();
+  });
   it("offers a wording that keeps every twin apart", async () => {
     const t = loses(/every other day/, "every day");
     const r = await reword(await check("Take one tablet every other day.", t), t);

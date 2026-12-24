@@ -274,8 +274,21 @@
    "source": "Take half a tablet every other day.",
    "output": "每天服用半片。",
    "back": "Take half a day.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“half a tablet” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“every other day” did not come back",
+     "fact": 1
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -295,7 +308,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Take half a tablet once every 2 days.",
+    "output": "每2天服用半片。",
+    "back": "Take half a tablet every 2 days.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take 500 mcg every 6 hours.",
@@ -479,8 +498,26 @@
    "source": "Take one tablet once a week.",
    "output": "上周服用一次。",
    "back": "Take it once last week.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“one tablet” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“once a week” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“last” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -508,7 +545,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Take one tablet one time every week.",
+    "output": "每周服用一片药片。",
+    "back": "Take a pill every week.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take 250 mg once a week.",
@@ -654,8 +697,20 @@
    "source": "Give one teaspoon twice a week.",
    "output": "上周给一茶匙。",
    "back": "Last week I gave a teaspoon.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“twice a week” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“last”, “gave” are in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -691,14 +746,26 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Give one teaspoon 2 times every week.",
+    "output": "每周给一茶匙两次。",
+    "back": "Give one teaspoon twice a week.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take 250 mg 4 times daily.",
    "output": "每天服用250毫克,每次4次。",
    "back": "Take 250 mg per day, 4 times a day.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“every day” appeared in the back-translation"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -734,7 +801,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 2,
+    "text": "Take 250 mg 4 times every day.",
+    "output": "每天服用250毫克4次。",
+    "back": "Take 250 mg 4 times a day.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take half a tablet 4 times daily.",
@@ -899,8 +972,14 @@
    "source": "Give 5 ml after meals.",
    "output": "饭后再吃5毫升。",
    "back": "Eat another 5 ml after eating.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“another” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -920,14 +999,25 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 0,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
   },
   {
    "source": "Give one teaspoon after meals.",
    "output": "下午饭后给一茶匙。",
    "back": "Give a teaspoon after lunch.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“lunch” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -955,14 +1045,32 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 2,
+    "text": "Give 1 teaspoon (5 ml) after meals.",
+    "output": "饭后给1茶匙(5毫升)。",
+    "back": "Give 1 teaspoon (5 ml) after a meal.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take 250 mg with food.",
    "output": "用食物服用250毫克。",
    "back": "Take 250 mg of food.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“with food” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "The dose came back as “250 mg of food”"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -990,14 +1098,26 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 3,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
   },
   {
    "source": "Take half a tablet with food.",
    "output": "拿半片药片和食物。",
    "back": "Take half a pill and food.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“with food” did not come back",
+     "fact": 1
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -1017,7 +1137,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 2,
+    "text": "Take 1/2 tablet with food.",
+    "output": "请用半片药片和食物一起服用。",
+    "back": "Please take half a pill with food.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take 500 mcg without food.",
@@ -1058,8 +1184,20 @@
    "source": "Take one tablet without food.",
    "output": "没有食物就拿一块药片。",
    "back": "If you don’t have food, take a pill.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“without food” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "negation",
+     "detail": "The back-translation says “not”, which the instruction does not"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -1079,7 +1217,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 3,
+    "text": "Take 1 tablet without eating.",
+    "output": "服用1片不进食。",
+    "back": "Take one tablet without eating.",
+    "confirmed": true
+   }
   },
   {
    "source": "Give one teaspoon on an empty stomach.",
@@ -1151,8 +1295,20 @@
    "concerns": [
     {
      "kind": "back",
+     "type": "dose",
+     "detail": "“half a tablet” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
      "type": "timing",
-     "detail": "\"in the morning\" came back as \"afternoon\""
+     "detail": "“in the morning” came back as “in the afternoon”",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“part” is in the back-translation but not in the instruction"
     }
    ],
    "unchecked": [],
@@ -1175,9 +1331,10 @@
     }
    ],
    "reword": {
-    "tried": 2,
-    "text": "Take half a tablet. Time: in the morning.",
-    "output": "拿半片药片。 时间:早上。"
+    "tried": 8,
+    "text": null,
+    "output": null,
+    "confirmed": false
    }
   },
   {
@@ -1464,8 +1621,20 @@
    "source": "Take half a tablet every night.",
    "output": "每天每晚服用半片。",
    "back": "Take half a day every night.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“half a tablet” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“day” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -1485,7 +1654,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 3,
+    "text": "Take half a tablet. Do this every night.",
+    "output": "拿半片药片。 每天晚上都做。",
+    "back": "Take half a pill, do it every night.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take one tablet once a day for 3 days.",
@@ -1542,8 +1717,20 @@
    "source": "Give one teaspoon every 4 to 6 hours for 3 days.",
    "output": "每4到6小时每3天喝一茶匙。",
    "back": "Drink a teaspoon every 4 to 6 hours every 3 days.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "duration",
+     "detail": "“for 3 days” did not come back",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“every 3 days” appeared in the back-translation"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -1587,7 +1774,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Give one teaspoon every 4 to 6 hours. Do this for 3 days.",
+    "output": "每4到6小时赠送一茶匙。 做这个三天。",
+    "back": "Give a teaspoon every 4 to 6 hours. Do this for three days.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take 2 capsules every 4 to 6 hours for 5 days.",
@@ -1641,12 +1834,14 @@
     {
      "kind": "number",
      "type": "frequency",
-     "detail": "The number 4 from \"4 times daily\" was not found in the translation"
+     "fact": 1,
+     "detail": "The number 4 from “4 times daily” was not found in the translation"
     },
     {
      "kind": "back",
      "type": "frequency",
-     "detail": "\"4 times daily\" came back as \"every 1 day\""
+     "detail": "“4 times daily” came back as “every day”",
+     "fact": 1
     }
    ],
    "unchecked": [],
@@ -1695,7 +1890,9 @@
    "reword": {
     "tried": 2,
     "text": "Take half a tablet 4 times in one day for 5 days.",
-    "output": "用半片药片,一天服用4次,连续5天。"
+    "output": "用半片药片,一天服用4次,连续5天。",
+    "back": "Take half a pill, 4 times a day, for 5 days.",
+    "confirmed": true
    }
   },
   {
@@ -1707,7 +1904,8 @@
     {
      "kind": "back",
      "type": "duration",
-     "detail": "\"for 7 days\" came back as \"1 day\""
+     "detail": "“for 7 days” came back as “for a day”",
+     "fact": 2
     }
    ],
    "unchecked": [],
@@ -1756,7 +1954,9 @@
    "reword": {
     "tried": 1,
     "text": "Give 5 ml 4 times daily. Do this for 7 days.",
-    "output": "每天给5毫升4次。 做这个七天。"
+    "output": "每天给5毫升4次。 做这个七天。",
+    "back": "Give 5 ml 4 times a day. Do this for seven days.",
+    "confirmed": true
    }
   },
   {
@@ -1854,7 +2054,9 @@
    "reword": {
     "tried": 2,
     "text": "Take 250 mg once every 2 days for 10 days.",
-    "output": "每2天服用250毫克,每次10天。"
+    "output": "每2天服用250毫克,每次10天。",
+    "back": "Take 250 mg every 2 days for 10 days.",
+    "confirmed": true
    }
   },
   {
@@ -2006,8 +2208,20 @@
    "source": "Give one teaspoon twice a day for one month.",
    "output": "每天给一茶匙,每茶两茶匙,一个月。",
    "back": "Give one teaspoon a day, two teaspoons per tea, for a month.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“twice a day” came back as “every day”",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“two teaspoons” appeared in the back-translation"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2059,7 +2273,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 11,
+    "text": "Give one teaspoon 2 times every day. Do this for 1 month.",
+    "output": "每天给一茶匙两次。 做这个1个月。",
+    "back": "Give a teaspoon twice a day. Do this for 1 month.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take 250 mg every 12 hours for one month.",
@@ -2116,8 +2336,20 @@
    "source": "Give one teaspoon once a day after meals.",
    "output": "每天饭后再吃一茶匙。",
    "back": "Eat another teaspoon after a meal each day.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“one teaspoon” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“another” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2161,7 +2393,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Give 1 teaspoon once a day after meals.",
+    "output": "饭后每天给1茶匙。",
+    "back": "Give 1 teaspoon a day after a meal.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take half a tablet twice a day on an empty stomach.",
@@ -2215,12 +2453,26 @@
     {
      "kind": "number",
      "type": "frequency",
-     "detail": "The number 3 from \"three times a day\" was not found in the translation"
+     "fact": 1,
+     "detail": "The number 3 from “three times a day” was not found in the translation"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“one tablet” did not come back",
+     "fact": 0
     },
     {
      "kind": "back",
      "type": "frequency",
-     "detail": "\"three times a day\" came back as \"every 1 day\""
+     "detail": "“three times a day” came back as “once a day”",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“with food” did not come back",
+     "fact": 2
     }
    ],
    "unchecked": [],
@@ -2259,9 +2511,11 @@
     }
    ],
    "reword": {
-    "tried": 3,
-    "text": "Take one tablet with food. How often: 3 times every day.",
-    "output": "用一块带食物的药片。 频繁:每天3次。"
+    "tried": 4,
+    "text": "Take one tablet with food. Do this 3 times every day.",
+    "output": "请拿一块带食物的药片。 每天做三次。",
+    "back": "Please take a pill with food and do it three times a day.",
+    "confirmed": true
    }
   },
   {
@@ -2303,8 +2557,20 @@
    "source": "Give 5 ml every 6 hours without food.",
    "output": "每6小时给5毫升不吃东西。",
    "back": "Give 5 ml of food every 6 hours.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“without food” did not come back",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "The dose came back as “5 ml of food”"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2332,7 +2598,12 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 2,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
   },
   {
    "source": "Take 250 mg every 4 to 6 hours after meals.",
@@ -2378,15 +2649,29 @@
    "reword": {
     "tried": 1,
     "text": "Take 250 milligrams every 4 to 6 hours after meals.",
-    "output": "饭后每4到6小时服用250毫克。"
+    "output": "饭后每4到6小时服用250毫克。",
+    "back": "Take 250 mg every 4 to 6 hours after a meal.",
+    "confirmed": true
    }
   },
   {
    "source": "Take 500 mcg every 12 hours on an empty stomach.",
    "output": "空腹每12小时服用一次500微克。",
    "back": "Take 500 micrograms of hunger every 12 hours.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“on an empty stomach” did not come back",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "The dose came back as “500 micrograms of hunger”"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2422,14 +2707,32 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 4,
+    "text": "Take 500 mcg on an empty stomach. Do this once every 12 hours.",
+    "output": "空腹服用500微克。 每12小时做一次。",
+    "back": "Take 500 micrograms on an empty stomach and do it every 12 hours.",
+    "confirmed": true
+   }
   },
   {
    "source": "Give one teaspoon once a week with food.",
    "output": "请每周给一茶匙食物。",
    "back": "Please give one teaspoon of food per week.",
    "verdict": "lost",
-   "concerns": [],
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“with food” did not come back",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "The dose came back as “one teaspoon of food”"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2476,15 +2779,29 @@
    "reword": {
     "tried": 11,
     "text": null,
-    "output": null
+    "output": null,
+    "confirmed": false
    }
   },
   {
    "source": "Take half a tablet every day before meals.",
    "output": "每天饭前服用半片。",
    "back": "Take half a day before meals.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“half a tablet” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“every day” did not come back",
+     "fact": 1
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2512,14 +2829,43 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 6,
+    "text": "Take 1/2 tablet before meals. Do this once every day.",
+    "output": "在餐前服用1/2片。 每天做一次。",
+    "back": "Take 1/2 tablet before a meal. Do it once a day.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take one tablet twice a week without food.",
    "output": "上周服用一次片剂,不吃食物。",
    "back": "Take a pill last week and don’t eat food.",
    "verdict": "lost",
-   "concerns": [],
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“twice a week” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“without food” did not come back",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "negation",
+     "detail": "The back-translation says “not”, which the instruction does not"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“last” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2556,9 +2902,11 @@
     }
    ],
    "reword": {
-    "tried": 13,
-    "text": "Take 1 tablet without food. How often: 2 times every week.",
-    "output": "服用1片不含食物。 频繁:每周两次。"
+    "tried": 15,
+    "text": "Take 1 tablet without eating. Do this twice every week.",
+    "output": "服用1片不进食。 每周做两次。",
+    "back": "Take 1 tablet without eating and do it twice a week.",
+    "confirmed": true
    }
   },
   {
@@ -2608,8 +2956,15 @@
    "source": "Give 5 ml every 2 days on an empty stomach.",
    "output": "空腹每2天给5毫升。",
    "back": "Fasting is given every 2 days to 5 ml.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“on an empty stomach” did not come back",
+     "fact": 2
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2637,7 +2992,12 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 8,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
   },
   {
    "source": "Take no more than 4 tablets a day.",
@@ -2697,14 +3057,21 @@
    "source": "Do not take more than 6 capsules in 24 hours.",
    "output": "24小时内不要服用超过6粒胶囊。",
    "back": "Do not take more than 6 capsules for 24 hours.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "limit",
+     "detail": "The 24-hour limit window did not come back",
+     "fact": 1
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take more than 6 capsules in 24 hours.",
      "output": "24小时内服用超过6粒胶囊。",
      "identical": false
@@ -2726,20 +3093,33 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Do not take more than 6 capsules in one day (24 hours).",
+    "output": "不要在一天(24小时)内服用超过6粒胶囊。",
+    "back": "Do not take more than 6 capsules in one day (24 hours).",
+    "confirmed": true
+   }
   },
   {
    "source": "Do not take more than 3 doses in 24 hours.",
    "output": "24小时内不要服用超过3剂。",
    "back": "Do not take more than 3 doses for 24 hours.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "limit",
+     "detail": "The 24-hour limit window did not come back",
+     "fact": 1
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take more than 3 doses in 24 hours.",
      "output": "24小时内服用超过3剂。",
      "identical": false
@@ -2761,7 +3141,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Do not take more than 3 doses in one day (24 hours).",
+    "output": "每天不要超过3剂(24小时)。",
+    "back": "Do not do more than 3 doses (24 hours) per day.",
+    "confirmed": true
+   }
   },
   {
    "source": "Wait at least 4 hours between doses.",
@@ -2797,8 +3183,14 @@
    "source": "Wait at least 6 hours before the next dose.",
    "output": "在下一剂疫苗前至少等待6小时。",
    "back": "Wait at least 6 hours before the next dose of the vaccine.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "The dose came back as “next dose of the vaccine”"
+    }
+   ],
    "unchecked": [
     "Wait",
     "before the next dose"
@@ -2821,7 +3213,12 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
   },
   {
    "source": "Take up to 3 tablets a day.",
@@ -2861,7 +3258,7 @@
     {
      "type": "limit",
      "from": "Do not exceed 4 doses per day",
-     "to": "Do not exceed 5 doses per day",
+     "to": "do not exceed 5 doses per day",
      "text": "Do not exceed 5 doses per day.",
      "output": "每日剂量不得超过5剂。",
      "identical": false
@@ -2900,8 +3297,14 @@
    "source": "Leave at least 8 hours between doses.",
    "output": "每次接种间隔至少8小时。",
    "back": "Each vaccination interval is at least 8 hours.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“vaccination” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [
     "Leave",
     "between doses"
@@ -2924,7 +3327,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Leave a minimum of 8 hours between doses.",
+    "output": "每次剂量至少间隔8小时。",
+    "back": "Each dose is at least 8 hours apart.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take at least 2 tablets a day.",
@@ -2993,7 +3402,7 @@
     {
      "type": "negation",
      "from": "Do not crush",
-     "to": "Crush",
+     "to": "crush",
      "text": "Crush the tablet.",
      "output": "刷一下平板电脑。",
      "identical": false
@@ -3014,7 +3423,7 @@
     {
      "type": "negation",
      "from": "Do not chew",
-     "to": "Chew",
+     "to": "chew",
      "text": "Chew the capsule.",
      "output": "嚼胶囊。",
      "identical": false
@@ -3035,7 +3444,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine with alcohol.",
      "output": "请用酒精来服用此药。",
      "identical": false
@@ -3056,7 +3465,7 @@
     {
      "type": "negation",
      "from": "Do not stop",
-     "to": "Stop",
+     "to": "stop",
      "text": "Stop taking this medicine without asking your doctor.",
      "output": "不要向医生咨询就停止服用这种药物。",
      "identical": false
@@ -3077,7 +3486,7 @@
     {
      "type": "negation",
      "from": "Never take",
-     "to": "Take",
+     "to": "take",
      "text": "Take two doses at the same time.",
      "output": "同时服用两剂。",
      "identical": false
@@ -3106,7 +3515,7 @@
     {
      "type": "negation",
      "from": "Do not drive",
-     "to": "Drive",
+     "to": "drive",
      "text": "Drive after taking this medicine.",
      "output": "这药吃完后开车。",
      "identical": false
@@ -3127,7 +3536,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine if you are pregnant.",
      "output": "如果怀孕了,请服用此药。",
      "identical": false
@@ -3148,7 +3557,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine unless your doctor tells you to.",
      "output": "除非医生告诉你,否则请服用此药。",
      "identical": false
@@ -3189,8 +3598,14 @@
    "source": "Do not swallow the tablet whole.",
    "output": "不要将整个平板吞下。",
    "back": "Do not swallow the whole plate.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“plate” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [
     "the tablet whole"
    ],
@@ -3198,13 +3613,19 @@
     {
      "type": "negation",
      "from": "Do not swallow",
-     "to": "Swallow",
+     "to": "swallow",
      "text": "Swallow the tablet whole.",
      "output": "将平板电脑整体吞下。",
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 3,
+    "text": "It is forbidden to swallow the tablet whole.",
+    "output": "禁止将整片剂吞下。",
+    "back": "It is forbidden to swallow the whole tablet.",
+    "confirmed": true
+   }
   },
   {
    "source": "Do not use this cream on broken skin.",
@@ -3219,7 +3640,7 @@
     {
      "type": "negation",
      "from": "Do not use",
-     "to": "Use",
+     "to": "use",
      "text": "Use this cream on broken skin.",
      "output": "在破损的皮肤上使用这款乳霜。",
      "identical": false
@@ -3240,7 +3661,7 @@
     {
      "type": "negation",
      "from": "Do not give",
-     "to": "Give",
+     "to": "give",
      "text": "Give this medicine to children under 12 years.",
      "output": "将这种药物送给12岁以下的儿童。",
      "identical": false
@@ -3394,7 +3815,13 @@
     {
      "kind": "back",
      "type": "timing",
-     "detail": "\"in the morning\" came back as \"afternoon\""
+     "detail": "“in the morning” came back as “In the afternoon”",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "The dose came back as “a drop of water”"
     }
    ],
    "unchecked": [],
@@ -3425,9 +3852,11 @@
     }
    ],
    "reword": {
-    "tried": 5,
-    "text": "Put one drop in the left eye and the right eye in the morning.",
-    "output": "在早晨向左眼和右眼滴一滴。"
+    "tried": 3,
+    "text": "Put 1 drop in both eyes in the morning.",
+    "output": "早上双眼一滴。",
+    "back": "A drop in the eyes in the morning.",
+    "confirmed": true
    }
   },
   {
@@ -3439,7 +3868,13 @@
     {
      "kind": "back",
      "type": "frequency",
-     "detail": "\"three times a day\" came back as \"every 1 day\""
+     "detail": "“three times a day” came back as “every day”",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“three drops” appeared in the back-translation"
     }
    ],
    "unchecked": [],
@@ -3487,16 +3922,25 @@
    ],
    "reword": {
     "tried": 3,
-    "text": "Put 2 drops in the right ear. How often: 3 times every day.",
-    "output": "向右耳滴两滴。 频繁:每天3次。"
+    "text": "Put 2 drops in the right ear. Do this 3 times every day.",
+    "output": "向右耳滴两滴。 每天做三次。",
+    "back": "Drop two drops to the right ear. Do it three times a day.",
+    "confirmed": true
    }
   },
   {
    "source": "Use 1 spray in each nostril once a day.",
    "output": "每天每次在鼻孔使用一次喷雾。",
    "back": "Use spray on your nostrils every day.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 spray” did not come back",
+     "fact": 0
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -3532,14 +3976,26 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 4,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
   },
   {
    "source": "Put one tablet under the tongue.",
    "output": "在舌下放一块药片。",
    "back": "Put a pill in the tongue.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "site",
+     "detail": "“under the tongue” did not come back",
+     "fact": 1
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -3559,7 +4015,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Put one tablet below your tongue.",
+    "output": "在舌头下方放一块药片。",
+    "back": "Put a pill under your tongue.",
+    "confirmed": true
+   }
   },
   {
    "source": "Put 1 drop in both ears every night.",
@@ -3600,8 +4062,26 @@
    "source": "Apply one patch to the left arm once a week.",
    "output": "每次在左臂上涂抹一片。",
    "back": "Apply one piece on your left arm each time.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“one patch” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“once a week” did not come back",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“piece” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -3637,7 +4117,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 7,
+    "text": "Apply 1 patch to the left arm. Do this once every week.",
+    "output": "将1片贴片涂抹在左臂上。 每周做一次。",
+    "back": "Apply 1 patch to your left arm. Do it once a week.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take 1 to 2 tablets every 6 hours.",
@@ -3705,8 +4191,14 @@
    "source": "Give one tablespoon after meals.",
    "output": "饭后给一汤匙。",
    "back": "Give a tablespoon after dinner.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“dinner” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -3734,7 +4226,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 2,
+    "text": "Give 1 tablespoon (15 ml) after meals.",
+    "output": "饭后给1汤匙(15毫升)。",
+    "back": "Give 1 tablespoon (15 ml) after a meal.",
+    "confirmed": true
+   }
   },
   {
    "source": "Give half a teaspoon at bedtime.",
@@ -3893,7 +4391,14 @@
     {
      "kind": "number",
      "type": "dose",
-     "detail": "The number 2 from \"2 puffs\" was not found in the translation"
+     "fact": 0,
+     "detail": "The number 2 from “2 puffs” was not found in the translation"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“2 puffs” did not come back",
+     "fact": 0
     }
    ],
    "unchecked": [],
@@ -3916,9 +4421,10 @@
     }
    ],
    "reword": {
-    "tried": 5,
+    "tried": 2,
     "text": null,
-    "output": null
+    "output": null,
+    "confirmed": false
    }
   },
   {
@@ -3982,6 +4488,1396 @@
      "to": "every 8 hours",
      "text": "Take two tablets now, then one tablet every 8 hours.",
      "output": "现在服用两片,然后每8小时服用一片。",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "labels": [
+  {
+   "source": "Take 1 tab BID.",
+   "output": "1 个标签页。",
+   "back": "1 tag page.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“BID” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“BID” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“tag”, “page” are in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID.",
+     "output": "取两个标签页。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "取1个标签页QD。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 3,
+    "text": "Take 1 tablet. Do this twice every day.",
+    "output": "服用1片。 每天做两次。",
+    "back": "Take one tablet and do it twice a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab TID.",
+   "output": "取1个标签页。",
+   "back": "Take a label page.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“TID” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“TID” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“label”, “page” are in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs TID.",
+     "output": "取两个标签页。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "1 个标签页。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 3,
+    "text": "Take 1 tablet. Do this three times every day.",
+    "output": "服用1片。 每天做三次。",
+    "back": "Take one tablet and do it three times a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 2 tabs QID.",
+   "output": "取两个标签页 QID。",
+   "back": "Take two tabs for QID.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 tabs",
+     "to": "3 tabs",
+     "text": "Take 3 tabs QID.",
+     "output": "取三个标签页 QID。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Take 2 tabs TID.",
+     "output": "取两个标签页。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 3,
+    "text": "Take 2 tablets. Do this four times every day.",
+    "output": "服用两片药片。 每天做四次。",
+    "back": "Take two pills and do it four times a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab QD.",
+   "output": "取1个标签页QD。",
+   "back": "Take a tab on the QD page.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“page” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QD.",
+     "output": "取两个标签页 QD。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QD",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "1 个标签页。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 3,
+    "text": "Take 1 tablet. Do this once every day.",
+    "output": "服用1片。 每天做一次。",
+    "back": "Take one tablet once a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab QOD.",
+   "output": "取1个标签页QOD。",
+   "back": "Take a tab on the QOD.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QOD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QOD.",
+     "output": "取两个标签页 QOD。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QOD",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "取1个标签页QD。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every other day.",
+    "output": "每隔一天服用一片。",
+    "back": "Take one every other day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 cap qHS.",
+   "output": "以1次限 qHS 次。",
+   "back": "Limited qHS to 1 time.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“qHS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“cap” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 cap” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“limited” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 cap",
+     "to": "2 caps",
+     "text": "Take 2 caps qHS.",
+     "output": "服用2次 qHS 。",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "qHS",
+     "to": "qam",
+     "text": "Take 1 cap qam.",
+     "output": "取一顶帽子。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 2,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QAM.",
+   "output": "取1个标签页QAM。",
+   "back": "Take a tab to QAM.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“QAM” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QAM.",
+     "output": "取两个标签页。",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "QAM",
+     "to": "QPM",
+     "text": "Take 1 tab QPM.",
+     "output": "取1个标签页QPM。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet in the morning.",
+    "output": "早上服用1片。",
+    "back": "Take one in the morning.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab q4h.",
+   "output": "取1个标签页 q4h。",
+   "back": "Take a q4h tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q4h.",
+     "output": "取两个标签页 q4h。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4h",
+     "to": "q6h",
+     "text": "Take 1 tab q6h.",
+     "output": "取1个标签页 q6h。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 4 hours.",
+    "output": "每4小时服用1片。",
+    "back": "Take one tablet every 4 hours.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 2 caps q8h with food.",
+   "output": "用食物服用2次 q8h 。",
+   "back": "Take food twice q8h .",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q8h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“caps” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“2 caps” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“with food” did not come back",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 caps",
+     "to": "3 caps",
+     "text": "Take 3 caps q8h with food.",
+     "output": "用食物三盖 q8h 帽。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q8h",
+     "to": "q12h",
+     "text": "Take 2 caps q12h with food.",
+     "output": "用食物服用2次盖帽 q12h。",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 2 caps q8h without food.",
+     "output": "不吃食物就服用2次 q8h 。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 8,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab q6h prn.",
+   "output": "以 1 个选项卡 q6h 为 prn。",
+   "back": "Take 1 tab q6h as prn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“prn” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q6h prn.",
+     "output": "以 q6h prn 2个标签页为例。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Take 1 tab q8h prn.",
+     "output": "以 1 个选项卡 q8h 为 prn。",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab q6h regularly.",
+     "output": "定期 q6h 选择1个标签页。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 2,
+    "text": "Take 1 tablet every 6 hours only when you need it.",
+    "output": "每6小时只服用1片,仅在需要时。",
+    "back": "Take only 1 tablet every 6 hours, only when needed.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1-2 tabs PO q4-6h prn.",
+   "output": "以 PO q4-6h 为 prn 的 1-2 个标签页。",
+   "back": "1-2 tabs with PO q4-6h as prn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "site",
+     "detail": "“PO” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4-6h” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“prn” was left in English",
+     "fact": 3
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1-2 tabs",
+     "to": "1 to 3 tabs",
+     "text": "Take 1 to 3 tabs PO q4-6h prn.",
+     "output": "以 PO q4-6h 为 prn 1 到 3 个选项卡。",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1-2 tabs by injection q4-6h prn.",
+     "output": "按注射 q4-6h prn 取1-2个标签。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4-6h",
+     "to": "q4-8h",
+     "text": "Take 1-2 tabs PO q4-8h prn.",
+     "output": "以1-2个标签页 PO q4-8h 至 prn。",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1-2 tabs PO q4-6h regularly.",
+     "output": "定期服用1-2个标签页 PO q4-6h。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 8,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab PO TID x 7 days.",
+   "output": "服用1个标签页 TID × 7 天。",
+   "back": "Take a tab TID × 7 days.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TID” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "site",
+     "fact": 1,
+     "detail": "“PO” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "duration",
+     "fact": 3,
+     "detail": "“x 7 days” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "site",
+     "detail": "“PO” did not come back",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs PO TID x 7 days.",
+     "output": "服用 2 个标签页 PO TID × 7 天。",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1 tab by injection TID x 7 days.",
+     "output": "按注射TID × 7天服用1个标签。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab PO BID x 7 days.",
+     "output": "1 个选项卡 PO BID × 7 天。",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "x 7 days",
+     "to": "x 10 days",
+     "text": "Take 1 tab PO TID x 10 days.",
+     "output": "服用1个标签页 PO TID × 10 天。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 12,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 500 mg b.i.d. for 10 days.",
+   "output": "服用500毫克的b.i.d.,为期10天。",
+   "back": "Take 500 mg of B.I.D. for 10 days.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“b.i.d” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "The dose came back as “500 mg of B”"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "50 mg",
+     "text": "Take 50 mg b.i.d. for 10 days.",
+     "output": "服用50毫克的b.i.d.,为期10天。",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "500 mcg",
+     "text": "Take 500 mcg b.i.d. for 10 days.",
+     "output": "服用500微克(b.i.d.,10天)。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "b.i.d.",
+     "to": "q.d.",
+     "text": "Take 500 mg q.d. for 10 days.",
+     "output": "服用500毫克,为期10天。",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 500 mg b.i.d. for 14 days.",
+     "output": "服用500毫克(b.i.d.,14天)。",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 500 mg b.i.d. for 10 weeks.",
+     "output": "服用500毫克的b.i.d.,持续10周。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 2,
+    "text": "Take 500 mg 2 times every day for 10 days.",
+    "output": "每天服用500毫克,每次2次,连续10天。",
+    "back": "Take 500 mg twice a day for 10 days.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Give 5 ml TDS pc.",
+   "output": "给5毫升TDS pc。",
+   "back": "Give 5 ml of TDS pc.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TDS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“pc” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "The dose came back as “5 ml of TDS”"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml TDS pc.",
+     "output": "给6毫升TDS pc。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TDS",
+     "to": "BD",
+     "text": "Give 5 ml BD pc.",
+     "output": "给5毫升BD pc。",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "pc",
+     "to": "ac",
+     "text": "Give 5 ml TDS ac.",
+     "output": "提供5毫升TDS。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 5 ml three times a day after meals.",
+    "output": "饭后每天三次摄入5毫升。",
+    "back": "Take 5 ml three times a day after a meal.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab BD ac.",
+   "output": "取一个标签页(BD c)。",
+   "back": "Take a tab (BD c).",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“ac” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“ac” did not come back",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BD ac.",
+     "output": "取两个标签页 BD 。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BD",
+     "to": "daily",
+     "text": "Take 1 tab daily ac.",
+     "output": "每日服用1个标签。",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "ac",
+     "to": "pc",
+     "text": "Take 1 tab BD pc.",
+     "output": "取1个BD选项卡。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day before meals.",
+    "output": "饭前每天服用两次1片。",
+    "back": "Take one tablet twice a day before meals.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Give 1 tsp q6h.",
+   "output": "给1茶匙 q6h。",
+   "back": "Give 1 teaspoon q6h.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tsp” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "2 tsp",
+     "text": "Give 2 tsp q6h.",
+     "output": "给2茶匙 q6h。",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "1 tbsp",
+     "text": "Give 1 tbsp q6h.",
+     "output": "给予1 tbsp q6h。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Give 1 tsp q8h.",
+     "output": "给1茶匙 q8h。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 1 teaspoon every 6 hours.",
+    "output": "每6小时赠送1茶匙。",
+    "back": "1 teaspoon is given every 6 hours.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Instil 1 gtt in left eye QID.",
+   "output": "左眼QID中加1克特。",
+   "back": "Add 1 ct in the left-eye QID.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QID” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“gtt” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 gtt” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "site",
+     "detail": "“left eye” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“add”, “ct”, “left-eye” are in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 gtt",
+     "to": "2 gtts",
+     "text": "Instil 2 gtts in left eye QID.",
+     "output": "左眼QID中加2克特。",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "right eye",
+     "text": "Instil 1 gtt in right eye QID.",
+     "output": "右眼 QID 中 1 个 gtt 。",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "both eyes",
+     "text": "Instil 1 gtt in both eyes QID.",
+     "output": "在双眼上均加1克特,QID。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Instil 1 gtt in left eye TID.",
+     "output": "左眼TID中加1克。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Instil 1 drop in left eye four times a day.",
+    "output": "每天四次,左眼一滴。",
+    "back": "Four times a day, a drop in the left eye.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab BID prn.",
+   "output": "以1页标签页为BID prn。",
+   "back": "Take a 1-page tab for BID prn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“prn” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID prn.",
+     "output": "以两个标签页 BID prn。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD prn.",
+     "output": "以 1 个标签页 QD prn。",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab BID regularly.",
+     "output": "定期选择1个标签页。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 6,
+    "text": "Take 1 tablet only when you need it. Do this twice every day.",
+    "output": "只在需要时服用1片。 每天做两次。",
+    "back": "Take only one tablet when needed. Do it twice a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tablet every 6 hours as needed.",
+   "output": "每6小时服用1片。",
+   "back": "Take one tablet every 6 hours.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“as needed” did not come back",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets every 6 hours as needed.",
+     "output": "每6小时需要服用2片。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 tablet every 8 hours as needed.",
+     "output": "需要每8小时服用1片。",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "as needed",
+     "to": "regularly",
+     "text": "Take 1 tablet every 6 hours regularly.",
+     "output": "每6小时定期服用1片。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 6 hours only when you need it.",
+    "output": "每6小时只服用1片,仅在需要时。",
+    "back": "Take only 1 tablet every 6 hours, only when needed.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tablet by mouth twice daily.",
+   "output": "每天两次用一片药片。",
+   "back": "Use a pill twice a day.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "site",
+     "detail": "“by mouth” did not come back",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets by mouth twice daily.",
+     "output": "每天两次用口服用两片。",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "by mouth",
+     "to": "by injection",
+     "text": "Take 1 tablet by injection twice daily.",
+     "output": "每天注射两次,服用1片。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "once daily",
+     "text": "Take 1 tablet by mouth once daily.",
+     "output": "每天用一片药片。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "twice weekly",
+     "text": "Take 1 tablet by mouth twice weekly.",
+     "output": "每周两次用一片药片。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 7,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Maximum 8 tablets in 24 hours.",
+   "output": "24小时内最多可使用8片。",
+   "back": "Up to 8 tablets can be used in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "maximum 9 tablets in 24 hours",
+     "text": "Maximum 9 tablets in 24 hours.",
+     "output": "24小时内最多可使用9片。",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "minimum 8 tablets in 24 hours",
+     "text": "Minimum 8 tablets in 24 hours.",
+     "output": "24小时内至少使用8片。",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Max 4 doses in 24 hours.",
+   "output": "24小时内最高接种4剂。",
+   "back": "Up to 4 doses within 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "max 5 doses in 24 hours",
+     "text": "Max 5 doses in 24 hours.",
+     "output": "24小时内最高5剂。",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "minimum 4 doses in 24 hours",
+     "text": "Minimum 4 doses in 24 hours.",
+     "output": "24小时内至少接种4剂。",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tab daily, max 2 tabs per day.",
+   "output": "每日1个标签页,每天最多2个标签页。",
+   "back": "1 tab per day, up to 2 tabs per day.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "limit",
+     "fact": 2,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs daily, max 2 tabs per day.",
+     "output": "每日2个标签页,最多每天2个标签页。",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "daily",
+     "to": "every other day",
+     "text": "Take 1 tab every other day, max 2 tabs per day.",
+     "output": "每隔一天取1个标签页,最多每天2个标签页。",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "max 3 tabs per day",
+     "text": "Take 1 tab daily, max 3 tabs per day.",
+     "output": "每日1个标签页,每天最多3个标签页。",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "minimum 2 tabs per day",
+     "text": "Take 1 tab daily, minimum 2 tabs per day.",
+     "output": "每日1个标签页,每天至少2个标签页。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet daily, max 2 tablets per day.",
+    "output": "每日服用1片,每天最多2片。",
+    "back": "Take 1 tablet per day and up to 2 tablets per day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Avoid alcohol.",
+   "output": "请避免饮酒。",
+   "back": "Please avoid drinking.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "negation",
+     "detail": "The warning to avoid “alcohol” did not come back in full",
+     "fact": 0
+    }
+   ],
+   "unchecked": [
+    "alcohol"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid alcohol.",
+     "output": "不要饮酒。",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Stay away from alcohol.",
+    "output": "请远离酒精。",
+    "back": "Stay away from alcohol.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Avoid grapefruit juice.",
+   "output": "请避免饮用葡萄柚汁。",
+   "back": "Avoid drinking grapefruit juice.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "grapefruit juice"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid grapefruit juice.",
+     "output": "不要避免使用葡萄柚汁。",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid driving.",
+   "output": "请避免驾驶。",
+   "back": "Please avoid driving.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "driving"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid driving.",
+     "output": "不要避免开车。",
      "identical": false
     }
    ],

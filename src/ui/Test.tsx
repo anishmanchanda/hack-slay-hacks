@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import type { Result, Rewording } from "../core/check.ts";
 import { LANGUAGES, language } from "../core/languages.ts";
-import { EXAMPLES, loadRaw, MODEL_MB, savedResult } from "./data.ts";
+import { EXAMPLES, loadRaw, MODEL_MB, savedItem, savedResult } from "./data.ts";
 import { ask, type Progress } from "./engine-client.ts";
-import { Badge, Facts, headline, problem, Proof, TwinTable } from "./parts.tsx";
+import { Badge, Facts, headline, problem, Proof, RoundTrip, TwinTable } from "./parts.tsx";
 
 interface Shown { result: Result; lang: string; live: boolean; ms?: number }
 
@@ -20,15 +20,19 @@ export function Test() {
 
   const clear = () => { setError(""); setRewording(null); setProgress(null); };
 
-  async function example(i: number) {
+  function example(i: number) {
+    setText(EXAMPLES[i].text); setLang(EXAMPLES[i].lang); clear(); setBusy(null);
+    void showSaved(i);
+  }
+  async function showSaved(i: number) {
     const e = EXAMPLES[i], mine = ++run.current;
-    setText(e.text); setLang(e.lang); clear(); setBusy(null);
     try {
-      const item = (await loadRaw(e.lang)).items.find((x) => x.source === e.text);
+      const item = savedItem(await loadRaw(e.lang), e.text);
       if (item && mine === run.current) setShown({ result: savedResult(item), lang: e.lang, live: false });
     } catch (err) { if (mine === run.current) setError(problem(err)); }
   }
-  useEffect(() => { void example(0); }, []);
+  // The fields already hold the first example. Setting them again here could wipe out early typing.
+  useEffect(() => { void showSaved(0); }, []);
 
   async function check(source = text, code = lang) {
     const mine = ++run.current;
@@ -80,7 +84,7 @@ export function Test() {
         <p className="hint">Runs in this browser, so your text stays on this device. The first {language(lang)!.name} check loads a {MODEL_MB[lang]} MB model.</p>
       </form>
       <div className="examples"><span>Try:</span>
-        {EXAMPLES.map((e, i) => <button key={e.text} type="button" onClick={() => void example(i)} aria-pressed={text === e.text && lang === e.lang}>{e.label}</button>)}
+        {EXAMPLES.map((e, i) => <button key={e.text} type="button" onClick={() => example(i)} aria-pressed={text === e.text && lang === e.lang}>{e.label}</button>)}
       </div>
 
       <div role="status" className="status">
@@ -93,7 +97,8 @@ export function Test() {
           {shown.result.verdict !== "clear" && shown.result.twins.length > 0 && (
             <div className="reword">
               {!rewording && <button className="primary" onClick={() => void reword()} disabled={!!busy}>{busy === "reword" ? "Trying…" : "Reword and retest"}</button>}
-              {!rewording && <p className="hint">Tries simpler wordings of the same instruction, live, and offers one only if it passes every test.</p>}
+              {!rewording && <p className="hint">Tests new wording against its twins and looks for missing numbers. The number check skips one and half.{" "}
+                {language(shown.lang)?.back ? "A reverse model also checks for changes the rules can spot." : "This language has no reverse model. Meaning is unchecked."} A qualified reader must review any candidate.</p>}
               {rewording && <RewordView r={rewording} lang={shown.lang} onUse={(t) => void check(t, shown.lang)} />}
             </div>
           )}
@@ -126,19 +131,22 @@ function ResultView({ shown: { result: r, lang: code, live, ms } }: { shown: Sho
     );
   }
   const lost = r.twins.filter((t) => t.identical);
+  const trip = <RoundTrip source={r.source} back={r.back} different={r.concerns.some((c) => c.kind === "back")} lang={lang} />;
+  const worries = r.concerns.length > 0 && (
+    <div className="concerns">
+      <h3>{lost.length ? "Also worth a look" : "Why this is suspect"}</h3>
+      <ul>{r.concerns.map((c) => <li key={c.detail}>{c.detail}.</li>)}</ul>
+    </div>
+  );
   return (
     <>
       <p className="meta"><Badge v={r.verdict} /> <span>{live ? `Live result, ${(ms! / 1000).toFixed(1)} s` : "Saved benchmark result. Press “Check live” to run it here."}</span></p>
       <h2>{headline(r, lang)}</h2>
+      {!lost.length && trip}
+      {!lost.length && worries}
       {(lost.length ? lost : r.twins.slice(0, 1)).map((t) => <Proof key={t.text} result={r} twin={t} lang={lang} />)}
-      {r.concerns.length > 0 && (
-        <div className="concerns">
-          <h3>{lost.length ? "Also worth a look" : "Why this is suspect"}</h3>
-          <ul>{r.concerns.map((c) => <li key={c.detail}>{c.detail}.</li>)}</ul>
-        </div>
-      )}
-      {r.back && <p className="back"><strong>Translated back into English:</strong> {r.back}</p>}
-      {!lang?.back && <p className="back">No {lang?.name}-to-English model is included, so there is no back-translation check here.</p>}
+      {lost.length > 0 && trip}
+      {lost.length > 0 && worries}
       <h3>What was checked</h3>
       <Facts parsed={r.parsed} />
       <details>
@@ -156,24 +164,25 @@ function RewordView({ r, lang: code, onUse }: { r: Rewording; lang: string; onUs
     <div aria-live="polite">
       {r.found ? (
         <>
-          <h3>This wording passed</h3>
+          <h3>{r.found.confirmed ? "Candidate for review · no change flagged on return" : "Candidate for review · the translations differ"}</h3>
           <blockquote>
             <p>{r.found.text}</p>
             <p lang={code} dir={lang?.dir}>{r.found.output}</p>
           </blockquote>
           <p>
-            All {r.found.twins.length} changed versions now translate differently, and the numbers are still there.
-            {r.found.back !== undefined && <> Translated back: “{r.found.back}”</>} This is not proof that the translation is correct. Have a qualified person read it.
+            All {r.found.twins.length} changed versions differ from this translation. The number check raised no flags.
+            {" "}This is not proof that the translation is correct. Have a qualified person read it.
           </p>
+          <RoundTrip source={r.found.text} back={r.found.back} different={false} lang={lang} />
           <p className="actions">
-            <button onClick={() => { navigator.clipboard?.writeText(r.found!.text).then(() => setCopied(true), () => {}); }}>{copied ? "Copied" : "Copy wording"}</button>
+            <button onClick={() => { navigator.clipboard?.writeText(r.found!.text).then(() => setCopied(true), () => {}); }}>{copied ? "Copied" : "Copy English for review"}</button>
             <button onClick={() => onUse(r.found!.text)}>Check this wording</button>
           </p>
         </>
       ) : (
         <>
-          <h3>No safe wording found</h3>
-          <p>All {r.attempts.length} wordings we tried failed. Do not use this translation. Ask a pharmacist or a qualified translator.</p>
+          <h3>No candidate found</h3>
+          <p>{r.attempts.length ? `All ${r.attempts.length} wordings we tried failed.` : "There is no other wording to try."} Do not use this translation. Ask a pharmacist or a qualified translator.</p>
         </>
       )}
       {r.attempts.some((a) => a.rejected) && (

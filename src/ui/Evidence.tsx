@@ -1,8 +1,10 @@
+import { BatchResult } from "./Batch.tsx";
 import { useEffect, useMemo, useState } from "react";
 import { FACT_LABEL, type FactType } from "../core/facts.ts";
 import { LANGUAGES, language } from "../core/languages.ts";
 import type { Raw, Summary } from "../core/summary.ts";
-import { loadRaw, loadSummary } from "./data.ts";
+import type { Outside, Review } from "../core/outside.ts";
+import { loadOutside, loadRaw, loadReview, loadSummary } from "./data.ts";
 import { problem } from "./parts.tsx";
 
 const pct = (a: number, b: number) => (b ? `${((100 * a) / b).toFixed(1)}%` : "–");
@@ -11,13 +13,15 @@ const PAGE = 25;
 export function Evidence() {
   const [s, setS] = useState<Summary | null>(null);
   const [raw, setRaw] = useState<Raw[]>([]);
+  const [outside, setOutside] = useState<Outside[]>([]);
+  const [review, setReview] = useState<Review[]>([]);
   const [error, setError] = useState("");
   const [lang, setLang] = useState("");
   const [type, setType] = useState("");
   const [only, setOnly] = useState(true);
   const [show, setShow] = useState(PAGE);
   useEffect(() => {
-    loadSummary().then(setS, (e) => setError(problem(e)));
+    Promise.all([loadSummary().then(setS), loadOutside().then(setOutside), loadReview().then(setReview)]).catch((e) => setError(problem(e)));
     Promise.all(LANGUAGES.map((l) => loadRaw(l.code))).then(setRaw, (e) => setError(problem(e)));
   }, []);
   const rows = useMemo(() => raw.filter((r) => !lang || r.lang === lang).flatMap((r) => r.items.flatMap((i) =>
@@ -30,7 +34,9 @@ export function Evidence() {
     setLang(l); setType(t); setOnly(true); setShow(PAGE);
     document.getElementById("pairs")?.scrollIntoView({ behavior: "smooth" });
   };
-  const top = s.phrases[0];
+  const top = s.phrases[0], w = s.rewords, lab = s.labels;
+  const sum = (f: (r: Review) => number) => review.reduce((n, r) => n + f(r), 0);
+  const read = sum((r) => r.read);
   const reset = <T,>(f: (v: T) => void) => (v: T) => { f(v); setShow(PAGE); };
   return (
     <>
@@ -38,13 +44,13 @@ export function Evidence() {
         <h1>What we measured</h1>
         <p>
           {s.instructions} made-up instructions, {s.languages.length} languages, one detail changed at a time. Saved results
-          from a benchmark run with the same code and models as the live test.
+          from the same Firefox Translations models as the live test.
         </p>
       </section>
       <section className="figures">
         <p><b>{s.identical} of {s.pairs.toLocaleString("en")}</b> pairs of different instructions came out identical ({pct(s.identical, s.pairs)}).</p>
         {top && <p><b>{top.identical} of {top.pairs}</b> were lost when “{top.a}” was swapped with “{top.b}” ({pct(top.identical, top.pairs)}).</p>}
-        <p><b>{s.lostReworded} of {s.lost}</b> instructions with a lost detail got a new wording that passed the retest.</p>
+        <p><b>{s.backChecked.flagged} of {s.backChecked.checks}</b> translations were flagged because the English that came back did not match. {s.backChecked.flaggedNotLost} of these had no identical pair. Some may be false alarms.</p>
       </section>
 
       <h2>Where details were lost</h2>
@@ -80,6 +86,39 @@ export function Evidence() {
         ))}
       </ul>
 
+      <h2>Independent model test</h2>
+      <p>The matrix above uses Firefox Translations. These saved runs use the same English pairs in the paste-in checker.
+        Open <a href="#any">Other translators</a> to rescore the responses.</p>
+      {outside.map((o) => <BatchResult key={o.translator + o.lang} result={o}/>)}
+
+      <h2>Rewordings awaiting review</h2>
+      <p>
+        {w.needed} translations were marked Lost or Suspect. A wording that differs from its twins can still be a bad translation,
+        so these counts are not counts of correct translations.
+      </p>
+      <ul className="outcomes">
+        <li><b>{w.confirmed}</b> had a candidate with no difference flagged in the back-translation.</li>
+        <li><b>{w.unconfirmed}</b> had a candidate without a meaning check. No reverse model was available.</li>
+        <li><b>{w.declined}</b> got no wording. The tool declined.</li>
+      </ul>
+      <p>
+        <strong>Read by a fluent reader: {read} of {sum((r) => r.listed)}.</strong>{" "}
+        {read ? `${sum((r) => r.correct)} of those were judged correct.` : "So we cannot say how many are right. The sheets for readers are in data/review."}
+      </p>
+
+      <h2>Label shorthand</h2>
+      <p>
+        A separate set of {lab.instructions} instructions is written the way labels often are, such as “Take 1 tab BID”.
+        In {lab.leftInEnglish} of {lab.checks} translations, some English was left standing. Any instruction with shorthand is marked
+        Suspect by rule, and a new wording always writes it out in full.
+      </p>
+      <div className="scroll">
+        <table>
+          <thead><tr><th>Language</th><th>Lost</th><th>Suspect</th><th>No loss found</th><th>English left in the translation</th></tr></thead>
+          <tbody>{lab.languages.map((l) => <tr key={l.lang}><td>{language(l.lang)?.name}</td><td>{l.lost}</td><td>{l.suspect}</td><td>{l.clear}</td><td>{l.leftInEnglish} of {lab.instructions}</td></tr>)}</tbody>
+        </table>
+      </div>
+
       <h2>Verdicts by language</h2>
       <div className="scroll">
         <table>
@@ -114,10 +153,11 @@ export function Evidence() {
       <h2>How to read this</h2>
       <ul className="notes">
         <li>Identical translations prove that a detail was lost. They do not show which version is wrong.</li>
-        <li>Different translations do not prove that either is right. Some that passed may still be wrong.</li>
+        <li>Different translations do not prove that either is right. Some wordings that passed may still be wrong.</li>
+        <li>A back-translation can disagree because the reverse model is wrong, and can agree when a word has two meanings.</li>
         <li>The rate depends on the sentences we generated. It is not an estimate for real prescriptions.</li>
-        <li>Results apply only to the Firefox Translations models used here, not to other translators.</li>
-        <li>No patient data was used, and no clinician or fluent reader has reviewed these results.</li>
+        <li>Results apply only to the models and settings used in each run.</li>
+        <li>No patient data was used, and no clinician has reviewed these results.</li>
       </ul>
       <p>Reproduce it with <code>npm run benchmark</code>. It overwrites the files behind this page.</p>
     </>

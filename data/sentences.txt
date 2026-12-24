@@ -1,0 +1,429 @@
+Take one tablet once a day.
+Take two tablets once a day.
+Take one tablet twice a day.
+Take one tablet once a week.
+Take 250 mg once a day.
+Take 25 mg once a day.
+Take 250 mcg once a day.
+Take 250 mg twice a day.
+Take 250 mg once a week.
+Take 2 capsules twice a day.
+Take 3 capsules twice a day.
+Take 2 capsules once a day.
+Take 2 capsules twice a week.
+Take 500 mcg twice a day.
+Take 50 mcg twice a day.
+Take 500 mg twice a day.
+Take 500 mcg once a day.
+Take 500 mcg twice a week.
+Give 5 ml three times a day.
+Give 6 ml three times a day.
+Give 5 ml twice a day.
+Give 5 ml three times a week.
+Give one teaspoon three times a day.
+Give two teaspoons three times a day.
+Give one tablespoon three times a day.
+Give one teaspoon twice a day.
+Give one teaspoon three times a week.
+Take 250 mg every other day.
+Take 25 mg every other day.
+Take 250 mcg every other day.
+Take 250 mg every day.
+Take half a tablet every other day.
+Take one tablet every other day.
+Take half a tablet every day.
+Take 500 mcg every 6 hours.
+Take 50 mcg every 6 hours.
+Take 500 mg every 6 hours.
+Take 500 mcg every 8 hours.
+Take one tablet every 6 hours.
+Take two tablets every 6 hours.
+Take one tablet every 8 hours.
+Give one teaspoon every 4 to 6 hours.
+Give two teaspoons every 4 to 6 hours.
+Give one tablespoon every 4 to 6 hours.
+Give one teaspoon every 4 to 8 hours.
+Take 2 capsules every 4 to 6 hours.
+Take 3 capsules every 4 to 6 hours.
+Take 2 capsules every 4 to 8 hours.
+Take half a tablet every 12 hours.
+Take one tablet every 12 hours.
+Take half a tablet every 6 hours.
+Give 5 ml every 12 hours.
+Give 6 ml every 12 hours.
+Give 5 ml every 6 hours.
+Take two tablets once a week.
+Take one tablet twice a week.
+Take 25 mg once a week.
+Take 250 mcg once a week.
+Take 250 mg twice a week.
+Take 2 capsules every day.
+Take 3 capsules every day.
+Take 2 capsules every other day.
+Take 500 mcg every day.
+Take 50 mcg every day.
+Take 500 mg every day.
+Take 500 mcg every other day.
+Give 5 ml twice a week.
+Give 6 ml twice a week.
+Give 5 ml once a week.
+Give one teaspoon twice a week.
+Give two teaspoons twice a week.
+Give one tablespoon twice a week.
+Give one teaspoon once a week.
+Take 250 mg 4 times daily.
+Take 25 mg 4 times daily.
+Take 250 mcg 4 times daily.
+Take 250 mg 3 times daily.
+Take 250 mg 4 times weekly.
+Take half a tablet 4 times daily.
+Take one tablet 4 times daily.
+Take half a tablet 3 times daily.
+Take half a tablet 4 times weekly.
+Take 500 mcg every 2 days.
+Take 50 mcg every 2 days.
+Take 500 mg every 2 days.
+Take 500 mcg every 3 days.
+Take one tablet every 2 days.
+Take two tablets every 2 days.
+Take one tablet every 3 days.
+Take 2 capsules before meals.
+Take 3 capsules before meals.
+Take 2 capsules after meals.
+Take 500 mcg before meals.
+Take 50 mcg before meals.
+Take 500 mg before meals.
+Take 500 mcg after meals.
+Give 5 ml after meals.
+Give 6 ml after meals.
+Give 5 ml before meals.
+Give one teaspoon after meals.
+Give two teaspoons after meals.
+Give one tablespoon after meals.
+Give one teaspoon before meals.
+Take 250 mg with food.
+Take 25 mg with food.
+Take 250 mcg with food.
+Take 250 mg without food.
+Take half a tablet with food.
+Take one tablet with food.
+Take half a tablet without food.
+Take 500 mcg without food.
+Take 50 mcg without food.
+Take 500 mg without food.
+Take 500 mcg with food.
+Take one tablet without food.
+Take two tablets without food.
+Give one teaspoon on an empty stomach.
+Give two teaspoons on an empty stomach.
+Give one tablespoon on an empty stomach.
+Give one teaspoon on a full stomach.
+Take 2 capsules on an empty stomach.
+Take 3 capsules on an empty stomach.
+Take 2 capsules on a full stomach.
+Take half a tablet in the morning.
+Take one tablet in the morning.
+Take half a tablet in the evening.
+Give 5 ml in the morning.
+Give 6 ml in the morning.
+Give 5 ml in the evening.
+Take one tablet at bedtime.
+Take two tablets at bedtime.
+Take 250 mg at bedtime.
+Take 25 mg at bedtime.
+Take 250 mcg at bedtime.
+Take 250 mg in the morning.
+Take 2 capsules 30 minutes before food.
+Take 3 capsules 30 minutes before food.
+Take 2 capsules 30 minutes after food.
+Take 2 capsules 60 minutes before food.
+Take 500 mcg 30 minutes before food.
+Take 50 mcg 30 minutes before food.
+Take 500 mg 30 minutes before food.
+Take 500 mcg 30 minutes after food.
+Take 500 mcg 60 minutes before food.
+Give 5 ml 2 hours after food.
+Give 6 ml 2 hours after food.
+Give 5 ml 2 hours before food.
+Give 5 ml 4 hours after food.
+Give one teaspoon 2 hours after food.
+Give two teaspoons 2 hours after food.
+Give one tablespoon 2 hours after food.
+Give one teaspoon 2 hours before food.
+Give one teaspoon 4 hours after food.
+Take 250 mg every night.
+Take 25 mg every night.
+Take 250 mcg every night.
+Take 250 mg every morning.
+Take half a tablet every night.
+Take one tablet every night.
+Take half a tablet every morning.
+Take one tablet once a day for 3 days.
+Take two tablets once a day for 3 days.
+Take one tablet twice a day for 3 days.
+Take one tablet once a week for 3 days.
+Take one tablet once a day for 5 days.
+Take one tablet once a day for 3 weeks.
+Give one teaspoon every 4 to 6 hours for 3 days.
+Give two teaspoons every 4 to 6 hours for 3 days.
+Give one tablespoon every 4 to 6 hours for 3 days.
+Give one teaspoon every 4 to 8 hours for 3 days.
+Give one teaspoon every 4 to 6 hours for 5 days.
+Give one teaspoon every 4 to 6 hours for 3 weeks.
+Take 2 capsules every 4 to 6 hours for 5 days.
+Take 3 capsules every 4 to 6 hours for 5 days.
+Take 2 capsules every 4 to 8 hours for 5 days.
+Take 2 capsules every 4 to 6 hours for 7 days.
+Take 2 capsules every 4 to 6 hours for 5 weeks.
+Take half a tablet 4 times daily for 5 days.
+Take one tablet 4 times daily for 5 days.
+Take half a tablet 3 times daily for 5 days.
+Take half a tablet 4 times weekly for 5 days.
+Take half a tablet 4 times daily for 7 days.
+Take half a tablet 4 times daily for 5 weeks.
+Give 5 ml 4 times daily for 7 days.
+Give 6 ml 4 times daily for 7 days.
+Give 5 ml 3 times daily for 7 days.
+Give 5 ml 4 times weekly for 7 days.
+Give 5 ml 4 times daily for 10 days.
+Give 5 ml 4 times daily for 7 weeks.
+Take one tablet every other day for 7 days.
+Take two tablets every other day for 7 days.
+Take one tablet every day for 7 days.
+Take one tablet every other day for 10 days.
+Take one tablet every other day for 7 weeks.
+Take 250 mg every other day for 10 days.
+Take 25 mg every other day for 10 days.
+Take 250 mcg every other day for 10 days.
+Take 250 mg every day for 10 days.
+Take 250 mg every other day for 14 days.
+Take 250 mg every other day for 10 weeks.
+Take 2 capsules every day for 10 days.
+Take 3 capsules every day for 10 days.
+Take 2 capsules every other day for 10 days.
+Take 2 capsules every day for 14 days.
+Take 2 capsules every day for 10 weeks.
+Take 500 mcg every day for 2 weeks.
+Take 50 mcg every day for 2 weeks.
+Take 500 mg every day for 2 weeks.
+Take 500 mcg every other day for 2 weeks.
+Take 500 mcg every day for 3 weeks.
+Take 500 mcg every day for 2 days.
+Give 5 ml twice a day for 2 weeks.
+Give 6 ml twice a day for 2 weeks.
+Give 5 ml once a day for 2 weeks.
+Give 5 ml twice a week for 2 weeks.
+Give 5 ml twice a day for 3 weeks.
+Give 5 ml twice a day for 2 days.
+Give one teaspoon twice a day for one month.
+Give two teaspoons twice a day for one month.
+Give one tablespoon twice a day for one month.
+Give one teaspoon once a day for one month.
+Give one teaspoon twice a week for one month.
+Give one teaspoon twice a day for two months.
+Give one teaspoon twice a day for one week.
+Take 250 mg every 12 hours for one month.
+Take 25 mg every 12 hours for one month.
+Take 250 mcg every 12 hours for one month.
+Take 250 mg every 6 hours for one month.
+Take 250 mg every 12 hours for two months.
+Take 250 mg every 12 hours for one week.
+Give one teaspoon once a day after meals.
+Give two teaspoons once a day after meals.
+Give one tablespoon once a day after meals.
+Give one teaspoon twice a day after meals.
+Give one teaspoon once a week after meals.
+Give one teaspoon once a day before meals.
+Take half a tablet twice a day on an empty stomach.
+Take one tablet twice a day on an empty stomach.
+Take half a tablet once a day on an empty stomach.
+Take half a tablet twice a week on an empty stomach.
+Take half a tablet twice a day on a full stomach.
+Take one tablet three times a day with food.
+Take two tablets three times a day with food.
+Take one tablet twice a day with food.
+Take one tablet three times a week with food.
+Take one tablet three times a day without food.
+Take 2 capsules every other day before meals.
+Take 3 capsules every other day before meals.
+Take 2 capsules every day before meals.
+Take 2 capsules every other day after meals.
+Give 5 ml every 6 hours without food.
+Give 6 ml every 6 hours without food.
+Give 5 ml every 8 hours without food.
+Give 5 ml every 6 hours with food.
+Take 250 mg every 4 to 6 hours after meals.
+Take 25 mg every 4 to 6 hours after meals.
+Take 250 mcg every 4 to 6 hours after meals.
+Take 250 mg every 4 to 8 hours after meals.
+Take 250 mg every 4 to 6 hours before meals.
+Take 500 mcg every 12 hours on an empty stomach.
+Take 50 mcg every 12 hours on an empty stomach.
+Take 500 mg every 12 hours on an empty stomach.
+Take 500 mcg every 6 hours on an empty stomach.
+Take 500 mcg every 12 hours on a full stomach.
+Give one teaspoon once a week with food.
+Give two teaspoons once a week with food.
+Give one tablespoon once a week with food.
+Give one teaspoon twice a week with food.
+Give one teaspoon once a day with food.
+Give one teaspoon once a week without food.
+Take half a tablet every day before meals.
+Take one tablet every day before meals.
+Take half a tablet every other day before meals.
+Take half a tablet every day after meals.
+Take one tablet twice a week without food.
+Take two tablets twice a week without food.
+Take one tablet once a week without food.
+Take one tablet twice a day without food.
+Take one tablet twice a week with food.
+Take 2 capsules 4 times daily after meals.
+Take 3 capsules 4 times daily after meals.
+Take 2 capsules 3 times daily after meals.
+Take 2 capsules 4 times weekly after meals.
+Take 2 capsules 4 times daily before meals.
+Give 5 ml every 2 days on an empty stomach.
+Give 6 ml every 2 days on an empty stomach.
+Give 5 ml every 3 days on an empty stomach.
+Give 5 ml every 2 days on a full stomach.
+Take no more than 4 tablets a day.
+Take no more than 5 tablets a day.
+Take no less than 4 tablets a day.
+Take no more than 8 tablets in 24 hours.
+Take no more than 9 tablets in 24 hours.
+Take no less than 8 tablets in 24 hours.
+Do not take more than 6 capsules in 24 hours.
+Take more than 6 capsules in 24 hours.
+Do not take more than 7 capsules in 24 hours.
+Do not take less than 6 capsules in 24 hours.
+Do not take more than 3 doses in 24 hours.
+Take more than 3 doses in 24 hours.
+Do not take more than 4 doses in 24 hours.
+Do not take less than 3 doses in 24 hours.
+Wait at least 4 hours between doses.
+Wait at least 6 hours between doses.
+Wait at most 4 hours between doses.
+Wait at least 6 hours before the next dose.
+Wait at least 8 hours before the next dose.
+Wait at most 6 hours before the next dose.
+Take up to 3 tablets a day.
+Take up to 4 tablets a day.
+Take at least 3 tablets a day.
+Do not exceed 4 doses per day.
+Do not exceed 5 doses per day.
+Use at most 2 patches a week.
+Use at most 3 patches a week.
+Use at least 2 patches a week.
+Leave at least 8 hours between doses.
+Leave at least 12 hours between doses.
+Leave at most 8 hours between doses.
+Take at least 2 tablets a day.
+Take at most 2 tablets a day.
+Give no more than 20 ml in 24 hours.
+Give no more than 2 ml in 24 hours.
+Give no less than 20 ml in 24 hours.
+Do not crush the tablet.
+Crush the tablet.
+Do not chew the capsule.
+Chew the capsule.
+Do not take this medicine with alcohol.
+Take this medicine with alcohol.
+Do not stop taking this medicine without asking your doctor.
+Stop taking this medicine without asking your doctor.
+Never take two doses at the same time.
+Take two doses at the same time.
+Never take three doses at the same time.
+Do not drive after taking this medicine.
+Drive after taking this medicine.
+Do not take this medicine if you are pregnant.
+Take this medicine if you are pregnant.
+Do not take this medicine unless your doctor tells you to.
+Take this medicine unless your doctor tells you to.
+Do not take this medicine if your doctor tells you to.
+You should not take this medicine with milk.
+You should take this medicine with milk.
+Do not swallow the tablet whole.
+Swallow the tablet whole.
+Do not use this cream on broken skin.
+Use this cream on broken skin.
+Do not give this medicine to children under 12 years.
+Give this medicine to children under 12 years.
+Put 1 drop in the left eye twice a day.
+Put 2 drops in the left eye twice a day.
+Put 1 drop in the right eye twice a day.
+Put 1 drop in both eyes twice a day.
+Put 1 drop in the left eye once a day.
+Put 1 drop in the left eye twice a week.
+Put 2 drops in the right eye every 4 hours.
+Put 3 drops in the right eye every 4 hours.
+Put 2 drops in the left eye every 4 hours.
+Put 2 drops in both eyes every 4 hours.
+Put 2 drops in the right eye every 6 hours.
+Put 3 drops in the left ear at bedtime.
+Put 4 drops in the left ear at bedtime.
+Put 3 drops in the right ear at bedtime.
+Put 3 drops in both ears at bedtime.
+Put 3 drops in the left ear in the morning.
+Put one drop in both eyes in the morning.
+Put two drops in both eyes in the morning.
+Put one drop in the left eye in the morning.
+Put one drop in both eyes in the evening.
+Put 2 drops in the right ear three times a day.
+Put 3 drops in the right ear three times a day.
+Put 2 drops in the left ear three times a day.
+Put 2 drops in both ears three times a day.
+Put 2 drops in the right ear twice a day.
+Put 2 drops in the right ear three times a week.
+Use 1 spray in each nostril once a day.
+Use 2 sprays in each nostril once a day.
+Use 1 spray in the left nostril once a day.
+Use 1 spray in each nostril twice a day.
+Use 1 spray in each nostril once a week.
+Put one tablet under the tongue.
+Put two tablets under the tongue.
+Put one tablet on the tongue.
+Put 1 drop in both ears every night.
+Put 2 drops in both ears every night.
+Put 1 drop in the left ear every night.
+Put 1 drop in both ears every morning.
+Apply one patch to the left arm once a week.
+Apply two patches to the left arm once a week.
+Apply one patch to the right arm once a week.
+Apply one patch to the left arm twice a week.
+Apply one patch to the left arm once a day.
+Take 1 to 2 tablets every 6 hours.
+Take 1 to 3 tablets every 6 hours.
+Take 1 to 2 tablets every 8 hours.
+Give 2.5 ml twice a day.
+Give 4 ml twice a day.
+Give 2.5 ml once a day.
+Give 2.5 ml twice a week.
+Give two tablespoons after meals.
+Give one tablespoon before meals.
+Give half a teaspoon at bedtime.
+Give one teaspoon at bedtime.
+Give half a tablespoon at bedtime.
+Give half a teaspoon in the morning.
+Take 1000 mg every 8 hours.
+Take 100 mg every 8 hours.
+Take 1000 mcg every 8 hours.
+Take 1000 mg every 12 hours.
+Take 100 mcg in the morning.
+Take 10 mcg in the morning.
+Take 100 mg in the morning.
+Take 100 mcg in the evening.
+Take 5 mg once a day.
+Take 6 mg once a day.
+Take 5 mcg once a day.
+Take 5 mg twice a day.
+Take 5 mg once a week.
+Inhale 2 puffs every 4 hours.
+Inhale 3 puffs every 4 hours.
+Inhale 2 puffs every 6 hours.
+Inject 10 units before meals.
+Inject 1 unit before meals.
+Inject 10 units after meals.
+Take two tablets now, then one tablet every 6 hours.
+Take three tablets now, then one tablet every 6 hours.
+Take two tablets now, then two tablets every 6 hours.
+Take two tablets now, then one tablet every 8 hours.

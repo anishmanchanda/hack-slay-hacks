@@ -42,7 +42,9 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "testset": "node scripts/testset.ts",
-    "benchmark": "node scripts/benchmark.ts",
+    "benchmark": "node scripts/benchmark.ts && node scripts/review.ts && node scripts/outside.ts summary",
+    "review": "node scripts/review.ts",
+    "outside": "node scripts/outside.ts",
     "test": "vitest run"
   }
 }

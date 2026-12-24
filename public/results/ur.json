@@ -2567,7 +2567,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take more than 6 capsules in 24 hours.",
      "output": "24 گھنٹوں میں 6 سے زیادہ کیپسول لیں۔",
      "identical": false
@@ -2601,7 +2601,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take more than 3 doses in 24 hours.",
      "output": "24 گھنٹوں میں 3 سے زیادہ خوراکیں لیں۔",
      "identical": false
@@ -2719,7 +2719,7 @@
     {
      "type": "limit",
      "from": "Do not exceed 4 doses per day",
-     "to": "Do not exceed 5 doses per day",
+     "to": "do not exceed 5 doses per day",
      "text": "Do not exceed 5 doses per day.",
      "output": "فی دن 5 خوراکوں سے زیادہ نہ لیں۔",
      "identical": false
@@ -2846,7 +2846,7 @@
     {
      "type": "negation",
      "from": "Do not crush",
-     "to": "Crush",
+     "to": "crush",
      "text": "Crush the tablet.",
      "output": "ٹیبلٹ کو کچل دیں۔",
      "identical": false
@@ -2866,7 +2866,7 @@
     {
      "type": "negation",
      "from": "Do not chew",
-     "to": "Chew",
+     "to": "chew",
      "text": "Chew the capsule.",
      "output": "کیپسول چبا لیں۔",
      "identical": false
@@ -2886,7 +2886,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine with alcohol.",
      "output": "اس دوا کو الکحل کے ساتھ لیں۔",
      "identical": false
@@ -2906,7 +2906,7 @@
     {
      "type": "negation",
      "from": "Do not stop",
-     "to": "Stop",
+     "to": "stop",
      "text": "Stop taking this medicine without asking your doctor.",
      "output": "اپنے ڈاکٹر سے پوچھے بغیر یہ دوا لینا بند کر دیں۔",
      "identical": false
@@ -2926,7 +2926,7 @@
     {
      "type": "negation",
      "from": "Never take",
-     "to": "Take",
+     "to": "take",
      "text": "Take two doses at the same time.",
      "output": "ایک ہی وقت میں دو خوراکیں لیں۔",
      "identical": false
@@ -2954,7 +2954,7 @@
     {
      "type": "negation",
      "from": "Do not drive",
-     "to": "Drive",
+     "to": "drive",
      "text": "Drive after taking this medicine.",
      "output": "یہ دوا لینے کے بعد گاڑی چلائیں۔",
      "identical": false
@@ -2974,7 +2974,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine if you are pregnant.",
      "output": "اگر آپ حاملہ ہیں تو یہ دوا لیں۔",
      "identical": false
@@ -2994,7 +2994,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine unless your doctor tells you to.",
      "output": "یہ دوا لے لیں جب تک کہ آپ کا ڈاکٹر آپ کو نہ بتائے۔",
      "identical": false
@@ -3042,7 +3042,7 @@
     {
      "type": "negation",
      "from": "Do not swallow",
-     "to": "Swallow",
+     "to": "swallow",
      "text": "Swallow the tablet whole.",
      "output": "گولی کو پوری زمین پر نگل لیں۔",
      "identical": false
@@ -3062,7 +3062,7 @@
     {
      "type": "negation",
      "from": "Do not use",
-     "to": "Use",
+     "to": "use",
      "text": "Use this cream on broken skin.",
      "output": "اس کریم کو ٹوٹی ہوئی جلد پر استعمال کریں۔",
      "identical": false
@@ -3082,7 +3082,7 @@
     {
      "type": "negation",
      "from": "Do not give",
-     "to": "Give",
+     "to": "give",
      "text": "Give this medicine to children under 12 years.",
      "output": "یہ دوا 12 سال سے کم عمر کے بچوں کو دیں۔",
      "identical": false
@@ -3775,6 +3775,1204 @@
      "to": "every 8 hours",
      "text": "Take two tablets now, then one tablet every 8 hours.",
      "output": "اب دو ٹیبلٹ لیں، پھر ہر 8 گھنٹے میں ایک ٹیبلٹ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "labels": [
+  {
+   "source": "Take 1 tab BID.",
+   "output": "1 ٹیب بی آئی ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“BID” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID.",
+     "output": "2 ٹیبز بی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "1 ٹیب کیو ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day.",
+    "output": "دن میں دو بار 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab TID.",
+   "output": "1 ٹیب ٹی آئی ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“TID” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs TID.",
+     "output": "2 ٹیب ٹی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "1 ٹیب بی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet three times a day.",
+    "output": "1 ٹیبلٹ دن میں تین بار لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 2 tabs QID.",
+   "output": "2 ٹیبز کیو آئی ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“QID” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 tabs",
+     "to": "3 tabs",
+     "text": "Take 3 tabs QID.",
+     "output": "3 ٹیبز کیو آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Take 2 tabs TID.",
+     "output": "2 ٹیب ٹی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 tablets four times a day.",
+    "output": "دن میں چار بار 2 گولیاں لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QD.",
+   "output": "1 ٹیب کیو ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“QD” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QD.",
+     "output": "2 ٹیبز کیو ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QD",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "1 ٹیب بی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet once a day.",
+    "output": "دن میں ایک بار 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QOD.",
+   "output": "1 ٹیب QOD لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QOD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QOD.",
+     "output": "2 ٹیبز کیو او ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QOD",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "1 ٹیب کیو ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every other day.",
+    "output": "ہر دوسرے دن 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 cap qHS.",
+   "output": "1 ٹوپی qHS لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“qHS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“cap” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 cap",
+     "to": "2 caps",
+     "text": "Take 2 caps qHS.",
+     "output": "2 کیپس qHS لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "qHS",
+     "to": "qam",
+     "text": "Take 1 cap qam.",
+     "output": "1 ٹوپی کی صبح لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 capsule at bedtime.",
+    "output": "سونے کے وقت 1 کیپسول لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QAM.",
+   "output": "1 ٹیب کیو اے ایم لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 1,
+     "detail": "“QAM” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QAM.",
+     "output": "2 ٹیبز کیو اے ایم لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "QAM",
+     "to": "QPM",
+     "text": "Take 1 tab QPM.",
+     "output": "1 ٹیب کیو پی ایم لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet in the morning.",
+    "output": "صبح 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab q4h.",
+   "output": "1 ٹیب q4h لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q4h.",
+     "output": "2 ٹیبز q4h لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4h",
+     "to": "q6h",
+     "text": "Take 1 tab q6h.",
+     "output": "1 ٹیب q6h لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 4 hours.",
+    "output": "ہر 4 گھنٹے میں 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 2 caps q8h with food.",
+   "output": "کھانے کے ساتھ 2 ٹوپیاں q8h لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q8h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“caps” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 caps",
+     "to": "3 caps",
+     "text": "Take 3 caps q8h with food.",
+     "output": "کھانے کے ساتھ 3 ٹوپیاں q8h لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q8h",
+     "to": "q12h",
+     "text": "Take 2 caps q12h with food.",
+     "output": "کھانے کے ساتھ 2 ٹوپیاں q12h لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 2 caps q8h without food.",
+     "output": "کھانے کے بغیر 2 ٹوپیاں q8h لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 capsules every 8 hours with food.",
+    "output": "کھانے کے ساتھ ہر 8 گھنٹے میں 2 کیپسول لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab q6h prn.",
+   "output": "1 ٹیب q6h پرن لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“prn” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q6h prn.",
+     "output": "2 ٹیبز q6h prn لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Take 1 tab q8h prn.",
+     "output": "1 ٹیب q8h پرن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab q6h regularly.",
+     "output": "1 ٹیب q6h باقاعدگی سے لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 6 hours as needed.",
+    "output": "ضرورت کے مطابق ہر 6 گھنٹے میں 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1-2 tabs PO q4-6h prn.",
+   "output": "1-2 ٹیبز پی او کیو 4-6 ایچ پی آر این لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "site",
+     "fact": 1,
+     "detail": "“PO” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 2,
+     "detail": "“q4-6h” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 3,
+     "detail": "“prn” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1-2 tabs",
+     "to": "1 to 3 tabs",
+     "text": "Take 1 to 3 tabs PO q4-6h prn.",
+     "output": "1 سے 3 ٹیب پی او q4-6h پی آر این لیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1-2 tabs by injection q4-6h prn.",
+     "output": "انجکشن q4-6h پی آر این کے ذریعے 1-2 ٹیب لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4-6h",
+     "to": "q4-8h",
+     "text": "Take 1-2 tabs PO q4-8h prn.",
+     "output": "1-2 ٹیبز پی او کیو 4-8 ایچ پی آر این لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1-2 tabs PO q4-6h regularly.",
+     "output": "باقاعدگی سے 1-2 ٹیب پی او q4-6 ایچ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 to 2 tablets by mouth every 4 to 6 hours as needed.",
+    "output": "ضرورت کے مطابق ہر 4 سے 6 گھنٹے میں 1 سے 2 گولیاں منہ سے لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab PO TID x 7 days.",
+   "output": "1 ٹیب پی او ٹی آئی ڈی x 7 دن لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "site",
+     "fact": 1,
+     "detail": "“PO” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 2,
+     "detail": "“TID” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "duration",
+     "fact": 3,
+     "detail": "“x 7 days” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs PO TID x 7 days.",
+     "output": "2 ٹیبز پی او ٹی آئی ڈی x 7 دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1 tab by injection TID x 7 days.",
+     "output": "انجکشن ٹی آئی ڈی x 7 دن کے ذریعے 1 ٹیب لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab PO BID x 7 days.",
+     "output": "1 ٹیب پی او بی آئی ڈی x 7 دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "x 7 days",
+     "to": "x 10 days",
+     "text": "Take 1 tab PO TID x 10 days.",
+     "output": "1 ٹیب پی او ٹی آئی ڈی x 10 دن لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet by mouth three times a day for 7 days.",
+    "output": "7 دن تک دن میں تین بار منہ سے 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 500 mg b.i.d. for 10 days.",
+   "output": "10 دن کے لیے 500 ملی گرام بی آئی ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“b.i.d.” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "50 mg",
+     "text": "Take 50 mg b.i.d. for 10 days.",
+     "output": "10 دن تک 50 ملی گرام بی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "500 mcg",
+     "text": "Take 500 mcg b.i.d. for 10 days.",
+     "output": "10 دنوں کے لیے 500 ایم سی جی بی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "b.i.d.",
+     "to": "q.d.",
+     "text": "Take 500 mg q.d. for 10 days.",
+     "output": "10 دن کے لیے 500 ملی گرام کیو۔ ڈی۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 500 mg b.i.d. for 14 days.",
+     "output": "14 دن تک 500 ملی گرام بی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 500 mg b.i.d. for 10 weeks.",
+     "output": "10 ہفتوں کے لیے 500 ملی گرام بی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 500 mg twice a day for 10 days.",
+    "output": "10 دنوں کے لیے دن میں دو بار 500 ملی گرام لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Give 5 ml TDS pc.",
+   "output": "5 ملی لیٹر ٹی ڈی ایس پی سی دیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“TDS” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“pc” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml TDS pc.",
+     "output": "6 ملی لیٹر ٹی ڈی ایس پی سی دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TDS",
+     "to": "BD",
+     "text": "Give 5 ml BD pc.",
+     "output": "5 ملی لیٹر بی ڈی پی سی دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "pc",
+     "to": "ac",
+     "text": "Give 5 ml TDS ac.",
+     "output": "5 ملی لیٹر ٹی ڈی ایس اے سی دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 5 ml three times a day after meals.",
+    "output": "کھانے کے بعد دن میں تین بار 5 ملی لیٹر دیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab BD ac.",
+   "output": "1 ٹیب بی ڈی اے سی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“BD” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“ac” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BD ac.",
+     "output": "2 ٹیب بی ڈی اے سی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BD",
+     "to": "daily",
+     "text": "Take 1 tab daily ac.",
+     "output": "روزانہ 1 ٹیب اے سی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "ac",
+     "to": "pc",
+     "text": "Take 1 tab BD pc.",
+     "output": "1 ٹیب بی ڈی پی سی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day before meals.",
+    "output": "کھانے سے پہلے دن میں دو بار 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Give 1 tsp q6h.",
+   "output": "1 چمچ q6h دیں۔",
+   "verdict": "lost",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tsp” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "2 tsp",
+     "text": "Give 2 tsp q6h.",
+     "output": "2 چمچ ق 6 ایچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "1 tbsp",
+     "text": "Give 1 tbsp q6h.",
+     "output": "1 چمچ q6h دیں۔",
+     "identical": true
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Give 1 tsp q8h.",
+     "output": "1 چمچ q8h دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 1 teaspoon every 6 hours.",
+    "output": "ہر 6 گھنٹے میں 1 چائے کا چمچ دیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Instil 1 gtt in left eye QID.",
+   "output": "بائیں آنکھ میں 1 جی ٹی ٹی کیو آئی ڈی پیدا کریں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“gtt” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 2,
+     "detail": "“QID” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 gtt",
+     "to": "2 gtts",
+     "text": "Instil 2 gtts in left eye QID.",
+     "output": "بائیں آنکھ میں 2 جی ٹی ایس پیدا کریں کیو آئی ڈی۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "right eye",
+     "text": "Instil 1 gtt in right eye QID.",
+     "output": "دائیں آنکھ میں 1 جی ٹی ٹی کیو آئی ڈی پیدا کریں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "both eyes",
+     "text": "Instil 1 gtt in both eyes QID.",
+     "output": "دونوں آنکھوں میں 1 جی ٹی ٹی پیدا کریں کیو آئی ڈی۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Instil 1 gtt in left eye TID.",
+     "output": "بائیں آنکھ میں 1 جی ٹی ٹی ٹی آئی ڈی پیدا کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Instil 1 drop in left eye four times a day.",
+    "output": "دن میں چار بار بائیں آنکھ میں 1 قطرے ڈالیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab BID prn.",
+   "output": "1 ٹیب بی آئی ڈی پی آر این لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“BID” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“prn” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID prn.",
+     "output": "2 ٹیبز بی آئی ڈی پی آر این لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD prn.",
+     "output": "1 ٹیب کیو ڈی پی آر این لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab BID regularly.",
+     "output": "باقاعدگی سے 1 ٹیب بی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day as needed.",
+    "output": "ضرورت کے مطابق دن میں دو بار 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tablet every 6 hours as needed.",
+   "output": "ضرورت کے مطابق ہر 6 گھنٹے میں 1 گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets every 6 hours as needed.",
+     "output": "ضرورت کے مطابق ہر 6 گھنٹے میں 2 گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 tablet every 8 hours as needed.",
+     "output": "ضرورت کے مطابق ہر 8 گھنٹے میں 1 گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "as needed",
+     "to": "regularly",
+     "text": "Take 1 tablet every 6 hours regularly.",
+     "output": "باقاعدگی سے ہر 6 گھنٹے میں 1 گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tablet by mouth twice daily.",
+   "output": "1 گولی دن میں دو بار منہ سے لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets by mouth twice daily.",
+     "output": "دن میں دو بار منہ سے 2 گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "by mouth",
+     "to": "by injection",
+     "text": "Take 1 tablet by injection twice daily.",
+     "output": "روزانہ دو بار انجکشن کے ذریعے 1 گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "once daily",
+     "text": "Take 1 tablet by mouth once daily.",
+     "output": "روزانہ ایک بار 1 گولی منہ سے لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "twice weekly",
+     "text": "Take 1 tablet by mouth twice weekly.",
+     "output": "ہفتے میں دو بار منہ سے 1 گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Maximum 8 tablets in 24 hours.",
+   "output": "24 گھنٹوں میں زیادہ سے زیادہ 8 گولیاں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "maximum 9 tablets in 24 hours",
+     "text": "Maximum 9 tablets in 24 hours.",
+     "output": "24 گھنٹوں میں زیادہ سے زیادہ 9 گولیاں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "minimum 8 tablets in 24 hours",
+     "text": "Minimum 8 tablets in 24 hours.",
+     "output": "24 گھنٹوں میں کم از کم 8 گولیاں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Max 4 doses in 24 hours.",
+   "output": "24 گھنٹوں میں زیادہ سے زیادہ 4 خوراکیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "max 5 doses in 24 hours",
+     "text": "Max 5 doses in 24 hours.",
+     "output": "24 گھنٹوں میں زیادہ سے زیادہ 5 خوراکیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "minimum 4 doses in 24 hours",
+     "text": "Minimum 4 doses in 24 hours.",
+     "output": "24 گھنٹوں میں کم از کم 4 خوراکیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tab daily, max 2 tabs per day.",
+   "output": "روزانہ 1 ٹیب لیں، زیادہ سے زیادہ 2 ٹیب فی دن لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "limit",
+     "fact": 2,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs daily, max 2 tabs per day.",
+     "output": "روزانہ 2 ٹیب لیں، زیادہ سے زیادہ 2 ٹیب فی دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "daily",
+     "to": "every other day",
+     "text": "Take 1 tab every other day, max 2 tabs per day.",
+     "output": "ہر دوسرے دن 1 ٹیب لیں، زیادہ سے زیادہ 2 ٹیب فی دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "max 3 tabs per day",
+     "text": "Take 1 tab daily, max 3 tabs per day.",
+     "output": "روزانہ 1 ٹیب لیں، زیادہ سے زیادہ 3 ٹیب فی دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "minimum 2 tabs per day",
+     "text": "Take 1 tab daily, minimum 2 tabs per day.",
+     "output": "روزانہ 1 ٹیب لیں، کم از کم 2 ٹیب فی دن لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet daily, max 2 tablets per day.",
+    "output": "روزانہ 1 ٹیبلٹ لیں، زیادہ سے زیادہ 2 ٹیبلٹ فی دن لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Avoid alcohol.",
+   "output": "شراب سے پرہیز کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "alcohol"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid alcohol.",
+     "output": "شراب سے گریز نہ کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid grapefruit juice.",
+   "output": "انگور کے رس سے پرہیز کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "grapefruit juice"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid grapefruit juice.",
+     "output": "انگور کے رس سے گریز نہ کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid driving.",
+   "output": "ڈرائیونگ سے گریز کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "driving"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid driving.",
+     "output": "ڈرائیونگ سے گریز نہ کریں۔",
      "identical": false
     }
    ],

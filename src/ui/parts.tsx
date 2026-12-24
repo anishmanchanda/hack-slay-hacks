@@ -58,8 +58,29 @@ export function headline(r: Result, lang?: Language): string {
   const name = lang?.name ?? "the translation";
   const lost = r.twins.find((t) => t.identical);
   if (lost) return `“${lost.from}” and “${lost.to}” come out the same in ${name}`;
-  if (r.verdict === "suspect") return `Something may be missing in ${name}`;
+  if (r.verdict === "suspect") {
+    const kinds = r.concerns.map((c) => c.kind);
+    if (kinds.includes("abbr") || kinds.includes("english")) return `This shorthand may not survive in ${name}`;
+    return kinds.includes("number") ? `A number may be missing in ${name}` : `The ${lang?.name ?? "translation"} may say something else`;
+  }
   return "Each change we tried gave a different translation";
+}
+
+/** The instruction next to its back-translation, shown for every verdict so that people can judge for themselves. */
+export function RoundTrip({ source, back, different, lang }: { source: string; back?: string; different: boolean; lang?: Language }) {
+  if (back === undefined) {
+    return <p className="trip-none"><strong>Nothing here checks the meaning.</strong> No {lang?.name}-to-English model is included, so ask someone who reads {lang?.name}.</p>;
+  }
+  return (
+    <figure className={`trip ${different ? "differs" : ""}`}>
+      <div><span className="cap">You wrote</span><p>{source}</p></div>
+      <div><span className="cap">The {lang?.name}, translated back</span><p>{back}</p></div>
+      <figcaption>
+        {different ? "These do not match. The fault can be in either direction, so treat it as a warning." : "The rules see no difference. Compare them yourself too."}
+        {" "}A word with two meanings, such as “tablet”, can come back looking right when it is wrong.
+      </figcaption>
+    </figure>
+  );
 }
 
 export function TwinTable({ twins, lang }: { twins: TwinResult[]; lang?: Language }) {

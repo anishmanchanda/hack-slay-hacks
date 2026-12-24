@@ -1,5 +1,6 @@
 // Compares translations of an instruction and its twins, and searches for a safer wording.
 import { parse, render, toNumber, twins, type Fact, type FactType, type Parsed, type Twin } from "./facts.ts";
+import { differences } from "./back.ts";
 import type { Language } from "./languages.ts";
 
 export type Verdict = "lost" | "suspect" | "clear";
@@ -11,9 +12,11 @@ export interface TwinResult extends Twin {
 }
 
 export interface Concern {
-  kind: "number" | "back";
+  kind: "number" | "back" | "english" | "abbr";
   type: FactType;
   detail: string;
+  /** Index of the fact in the instruction, when the concern is about one. */
+  fact?: number;
 }
 
 export interface Result {
@@ -55,63 +58,58 @@ export function showsNumber(output: string, n: number, lang?: Language): boolean
   return found || (lang?.numbers[n] ?? []).some((w) => text.normalize("NFC").toLowerCase().includes(w.normalize("NFC")));
 }
 
-type Kind = string;
-function comparable(type: FactType, value: string): { kind: Kind; value: string } | null {
-  if (type === "negation" || type === "limit") return null; // too many correct ways to say it in English
-  if (type === "timing") {
-    if (/food/.test(value)) return { kind: "food", value };
-    if (/stomach/.test(value)) return { kind: "stomach", value };
-    return { kind: "part of day", value: /morning/.test(value) ? "morning" : /afternoon/.test(value) ? "afternoon" : "night" };
-  }
-  return { kind: type, value };
-}
+const LATIN_SCRIPT = new Set(["es", "vi"]);
+const UNITS = /^(?:mg|mcg|ml|g|kg|µg|iu)$/i;
 
-/** Reads a back-translation, allowing for wordings that only turn up there. */
-const parseBack = (back: string) => parse(back
-  .replace(/\btime:\s*(?:in the\s+)?(morning|afternoon|evening)\b/gi, "in the $1")
-  .replace(/\bleft\s+(?:(eye|ear|nostril)\s+)?and\s+(?:in\s+)?(?:the\s+|your\s+)?right\s+(eye|ear|nostril)s?\b/gi, "both $2s"));
-
-/** Facts that the back-translation states with a different value. A missing fact is not counted. */
-export function backDisagrees(source: Parsed, back: string): Concern[] {
-  const theirs = parseBack(back).facts.map((f) => comparable(f.type, f.value)).filter((x) => x !== null);
-  const ours = source.facts.map((f) => comparable(f.type, f.value)).filter((x) => x !== null);
-  return source.facts.flatMap((f): Concern[] => {
-    const mine = comparable(f.type, f.value);
-    if (!mine) return [];
-    // A value that belongs to another part of the same instruction is not a disagreement.
-    const rivals = theirs.filter((t) => t.kind === mine.kind && (t.value === mine.value || !ours.some((x) => x.kind === t.kind && x.value === t.value)));
-    if (!rivals.length || rivals.some((t) => t.value === mine.value)) return [];
-    return [{ kind: "back", type: f.type, detail: `"${f.text}" came back as "${rivals.map((r) => r.value).join('", "')}"` }];
+/** English left standing in the translation, such as "BID" or "q4h" in the middle of a Hindi sentence. */
+export function leftInEnglish(parsed: Parsed, output: string, lang?: Language): Concern[] {
+  if (!lang) return [];
+  const words = [...new Set(output.match(/[A-Za-z][A-Za-z\d.-]*[A-Za-z\d]/g) ?? [])].filter((w) => !UNITS.test(w));
+  const plain = (w: string) => w.toLowerCase().replace(/\./g, "");
+  // Spanish and Vietnamese use the same letters, so there only an abbreviation copied unchanged counts.
+  const abbreviations = new Set(parsed.facts.flatMap((f) => (f.abbr ? [plain(f.abbr)] : [])));
+  const left = LATIN_SCRIPT.has(lang.code) ? words.filter((w) => abbreviations.has(plain(w))) : words;
+  return left.map((w) => {
+    const fact = parsed.facts.findIndex((f) => f.text.toLowerCase().split(/[^a-z\d.-]+/).some((x) => plain(x) === plain(w)));
+    return { kind: "english", type: parsed.facts[fact]?.type ?? "dose", detail: `“${w}” was left in English`, ...(fact >= 0 && { fact }) };
   });
 }
 
 /**
+ * Label shorthand is flagged without looking at the translation. The models turn "2 caps" into two hats
+ * and "1 tab" into a browser tab, and the back-translation then says "caps" and "tab" again.
+ */
+const shorthand = (parsed: Parsed): Concern[] => parsed.facts.flatMap((f, fact): Concern[] =>
+  f.abbr ? [{ kind: "abbr", type: f.type, fact, detail: `“${f.abbr}” is shorthand that translators often copy or misread` }] : []);
+
+/**
  * The stricter test a new wording has to pass. Being different from its twins is not enough:
- * every number in it must survive, and where a reverse model exists it must confirm each fact.
+ * every number in it must survive, nothing may be left in English, and where a reverse model exists
+ * the back-translation must show no difference in meaning.
  */
 export function whyNot(source: Parsed, text: string, output: string, lang?: Language, back?: string): string | null {
   for (const n of numbersIn(text)) {
     if (!showsNumber(output, n, lang)) return `The number ${n} is missing from the translation`;
   }
-  if (back === undefined) return null;
-  const theirs = parseBack(back).facts.map((f) => comparable(f.type, f.value)).filter((x) => x !== null);
-  for (const f of source.facts) {
-    const mine = comparable(f.type, f.value);
-    if (mine && !theirs.some((t) => t.kind === mine.kind && t.value === mine.value)) {
-      return `Translating back did not confirm "${f.text}": "${back}"`;
-    }
+  // A round trip can hide this ambiguity reported in the Chinese examples.
+  if (lang?.code === "zh" && /不含食物/.test(output) && source.facts.some((f) => f.value === "without food")) {
+    return "“不含食物” can describe what the tablet contains instead of when to take it";
   }
-  return null;
+  const why = leftInEnglish(source, output, lang)[0] ?? (back === undefined ? undefined : differences(source, back, text)[0]);
+  return why?.detail ?? null;
 }
 
 const numbersIn = (text: string) =>
   [...new Set((text.match(AMOUNT) ?? []).map(toNumber))];
 
 export function concernsFor(parsed: Parsed, output: string, lang?: Language, back?: string): Concern[] {
-  const missing = parsed.facts.flatMap((f): Concern[] =>
+  const missing = parsed.facts.flatMap((f, fact): Concern[] =>
     f.numbers.filter((n) => !showsNumber(output, n, lang))
-      .map((n) => ({ kind: "number", type: f.type, detail: `The number ${n} from "${f.text}" was not found in the translation` })));
-  return [...missing, ...(back ? backDisagrees(parsed, back) : [])];
+      .map((n) => ({ kind: "number", type: f.type, fact, detail: `The number ${n} from “${f.text}” was not found in the translation` })));
+  const returned = back === undefined ? [] : differences(parsed, back).map((d): Concern =>
+    ({ kind: "back", type: d.type, detail: d.detail, ...(d.fact !== undefined && { fact: d.fact }) }));
+  const left = leftInEnglish(parsed, output, lang);
+  return [...missing, ...left, ...shorthand(parsed).filter((c) => !left.some((l) => l.fact === c.fact)), ...returned];
 }
 
 export const verdictOf = (t: { identical: boolean }[], concerns: Concern[]): Verdict =>
@@ -150,7 +148,8 @@ export interface Attempt {
 }
 export interface Rewording {
   attempts: Attempt[];
-  found: { text: string; output: string; back?: string; twins: TwinResult[] } | null;
+  /** `confirmed` is true only when a reverse model translated it back with no difference the rules can see. */
+  found: { text: string; output: string; back?: string; confirmed: boolean; twins: TwinResult[] } | null;
 }
 
 export const MAX_ATTEMPTS = 24;
@@ -170,6 +169,7 @@ export function candidates(p: Parsed, trouble: Set<number>): number[][] {
     trouble.has(i) ? [] : options(f).slice(1).map((w) => c.map((x, j) => (j === i ? w : x)))));
   const seen = new Set([p.text]);
   return [...combos, ...extra].filter((c) => {
+    if (p.facts.some((f, i) => f.abbr && !c[i])) return false; // shorthand is always written out
     const t = render(p, c);
     return seen.has(t) ? false : (seen.add(t), true);
   });
@@ -177,16 +177,14 @@ export function candidates(p: Parsed, trouble: Set<number>): number[][] {
 
 export async function reword(r: Result, translate: Translate, o: CheckOptions = {}): Promise<Rewording> {
   const trouble = new Set(r.twins.filter((t) => t.identical).map((t) => t.fact));
-  r.parsed.facts.forEach((f, i) => {
-    if (r.concerns.some((c) => c.detail.includes(`"${f.text}"`))) trouble.add(i);
-  });
+  for (const c of r.concerns) if (c.fact !== undefined) trouble.add(c.fact);
   const attempts: Attempt[] = [];
   const list = candidates(r.parsed, trouble).slice(0, MAX_ATTEMPTS);
   for (const [i, wording] of list.entries()) {
     const text = render(r.parsed, wording);
     const output = await translate(text);
     const back = o.back ? await o.back(output) : undefined;
-    let rejected: string | null = concernsFor(r.parsed, output, o.lang)[0]?.detail ?? whyNot(r.parsed, text, output, o.lang, back);
+    let rejected: string | null = concernsFor(r.parsed, output, o.lang).find((c) => c.kind === "number")?.detail ?? whyNot(r.parsed, text, output, o.lang, back);
     const done: TwinResult[] = [];
     if (!rejected) {
       // Facts already in trouble are tested first, so a bad wording is dropped quickly.
@@ -200,7 +198,7 @@ export async function reword(r: Result, translate: Translate, o: CheckOptions = 
     }
     attempts.push({ text, output, rejected });
     o.onStep?.(i + 1, list.length);
-    if (!rejected) return { attempts, found: { text, output, back, twins: done } };
+    if (!rejected) return { attempts, found: { text, output, back, confirmed: back !== undefined, twins: done } };
   }
   return { attempts, found: null };
 }

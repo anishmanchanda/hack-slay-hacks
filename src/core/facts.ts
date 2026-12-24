@@ -32,6 +32,8 @@ export interface Fact {
   wordings: Wording[];
   /** Numbers that a translation should still show. */
   numbers: number[];
+  /** Set when the fact is written as an abbreviation, such as "BID" or "tabs". */
+  abbr?: string;
 }
 
 export interface Parsed {
@@ -44,10 +46,13 @@ export interface Parsed {
 const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
 const NUM = String.raw`(?:(?<![\d/])(?:\d+\s+)?\d+/\d+|(?<![/\d.,])\d{1,3}(?:,\d{3})+|(?<![/\d.,])\d+(?:\.\d+)?|half|a|an|${WORDS.slice(1).join("|")})`;
 const RANGE = String.raw`(${NUM})(?:\s*(?:to|or|-|–)\s*(${NUM}))?`;
-const COUNTED = "tablet|capsule|pill|puff|drop|patch|sachet|spoonful|teaspoonful|tablespoonful|teaspoon|tablespoon|lozenge|suppository|spray|injection|dose|unit";
+const COUNTED = "tablet|capsule|pill|puff|drop|patch|sachet|spoonful|teaspoonful|tablespoonful|teaspoon|tablespoon|tab|cap|tsp|tbsp|gtt|lozenge|suppository|spray|injection|dose|unit";
 const MEASURED = "mg|mcg|µg|g|ml|milligrams?|micrograms?|grams?|millilitres?|milliliters?";
 const UNIT = String.raw`(?:(?:${COUNTED})(?:s|es)?|patches|suppositories|${MEASURED})`;
-const TIME = "minute|hour|day|week|month";
+const TIME = "minute|hour|hr|day|week|month";
+const timeUnit = (u: string) => ({ hr: "hour" })[u.toLowerCase().replace(/s$/, "")] ?? u.toLowerCase().replace(/s$/, "");
+const SHORT: Record<string, string> = { tab: "tablet", cap: "capsule", tsp: "teaspoon", tbsp: "tablespoon", gtt: "drop" };
+const full = (u: string) => SHORT[u] ?? u;
 
 type Num = { n: number; raw: string };
 
@@ -83,7 +88,7 @@ const singular = (u: string) => {
 function unitFor(u: string, n: number): string {
   const s = singular(u);
   if (/^(mg|mcg|µg|g|ml)$/.test(s)) return s === "ml" ? "ml" : s;
-  if (n <= 1) return s;
+  if (n <= 1 || s === "tsp" || s === "tbsp") return s;
   return s === "patch" ? "patches" : s === "suppository" ? "suppositories" : `${s}s`;
 }
 
@@ -106,6 +111,7 @@ interface Draft {
   say: string[];
   own?: boolean[];
   numbers?: number[];
+  abbr?: string;
 }
 interface Rule {
   re: RegExp;
@@ -135,18 +141,21 @@ const times = (n: number, w: (n: number) => string = words) =>
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const flipUnit: Record<string, string> = {
   teaspoon: "tablespoon", tablespoon: "teaspoon", teaspoonful: "tablespoonful", tablespoonful: "teaspoonful",
-  mg: "mcg", mcg: "mg", "µg": "mg", milligram: "microgram", microgram: "milligram",
+  tsp: "tbsp", tbsp: "tsp", mg: "mcg", mcg: "mg", "µg": "mg", milligram: "microgram", microgram: "milligram",
 };
 const longUnit: Record<string, string> = { mg: "milligram", mcg: "microgram", "µg": "microgram" };
 
 const COMPARE: Record<string, "max" | "min"> = {
   "no more than": "max", "not more than": "max", "at most": "max", "a maximum of": "max", "up to": "max",
+  "maximum of": "max", "max of": "max", maximum: "max", max: "max",
   "at least": "min", "no less than": "min", "not less than": "min", "a minimum of": "min",
+  "minimum of": "min", minimum: "min",
 };
 const OPPOSITE: Record<string, string> = {
   "no more than": "no less than", "not more than": "not less than", "at most": "at least",
   "a maximum of": "a minimum of", "up to": "at least", "at least": "at most",
-  "no less than": "no more than", "not less than": "not more than", "a minimum of": "a maximum of",
+  "maximum of": "minimum of", "max of": "minimum of", maximum: "minimum", max: "minimum",
+  "minimum of": "maximum of", minimum: "maximum", "no less than": "no more than", "not less than": "not more than", "a minimum of": "a maximum of",
 };
 
 const MEAL = "food|meals|a meal|each meal|every meal|breakfast|lunch|dinner|eating|you eat";
@@ -168,46 +177,134 @@ const PART_SAY: Record<string, string> = {
   "at bedtime": "just before you go to sleep", "in the morning": "after you wake up in the morning",
 };
 
+const PER = String.raw`\s+(?:in|per|a|every|within)\s+(?:(?:any|a)\s+)?(?:24 (?:hours|hrs)|24-hour period|day|week)|\s*/\s*day|\s+daily`;
+
+/** Label abbreviations for "n times a day", in the American and the British style. */
+const LATIN: Record<string, number> = { qd: 1, bid: 2, tid: 3, qid: 4, bd: 2, tds: 3, qds: 4 };
+const US = ["", "qd", "bid", "tid", "qid"], UK = ["", "daily", "bd", "tds", "qds"];
+/** Other abbreviations: what they mean, and the abbreviation or words for a different meaning. */
+const LABEL: Record<string, { type: FactType; value: string; means: string; more?: string; other: string; otherValue: string; otherMeans: string }> = {
+  qod: { type: "frequency", value: "every 2 day", means: "every other day", more: "once every 2 days", other: "qd", otherValue: "every 1 day", otherMeans: "every day" },
+  qhs: { type: "timing", value: "bedtime", means: "at bedtime", other: "qam", otherValue: "morning", otherMeans: "in the morning" },
+  qam: { type: "timing", value: "morning", means: "in the morning", other: "qpm", otherValue: "evening", otherMeans: "in the evening" },
+  qpm: { type: "timing", value: "evening", means: "in the evening", other: "qam", otherValue: "morning", otherMeans: "in the morning" },
+  prn: { type: "timing", value: "as needed", means: "as needed", more: "only when you need it", other: "regularly", otherValue: "regularly", otherMeans: "regularly" },
+  ac: { type: "timing", value: "before food", means: "before meals", other: "pc", otherValue: "after food", otherMeans: "after meals" },
+  pc: { type: "timing", value: "after food", means: "after meals", other: "ac", otherValue: "before food", otherMeans: "before meals" },
+  po: { type: "site", value: "by mouth", means: "by mouth", other: "by injection", otherValue: "by injection", otherMeans: "by injection" },
+};
+const dotted = (list: string[]) => list.map((k) => `${[...k].join("\\.")}\\.|${k}`).join("|");
+const plainKey = (raw: string) => raw.toLowerCase().replace(/\./g, "");
+/** Writes a replacement abbreviation in the style of the original: BID, bid or b.i.d. */
+const cased = (raw: string, s: string) => {
+  if (s.includes(" ") || s === "daily" || s === "regularly") return s;
+  const styled = raw.includes(".") ? `${[...s].join(".")}.` : s;
+  return /^[A-Z.]+$/.test(raw) ? styled.toUpperCase() : styled;
+};
+
 const RULES: Rule[] = [
-  { // no more than 4 tablets a day, at least 4 hours
-    re: new RegExp(String.raw`\b(${Object.keys(COMPARE).join("|")})\s+(${NUM})\s+(${UNIT}|(?:${TIME})s?|times)(\s+(?:in|per|a|every|within)\s+(?:(?:any|a)\s+)?(?:24 hours|24-hour period|day|week))?\b`, "gi"),
+  { // BID, t.i.d., qds. "OD" is left out on purpose: it can mean once a day or the right eye.
+    re: new RegExp(String.raw`(?<![\w.])(${dotted(Object.keys(LATIN))})(?!\w)`, "gi"),
     make: (m) => {
-      const c = m[1].toLowerCase(), q = num(m[2]), unit = m[3], tail = m[4] ?? "";
-      const isTime = new RegExp(`^(?:${TIME})s?$`, "i").test(unit);
-      const s = singular(unit);
+      const n = LATIN[plainKey(m[1])], names = /^(bd|tds|qds)$/.test(plainKey(m[1])) ? UK : US;
+      const d = draft<number>("frequency", [n, n === 1 ? 2 : n - 1], (v) => (v === 1 ? "every 1 day" : `${v} per day`), [
+        (v) => (v === n ? m[1] : cased(m[1], names[v])),
+        (v) => `${times(v)} a day`,
+        (v) => (v === 1 ? "one time every day" : `${digits(v)} times every day`),
+        (v) => `Do this ${times(v)} every day.`,
+      ], { own: [3] });
+      return { ...d, abbr: m[1] };
+    },
+  },
+  { // prn, qhs, po
+    re: new RegExp(String.raw`(?<![\w.])(${dotted(Object.keys(LABEL))})(?!\w)`, "gi"),
+    make: (m) => {
+      const l = LABEL[plainKey(m[1])];
+      const say: ((v: boolean) => string)[] = [(v) => (v ? m[1] : cased(m[1], l.other)), (v) => (v ? l.means : l.otherMeans)];
+      if (l.more) say.push((v) => (v ? l.more! : l.otherMeans));
+      return { ...draft<boolean>(l.type, [true, false], (v) => (v ? l.value : l.otherValue), say), abbr: m[1] };
+    },
+  },
+  { // q4h, q4-6h, q 8 hrs
+    re: /(?<![\w.])q\.?\s*(\d+)(?:\s*(?:-|–|to)\s*(\d+))?\s*(h|hrs?|hours?|d|days?)\b/gi,
+    make: (m) => {
+      const a = Number(m[1]), b = m[2] ? Number(m[2]) : null, u = /^h/i.test(m[3]) ? "hour" : "day";
+      type V = { a: number; b: number | null };
+      const range = (v: V, sep: string) => `${v.a}${v.b ? `${sep}${v.b}` : ""}`;
+      return { ...draft<V>("frequency", [{ a, b }, b ? { a, b: otherSpan(b, u) } : { a: otherSpan(a, u), b: null }],
+        (v) => `every ${range(v, "-")} ${u}`, [
+          (v) => (v.a === a && v.b === b ? m[0] : `q${range(v, "-")}${m[3]}`),
+          (v) => `every ${range(v, " to ")} ${(v.b ?? v.a) === 1 ? u : `${u}s`}`,
+          (v) => `once every ${range(v, " to ")} ${(v.b ?? v.a) === 1 ? u : `${u}s`}`,
+        ], { numbers: b ? [a, b] : [a] }), abbr: m[0] };
+    },
+  },
+  { // as needed, if required
+    re: /\b(?:only\s+)?(?:as|when|if|whenever)\s+(?:it is\s+|you\s+)?(?:needed|required|necessary|need it|need to)\b/gi,
+    make: (m) => draft<boolean>("timing", [true, false], (v) => (v ? "as needed" : "regularly"),
+      [(v) => (v ? m[0] : "regularly"), (v) => (v ? "only when you need it" : "regularly, even if you feel well"), (v) => (v ? "only if needed" : "always, on a schedule")]),
+  },
+  { // by mouth
+    re: /\b(by mouth|orally)\b/gi,
+    make: (m) => draft<boolean>("site", [true, false], (v) => (v ? "by mouth" : "by injection"),
+      [(v) => (v ? m[0] : "by injection"), (v) => (v ? "through the mouth" : "through an injection")]),
+  },
+  { // no more than 4 tablets a day, at least 4 hours
+    re: new RegExp(String.raw`\b(${Object.keys(COMPARE).join("|")})\s+(${NUM})(?:\s*(${UNIT}|(?:${TIME})s?|times)(?![a-z]))?(${PER})?(?![\w/])`, "gi"),
+    make: (m) => {
+      const c = m[1].toLowerCase(), q = num(m[2]), unit = m[3] ?? "", tail = m[4] ?? "";
+      if (!unit && !tail) return null;
+      const isTime = unit !== "" && new RegExp(`^(?:${TIME})s?$`, "i").test(unit);
+      const s = isTime ? timeUnit(unit) : unit && singular(unit);
       const n2 = isTime ? otherSpan(q.n, s) : otherAmount(q.n);
-      const amount = (n: number, w: string) => `${w} ${unit === "times" ? "times" : unitFor(unit, n)}`;
+      const amount = (n: number, w: string, u = unit) => (u ? `${w} ${u === "times" ? "times" : n === q.n && u === unit ? u : unitFor(u, n)}` : w);
+      const long = SHORT[s] ?? unit; // "tabs" is only kept in the original wording
       const plain = { max: ["no more than", "at most"], min: ["at least", "a minimum of"] };
       type V = { c: string; n: number };
       const kind = (v: V) => COMPARE[v.c];
-      return draft<V>("limit", [{ c, n: q.n }, { c, n: n2 }, { c: OPPOSITE[c], n: q.n }],
-        (v) => `${kind(v)} ${v.n} ${s}`,
+      const d = draft<V>("limit", [{ c, n: q.n }, { c, n: n2 }, { c: OPPOSITE[c], n: q.n }],
+        (v) => `${kind(v)} ${v.n} ${canonicalUnit(s)}`.trim(),
         [
           (v) => `${v.c} ${amount(v.n, like(v.n, q))}${tail}`,
-          (v) => `${v.c} ${amount(v.n, digits(v.n))}${tail}`,
-          (v) => `${plain[kind(v)][0]} ${amount(v.n, digits(v.n))}${tail}`,
-          (v) => `${plain[kind(v)][1]} ${amount(v.n, digits(v.n))}${tail}`,
+          (v) => `${v.c} ${amount(v.n, digits(v.n), long)}${tail}`,
+          (v) => `${plain[kind(v)][0]} ${amount(v.n, digits(v.n), long)}${tail}`,
+          (v) => `${plain[kind(v)][1]} ${amount(v.n, digits(v.n), long)}${tail}`,
         ], { numbers: [q.n, ...(/24/.test(tail) ? [24] : [])] });
+      return SHORT[s] ? { ...d, abbr: unit } : d;
     },
   },
   { // (do not take) more than 8 tablets in 24 hours
-    re: new RegExp(String.raw`\b(more than|less than|do not exceed|don.t exceed)\s+(${NUM})\s+(${UNIT}|(?:${TIME})s?|times)(\s+(?:in|per|a|every|within)\s+(?:(?:any|a)\s+)?(?:24 hours|24-hour period|day|week))?\b`, "gi"),
+    re: new RegExp(String.raw`\b(more than|less than|do not exceed|don.t exceed)\s+(${NUM})(?:\s*(${UNIT}|(?:${TIME})s?|times)(?![a-z]))?(${PER})?(?![\w/])`, "gi"),
     make: (m) => {
-      const c = m[1].toLowerCase(), q = num(m[2]), unit = m[3], tail = m[4] ?? "";
-      const s = singular(unit);
-      const isTime = new RegExp(`^(?:${TIME})s?$`, "i").test(unit);
+      const c = m[1].toLowerCase(), q = num(m[2]), unit = m[3] ?? "", tail = m[4] ?? "";
+      if (!unit && !tail) return null;
+      const isTime = unit !== "" && new RegExp(`^(?:${TIME})s?$`, "i").test(unit);
+      const s = isTime ? timeUnit(unit) : unit && singular(unit);
       const n2 = isTime ? otherSpan(q.n, s) : otherAmount(q.n);
-      const amount = (n: number, w: string) => `${w} ${unit === "times" ? "times" : unitFor(unit, n)}`;
+      const amount = (n: number, w: string, u = unit) => (u ? `${w} ${u === "times" ? "times" : n === q.n && u === unit ? u : unitFor(u, n)}` : w);
+      const long = SHORT[s] ?? unit; // "tabs" is only kept in the original wording
       type V = { c: string; n: number };
       const values: V[] = [{ c, n: q.n }, { c, n: n2 }];
       const exceed = c.endsWith("exceed");
       if (!exceed) values.push({ c: c === "more than" ? "less than" : "more than", n: q.n });
-      return draft<V>("limit", values, (v) => `${exceed ? "more than" : v.c} ${v.n} ${s}`,
+      const d = draft<V>("limit", values, (v) => `${exceed ? "more than" : v.c} ${v.n} ${canonicalUnit(s)}`.trim(),
         [
           (v) => `${v.c} ${amount(v.n, like(v.n, q))}${tail}`,
-          (v) => `${v.c} ${amount(v.n, digits(v.n))}${tail}`,
-          (v) => `${v.c} ${amount(v.n, digits(v.n))}${tail.replace(/ (?:in|within) (?:any )?24 hours/i, " in one day (24 hours)")}`,
+          (v) => `${v.c} ${amount(v.n, digits(v.n), long)}${tail}`,
+          (v) => `${v.c} ${amount(v.n, digits(v.n), long)}${tail.replace(/ (?:in|within) (?:any )?24 hours/i, " in one day (24 hours)")}`,
         ], { numbers: [q.n, ...(/24/.test(tail) ? [24] : [])] });
+      return SHORT[s] ? { ...d, abbr: unit } : d;
+    },
+  },
+  { // x 7 days, x7d
+    re: /(?<![\w.])[x×]\s*(\d+)\s*(d|days?|wks?|weeks?)\b/gi,
+    make: (m) => {
+      const n = Number(m[1]), u = /^d/i.test(m[2]) ? "day" : "week";
+      return { ...draft<number>("duration", [n, otherSpan(n, u)], (v) => `${v} ${u}`, [
+        (v) => (v === n ? m[0] : m[0].replace(m[1], String(v))),
+        (v) => `for ${v} ${v === 1 ? u : `${u}s`}`,
+        (v) => `Do this for ${v} ${v === 1 ? u : `${u}s`}.`,
+      ], { own: [2], numbers: [n] }), abbr: m[0] };
     },
   },
   { // for 7 days
@@ -223,8 +320,7 @@ const RULES: Rule[] = [
           (v) => `${m[0].slice(0, m[0].toLowerCase().indexOf(m[1].toLowerCase(), 3))}${like(v.n, q)} ${pl(v)}`,
           (v) => `for ${digits(v.n)} ${pl(v)}`,
           (v) => `Do this for ${digits(v.n)} ${pl(v)}.`,
-          (v) => `Number of ${v.u}s: ${digits(v.n)}.`,
-        ], { own: [2, 3], numbers: [q.n] });
+        ], { own: [2], numbers: [q.n] });
     },
   },
   { // every other day
@@ -236,32 +332,32 @@ const RULES: Rule[] = [
           (v) => (v ? m[0] : `every ${u}`),
           (v) => (v ? `once every 2 ${u}s` : `once every ${u}`),
           (v) => (v ? `every 2 ${u}s` : `every ${u}`),
-          (v) => (v ? `How often: once every 2 ${u}s.` : `How often: once every ${u}.`),
+          (v) => (v ? `Do this once every 2 ${u}s.` : `Do this once every ${u}.`),
           (v) => (v ? `Do this one ${u}, then skip the next ${u}.` : `Do this every ${u}. Do not skip a ${u}.`),
         ], { own: [3, 4] });
     },
   },
   { // every 4 to 6 hours
-    re: new RegExp(String.raw`\bevery\s+${RANGE}\s+(${TIME})s?\b`, "gi"),
+    re: new RegExp(String.raw`\b(once\s+)?every\s+${RANGE}\s*(${TIME})s?\b`, "gi"),
     make: (m) => {
-      const a = num(m[1]), b = m[2] ? num(m[2]) : null, u = m[3].toLowerCase();
+      const pre = m[1] ?? "", a = num(m[2]), b = m[3] ? num(m[3]) : null, u = timeUnit(m[4]);
       type V = { a: number; b: number | null };
       const alt: V = b ? { a: a.n, b: otherSpan(b.n, u) } : { a: otherSpan(a.n, u), b: null };
       const pl = (v: V) => ((v.b ?? v.a) === 1 ? u : `${u}s`);
       return draft<V>("frequency", [{ a: a.n, b: b?.n ?? null }, alt],
         (v) => `every ${v.a}${v.b ? `-${v.b}` : ""} ${u}`,
         [
-          (v) => `every ${like(v.a, a)}${v.b ? ` to ${like(v.b, b!)}` : ""} ${pl(v)}`,
+          (v) => `${pre}every ${like(v.a, a)}${v.b ? ` to ${like(v.b, b!)}` : ""} ${pl(v)}`,
           (v) => `every ${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""} ${pl(v)}`,
-          (v) => `How often: once every ${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""} ${pl(v)}.`,
-          (v) => `Time between doses: ${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""} ${pl(v)}.`,
+          (v) => `Do this once every ${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""} ${pl(v)}.`,
+          (v) => `Wait ${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""} ${pl(v)} between doses.`,
         ], { own: [2, 3], numbers: b ? [a.n, b.n] : [a.n] });
     },
   },
   { // twice a day, three times daily
-    re: new RegExp(String.raw`\b(once|twice|(${NUM})\s+times)\s+(?:(a|per|each|every)\s+(day|week|month)|(daily|weekly|monthly))\b`, "gi"),
+    re: new RegExp(String.raw`\b(once|twice|thrice|(${NUM})\s+times?)\s+(?:(a|per|each|every)\s+(day|week|month)|(daily|weekly|monthly))\b`, "gi"),
     make: (m) => {
-      const n = /once/i.test(m[1]) ? 1 : /twice/i.test(m[1]) ? 2 : num(m[2]).n;
+      const n = /once/i.test(m[1]) ? 1 : /twice/i.test(m[1]) ? 2 : /thrice/i.test(m[1]) ? 3 : num(m[2]).n;
       const style = m[2] ? num(m[2]) : null;
       const LY: Record<string, string> = { daily: "day", weekly: "week", monthly: "month" };
       const p = m[4]?.toLowerCase() ?? LY[m[5].toLowerCase()];
@@ -275,7 +371,7 @@ const RULES: Rule[] = [
           (v) => `${saytimes(v.n)} ${period(v)}`,
           (v) => (v.n === 1 ? `one time every ${v.p}` : `${digits(v.n)} times every ${v.p}`),
           (v) => (v.n === 1 ? `once in one ${v.p}` : `${digits(v.n)} times in one ${v.p}`),
-          (v) => `How often: ${v.n === 1 ? "1 time" : `${digits(v.n)} times`} every ${v.p}.`,
+          (v) => `Do this ${times(v.n, digits)} every ${v.p}.`,
         ], { own: [3], numbers: style && n > 1 ? [n] : [] });
     },
   },
@@ -284,7 +380,7 @@ const RULES: Rule[] = [
     make: (m) => {
       const v = m[1].toLowerCase();
       return draft<string>("timing", [v, PART[v]], (x) => x.replace(/^(in the|at|every|each) /, ""),
-        [(x) => (x === v ? m[0] : x), (x) => PART_SAY[x] ?? x, (x) => `Time: ${x}.`], { own: [2] });
+        [(x) => (x === v ? m[0] : x), (x) => PART_SAY[x] ?? x, (x) => `Do this ${x}.`], { own: [2] });
     },
   },
   { // every day, daily
@@ -295,7 +391,7 @@ const RULES: Rule[] = [
         [
           (v) => (v === 1 ? m[0] : `every other ${u}`),
           (v) => (v === 1 ? `once every ${u}` : `once every 2 ${u}s`),
-          (v) => `How often: once every ${v === 1 ? u : `2 ${u}s`}.`,
+          (v) => `Do this once every ${v === 1 ? u : `2 ${u}s`}.`,
         ], { own: [2] });
     },
   },
@@ -370,19 +466,6 @@ const RULES: Rule[] = [
           (v) => (v.n === 1 ? `one full ${v.u}` : `one half of one ${v.u}`)]);
     },
   },
-  { // tablets (number: 2), a wording that the search below can offer
-    re: new RegExp(String.raw`\b(${UNIT})\s*\(number:\s*${RANGE}\)`, "gi"),
-    make: (m) => {
-      const s = singular(m[1]), a = num(m[2]), b = m[3] ? num(m[3]) : null;
-      type V = { a: number; b: number | null };
-      const range = (v: V) => `${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""}`;
-      const base: V = { a: a.n, b: b?.n ?? null };
-      return draft<V>("dose", [base, b ? { ...base, b: otherAmount(b.n) } : { ...base, a: otherAmount(a.n) }],
-        (v) => `${v.a}${v.b ? `-${v.b}` : ""} ${canonicalUnit(s)}`,
-        [(v) => `${m[1]} (number: ${range(v)})`, (v) => `${range(v)} ${unitFor(s, v.b ?? v.a)}`],
-        { numbers: b ? [a.n, b.n] : [a.n] });
-    },
-  },
   { // 1 to 2 tablets, 500 mg
     re: new RegExp(String.raw`(?<![\d.,/-])\b${RANGE}\s*(${UNIT})\b`, "gi"),
     make: (m) => {
@@ -397,18 +480,16 @@ const RULES: Rule[] = [
       const u = (v: V) => (v.u === s && top(v) === top(base) ? unit : unitFor(v.u, top(v)));
       const say: ((v: V) => string)[] = [
         (v) => `${like(v.a, a)}${v.b ? ` to ${like(v.b, b!)}` : ""}${gap}${u(v)}`,
-        (v) => `${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""} ${u(v)}`,
+        (v) => `${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""} ${SHORT[v.u] ? unitFor(full(v.u), top(v)) : u(v)}`,
       ];
+      if (SHORT[s]) say.push((v) => `${b ? `${words(v.a)} to ${words(v.b!)}` : words(v.a)} ${unitFor(full(v.u), top(v))}`);
       const lng = (v: V) => longUnit[v.u] ?? v.u;
       if (longUnit[s]) say.push((v) => `${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""} ${lng(v)}s`);
-      const range = (v: V) => `${digits(v.a)}${v.b ? ` to ${digits(v.b)}` : ""}`;
-      if (new RegExp(`^(?:${COUNTED})$`).test(s) && !flipUnit[s] && s !== "dose") {
-        say.push((v) => `${unitFor(s, 2)} (number: ${range(v)})`);
-      }
       const ml: Record<string, number> = { teaspoon: 5, tablespoon: 15, teaspoonful: 5, tablespoonful: 15 };
-      if (ml[s] && !b) say.push((v) => `${digits(v.a)} ${unitFor(v.u, v.a)} (${v.a * ml[v.u]} ml)`);
-      return draft<V>("dose", values, (v) => `${v.a}${v.b ? `-${v.b}` : ""} ${canonicalUnit(v.u)}`, say,
+      if (ml[full(s)] && !b) say.push((v) => `${digits(v.a)} ${unitFor(full(v.u), v.a)} (${v.a * ml[full(v.u)]} ml)`);
+      const d = draft<V>("dose", values, (v) => `${v.a}${v.b ? `-${v.b}` : ""} ${canonicalUnit(v.u)}`, say,
         { numbers: b ? [a.n, b.n] : [a.n] });
+      return SHORT[s] ? { ...d, abbr: unit } : d;
     },
   },
   { // do not crush
@@ -419,6 +500,11 @@ const RULES: Rule[] = [
         [(v) => (v ? m[0].toLowerCase() : verb), (v) => (v ? `you must not ${verb}` : `you must ${verb}`),
           (v) => (v ? `never ${verb}` : `always ${verb}`), (v) => (v ? `it is forbidden to ${verb}` : `it is allowed to ${verb}`)]);
     },
+  },
+  { // avoid alcohol
+    re: /\bavoid\b/gi,
+    make: (m) => draft<boolean>("negation", [true, false], (v) => (v ? "not" : "do"),
+      [(v) => (v ? m[0] : "do not avoid"), (v) => (v ? "stay away from" : "do not stay away from")]),
   },
   { // must not
     re: /\b(must|should|may|can)(?:\s+not|not)\b/gi,
@@ -433,7 +519,7 @@ const RULES: Rule[] = [
 ];
 
 function canonicalUnit(u: string): string {
-  const l = longUnit[u] ?? u;
+  const l = longUnit[u] ?? full(u);
   return { teaspoonful: "teaspoon", tablespoonful: "tablespoon", pill: "tablet", gram: "g", millilitre: "ml", milliliter: "ml" }[l] ?? l;
 }
 
@@ -451,10 +537,9 @@ export function parse(text: string): Parsed {
       if (!free(start, end)) { rule.re.lastIndex = start + 1; continue; }
       const d = rule.make(m, text);
       if (!d) continue;
-      const startsUpper = /^[A-Z]/.test(m[0]);
-      const fit = (s: string, i: number) => (startsUpper || d.own?.[i] ? cap(s) : s);
+      const fit = (s: string, i: number) => (d.own?.[i] ? cap(s) : s); // render() capitalises sentence starts
       taken.push({
-        type: d.type, start, end, text: m[0], value: d.value, altValues: d.alts.map((a) => a.value),
+        type: d.type, start, end, text: m[0], value: d.value, abbr: d.abbr, altValues: d.alts.map((a) => a.value),
         numbers: d.numbers ?? [],
         wordings: d.say.map((s, i) => ({ say: [i === 0 ? m![0] : fit(s, i), ...d.alts.map((a) => fit(a.say[i], i))], own: d.own?.[i] })),
       });
@@ -490,7 +575,7 @@ export function render(p: Parsed, wording: number[] = [], change?: { fact: numbe
       own.push(s);
       out = out.replace(/[\s,]+$/, "");
     } else {
-      out += out && !/[.!?;:]\s*$/.test(out) ? s : cap(s);
+      out += out && !/(?<!\.[a-z])[.!?;:]\s*$/i.test(out) ? s : cap(s); // "b.i.d. for" is not a new sentence
     }
     at = f.end;
   });

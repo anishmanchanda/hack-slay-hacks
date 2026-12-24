@@ -244,7 +244,8 @@
     {
      "kind": "back",
      "type": "frequency",
-     "detail": "\"every other day\" came back as \"every 1 day\""
+     "detail": "“every other day” came back as “every day”",
+     "fact": 1
     }
    ],
    "unchecked": [],
@@ -277,7 +278,9 @@
    "reword": {
     "tried": 1,
     "text": "Take 250 mg once every 2 days.",
-    "output": "تناول 250 ملغ مرة واحدة كل يومين."
+    "output": "تناول 250 ملغ مرة واحدة كل يومين.",
+    "back": "Take 250 mg once every two days.",
+    "confirmed": true
    }
   },
   {
@@ -289,7 +292,8 @@
     {
      "kind": "back",
      "type": "frequency",
-     "detail": "\"every other day\" came back as \"every 1 day\""
+     "detail": "“every other day” came back as “every day”",
+     "fact": 1
     }
    ],
    "unchecked": [],
@@ -314,7 +318,9 @@
    "reword": {
     "tried": 1,
     "text": "Take half a tablet once every 2 days.",
-    "output": "تناول نصف قرص مرة واحدة كل 2 أيام."
+    "output": "تناول نصف قرص مرة واحدة كل 2 أيام.",
+    "back": "Take half a tablet once every 2 days.",
+    "confirmed": true
    }
   },
   {
@@ -423,12 +429,14 @@
     {
      "kind": "number",
      "type": "dose",
-     "detail": "The number 2 from \"2 capsules\" was not found in the translation"
+     "fact": 0,
+     "detail": "The number 2 from “2 capsules” was not found in the translation"
     },
     {
      "kind": "back",
      "type": "dose",
-     "detail": "\"2 capsules\" came back as \"1 capsule\""
+     "detail": "“2 capsules” came back as “a capsule”",
+     "fact": 0
     }
    ],
    "unchecked": [],
@@ -451,9 +459,11 @@
     }
    ],
    "reword": {
-    "tried": 2,
-    "text": "Take 2 capsules. How often: once every 4 to 6 hours.",
-    "output": "خذ 2 كبسولات. كم مرة: مرة واحدة كل 4 إلى 6 ساعات."
+    "tried": 1,
+    "text": "Take 2 capsules. Do this once every 4 to 6 hours.",
+    "output": "خذ 2 كبسولات. افعل ذلك مرة واحدة كل 4 إلى 6 ساعات.",
+    "back": "Take 2 capsules. Do it once every 4 to 6 hours.",
+    "confirmed": true
    }
   },
   {
@@ -651,7 +661,9 @@
    "reword": {
     "tried": 1,
     "text": "Take 500 mcg once every day.",
-    "output": "خذ 500 ميكروغرام مرة كل يوم."
+    "output": "خذ 500 ميكروغرام مرة كل يوم.",
+    "back": "Take 500 micrograms once a day.",
+    "confirmed": true
    }
   },
   {
@@ -1307,12 +1319,14 @@
     {
      "kind": "number",
      "type": "dose",
-     "detail": "The number 2 from \"2 capsules\" was not found in the translation"
+     "fact": 0,
+     "detail": "The number 2 from “2 capsules” was not found in the translation"
     },
     {
      "kind": "back",
      "type": "dose",
-     "detail": "\"2 capsules\" came back as \"1 capsule\""
+     "detail": "“2 capsules” came back as “a capsule”",
+     "fact": 0
     }
    ],
    "unchecked": [],
@@ -1343,9 +1357,10 @@
     }
    ],
    "reword": {
-    "tried": 5,
+    "tried": 2,
     "text": null,
-    "output": null
+    "output": null,
+    "confirmed": false
    }
   },
   {
@@ -1430,8 +1445,15 @@
    "source": "Give one teaspoon 2 hours after food.",
    "output": "إعطاء ملعقة صغيرة بعد 2 ساعة من الطعام.",
    "back": "Give a teaspoon after 2 hours of food.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“2 hours after food” did not come back",
+     "fact": 1
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -1467,7 +1489,13 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Give 1 teaspoon 2 hours after food.",
+    "output": "إعطاء 1 ملعقة صغيرة 2 ساعة بعد الطعام.",
+    "back": "Give 1 teaspoon 2 hours after food.",
+    "confirmed": true
+   }
   },
   {
    "source": "Take 250 mg every night.",
@@ -1642,12 +1670,14 @@
     {
      "kind": "number",
      "type": "dose",
-     "detail": "The number 2 from \"2 capsules\" was not found in the translation"
+     "fact": 0,
+     "detail": "The number 2 from “2 capsules” was not found in the translation"
     },
     {
      "kind": "back",
      "type": "dose",
-     "detail": "\"2 capsules\" came back as \"1 capsule\""
+     "detail": "“2 capsules” came back as “a capsule”",
+     "fact": 0
     }
    ],
    "unchecked": [],
@@ -1686,9 +1716,10 @@
     }
    ],
    "reword": {
-    "tried": 9,
+    "tried": 3,
     "text": null,
-    "output": null
+    "output": null,
+    "confirmed": false
    }
   },
   {
@@ -1845,7 +1876,8 @@
     {
      "kind": "back",
      "type": "frequency",
-     "detail": "\"every other day\" came back as \"every 1 day\""
+     "detail": "“every other day” came back as “every day”",
+     "fact": 1
     }
    ],
    "unchecked": [],
@@ -1894,7 +1926,9 @@
    "reword": {
     "tried": 1,
     "text": "Take 250 mg once every 2 days for 10 days.",
-    "output": "تناول 250 ملغ مرة واحدة كل يومين لمدة 10 أيام."
+    "output": "تناول 250 ملغ مرة واحدة كل يومين لمدة 10 أيام.",
+    "back": "Take 250 mg once every two days for 10 days.",
+    "confirmed": true
    }
   },
   {
@@ -1992,7 +2026,9 @@
    "reword": {
     "tried": 1,
     "text": "Take 500 mcg once every day for 2 weeks.",
-    "output": "خذ 500 ميكروغرام مرة واحدة كل يوم لمدة أسبوعين."
+    "output": "خذ 500 ميكروغرام مرة واحدة كل يوم لمدة أسبوعين.",
+    "back": "Take 500 micrograms once every day for two weeks.",
+    "confirmed": true
    }
   },
   {
@@ -2302,7 +2338,8 @@
     {
      "kind": "back",
      "type": "frequency",
-     "detail": "\"every other day\" came back as \"every 1 day\""
+     "detail": "“every other day” came back as “every day”",
+     "fact": 1
     }
    ],
    "unchecked": [],
@@ -2335,7 +2372,9 @@
    "reword": {
     "tried": 1,
     "text": "Take 2 capsules once every 2 days before meals.",
-    "output": "تناول 2 كبسولات مرة واحدة كل 2 أيام قبل وجبات الطعام."
+    "output": "تناول 2 كبسولات مرة واحدة كل 2 أيام قبل وجبات الطعام.",
+    "back": "Eat 2 capsules once every 2 days before meals.",
+    "confirmed": true
    }
   },
   {
@@ -2597,12 +2636,14 @@
     {
      "kind": "number",
      "type": "dose",
-     "detail": "The number 2 from \"2 capsules\" was not found in the translation"
+     "fact": 0,
+     "detail": "The number 2 from “2 capsules” was not found in the translation"
     },
     {
      "kind": "back",
      "type": "dose",
-     "detail": "\"2 capsules\" came back as \"1 capsule\""
+     "detail": "“2 capsules” came back as “a capsule”",
+     "fact": 0
     }
    ],
    "unchecked": [],
@@ -2641,9 +2682,11 @@
     }
    ],
    "reword": {
-    "tried": 1,
-    "text": "Take capsules (number: 2) 4 times daily after meals.",
-    "output": "تناول كبسولات (العدد: 2) 4 مرات يوميا بعد الوجبات."
+    "tried": 3,
+    "text": "Take 2 capsules after meals. Do this 4 times every day.",
+    "output": "تناول 2 كبسولات بعد الوجبات. افعل ذلك 4 مرات كل يوم.",
+    "back": "Eat 2 capsules after meals. Do it 4 times every day.",
+    "confirmed": true
    }
   },
   {
@@ -2746,7 +2789,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take more than 6 capsules in 24 hours.",
      "output": "تناول أكثر من 6 كبسولات في 24 ساعة.",
      "identical": false
@@ -2781,7 +2824,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take more than 3 doses in 24 hours.",
      "output": "تناول أكثر من 3 جرعات في 24 ساعة.",
      "identical": false
@@ -2903,7 +2946,7 @@
     {
      "type": "limit",
      "from": "Do not exceed 4 doses per day",
-     "to": "Do not exceed 5 doses per day",
+     "to": "do not exceed 5 doses per day",
      "text": "Do not exceed 5 doses per day.",
      "output": "لا تتجاوز 5 جرعات في اليوم.",
      "identical": false
@@ -2915,8 +2958,14 @@
    "source": "Use at most 2 patches a week.",
    "output": "استخدم على الأكثر 2 بقع في الأسبوع.",
    "back": "Use at most 2 stains per week.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“stains” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2936,7 +2985,12 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
   },
   {
    "source": "Leave at least 8 hours between doses.",
@@ -3026,8 +3080,14 @@
    "source": "Do not crush the tablet.",
    "output": "لا تسحق اللوح.",
    "back": "Don't crush the board.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“board” is in the back-translation but not in the instruction"
+    }
+   ],
    "unchecked": [
     "the tablet"
    ],
@@ -3035,13 +3095,19 @@
     {
      "type": "negation",
      "from": "Do not crush",
-     "to": "Crush",
+     "to": "crush",
      "text": "Crush the tablet.",
      "output": "سحق اللوح.",
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 3,
+    "text": "It is forbidden to crush the tablet.",
+    "output": "يحظر سحق الجهاز اللوحي.",
+    "back": "It is forbidden to crush the tablet.",
+    "confirmed": true
+   }
   },
   {
    "source": "Do not chew the capsule.",
@@ -3056,7 +3122,7 @@
     {
      "type": "negation",
      "from": "Do not chew",
-     "to": "Chew",
+     "to": "chew",
      "text": "Chew the capsule.",
      "output": "مضغ الكبسولة.",
      "identical": false
@@ -3077,7 +3143,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine with alcohol.",
      "output": "تناول هذا الدواء مع الكحول.",
      "identical": false
@@ -3098,7 +3164,7 @@
     {
      "type": "negation",
      "from": "Do not stop",
-     "to": "Stop",
+     "to": "stop",
      "text": "Stop taking this medicine without asking your doctor.",
      "output": "توقف عن تناول هذا الدواء دون أن تسأل طبيبك.",
      "identical": false
@@ -3119,7 +3185,7 @@
     {
      "type": "negation",
      "from": "Never take",
-     "to": "Take",
+     "to": "take",
      "text": "Take two doses at the same time.",
      "output": "تناول جرعتين في نفس الوقت.",
      "identical": false
@@ -3148,7 +3214,7 @@
     {
      "type": "negation",
      "from": "Do not drive",
-     "to": "Drive",
+     "to": "drive",
      "text": "Drive after taking this medicine.",
      "output": "القيادة بعد تناول هذا الدواء.",
      "identical": false
@@ -3169,7 +3235,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine if you are pregnant.",
      "output": "تناولي هذا الدواء إذا كنت حاملاً.",
      "identical": false
@@ -3190,7 +3256,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine unless your doctor tells you to.",
      "output": "تناول هذا الدواء ما لم يخبرك طبيبك بذلك.",
      "identical": false
@@ -3240,7 +3306,7 @@
     {
      "type": "negation",
      "from": "Do not swallow",
-     "to": "Swallow",
+     "to": "swallow",
      "text": "Swallow the tablet whole.",
      "output": "ابتلع الجهاز كله.",
      "identical": false
@@ -3261,7 +3327,7 @@
     {
      "type": "negation",
      "from": "Do not use",
-     "to": "Use",
+     "to": "use",
      "text": "Use this cream on broken skin.",
      "output": "استخدم هذا الكريم على الجلد المكسور.",
      "identical": false
@@ -3282,7 +3348,7 @@
     {
      "type": "negation",
      "from": "Do not give",
-     "to": "Give",
+     "to": "give",
      "text": "Give this medicine to children under 12 years.",
      "output": "أعط هذا الدواء للأطفال دون سن 12 عامًا.",
      "identical": false
@@ -3994,6 +4060,1353 @@
      "to": "every 8 hours",
      "text": "Take two tablets now, then one tablet every 8 hours.",
      "output": "تناول قرصين الآن ، ثم قرص واحد كل 8 ساعات.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "labels": [
+  {
+   "source": "Take 1 tab BID.",
+   "output": "خذ 1 علامة التبويب BID.",
+   "back": "Take 1 BID tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID.",
+     "output": "خذ 2 علامات التبويب BID.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "خذ 1 علامة التبويب QD.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day.",
+    "output": "تناول 1 قرص مرتين في اليوم.",
+    "back": "Take 1 tablet twice a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab TID.",
+   "output": "خذ 1 علامة التبويب TID.",
+   "back": "Take 1 TID tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs TID.",
+     "output": "خذ 2 علامات التبويب TID.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "خذ 1 علامة التبويب BID.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet three times a day.",
+    "output": "تناول 1 قرص ثلاث مرات في اليوم.",
+    "back": "Take 1 tablet three times a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 2 tabs QID.",
+   "output": "خذ 2 علامات التبويب QID.",
+   "back": "Take 2 QID tabs.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“2 tabs” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 tabs",
+     "to": "3 tabs",
+     "text": "Take 3 tabs QID.",
+     "output": "خذ 3 علامات التبويب QID.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Take 2 tabs TID.",
+     "output": "خذ 2 علامات التبويب TID.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 tablets four times a day.",
+    "output": "تناول 2 حبة أربع مرات في اليوم.",
+    "back": "Take 2 tablets four times a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab QD.",
+   "output": "خذ 1 علامة التبويب QD.",
+   "back": "Take 1 QD tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QD.",
+     "output": "خذ 2 علامات التبويب QD.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QD",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "خذ 1 علامة التبويب BID.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet once a day.",
+    "output": "تناول 1 قرص مرة واحدة في اليوم.",
+    "back": "Take 1 tablet once a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab QOD.",
+   "output": "خذ 1 علامة التبويب QOD.",
+   "back": "Take 1 QOD tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QOD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QOD.",
+     "output": "خذ 2 علامات التبويب QOD.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QOD",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "خذ 1 علامة التبويب QD.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 2,
+    "text": "Take 1 tablet once every 2 days.",
+    "output": "تناول 1 قرص مرة واحدة كل 2 أيام.",
+    "back": "Take 1 tablet once every 2 days.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 cap qHS.",
+   "output": "خذ 1 كاب qHS.",
+   "back": "Take 1 cap qHS.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“qHS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“cap” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 cap",
+     "to": "2 caps",
+     "text": "Take 2 caps qHS.",
+     "output": "خذ 2 قبعات qHS.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "qHS",
+     "to": "qam",
+     "text": "Take 1 cap qam.",
+     "output": "خذ 1 كابت qam.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 capsule at bedtime.",
+    "output": "خذ 1 كبسولة في وقت النوم.",
+    "back": "Take 1 capsule at bedtime.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab QAM.",
+   "output": "خذ 1 علامة التبويب QAM.",
+   "back": "Take 1 QAM tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“QAM” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QAM.",
+     "output": "خذ 2 علامات التبويب QAM.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "QAM",
+     "to": "QPM",
+     "text": "Take 1 tab QPM.",
+     "output": "خذ 1 علامة التبويب QPM.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet in the morning.",
+    "output": "خذ 1 قرص في الصباح.",
+    "back": "Take 1 tablet in the morning.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab q4h.",
+   "output": "خذ 1 علامة التبويب q4h.",
+   "back": "Take 1 tab q4h.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q4h.",
+     "output": "خذ 2 علامات التبويب q4h.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4h",
+     "to": "q6h",
+     "text": "Take 1 tab q6h.",
+     "output": "خذ 1 علامة التبويب q6h.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 4 hours.",
+    "output": "تناول 1 قرص كل 4 ساعات.",
+    "back": "Take 1 tablet every 4 hours.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 2 caps q8h with food.",
+   "output": "خذ 2 قبعات q8h مع الطعام.",
+   "back": "Take 2 caps q8h with food.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q8h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“caps” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 caps",
+     "to": "3 caps",
+     "text": "Take 3 caps q8h with food.",
+     "output": "خذ 3 قبعات q8h مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q8h",
+     "to": "q12h",
+     "text": "Take 2 caps q12h with food.",
+     "output": "خذ 2 قبعات q12h مع الطعام.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 2 caps q8h without food.",
+     "output": "خذ 2 قبعات q8h بدون طعام.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 3,
+    "text": "Take two capsules every 8 hours with food.",
+    "output": "تناول كبسولتين كل 8 ساعات مع الطعام.",
+    "back": "Take two capsules every 8 hours with food.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab q6h prn.",
+   "output": "خذ 1 علامة التبويب q6h بي ا.",
+   "back": "Take 1 tab q6h .",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“prn” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“prn” did not come back",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q6h prn.",
+     "output": "خذ 2 علامات التبويب q6h .",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Take 1 tab q8h prn.",
+     "output": "خذ 1 علامة التبويب q8h برين.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab q6h regularly.",
+     "output": "خذ 1 علامة التبويب q6h بانتظام.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 6 hours as needed.",
+    "output": "تناول قرص واحد كل 6 ساعات حسب الحاجة.",
+    "back": "Take one tablet every 6 hours as needed.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1-2 tabs PO q4-6h prn.",
+   "output": "خذ 1-2 علامات التبويب PO q4-6h .",
+   "back": "Take 1-2 tab PO q4-6h .",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "site",
+     "detail": "“PO” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4-6h” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 3,
+     "detail": "“prn” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“prn” did not come back",
+     "fact": 3
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1-2 tabs",
+     "to": "1 to 3 tabs",
+     "text": "Take 1 to 3 tabs PO q4-6h prn.",
+     "output": "خذ 1 إلى 3 علامات التبويب PO q4-6h .",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1-2 tabs by injection q4-6h prn.",
+     "output": "خذ 1-2 علامات التبويب عن طريق الحقن q4-6h .",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4-6h",
+     "to": "q4-8h",
+     "text": "Take 1-2 tabs PO q4-8h prn.",
+     "output": "خذ 1-2 علامات التبويب PO q4-8h .",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1-2 tabs PO q4-6h regularly.",
+     "output": "خذ 1-2 علامات التبويب PO q4-6h بانتظام.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 7,
+    "text": "Take one to two tablets by mouth once every 4 to 6 hours as needed.",
+    "output": "خذ واحد إلى اثنين من أقراص عن طريق الفم مرة واحدة كل 4 إلى 6 ساعات حسب الحاجة.",
+    "back": "Take one to two tablets by mouth once every 4 to 6 hours as needed.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab PO TID x 7 days.",
+   "output": "خذ 1 علامة التبويب PO TID × 7 أيام.",
+   "back": "Take 1 PO TID tab x 7 days.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "site",
+     "detail": "“PO” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TID” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "duration",
+     "fact": 3,
+     "detail": "“x 7 days” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs PO TID x 7 days.",
+     "output": "خذ 2 علامات التبويب PO TID × 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1 tab by injection TID x 7 days.",
+     "output": "خذ 1 علامة تبويب عن طريق الحقن TID × 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab PO BID x 7 days.",
+     "output": "خذ 1 علامة التبويب PO BID × 7 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "x 7 days",
+     "to": "x 10 days",
+     "text": "Take 1 tab PO TID x 10 days.",
+     "output": "خذ 1 علامة التبويب PO TID × 10 أيام.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet by mouth three times a day for 7 days.",
+    "output": "خذ 1 قرص عن طريق الفم ثلاث مرات في اليوم لمدة 7 أيام.",
+    "back": "Take 1 tablet by mouth three times a day for 7 days.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 500 mg b.i.d. for 10 days.",
+   "output": "خذ 500 ملغ يومي لمدة 10 أيام.",
+   "back": "Take 500 mg daily for 10 days.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“b.i.d.” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“b.i.d.” came back as “daily”",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "50 mg",
+     "text": "Take 50 mg b.i.d. for 10 days.",
+     "output": "خذ 50 ملغ برميل يوميا لمدة 10 أيام.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "500 mcg",
+     "text": "Take 500 mcg b.i.d. for 10 days.",
+     "output": "خذ 500 ميكروغرام من الساعة لمدة 10 أيام.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "b.i.d.",
+     "to": "q.d.",
+     "text": "Take 500 mg q.d. for 10 days.",
+     "output": "خذ 500 ملغ م.د لمدة 10 أيام.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 500 mg b.i.d. for 14 days.",
+     "output": "خذ 500 ملغ برميل يوميا لمدة 14 يوما.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 500 mg b.i.d. for 10 weeks.",
+     "output": "خذ 500 ملغ بي.دي لمدة 10 أسابيع.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 500 mg twice a day for 10 days.",
+    "output": "تناول 500 ملغ مرتين في اليوم لمدة 10 أيام.",
+    "back": "Take 500 mg twice a day for 10 days.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Give 5 ml TDS pc.",
+   "output": "إعطاء 5 مل TDS الحاسب.",
+   "back": "Give 5 ml TDS computer.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TDS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“pc” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“pc” did not come back",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“computer” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml TDS pc.",
+     "output": "إعطاء 6 مل TDS الحاسب.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TDS",
+     "to": "BD",
+     "text": "Give 5 ml BD pc.",
+     "output": "إعطاء 5 مل BC.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "pc",
+     "to": "ac",
+     "text": "Give 5 ml TDS ac.",
+     "output": "إعطاء 5 مل TDS كه.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 5 ml three times a day after meals.",
+    "output": "إعطاء 5 مل ثلاث مرات في اليوم بعد وجبات الطعام.",
+    "back": "Give 5 ml three times a day after meals.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab BD ac.",
+   "output": "خذ 1 علامة التبويب BD / c.",
+   "back": "Take 1 tab BD/C.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“ac” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“ac” did not come back",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BD ac.",
+     "output": "خذ 2 علامات التبويب BD / c.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BD",
+     "to": "daily",
+     "text": "Take 1 tab daily ac.",
+     "output": "خذ 1 علامة تبويب يوميا اك.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "ac",
+     "to": "pc",
+     "text": "Take 1 tab BD pc.",
+     "output": "خذ 1 علامة التبويب BD pc.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day before meals.",
+    "output": "تناول 1 قرص مرتين في اليوم قبل الوجبات.",
+    "back": "Take 1 tablet twice a day before meals.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Give 1 tsp q6h.",
+   "output": "إعطاء 1 ملعقة صغيرة q6h.",
+   "back": "Give 1 teaspoon q6h.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tsp” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "2 tsp",
+     "text": "Give 2 tsp q6h.",
+     "output": "إعطاء 2 ملعقة صغيرة q6h.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "1 tbsp",
+     "text": "Give 1 tbsp q6h.",
+     "output": "أعط 1 ملعقة كبيرة q6h.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Give 1 tsp q8h.",
+     "output": "إعطاء 1 ملعقة q8h .",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 1 teaspoon every 6 hours.",
+    "output": "امنح ملعقة صغيرة كل 6 ساعات.",
+    "back": "Give a teaspoon every 6 hours.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Instil 1 gtt in left eye QID.",
+   "output": "غرس 1 غت في العين اليسرى QID.",
+   "back": "Instill 1 GG in the left eye QID.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QID” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“gtt” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 gtt” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“instill”, “gg” are in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 gtt",
+     "to": "2 gtts",
+     "text": "Instil 2 gtts in left eye QID.",
+     "output": "غز 2 غتس في العين اليسرى QID.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "right eye",
+     "text": "Instil 1 gtt in right eye QID.",
+     "output": "غرس 1 غت في العين اليمنى QID.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "both eyes",
+     "text": "Instil 1 gtt in both eyes QID.",
+     "output": "غرس 1 gtt في كلتا العينين QID.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Instil 1 gtt in left eye TID.",
+     "output": "غز 1 غت في العين اليسرى TID.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 12,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab BID prn.",
+   "output": "خذ 1 علامة التبويب BID برين.",
+   "back": "Take 1 BID Brin tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“prn” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "timing",
+     "detail": "“prn” did not come back",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“brin” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID prn.",
+     "output": "خذ 2 علامات التبويب BID برين.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD prn.",
+     "output": "خذ 1 علامة التبويب QD +.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab BID regularly.",
+     "output": "خذ 1 علامة التبويب BID بانتظام.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day as needed.",
+    "output": "تناول 1 قرص مرتين في اليوم حسب الحاجة.",
+    "back": "Take 1 tablet twice a day as needed.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tablet every 6 hours as needed.",
+   "output": "تناول قرص واحد كل 6 ساعات حسب الحاجة.",
+   "back": "Take one tablet every 6 hours as needed.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets every 6 hours as needed.",
+     "output": "تناول 2 حبة كل 6 ساعات حسب الحاجة.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 tablet every 8 hours as needed.",
+     "output": "تناول قرص واحد كل 8 ساعات حسب الحاجة.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "as needed",
+     "to": "regularly",
+     "text": "Take 1 tablet every 6 hours regularly.",
+     "output": "تناول قرص واحد كل 6 ساعات بانتظام.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tablet by mouth twice daily.",
+   "output": "خذ 1 قرص عن طريق الفم مرتين يوميا.",
+   "back": "Take 1 tablets by mouth twice daily.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets by mouth twice daily.",
+     "output": "تناول 2 حبة عن طريق الفم مرتين يوميا.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "by mouth",
+     "to": "by injection",
+     "text": "Take 1 tablet by injection twice daily.",
+     "output": "تناول 1 قرص عن طريق الحقن مرتين يوميا.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "once daily",
+     "text": "Take 1 tablet by mouth once daily.",
+     "output": "تناول 1 قرص عن طريق الفم مرة واحدة يوميا.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "twice weekly",
+     "text": "Take 1 tablet by mouth twice weekly.",
+     "output": "تناول 1 قرص عن طريق الفم مرتين في الأسبوع.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Maximum 8 tablets in 24 hours.",
+   "output": "الحد الأقصى 8 أقراص في 24 ساعة.",
+   "back": "Maximum 8 tablets in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "maximum 9 tablets in 24 hours",
+     "text": "Maximum 9 tablets in 24 hours.",
+     "output": "الحد الأقصى 9 أقراص في 24 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "minimum 8 tablets in 24 hours",
+     "text": "Minimum 8 tablets in 24 hours.",
+     "output": "8 أقراص كحد أدنى في 24 ساعة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Max 4 doses in 24 hours.",
+   "output": "ماكس 4 جرعات في 24 ساعة.",
+   "back": "Max 4 doses in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "max 5 doses in 24 hours",
+     "text": "Max 5 doses in 24 hours.",
+     "output": "5 جرعات كحد أقصى في 24 ساعة.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "minimum 4 doses in 24 hours",
+     "text": "Minimum 4 doses in 24 hours.",
+     "output": "4 جرعات على الأقل خلال 24 ساعة.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tab daily, max 2 tabs per day.",
+   "output": "خذ 1 علامة تبويب يوميا، ماكس 2 علامات التبويب في اليوم الواحد.",
+   "back": "Take 1 tab per day, Max 2 tabs per day.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "limit",
+     "fact": 2,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs daily, max 2 tabs per day.",
+     "output": "خذ 2 علامات التبويب يوميا، ماكس 2 علامات التبويب في اليوم الواحد.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "daily",
+     "to": "every other day",
+     "text": "Take 1 tab every other day, max 2 tabs per day.",
+     "output": "خذ 1 علامة تبويب كل يوم ، كحد أقصى 2 علامات التبويب في اليوم الواحد.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "max 3 tabs per day",
+     "text": "Take 1 tab daily, max 3 tabs per day.",
+     "output": "خذ 1 علامة تبويب يوميا، ماكس 3 علامات التبويب في اليوم الواحد.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "minimum 2 tabs per day",
+     "text": "Take 1 tab daily, minimum 2 tabs per day.",
+     "output": "خذ 1 علامة تبويب يوميًا ، على الأقل 2 علامات تبويب يوميًا.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet daily, max 2 tablets per day.",
+    "output": "تناول 1 قرص يوميًا ، بحد أقصى 2 حبة في اليوم.",
+    "back": "Take 1 tablet per day, a maximum of 2 tablets per day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Avoid alcohol.",
+   "output": "تجنب الكحول.",
+   "back": "Avoid alcohol.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "alcohol"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid alcohol.",
+     "output": "لا تتجنب الكحول.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid grapefruit juice.",
+   "output": "تجنب عصير الجريب فروت.",
+   "back": "Avoid grapefruit juice.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "grapefruit juice"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid grapefruit juice.",
+     "output": "لا تتجنب عصير الجريب فروت.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid driving.",
+   "output": "تجنب القيادة.",
+   "back": "Avoid driving.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "driving"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid driving.",
+     "output": "لا تتجنب القيادة.",
      "identical": false
     }
    ],

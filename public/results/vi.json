@@ -264,7 +264,8 @@
    "reword": {
     "tried": 1,
     "text": "Take 250 mg once every 2 days.",
-    "output": "Uống 250 mg mỗi 2 ngày một lần."
+    "output": "Uống 250 mg mỗi 2 ngày một lần.",
+    "confirmed": false
    }
   },
   {
@@ -294,7 +295,8 @@
    "reword": {
     "tried": 1,
     "text": "Take half a tablet once every 2 days.",
-    "output": "Uống nửa viên mỗi 2 ngày một lần."
+    "output": "Uống nửa viên mỗi 2 ngày một lần.",
+    "confirmed": false
    }
   },
   {
@@ -572,7 +574,8 @@
    "reword": {
     "tried": 1,
     "text": "Take 2 capsules once every day.",
-    "output": "Uống 2 viên mỗi ngày một lần."
+    "output": "Uống 2 viên mỗi ngày một lần.",
+    "confirmed": false
    }
   },
   {
@@ -1730,7 +1733,8 @@
    "reword": {
     "tried": 1,
     "text": "Take one tablet once every 2 days for 7 days.",
-    "output": "Uống một viên mỗi 2 ngày một lần trong 7 ngày."
+    "output": "Uống một viên mỗi 2 ngày một lần trong 7 ngày.",
+    "confirmed": false
    }
   },
   {
@@ -1784,7 +1788,8 @@
    "reword": {
     "tried": 1,
     "text": "Take 250 mg once every 2 days for 10 days.",
-    "output": "Uống 250 mg mỗi 2 ngày một lần trong 10 ngày."
+    "output": "Uống 250 mg mỗi 2 ngày một lần trong 10 ngày.",
+    "confirmed": false
    }
   },
   {
@@ -1830,7 +1835,8 @@
    "reword": {
     "tried": 1,
     "text": "Take 2 capsules once every day for 10 days.",
-    "output": "Uống 2 viên mỗi ngày một lần trong 10 ngày."
+    "output": "Uống 2 viên mỗi ngày một lần trong 10 ngày.",
+    "confirmed": false
    }
   },
   {
@@ -1884,7 +1890,8 @@
    "reword": {
     "tried": 1,
     "text": "Take 500 mcg once every day for 2 weeks.",
-    "output": "Uống 500 mcg mỗi ngày một lần trong 2 tuần."
+    "output": "Uống 500 mcg mỗi ngày một lần trong 2 tuần.",
+    "confirmed": false
    }
   },
   {
@@ -2214,7 +2221,8 @@
    "reword": {
     "tried": 1,
     "text": "Take 2 capsules once every 2 days before meals.",
-    "output": "Uống 2 viên mỗi 2 ngày một lần trước bữa ăn."
+    "output": "Uống 2 viên mỗi 2 ngày một lần trước bữa ăn.",
+    "confirmed": false
    }
   },
   {
@@ -2420,7 +2428,8 @@
    "reword": {
     "tried": 1,
     "text": "Take half a tablet once every day before meals.",
-    "output": "Uống nửa viên mỗi ngày một lần trước bữa ăn."
+    "output": "Uống nửa viên mỗi ngày một lần trước bữa ăn.",
+    "confirmed": false
    }
   },
   {
@@ -2603,7 +2612,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take more than 6 capsules in 24 hours.",
      "output": "Uống hơn 6 viên trong 24 giờ.",
      "identical": false
@@ -2637,7 +2646,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take more than 3 doses in 24 hours.",
      "output": "Uống nhiều hơn 3 liều trong 24 giờ.",
      "identical": false
@@ -2755,7 +2764,7 @@
     {
      "type": "limit",
      "from": "Do not exceed 4 doses per day",
-     "to": "Do not exceed 5 doses per day",
+     "to": "do not exceed 5 doses per day",
      "text": "Do not exceed 5 doses per day.",
      "output": "Không vượt quá 5 liều mỗi ngày.",
      "identical": false
@@ -2882,7 +2891,7 @@
     {
      "type": "negation",
      "from": "Do not crush",
-     "to": "Crush",
+     "to": "crush",
      "text": "Crush the tablet.",
      "output": "Nghiền nát máy tính bảng.",
      "identical": false
@@ -2902,7 +2911,7 @@
     {
      "type": "negation",
      "from": "Do not chew",
-     "to": "Chew",
+     "to": "chew",
      "text": "Chew the capsule.",
      "output": "Nhai viên nang.",
      "identical": false
@@ -2922,7 +2931,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine with alcohol.",
      "output": "Uống thuốc này với rượu.",
      "identical": false
@@ -2942,7 +2951,7 @@
     {
      "type": "negation",
      "from": "Do not stop",
-     "to": "Stop",
+     "to": "stop",
      "text": "Stop taking this medicine without asking your doctor.",
      "output": "Đừng dùng thuốc này mà không hỏi bác sĩ.",
      "identical": false
@@ -2962,7 +2971,7 @@
     {
      "type": "negation",
      "from": "Never take",
-     "to": "Take",
+     "to": "take",
      "text": "Take two doses at the same time.",
      "output": "Uống hai liều cùng một lúc.",
      "identical": false
@@ -2990,7 +2999,7 @@
     {
      "type": "negation",
      "from": "Do not drive",
-     "to": "Drive",
+     "to": "drive",
      "text": "Drive after taking this medicine.",
      "output": "Lái xe sau khi uống thuốc này.",
      "identical": false
@@ -3010,7 +3019,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine if you are pregnant.",
      "output": "Uống thuốc này nếu bạn đang mang thai.",
      "identical": false
@@ -3030,7 +3039,7 @@
     {
      "type": "negation",
      "from": "Do not take",
-     "to": "Take",
+     "to": "take",
      "text": "Take this medicine unless your doctor tells you to.",
      "output": "Uống thuốc này trừ khi bác sĩ bảo bạn.",
      "identical": false
@@ -3078,7 +3087,7 @@
     {
      "type": "negation",
      "from": "Do not swallow",
-     "to": "Swallow",
+     "to": "swallow",
      "text": "Swallow the tablet whole.",
      "output": "Nuốt toàn bộ máy tính bảng.",
      "identical": false
@@ -3098,7 +3107,7 @@
     {
      "type": "negation",
      "from": "Do not use",
-     "to": "Use",
+     "to": "use",
      "text": "Use this cream on broken skin.",
      "output": "Sử dụng kem này trên da bị hỏng.",
      "identical": false
@@ -3118,7 +3127,7 @@
     {
      "type": "negation",
      "from": "Do not give",
-     "to": "Give",
+     "to": "give",
      "text": "Give this medicine to children under 12 years.",
      "output": "Đưa thuốc này cho trẻ em dưới 12 tuổi.",
      "identical": false
@@ -3811,6 +3820,1204 @@
      "to": "every 8 hours",
      "text": "Take two tablets now, then one tablet every 8 hours.",
      "output": "Uống hai viên ngay bây giờ, sau đó một viên mỗi 8 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "labels": [
+  {
+   "source": "Take 1 tab BID.",
+   "output": "Lấy 1 tab BID.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BID” was left in English",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID.",
+     "output": "Lấy 2 tab BID.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "Lấy 1 tab QD.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day.",
+    "output": "Uống 1 viên hai lần một ngày.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab TID.",
+   "output": "Lấy 1 tab TID.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TID” was left in English",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs TID.",
+     "output": "Lấy 2 tab TID.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "Lấy 1 tab BID.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet three times a day.",
+    "output": "Uống 1 viên ba lần một ngày.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 2 tabs QID.",
+   "output": "Lấy 2 tab QID.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 tabs",
+     "to": "3 tabs",
+     "text": "Take 3 tabs QID.",
+     "output": "Lấy 3 tab QID.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Take 2 tabs TID.",
+     "output": "Lấy 2 tab TID.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 tablets four times a day.",
+    "output": "Uống 2 viên bốn lần một ngày.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QD.",
+   "output": "Lấy 1 tab QD.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QD” was left in English",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QD.",
+     "output": "Lấy 2 tab QD.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QD",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "Lấy 1 tab BID.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet once a day.",
+    "output": "Uống 1 viên mỗi ngày một lần.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QOD.",
+   "output": "Lấy 1 tab QOD.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QOD” was left in English",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QOD.",
+     "output": "Lấy 2 tab QOD.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QOD",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "Lấy 1 tab QD.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 2,
+    "text": "Take 1 tablet once every 2 days.",
+    "output": "Uống 1 viên mỗi 2 ngày một lần.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 cap qHS.",
+   "output": "Lấy 1 nắp qHS.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“qHS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“cap” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 cap",
+     "to": "2 caps",
+     "text": "Take 2 caps qHS.",
+     "output": "Lấy 2 mũ qHS.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "qHS",
+     "to": "qam",
+     "text": "Take 1 cap qam.",
+     "output": "Lấy 1 nắp qam.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 capsule at bedtime.",
+    "output": "Uống 1 viên trước khi đi ngủ.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QAM.",
+   "output": "Lấy 1 tab QAM.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“QAM” was left in English",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QAM.",
+     "output": "Lấy 2 tab QAM.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "QAM",
+     "to": "QPM",
+     "text": "Take 1 tab QPM.",
+     "output": "Lấy 1 tab QPM.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet in the morning.",
+    "output": "Uống 1 viên vào buổi sáng.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab q4h.",
+   "output": "Lấy 1 tab q4h.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4h” was left in English",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q4h.",
+     "output": "Lấy 2 tab q4h.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4h",
+     "to": "q6h",
+     "text": "Take 1 tab q6h.",
+     "output": "Lấy 1 tab q6h.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 4 hours.",
+    "output": "Uống 1 viên mỗi 4 giờ.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 2 caps q8h with food.",
+   "output": "Uống 2 mũ q8h với thức ăn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q8h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“caps” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 caps",
+     "to": "3 caps",
+     "text": "Take 3 caps q8h with food.",
+     "output": "Lấy 3 mũ q8h với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q8h",
+     "to": "q12h",
+     "text": "Take 2 caps q12h with food.",
+     "output": "Lấy 2 mũ q12h với thức ăn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 2 caps q8h without food.",
+     "output": "Lấy 2 mũ q8h mà không có thức ăn.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 capsules every 8 hours with food.",
+    "output": "Uống 2 viên mỗi 8 giờ với thức ăn.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab q6h prn.",
+   "output": "Lấy 1 tab q6h  prn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“prn” was left in English",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q6h prn.",
+     "output": "Lấy 2 tab q6h  prn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Take 1 tab q8h prn.",
+     "output": "Lấy 1 tab q8h  prn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab q6h regularly.",
+     "output": "Dùng 1 tab q6h thường xuyên.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 6 hours as needed.",
+    "output": "Uống 1 viên mỗi 6 giờ khi cần thiết.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1-2 tabs PO q4-6h prn.",
+   "output": "Lấy 1-2 tab PO q4-6h prn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "site",
+     "detail": "“PO” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4-6h” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“prn” was left in English",
+     "fact": 3
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1-2 tabs",
+     "to": "1 to 3 tabs",
+     "text": "Take 1 to 3 tabs PO q4-6h prn.",
+     "output": "Lấy 1 đến 3 tab PO q4-6h  prn.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1-2 tabs by injection q4-6h prn.",
+     "output": "Lấy 1-2 tab bằng cách tiêm q4-6h prn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4-6h",
+     "to": "q4-8h",
+     "text": "Take 1-2 tabs PO q4-8h prn.",
+     "output": "Lấy 1-2 tab PO q4-8h prn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1-2 tabs PO q4-6h regularly.",
+     "output": "Dùng 1-2 tab PO q4-6h thường xuyên.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 to 2 tablets by mouth every 4 to 6 hours as needed.",
+    "output": "Uống 1 đến 2 viên bằng miệng mỗi 4 đến 6 giờ khi cần thiết.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab PO TID x 7 days.",
+   "output": "Mất 1 tab PO TID x 7 ngày.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "site",
+     "detail": "“PO” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TID” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "duration",
+     "fact": 3,
+     "detail": "“x 7 days” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs PO TID x 7 days.",
+     "output": "Lấy 2 tab PO TID x 7 ngày.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1 tab by injection TID x 7 days.",
+     "output": "Lấy 1 tab bằng cách tiêm TID x 7 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab PO BID x 7 days.",
+     "output": "Mất 1 tab PO BID x 7 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "x 7 days",
+     "to": "x 10 days",
+     "text": "Take 1 tab PO TID x 10 days.",
+     "output": "Mất 1 tab PO TID x 10 ngày.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet by mouth three times a day for 7 days.",
+    "output": "Uống 1 viên bằng miệng ba lần một ngày trong 7 ngày.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 500 mg b.i.d. for 10 days.",
+   "output": "Uống 500 mg b.i.d. trong 10 ngày.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“b.i.d” was left in English",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "50 mg",
+     "text": "Take 50 mg b.i.d. for 10 days.",
+     "output": "Uống 50 mg b.i.d. trong 10 ngày.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "500 mcg",
+     "text": "Take 500 mcg b.i.d. for 10 days.",
+     "output": "Lấy 500 mcg b.i.d. trong 10 ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "b.i.d.",
+     "to": "q.d.",
+     "text": "Take 500 mg q.d. for 10 days.",
+     "output": "Uống 500 mg q.d. trong 10 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 500 mg b.i.d. for 14 days.",
+     "output": "Uống 500 mg b.i.d. trong 14 ngày.",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 500 mg b.i.d. for 10 weeks.",
+     "output": "Uống 500 mg b.i.d. trong 10 tuần.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 500 mg twice a day for 10 days.",
+    "output": "Uống 500 mg hai lần một ngày trong 10 ngày.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Give 5 ml TDS pc.",
+   "output": "Cho 5 ml TDS pc.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TDS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“pc” was left in English",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml TDS pc.",
+     "output": "Cho 6 ml TDS pc.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TDS",
+     "to": "BD",
+     "text": "Give 5 ml BD pc.",
+     "output": "Cho 5 ml BD pc.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "pc",
+     "to": "ac",
+     "text": "Give 5 ml TDS ac.",
+     "output": "Cho 5 ml TDS ac.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 5 ml three times a day after meals.",
+    "output": "Cho 5 ml ba lần một ngày sau bữa ăn.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab BD ac.",
+   "output": "Lấy 1 tab BD ac.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“ac” was left in English",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BD ac.",
+     "output": "Lấy 2 tab BD ac.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BD",
+     "to": "daily",
+     "text": "Take 1 tab daily ac.",
+     "output": "Lấy 1 tab mỗi ngày ac.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "ac",
+     "to": "pc",
+     "text": "Take 1 tab BD pc.",
+     "output": "Lấy 1 tab BD pc.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day before meals.",
+    "output": "Uống 1 viên hai lần một ngày trước bữa ăn.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Give 1 tsp q6h.",
+   "output": "Cho 1 muỗng cà phê q6h.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tsp” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "2 tsp",
+     "text": "Give 2 tsp q6h.",
+     "output": "Cho 2 muỗng cà phê q6h.",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "1 tbsp",
+     "text": "Give 1 tbsp q6h.",
+     "output": "Cho 1 muỗng canh q6h.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Give 1 tsp q8h.",
+     "output": "Cho 1 muỗng cà phê q8h.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 1 teaspoon every 6 hours.",
+    "output": "Cho 1 muỗng cà phê mỗi 6 giờ.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Instil 1 gtt in left eye QID.",
+   "output": "Instil 1 gtt trong mắt trái QID.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“gtt” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QID” was left in English",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 gtt",
+     "to": "2 gtts",
+     "text": "Instil 2 gtts in left eye QID.",
+     "output": "Instil 2 gtts trong mắt trái QID.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "right eye",
+     "text": "Instil 1 gtt in right eye QID.",
+     "output": "Instil 1 gtt trong mắt phải QID.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "both eyes",
+     "text": "Instil 1 gtt in both eyes QID.",
+     "output": "Instil 1 gtt trong cả hai mắt QID.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Instil 1 gtt in left eye TID.",
+     "output": "Instil 1 gtt trong mắt trái TID.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Instil 1 drop in left eye four times a day.",
+    "output": "Instil 1 giọt trong mắt trái bốn lần một ngày.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab BID prn.",
+   "output": "Lấy 1 tab BID  prn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“prn” was left in English",
+     "fact": 2
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID prn.",
+     "output": "Lấy 2 tab BID prn.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD prn.",
+     "output": "Lấy 1 tab QD  prn.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab BID regularly.",
+     "output": "Dùng 1 tab BID thường xuyên.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day as needed.",
+    "output": "Uống 1 viên hai lần một ngày khi cần thiết.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tablet every 6 hours as needed.",
+   "output": "Uống 1 viên mỗi 6 giờ khi cần thiết.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets every 6 hours as needed.",
+     "output": "Uống 2 viên mỗi 6 giờ khi cần thiết.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 tablet every 8 hours as needed.",
+     "output": "Uống 1 viên mỗi 8 giờ khi cần thiết.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "as needed",
+     "to": "regularly",
+     "text": "Take 1 tablet every 6 hours regularly.",
+     "output": "Uống 1 viên mỗi 6 giờ thường xuyên.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tablet by mouth twice daily.",
+   "output": "Uống 1 viên uống hai lần mỗi ngày.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets by mouth twice daily.",
+     "output": "Uống 2 viên uống hai lần mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "by mouth",
+     "to": "by injection",
+     "text": "Take 1 tablet by injection twice daily.",
+     "output": "Uống 1 viên bằng cách tiêm hai lần mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "once daily",
+     "text": "Take 1 tablet by mouth once daily.",
+     "output": "Uống 1 viên bằng miệng mỗi ngày một lần.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "twice weekly",
+     "text": "Take 1 tablet by mouth twice weekly.",
+     "output": "Uống 1 viên bằng miệng hai lần mỗi tuần.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Maximum 8 tablets in 24 hours.",
+   "output": "Tối đa 8 viên trong 24 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "maximum 9 tablets in 24 hours",
+     "text": "Maximum 9 tablets in 24 hours.",
+     "output": "Tối đa 9 viên trong 24 giờ.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "minimum 8 tablets in 24 hours",
+     "text": "Minimum 8 tablets in 24 hours.",
+     "output": "Tối thiểu 8 viên trong 24 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Max 4 doses in 24 hours.",
+   "output": "Tối đa 4 liều trong 24 giờ.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "max 5 doses in 24 hours",
+     "text": "Max 5 doses in 24 hours.",
+     "output": "Tối đa 5 liều trong 24 giờ.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "minimum 4 doses in 24 hours",
+     "text": "Minimum 4 doses in 24 hours.",
+     "output": "Tối thiểu 4 liều trong 24 giờ.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tab daily, max 2 tabs per day.",
+   "output": "Lấy 1 tab hàng ngày, tối đa 2 tab mỗi ngày.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“tab” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "abbr",
+     "type": "limit",
+     "fact": 2,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs daily, max 2 tabs per day.",
+     "output": "Lấy 2 tab hàng ngày, tối đa 2 tab mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "daily",
+     "to": "every other day",
+     "text": "Take 1 tab every other day, max 2 tabs per day.",
+     "output": "Lấy 1 tab mỗi ngày, tối đa 2 tab mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "max 3 tabs per day",
+     "text": "Take 1 tab daily, max 3 tabs per day.",
+     "output": "Lấy 1 tab hàng ngày, tối đa 3 tab mỗi ngày.",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "minimum 2 tabs per day",
+     "text": "Take 1 tab daily, minimum 2 tabs per day.",
+     "output": "Lấy 1 tab hàng ngày, tối thiểu 2 tab mỗi ngày.",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 7,
+    "text": "Take 1 tablet once every day, max 2 tablets per day.",
+    "output": "Uống 1 viên mỗi ngày một lần, tối đa 2 viên mỗi ngày.",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Avoid alcohol.",
+   "output": "Tránh uống rượu.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "alcohol"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid alcohol.",
+     "output": "Đừng tránh rượu.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid grapefruit juice.",
+   "output": "Tránh nước ép bưởi.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "grapefruit juice"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid grapefruit juice.",
+     "output": "Đừng tránh nước ép bưởi.",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid driving.",
+   "output": "Tránh lái xe.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [
+    "driving"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid driving.",
+     "output": "Đừng tránh lái xe.",
      "identical": false
     }
    ],

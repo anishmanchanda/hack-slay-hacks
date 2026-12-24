@@ -70,7 +70,12 @@ figcaption { margin-top: .6rem; }
 .chg { background: #ffdf8a; border-radius: .2rem; padding: 0 .2rem; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .concerns { background: var(--suspect-bg); border-radius: .5rem; padding: .25rem 1.25rem .5rem; margin: 1rem 0; }
 .concerns h3 { margin-top: .75rem; }
-.back { margin: .75rem 0; }
+.trip { margin: 1rem 0; display: grid; grid-template-columns: 1fr 1fr; gap: .75rem 1.5rem; background: var(--page); border-radius: .5rem; padding: 1rem 1.25rem; }
+.trip p { margin: .15rem 0 0; font-size: 1.25rem; font-weight: 600; } .trip figcaption { grid-column: 1 / -1; color: var(--soft); }
+.trip.differs { background: var(--suspect-bg); }
+.trip-none { border-left: 4px solid var(--suspect); padding-left: .8rem; margin: 1rem 0; }
+.outcomes { list-style: none; padding: 1rem 1.5rem; background: var(--card); border-radius: .75rem; display: grid; gap: .5rem; }
+.outcomes b { font-size: 1.4rem; display: inline-block; min-width: 2.2rem; }
 .marked { line-height: 2.9; margin: 0; font-size: 1.125rem; }
 mark { position: relative; background: #d6e6ea; color: inherit; border-radius: .25rem; padding: .15rem .35rem; white-space: nowrap; }
 mark small { position: absolute; left: .35rem; top: 100%; font-size: .8125rem; line-height: 1.1; color: var(--soft); }
@@ -122,7 +127,7 @@ code { background: #d6e6ea; border-radius: .2rem; padding: .05rem .35rem; }
 footer.wrap { color: var(--soft); padding-block: 2.5rem 3rem; } footer p { max-width: 46rem; margin: 0; }
 @media (max-width: 44rem) {
   nav a { padding: .6rem .75rem; }
-  .ask { grid-template-columns: 1fr; }
+  .ask, .trip { grid-template-columns: 1fr; }
   .eng, .out { padding-inline: .8rem; } .out { font-size: 1.125rem; }
   .side:first-child .out { padding-right: 1.5rem; } .side:nth-child(2) .out { padding-left: 1.5rem; }
   .pair { margin-bottom: 1rem; } .join { bottom: -1.2rem; }
@@ -132,3 +137,8 @@ footer.wrap { color: var(--soft); padding-block: 2.5rem 3rem; } footer p { max-w
   .phrases li { grid-template-columns: 1fr auto; } .phrases .track { grid-column: 1 / -1; grid-row: 2; }
 }
 @media (prefers-reduced-motion: no-preference) { button { transition: border-color .12s, background .12s; } }
+
+.batch { margin: .75rem 0 1.25rem; }
+.batch h3 { margin-top: 0; }
+.batch .row { margin-top: .75rem; }
+.batch li { margin-bottom: .8rem; overflow-wrap: anywhere; }

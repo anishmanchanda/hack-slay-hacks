@@ -12,9 +12,16 @@ if ! cmp -s package-lock.json node_modules/.installed-lock; then
   cp package-lock.json node_modules/.installed-lock
 fi
 
+# When an ancestor cannot be listed, launch the tools by their package paths.
+if ! node -e 'require("node:fs").realpathSync(process.cwd())' 2>/dev/null; then
+  export NODE_OPTIONS="${NODE_OPTIONS:-} --preserve-symlinks --preserve-symlinks-main --require=./scripts/workspace-paths.cjs"
+fi
+
 build_if_needed() {
   if [ ! -f dist/.built ] || [ -n "$(find src public index.html vite.config.ts tsconfig.json package-lock.json -newer dist/.built -print | head -1)" ]; then
     echo "Building the site"
-    npm run --silent build && touch dist/.built
+    node node_modules/typescript/bin/tsc
+    node node_modules/vite/bin/vite.js build
+    touch dist/.built
   fi
 }
