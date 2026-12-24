@@ -9,6 +9,8 @@ export interface UnseenScore {
   judge: string;
   instructions: number;
   checks: number;
+  /** Instructions with words that no rule covers. */
+  partly: number;
   same: number;
   /** Flagged although the returned English means the same. */
   falseAlarms: number;
@@ -27,7 +29,7 @@ export function scoreUnseen(returned: Returned[], { judge, labels }: { judge: st
   });
   const same = rows.filter((r) => r.same), different = rows.filter((r) => !r.same);
   return {
-    judge, instructions: new Set(rows.map((r) => r.source)).size, checks: rows.length,
+    judge, instructions: new Set(rows.map((r) => r.source)).size, partly: [...new Set(rows.map((r) => r.source))].filter((t) => parse(t).unchecked.length).length, checks: rows.length,
     same: same.length, falseAlarms: same.filter((r) => r.flagged).length,
     different: different.length, caught: different.filter((r) => r.flagged).length, rows,
   };

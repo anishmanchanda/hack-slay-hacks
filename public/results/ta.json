@@ -2659,11 +2659,9 @@
   {
    "source": "Wait at least 6 hours before the next dose.",
    "output": "அடுத்த டோஸுக்கு குறைந்தது 6 மணி நேரம் காத்திருக்க வை.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "before the next dose"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -2731,8 +2729,14 @@
   {
    "source": "Use at most 2 patches a week.",
    "output": "வாரத்திற்கு அதிகபட்சம் 2 திட்டுகளைப் பயன்படுத்தவும்.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "word",
+     "type": "dose",
+     "detail": "“திட்டு” means a blotch, not a medicine patch"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -2752,7 +2756,12 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 4,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
   },
   {
    "source": "Leave at least 8 hours between doses.",
@@ -2835,11 +2844,9 @@
   {
    "source": "Do not crush the tablet.",
    "output": "மாத்திரையை நசுக்க வேண்டாம்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the tablet"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2855,11 +2862,9 @@
   {
    "source": "Do not chew the capsule.",
    "output": "காப்ஸ்யூலை மெல்லக் கூடாது.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the capsule"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2901,11 +2906,9 @@
   {
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "உங்கள் மருத்துவரிடம் கேட்காமல் இந்த மருந்தை உட்கொள்வது நிறுத்த வேண்டாம்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2929,11 +2932,9 @@
   {
    "source": "Never take two doses at the same time.",
    "output": "ஒரே நேரத்தில் இரண்டு டோஸ் எடுக்க வேண்டாம்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "at the same time"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2950,6 +2951,14 @@
      "text": "Never take three doses at the same time.",
      "output": "ஒரே நேரத்தில் மூன்று டோஸ்களை ஒருபோதும் எடுத்துக் கொள்ளாதீர்கள்.",
      "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at the same time",
+     "to": "at a different time",
+     "text": "Never take two doses at a different time.",
+     "output": "வேறு நேரத்தில் இரண்டு டோஸ் எடுக்க வேண்டாம்.",
+     "identical": false
     }
    ],
    "reword": null
@@ -2957,11 +2966,9 @@
   {
    "source": "Do not drive after taking this medicine.",
    "output": "இந்த மருந்தை உட்கொண்ட பிறகு வாகனம் ஓட்ட வேண்டாம்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "after taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2969,6 +2976,14 @@
      "to": "drive",
      "text": "Drive after taking this medicine.",
      "output": "இந்த மருந்தை உட்கொண்ட பிறகு ஓட்டு.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after taking",
+     "to": "before taking",
+     "text": "Do not drive before taking this medicine.",
+     "output": "இந்த மருந்தை எடுத்துக்கொள்வதற்கு முன் வாகனம் ஓட்ட வேண்டாம்.",
      "identical": false
     }
    ],
@@ -3011,11 +3026,9 @@
   {
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "உங்கள் மருத்துவர் உங்களிடம் சொல்லாவிட்டால் இந்த மருந்தை உட்கொள்ள வேண்டாம்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "your doctor tells you to"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3085,11 +3098,9 @@
   {
    "source": "Do not use this cream on broken skin.",
    "output": "உடைந்த தோலில் இந்த கிரீம் பயன்படுத்த வேண்டாம்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this cream on"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3113,11 +3124,9 @@
   {
    "source": "Do not give this medicine to children under 12 years.",
    "output": "12 வயதுக்கு உட்பட்ட குழந்தைகளுக்கு இந்த மருந்தை கொடுக்க வேண்டாம்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3801,11 +3810,9 @@
   {
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "இப்போது இரண்டு மாத்திரைகளை எடுத்துக் கொள்ளுங்கள், பின்னர் ஒவ்வொரு 6 மணி நேரத்திற்கும் ஒரு மாத்திரை.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "now, then"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -3813,6 +3820,14 @@
      "to": "three tablets",
      "text": "Take three tablets now, then one tablet every 6 hours.",
      "output": "இப்போது மூன்று மாத்திரைகளை எடுத்துக் கொள்ளுங்கள், பின்னர் ஒவ்வொரு 6 மணி நேரத்திற்கும் ஒரு மாத்திரை.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "now",
+     "to": "later",
+     "text": "Take two tablets later, then one tablet every 6 hours.",
+     "output": "பின்னர் இரண்டு மாத்திரைகளை எடுத்துக் கொள்ளுங்கள், பின்னர் ஒவ்வொரு 6 மணி நேரத்திற்கும் ஒரு மாத்திரை.",
      "identical": false
     },
     {
@@ -5410,11 +5425,9 @@
   {
    "source": "Do not give aspirin to children under 16 years.",
    "output": "16 வயதுக்குட்பட்ட குழந்தைகளுக்கு ஆப்பிரின் கொடுக்க வேண்டாம்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5454,11 +5467,9 @@
   {
    "source": "Do not drink alcohol while taking this medicine.",
    "output": "இந்த மருந்தை உட்கொள்ளும்போது மது அருந்த வேண்டாம்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "while taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5474,6 +5485,14 @@
      "to": "milk",
      "text": "Do not drink milk while taking this medicine.",
      "output": "இந்த மருந்தை உட்கொள்ளும்போது பால் குடிக்கக் கூடாது.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "while taking",
+     "to": "after you stop taking",
+     "text": "Do not drink alcohol after you stop taking this medicine.",
+     "output": "இந்த மருந்தை உட்கொள்வது நிறுத்தப்பட்ட பிறகு மது அருந்த வேண்டாம்.",
      "identical": false
     }
    ],
@@ -5568,11 +5587,9 @@
   {
    "source": "Take all of the tablets, even if you feel better.",
    "output": "நீங்கள் நன்றாக உணர்ந்தாலும், அனைத்து மாத்திரைகளையும் எடுத்துக் கொள்ளுங்கள்.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Take all of the tablets"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "warning",
@@ -5591,7 +5608,7 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "the bottle well before use"
+    "the bottle well"
    ],
    "twins": [
     {
@@ -5600,6 +5617,14 @@
      "to": "do not shake",
      "text": "Do not shake the bottle well before use.",
      "output": "பயன்படுத்துவதற்கு முன்பு பாட்டிலை நன்றாக அசைக்க வேண்டாம்.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before use",
+     "to": "after use",
+     "text": "Shake the bottle well after use.",
+     "output": "பயன்பாட்டிற்குப் பிறகு பாட்டிலை நன்றாக அசைக்கவும்.",
      "identical": false
     }
    ],
@@ -5653,30 +5678,38 @@
    "verdict": "lost",
    "concerns": [],
    "unchecked": [
-    "skip it and take the next dose at the usual time"
+    "it and take the next dose at the usual time"
    ],
    "twins": [
     {
      "type": "warning",
-     "from": "If you miss",
-     "to": "if you do not miss",
+     "from": "If you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
      "output": "நீங்கள் ஒரு டோஸ் தவறவிட்டால், அதைத் தவிர்த்து, வழக்கமான நேரத்தில் அடுத்த அளவை எடுத்துக் கொள்ளுங்கள்.",
      "identical": true
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
-     "output": "நீங்கள் இரண்டு டோஸ்களை தவறவிட்டால், அதைத் தவிர்த்து, வழக்கமான நேரத்தில் அடுத்த அளவை எடுத்துக் கொள்ளுங்கள்.",
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "If you take an extra dose, skip it and take the next dose at the usual time.",
+     "output": "நீங்கள் கூடுதல் டோஸ் எடுத்துக் கொண்டால், அதைத் தவிர்த்து, வழக்கமான நேரத்தில் அடுத்த அளவை எடுத்துக் கொள்ளுங்கள்.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "skip",
+     "to": "do not skip",
+     "text": "If you miss a dose, do not skip it and take the next dose at the usual time.",
+     "output": "நீங்கள் ஒரு அளவைத் தவறவிட்டால், அதைத் தவிர்த்து, வழக்கமான நேரத்தில் அடுத்த அளவை எடுக்க வேண்டாம்.",
      "identical": false
     }
    ],
    "reword": {
     "tried": 1,
-    "text": "In case you miss a dose, skip it and take the next dose at the usual time.",
-    "output": "நீங்கள் ஒரு அளவைத் தவறவிட்டால், அதைத் தவிர்த்து, வழக்கமான நேரத்தில் அடுத்த அளவை எடுத்துக் கொள்ளுங்கள்.",
+    "text": "If you forget to take a dose, skip it and take the next dose at the usual time.",
+    "output": "நீங்கள் ஒரு டோஸ் எடுக்க மறந்துவிட்டால், அதைத் தவிர்த்து, வழக்கமான நேரத்தில் அடுத்த அளவை எடுத்துக் கொள்ளுங்கள்.",
     "confirmed": false
    }
   },
@@ -5705,25 +5738,25 @@
     },
     {
      "type": "warning",
-     "from": "if you miss",
-     "to": "if you do not miss",
+     "from": "if you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "Do not take two doses if you do not miss a dose.",
      "output": "நீங்கள் ஒரு டோஸ் தவறவிட்டால் இரண்டு டோஸ் எடுக்க வேண்டாம்.",
      "identical": true
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "Do not take two doses if you miss two doses.",
-     "output": "நீங்கள் இரண்டு டோஸ் தவறவிட்டால் இரண்டு டோஸ் எடுக்க வேண்டாம்.",
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "Do not take two doses if you take an extra dose.",
+     "output": "கூடுதல் டோஸ் எடுத்துக் கொண்டால் இரண்டு டோஸ் எடுக்க வேண்டாம்.",
      "identical": false
     }
    ],
    "reword": {
-    "tried": 2,
-    "text": "You must not take two doses if you miss a dose.",
-    "output": "நீங்கள் ஒரு டோஸ் தவறவிட்டால் இரண்டு டோஸ் எடுக்கக்கூடாது.",
+    "tried": 1,
+    "text": "Do not take two doses if you forget to take a dose.",
+    "output": "ஒரு டோஸ் எடுக்க மறந்துவிட்டால் இரண்டு டோஸ் எடுக்க வேண்டாம்.",
     "confirmed": false
    }
   },
@@ -5829,16 +5862,31 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "Get medical help right away",
-    "trouble breathing"
+    "Get medical help"
    ],
    "twins": [
+    {
+     "type": "timing",
+     "from": "right away",
+     "to": "later",
+     "text": "Get medical help later if you have trouble breathing.",
+     "output": "நீங்கள் சுவாசிக்க சிரமப்பட்டால் பின்னர் மருத்துவ உதவியைப் பெறுங்கள்.",
+     "identical": false
+    },
     {
      "type": "warning",
      "from": "if you have",
      "to": "if you do not have",
      "text": "Get medical help right away if you do not have trouble breathing.",
      "output": "உங்களுக்கு சுவாசிப்பதில் சிக்கல் இல்லை என்றால் உடனடியாக மருத்துவ உதவியைப் பெறுங்கள்.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "trouble breathing",
+     "to": "trouble sleeping",
+     "text": "Get medical help right away if you have trouble sleeping.",
+     "output": "நீங்கள் தூங்குவதில் சிக்கல் இருந்தால் உடனடியாக மருத்துவ உதவியைப் பெறுங்கள்.",
      "identical": false
     }
    ],

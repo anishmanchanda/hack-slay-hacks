@@ -86,7 +86,7 @@
  {
   "lang": "ar",
   "kind": "flagged",
-  "listed": 29,
+  "listed": 27,
   "read": 0,
   "correct": 0
  },
@@ -100,14 +100,14 @@
  {
   "lang": "ar",
   "kind": "rewording",
-  "listed": 32,
+  "listed": 30,
   "read": 0,
   "correct": 0
  },
  {
   "lang": "es",
   "kind": "flagged",
-  "listed": 16,
+  "listed": 17,
   "read": 0,
   "correct": 0
  },
@@ -142,28 +142,28 @@
  {
   "lang": "vi",
   "kind": "rewording",
-  "listed": 31,
+  "listed": 32,
   "read": 0,
   "correct": 0
  },
  {
   "lang": "zh",
   "kind": "flagged",
-  "listed": 56,
+  "listed": 54,
   "read": 0,
   "correct": 0
  },
  {
   "lang": "zh",
   "kind": "first page",
-  "listed": 1,
+  "listed": 2,
   "read": 0,
   "correct": 0
  },
  {
   "lang": "zh",
   "kind": "rewording",
-  "listed": 48,
+  "listed": 47,
   "read": 0,
   "correct": 0
  }

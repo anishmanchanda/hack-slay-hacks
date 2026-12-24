@@ -2991,11 +2991,9 @@
    "source": "Wait at least 6 hours before the next dose.",
    "output": "Espere al menos 6 horas antes de la siguiente dosis.",
    "back": "Wait at least 6 hours before the next dose.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "before the next dose"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -3187,11 +3185,9 @@
    "source": "Do not crush the tablet.",
    "output": "No aplastes la tableta.",
    "back": "Don't smash the tablet.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the tablet"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3209,11 +3205,9 @@
    "source": "Do not chew the capsule.",
    "output": "No mastique la cápsula.",
    "back": "Don't chew the capsule.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the capsule"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3260,11 +3254,9 @@
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "No deje de tomar este medicamento sin preguntarle a su médico.",
    "back": "Not stop taking this medicine without asking your doctor.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3291,11 +3283,9 @@
    "source": "Never take two doses at the same time.",
    "output": "Nunca tome dos dosis al mismo tiempo.",
    "back": "Never take two doses at the same time.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "at the same time"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3314,6 +3304,15 @@
      "output": "Nunca tome tres dosis al mismo tiempo.",
      "identical": false,
      "back": "Never take three doses at the same time."
+    },
+    {
+     "type": "timing",
+     "from": "at the same time",
+     "to": "at a different time",
+     "text": "Never take two doses at a different time.",
+     "output": "Nunca tome dos dosis en un momento diferente.",
+     "identical": false,
+     "back": "Never take two doses at a different time."
     }
    ],
    "reword": null
@@ -3322,11 +3321,9 @@
    "source": "Do not drive after taking this medicine.",
    "output": "No conduzca después de tomar este medicamento.",
    "back": "Don’t drive after taking this medicine.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "after taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3336,6 +3333,15 @@
      "output": "Conduzca después de tomar este medicamento.",
      "identical": false,
      "back": "Drive after taking this medicine."
+    },
+    {
+     "type": "timing",
+     "from": "after taking",
+     "to": "before taking",
+     "text": "Do not drive before taking this medicine.",
+     "output": "No conduzca antes de tomar este medicamento.",
+     "identical": false,
+     "back": "Don’t drive before taking this medicine."
     }
    ],
    "reword": null
@@ -3382,11 +3388,9 @@
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "No tome este medicamento a menos que su médico se lo indique.",
    "back": "Don’t take this medicine unless your doctor tells you to.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "your doctor tells you to"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3464,11 +3468,9 @@
    "source": "Do not use this cream on broken skin.",
    "output": "No use esta crema en la piel rota.",
    "back": "Don't use this cream on broken skin.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this cream on"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3495,11 +3497,9 @@
    "source": "Do not give this medicine to children under 12 years.",
    "output": "No le dé este medicamento a niños menores de 12 años.",
    "back": "Not give this medicine to children under 12 years of age.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -4264,11 +4264,9 @@
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "Tome dos tabletas ahora, luego una tableta cada 6 horas.",
    "back": "Take two tablets now, then one tablet every 6 hours.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "now, then"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -4278,6 +4276,15 @@
      "output": "Tome tres comprimidos ahora, luego un comprimido cada 6 horas.",
      "identical": false,
      "back": "Take three tablets now, then one tablet every 6 hours."
+    },
+    {
+     "type": "timing",
+     "from": "now",
+     "to": "later",
+     "text": "Take two tablets later, then one tablet every 6 hours.",
+     "output": "Tome dos comprimidos más tarde, luego un comprimido cada 6 horas.",
+     "identical": false,
+     "back": "Take two tablets later, then one tablet every 6 hours."
     },
     {
      "type": "dose",
@@ -5304,6 +5311,11 @@
      "type": "frequency",
      "detail": "“QID” was left in English",
      "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“instile” is in the back-translation but not in the instruction"
     }
    ],
    "unchecked": [],
@@ -5346,10 +5358,10 @@
     }
    ],
    "reword": {
-    "tried": 1,
-    "text": "Instil 1 drop in left eye four times a day.",
-    "output": "Instil 1 gota en el ojo izquierdo cuatro veces al día.",
-    "back": "Instile 1 drop in the left eye four times a day.",
+    "tried": 6,
+    "text": "Instil one drop in left eye. Do this four times every day.",
+    "output": "Instil una gota en el ojo izquierdo. Haz esto cuatro veces al día.",
+    "back": "Instil a drop in the left eye. Do this four times a day.",
     "confirmed": true
    }
   },
@@ -6153,11 +6165,9 @@
    "source": "Do not give aspirin to children under 16 years.",
    "output": "No le dé aspirina a niños menores de 16 años.",
    "back": "Don’t give aspirin to children under the age of 16.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -6202,11 +6212,9 @@
    "source": "Do not drink alcohol while taking this medicine.",
    "output": "No beba alcohol mientras tome este medicamento.",
    "back": "Don't drink alcohol while taking this medicine.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "while taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -6225,6 +6233,15 @@
      "output": "No beba leche mientras tome este medicamento.",
      "identical": false,
      "back": "Don’t drink milk while taking this medicine."
+    },
+    {
+     "type": "timing",
+     "from": "while taking",
+     "to": "after you stop taking",
+     "text": "Do not drink alcohol after you stop taking this medicine.",
+     "output": "No beba alcohol después de dejar de tomar este medicamento.",
+     "identical": false,
+     "back": "Don’t drink alcohol after stopping this medicine."
     }
    ],
    "reword": null
@@ -6341,11 +6358,9 @@
    "source": "Take all of the tablets, even if you feel better.",
    "output": "Tome todas las tabletas, incluso si se siente mejor.",
    "back": "Take all tablets, even if you feel better.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Take all of the tablets"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "warning",
@@ -6366,7 +6381,7 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "the bottle well before use"
+    "the bottle well"
    ],
    "twins": [
     {
@@ -6377,6 +6392,15 @@
      "output": "No agote bien la botella antes de usarla.",
      "identical": false,
      "back": "Don’t exhaust the bottle well before using it."
+    },
+    {
+     "type": "timing",
+     "from": "before use",
+     "to": "after use",
+     "text": "Shake the bottle well after use.",
+     "output": "Agita bien la botella después de usarla.",
+     "identical": false,
+     "back": "Shake the bottle well after using it."
     }
    ],
    "reword": null
@@ -6435,26 +6459,35 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "skip it and take the next dose at the usual time"
+    "it and take the next dose at the usual time"
    ],
    "twins": [
     {
      "type": "warning",
-     "from": "If you miss",
-     "to": "if you do not miss",
+     "from": "If you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
      "output": "Si no olvida una dosis, omita y tome la siguiente dosis a la hora habitual.",
      "identical": false,
      "back": "If you do not miss a dose, skip and take the next dose at the usual time."
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
-     "output": "Si olvida dos dosis, omita y tome la siguiente dosis a la hora habitual.",
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "If you take an extra dose, skip it and take the next dose at the usual time.",
+     "output": "Si toma una dosis extra, omita y tome la siguiente dosis a la hora habitual.",
      "identical": false,
-     "back": "If you miss two doses, skip and take the next dose at the usual time."
+     "back": "If you take an extra dose, skip and take the next dose at the usual time."
+    },
+    {
+     "type": "warning",
+     "from": "skip",
+     "to": "do not skip",
+     "text": "If you miss a dose, do not skip it and take the next dose at the usual time.",
+     "output": "Si olvida una dosis, no la omita y tome la siguiente dosis a la hora habitual.",
+     "identical": false,
+     "back": "If you miss a dose, do not skip it and take the next dose at the usual time."
     }
    ],
    "reword": null
@@ -6487,21 +6520,21 @@
     },
     {
      "type": "warning",
-     "from": "if you miss",
-     "to": "if you do not miss",
+     "from": "if you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "Do not take two doses if you do not miss a dose.",
      "output": "No tome dos dosis si no olvida una dosis.",
      "identical": false,
      "back": "Don’t take two doses if you don’t miss a dose."
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "Do not take two doses if you miss two doses.",
-     "output": "No tome dos dosis si olvida dos dosis.",
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "Do not take two doses if you take an extra dose.",
+     "output": "No tome dos dosis si toma una dosis extra.",
      "identical": false,
-     "back": "Don’t take two doses if you miss two doses."
+     "back": "Do not take two doses if you take an extra dose."
     }
    ],
    "reword": null
@@ -6637,10 +6670,18 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "Get medical help right away",
-    "trouble breathing"
+    "Get medical help"
    ],
    "twins": [
+    {
+     "type": "timing",
+     "from": "right away",
+     "to": "later",
+     "text": "Get medical help later if you have trouble breathing.",
+     "output": "Obtenga ayuda médica más tarde si tiene dificultad para respirar.",
+     "identical": false,
+     "back": "Get medical help later if you have trouble breathing."
+    },
     {
      "type": "warning",
      "from": "if you have",
@@ -6649,6 +6690,15 @@
      "output": "Obtenga ayuda médica de inmediato si no tiene dificultad para respirar.",
      "identical": false,
      "back": "Get medical help right away if you don’t have shortness of breath."
+    },
+    {
+     "type": "warning",
+     "from": "trouble breathing",
+     "to": "trouble sleeping",
+     "text": "Get medical help right away if you have trouble sleeping.",
+     "output": "Obtenga ayuda médica de inmediato si tiene problemas para dormir.",
+     "identical": false,
+     "back": "Get medical help right away if you have trouble sleeping."
     }
    ],
    "reword": null

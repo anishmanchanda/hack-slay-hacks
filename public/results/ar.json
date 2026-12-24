@@ -1560,15 +1560,8 @@
    "source": "Give one teaspoon 2 hours after food.",
    "output": "إعطاء ملعقة صغيرة بعد 2 ساعة من الطعام.",
    "back": "Give a teaspoon after 2 hours of food.",
-   "verdict": "suspect",
-   "concerns": [
-    {
-     "kind": "back",
-     "type": "timing",
-     "detail": "“2 hours after food” did not come back",
-     "fact": 1
-    }
-   ],
+   "verdict": "clear",
+   "concerns": [],
    "unchecked": [],
    "twins": [
     {
@@ -1608,13 +1601,7 @@
      "back": "Give a teaspoon after 4 hours of food."
     }
    ],
-   "reword": {
-    "tried": 1,
-    "text": "Give 1 teaspoon 2 hours after food.",
-    "output": "إعطاء 1 ملعقة صغيرة 2 ساعة بعد الطعام.",
-    "back": "Give 1 teaspoon 2 hours after food.",
-    "confirmed": true
-   }
+   "reword": null
   },
   {
    "source": "Take 250 mg every night.",
@@ -3119,11 +3106,9 @@
    "source": "Wait at least 6 hours before the next dose.",
    "output": "انتظر 6 ساعات على الأقل قبل الجرعة التالية.",
    "back": "Wait at least 6 hours before the next dose.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "before the next dose"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -3202,6 +3187,11 @@
    "verdict": "suspect",
    "concerns": [
     {
+     "kind": "word",
+     "type": "dose",
+     "detail": "No known Arabic word for “patch” was found in the translation"
+    },
+    {
      "kind": "back",
      "type": "dose",
      "detail": "“stains” is in the back-translation but not in the instruction"
@@ -3229,7 +3219,7 @@
     }
    ],
    "reword": {
-    "tried": 1,
+    "tried": 4,
     "text": null,
     "output": null,
     "confirmed": false
@@ -3339,9 +3329,7 @@
      "detail": "“board” is in the back-translation but not in the instruction"
     }
    ],
-   "unchecked": [
-    "the tablet"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3365,11 +3353,9 @@
    "source": "Do not chew the capsule.",
    "output": "لا تمضغ الكبسولة.",
    "back": "Don't chew the capsule.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the capsule"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3416,11 +3402,9 @@
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "لا تتوقف عن تناول هذا الدواء دون أن تسأل طبيبك.",
    "back": "Do not stop taking this medicine without asking your doctor.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3447,11 +3431,9 @@
    "source": "Never take two doses at the same time.",
    "output": "لا تأخذ جرعتين في نفس الوقت.",
    "back": "Don't take two doses at the same time.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "at the same time"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3470,6 +3452,15 @@
      "output": "لا تأخذ ثلاث جرعات في نفس الوقت.",
      "identical": false,
      "back": "Don't take three doses at the same time."
+    },
+    {
+     "type": "timing",
+     "from": "at the same time",
+     "to": "at a different time",
+     "text": "Never take two doses at a different time.",
+     "output": "لا تأخذ جرعتين في وقت مختلف.",
+     "identical": false,
+     "back": "Don't take two doses at a different time."
     }
    ],
    "reword": null
@@ -3478,11 +3469,9 @@
    "source": "Do not drive after taking this medicine.",
    "output": "لا تقود السيارة بعد تناول هذا الدواء.",
    "back": "Don’t drive after taking this medicine.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "after taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3492,6 +3481,15 @@
      "output": "القيادة بعد تناول هذا الدواء.",
      "identical": false,
      "back": "Driving after taking this medicine."
+    },
+    {
+     "type": "timing",
+     "from": "after taking",
+     "to": "before taking",
+     "text": "Do not drive before taking this medicine.",
+     "output": "لا تقود قبل تناول هذا الدواء.",
+     "identical": false,
+     "back": "Do not drive before taking this medicine."
     }
    ],
    "reword": null
@@ -3538,11 +3536,9 @@
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "لا تأخذ هذا الدواء إلا إذا أخبرك طبيبك بذلك.",
    "back": "Do not take this medicine unless your doctor tells you.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "your doctor tells you to"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3632,11 +3628,9 @@
    "source": "Do not use this cream on broken skin.",
    "output": "لا تستخدم هذا الكريم على الجلد المكسور.",
    "back": "Do not use this cream on broken skin.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this cream on"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3663,11 +3657,9 @@
    "source": "Do not give this medicine to children under 12 years.",
    "output": "لا تعطي هذا الدواء للأطفال دون سن 12 عامًا.",
    "back": "Do not give this medicine to children under 12 years of age.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -4432,11 +4424,9 @@
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "تناول قرصين الآن ، ثم قرص واحد كل 6 ساعات.",
    "back": "Take two tablets now, then one tablet every 6 hours.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "now, then"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -4446,6 +4436,15 @@
      "output": "تناول ثلاثة أقراص الآن ، ثم قرص واحد كل 6 ساعات.",
      "identical": false,
      "back": "Take three tablets now, then one tablet every 6 hours."
+    },
+    {
+     "type": "timing",
+     "from": "now",
+     "to": "later",
+     "text": "Take two tablets later, then one tablet every 6 hours.",
+     "output": "تناول قرصين في وقت لاحق ، ثم قرص واحد كل 6 ساعات.",
+     "identical": false,
+     "back": "Take two tablets later, then one tablet every 6 hours."
     },
     {
      "type": "dose",
@@ -5093,10 +5092,10 @@
     }
    ],
    "reword": {
-    "tried": 7,
-    "text": "Take one to two tablets by mouth once every 4 to 6 hours as needed.",
-    "output": "خذ واحد إلى اثنين من أقراص عن طريق الفم مرة واحدة كل 4 إلى 6 ساعات حسب الحاجة.",
-    "back": "Take one to two tablets by mouth once every 4 to 6 hours as needed.",
+    "tried": 6,
+    "text": "Take one to two tablets by mouth every 4 to 6 hours only when you need it.",
+    "output": "خذ واحد إلى اثنين من الأقراص عن طريق الفم كل 4 إلى 6 ساعات فقط عندما تحتاج إليها.",
+    "back": "Take one to two tablets orally every 4 to 6 hours only when you need them.",
     "confirmed": true
    }
   },
@@ -6325,11 +6324,9 @@
    "source": "Do not give aspirin to children under 16 years.",
    "output": "لا تعطي الأسبرين للأطفال دون سن 16 عاما.",
    "back": "Do not give aspirin to children under the age of 16.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -6374,11 +6371,9 @@
    "source": "Do not drink alcohol while taking this medicine.",
    "output": "لا تشرب الكحول أثناء تناول هذا الدواء.",
    "back": "Do not drink alcohol while taking this medicine.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "while taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -6397,6 +6392,15 @@
      "output": "لا تشرب الحليب أثناء تناول هذا الدواء.",
      "identical": false,
      "back": "Do not drink milk while taking this medicine."
+    },
+    {
+     "type": "timing",
+     "from": "while taking",
+     "to": "after you stop taking",
+     "text": "Do not drink alcohol after you stop taking this medicine.",
+     "output": "لا تشرب الكحول بعد التوقف عن تناول هذا الدواء.",
+     "identical": false,
+     "back": "Do not drink alcohol after you stop taking this medicine."
     }
    ],
    "reword": null
@@ -6518,11 +6522,9 @@
    "source": "Take all of the tablets, even if you feel better.",
    "output": "خذ جميع الأقراص ، حتى لو كنت تشعر بتحسن.",
    "back": "Take all the pills, even if you feel better.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Take all of the tablets"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "warning",
@@ -6543,7 +6545,7 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "the bottle well before use"
+    "the bottle well"
    ],
    "twins": [
     {
@@ -6554,6 +6556,15 @@
      "output": "لا تهز الزجاجة جيدًا قبل الاستخدام.",
      "identical": false,
      "back": "Do not shake the bottle thoroughly before use."
+    },
+    {
+     "type": "timing",
+     "from": "before use",
+     "to": "after use",
+     "text": "Shake the bottle well after use.",
+     "output": "هز الزجاجة جيدًا بعد الاستخدام.",
+     "identical": false,
+     "back": "Shake the bottle well after use."
     }
    ],
    "reword": null
@@ -6612,26 +6623,35 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "skip it and take the next dose at the usual time"
+    "it and take the next dose at the usual time"
    ],
    "twins": [
     {
      "type": "warning",
-     "from": "If you miss",
-     "to": "if you do not miss",
+     "from": "If you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
      "output": "إذا لم تفوتك جرعة ، فتخطيها وخذ الجرعة التالية في الوقت المعتاد.",
      "identical": false,
      "back": "If you don’t miss a dose, skip it and take the next dose at the usual time."
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
-     "output": "إذا فاتتك جرعتين ، تخطيها وخذ الجرعة التالية في الوقت المعتاد.",
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "If you take an extra dose, skip it and take the next dose at the usual time.",
+     "output": "إذا كنت تأخذ جرعة إضافية ، تخطيها وأخذ الجرعة التالية في الوقت المعتاد.",
      "identical": false,
-     "back": "If you miss two doses, skip it and take the next dose at the usual time."
+     "back": "If you take an extra dose, skip it and take the next dose at the usual time."
+    },
+    {
+     "type": "warning",
+     "from": "skip",
+     "to": "do not skip",
+     "text": "If you miss a dose, do not skip it and take the next dose at the usual time.",
+     "output": "إذا فاتتك جرعة ، فلا تتخطيها وتأخذ الجرعة التالية في الوقت المعتاد.",
+     "identical": false,
+     "back": "If you miss a dose, do not skip it and take the next dose at the usual time."
     }
    ],
    "reword": null
@@ -6640,20 +6660,8 @@
    "source": "Do not take two doses if you miss a dose.",
    "output": "لا تأخذ جرعتين إذا فاتتك جرعة.",
    "back": "Don't take two doses if you miss a shot.",
-   "verdict": "suspect",
-   "concerns": [
-    {
-     "kind": "back",
-     "type": "dose",
-     "detail": "“a dose” did not come back",
-     "fact": 3
-    },
-    {
-     "kind": "back",
-     "type": "dose",
-     "detail": "“shot” is in the back-translation but not in the instruction"
-    }
-   ],
+   "verdict": "clear",
+   "concerns": [],
    "unchecked": [],
    "twins": [
     {
@@ -6676,30 +6684,24 @@
     },
     {
      "type": "warning",
-     "from": "if you miss",
-     "to": "if you do not miss",
+     "from": "if you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "Do not take two doses if you do not miss a dose.",
      "output": "لا تأخذ جرعتين إذا كنت لا تفوت جرعة.",
      "identical": false,
      "back": "Do not take two doses if you do not miss a dose."
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "Do not take two doses if you miss two doses.",
-     "output": "لا تأخذ جرعتين إذا فاتتك جرعتين.",
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "Do not take two doses if you take an extra dose.",
+     "output": "لا تأخذ جرعتين إذا كنت تأخذ جرعة إضافية.",
      "identical": false,
-     "back": "Don't take two doses if you miss two."
+     "back": "Do not take two doses if you take an extra dose."
     }
    ],
-   "reword": {
-    "tried": 1,
-    "text": "Do not take two doses if you miss 1 dose.",
-    "output": "لا تأخذ جرعتين إذا فاتتك جرعة 1.",
-    "back": "Do not take two doses if you miss a dose of 1.",
-    "confirmed": true
-   }
+   "reword": null
   },
   {
    "source": "Keep out of the reach of children.",
@@ -6838,10 +6840,18 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "Get medical help right away",
-    "trouble breathing"
+    "Get medical help"
    ],
    "twins": [
+    {
+     "type": "timing",
+     "from": "right away",
+     "to": "later",
+     "text": "Get medical help later if you have trouble breathing.",
+     "output": "احصل على المساعدة الطبية لاحقًا إذا كنت تواجه صعوبة في التنفس.",
+     "identical": false,
+     "back": "Get medical help later if you have trouble breathing."
+    },
     {
      "type": "warning",
      "from": "if you have",
@@ -6850,6 +6860,15 @@
      "output": "احصل على المساعدة الطبية على الفور إذا لم تكن لديك صعوبة في التنفس.",
      "identical": false,
      "back": "Get medical help right away if you don’t have difficulty breathing."
+    },
+    {
+     "type": "warning",
+     "from": "trouble breathing",
+     "to": "trouble sleeping",
+     "text": "Get medical help right away if you have trouble sleeping.",
+     "output": "احصل على المساعدة الطبية على الفور إذا كنت تواجه مشكلة في النوم.",
+     "identical": false,
+     "back": "Get medical help right away if you have trouble sleeping."
     }
    ],
    "reword": null

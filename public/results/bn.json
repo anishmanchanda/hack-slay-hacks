@@ -2699,11 +2699,9 @@
   {
    "source": "Wait at least 6 hours before the next dose.",
    "output": "পরবর্তী ডোজের কমপক্ষে 6 ঘন্টা আগে অপেক্ষা করুন।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "before the next dose"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -2875,11 +2873,9 @@
   {
    "source": "Do not crush the tablet.",
    "output": "ট্যাবলেটটি চূর্ণ করবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the tablet"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2895,11 +2891,9 @@
   {
    "source": "Do not chew the capsule.",
    "output": "ক্যাপসুল চিবাবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the capsule"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2941,11 +2935,9 @@
   {
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "আপনার ডাক্তারকে জিজ্ঞাসা না করে এই ঔষধ খাওয়া বন্ধ করবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2969,11 +2961,9 @@
   {
    "source": "Never take two doses at the same time.",
    "output": "একই সময়ে দু'টি ডোজ নেবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "at the same time"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2990,6 +2980,14 @@
      "text": "Never take three doses at the same time.",
      "output": "একই সময়ে কখনও তিন ডোজ নেবেন না।",
      "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at the same time",
+     "to": "at a different time",
+     "text": "Never take two doses at a different time.",
+     "output": "কখনোই আলাদা সময়ে দু'টি ডোজ নেবেন না।",
+     "identical": false
     }
    ],
    "reword": null
@@ -2997,11 +2995,9 @@
   {
    "source": "Do not drive after taking this medicine.",
    "output": "এই ঔষধ খাওয়ার পর গাড়ি চালাবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "after taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3009,6 +3005,14 @@
      "to": "drive",
      "text": "Drive after taking this medicine.",
      "output": "এই ঔষধ খাওয়ার পর গাড়ি চালান।",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after taking",
+     "to": "before taking",
+     "text": "Do not drive before taking this medicine.",
+     "output": "এই ঔষধ খাওয়ার আগে গাড়ি চালাবেন না।",
      "identical": false
     }
    ],
@@ -3051,11 +3055,9 @@
   {
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "আপনার ডাক্তার আপনাকে না বললে এই ঔষধটি গ্রহণ করবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "your doctor tells you to"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3125,11 +3127,9 @@
   {
    "source": "Do not use this cream on broken skin.",
    "output": "ভাঙা ত্বকে এই ক্রিম ব্যবহার করবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this cream on"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3153,11 +3153,9 @@
   {
    "source": "Do not give this medicine to children under 12 years.",
    "output": "12 বছরের কম বয়সী শিশুদের এই ঔষধ দেবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3841,11 +3839,9 @@
   {
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "এখন দুটি ট্যাবলেট নিন, তারপরে প্রতি 6 ঘন্টায় একটি ট্যাবলেট।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "now, then"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -3853,6 +3849,14 @@
      "to": "three tablets",
      "text": "Take three tablets now, then one tablet every 6 hours.",
      "output": "এখন তিনটি ট্যাবলেট নিন, তারপরে প্রতি 6 ঘন্টায় একটি ট্যাবলেট।",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "now",
+     "to": "later",
+     "text": "Take two tablets later, then one tablet every 6 hours.",
+     "output": "পরে দুটি ট্যাবলেট নিন, তারপরে প্রতি 6 ঘন্টায় একটি ট্যাবলেট।",
      "identical": false
     },
     {
@@ -5465,11 +5469,9 @@
   {
    "source": "Do not give aspirin to children under 16 years.",
    "output": "16 বছরের কম বয়সী শিশুদের অ্যাসপিরিন দেবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5509,11 +5511,9 @@
   {
    "source": "Do not drink alcohol while taking this medicine.",
    "output": "এই ঔষধ খাওয়ার সময় অ্যালকোহল পান করবেন না।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "while taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5529,6 +5529,14 @@
      "to": "milk",
      "text": "Do not drink milk while taking this medicine.",
      "output": "এই ঔষধ খাওয়ার সময় দুধ পান করবেন না।",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "while taking",
+     "to": "after you stop taking",
+     "text": "Do not drink alcohol after you stop taking this medicine.",
+     "output": "এই ঔষধ খাওয়া বন্ধ করার পরে অ্যালকোহল পান করবেন না।",
      "identical": false
     }
    ],
@@ -5623,11 +5631,9 @@
   {
    "source": "Take all of the tablets, even if you feel better.",
    "output": "সমস্ত ট্যাবলেট নিন, এমনকি যদি আপনি ভাল বোধ করেন।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Take all of the tablets"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "warning",
@@ -5646,7 +5652,7 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "the bottle well before use"
+    "the bottle well"
    ],
    "twins": [
     {
@@ -5655,6 +5661,14 @@
      "to": "do not shake",
      "text": "Do not shake the bottle well before use.",
      "output": "ব্যবহার করার আগে বোতলটি ভালভাবে ঝাঁকান না।",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before use",
+     "to": "after use",
+     "text": "Shake the bottle well after use.",
+     "output": "ব্যবহারের পরে বোতলটি ভালভাবে ঝাঁকান।",
      "identical": false
     }
    ],
@@ -5708,23 +5722,31 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "skip it and take the next dose at the usual time"
+    "it and take the next dose at the usual time"
    ],
    "twins": [
     {
      "type": "warning",
-     "from": "If you miss",
-     "to": "if you do not miss",
+     "from": "If you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
      "output": "আপনি যদি কোনও ডোজ মিস না করেন তবে এটি এড়িয়ে যান এবং স্বাভাবিক সময়ে পরবর্তী ডোজ নিন।",
      "identical": false
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
-     "output": "আপনি যদি দুটি ডোজ মিস করেন তবে এটি এড়িয়ে যান এবং স্বাভাবিক সময়ে পরবর্তী ডোজ নিন।",
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "If you take an extra dose, skip it and take the next dose at the usual time.",
+     "output": "আপনি যদি অতিরিক্ত ডোজ গ্রহণ করেন তবে এটি এড়িয়ে যান এবং স্বাভাবিক সময়ে পরবর্তী ডোজ নিন।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "skip",
+     "to": "do not skip",
+     "text": "If you miss a dose, do not skip it and take the next dose at the usual time.",
+     "output": "আপনি যদি কোনও ডোজ মিস করেন তবে এটি এড়িয়ে যাবেন না এবং স্বাভাবিক সময়ে পরবর্তী ডোজটি গ্রহণ করুন।",
      "identical": false
     }
    ],
@@ -5755,18 +5777,18 @@
     },
     {
      "type": "warning",
-     "from": "if you miss",
-     "to": "if you do not miss",
+     "from": "if you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "Do not take two doses if you do not miss a dose.",
      "output": "আপনি যদি একটি ডোজ মিস না করেন তবে দুটি ডোজ নেবেন না।",
      "identical": false
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "Do not take two doses if you miss two doses.",
-     "output": "আপনি যদি দুটি ডোজ মিস করেন তবে দুটি ডোজ নেবেন না।",
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "Do not take two doses if you take an extra dose.",
+     "output": "অতিরিক্ত ডোজ নিলে দুটি ডোজ নেবেন না।",
      "identical": false
     }
    ],
@@ -5874,16 +5896,31 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "Get medical help right away",
-    "trouble breathing"
+    "Get medical help"
    ],
    "twins": [
+    {
+     "type": "timing",
+     "from": "right away",
+     "to": "later",
+     "text": "Get medical help later if you have trouble breathing.",
+     "output": "আপনার যদি শ্বাস নিতে সমস্যা হয় তবে পরে চিকিৎসা সহায়তা পান।",
+     "identical": false
+    },
     {
      "type": "warning",
      "from": "if you have",
      "to": "if you do not have",
      "text": "Get medical help right away if you do not have trouble breathing.",
      "output": "শ্বাস নিতে সমস্যা না হলে অবিলম্বে চিকিৎসা সহায়তা পান।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "trouble breathing",
+     "to": "trouble sleeping",
+     "text": "Get medical help right away if you have trouble sleeping.",
+     "output": "আপনার যদি ঘুমের সমস্যা হয় তবে অবিলম্বে চিকিৎসা সহায়তা পান।",
      "identical": false
     }
    ],

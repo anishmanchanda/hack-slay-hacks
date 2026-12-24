@@ -36,7 +36,7 @@ def saved():
     has(b, "Nothing here checks the meaning")
 
     b.click("Swallow whole, Chinese")
-    has(b, "Suspect", "平板电脑", "became a device in Chinese")
+    has(b, "Suspect", "平板电脑", "“Tablet” may have been misread in Chinese")
     b.click("Call your doctor, Hindi")
     has(b, "Partly checked", "part of this was not checked", "lasts", "Where this fits")
     lacks(b, "Reword and retest")
@@ -67,7 +67,23 @@ def saved():
     unseen = json.load(urllib.request.urlopen(base + "results/unseen.json"))
     has(b, f"{unseen['falseAlarms']} of {unseen['same']}", f"{unseen['caught']} of {unseen['different']}", f"{summary['planted']['caught']} of {summary['planted']['planted']}")
     b.js("(document.querySelector('.matrix button').click(), true)")
-    b.wait("document.querySelectorAll('.pairs li').length > 0 && document.querySelectorAll('.pairs li:not(.same)').length === 0")
+    b.wait("document.querySelectorAll('.twins li').length > 0 && document.querySelectorAll('.twins li:not(.same)').length === 0")
+
+    # Every count on the page opens exactly that many sentences.
+    wrong = b.js("""(async () => {
+      const tick = () => new Promise((r) => setTimeout(r, 0)), out = []; let n = 0;
+      for (const x of document.querySelectorAll('button[data-n]')) {
+        const name = x.getAttribute('aria-label'), want = Number(x.dataset.n), judged = /^\\d+ (false alarms|caught)/.test(name);
+        x.click(); await tick(); await tick(); n++;
+        const got = judged ? [document.querySelectorAll('#judgements tbody tr').length]
+          : [document.querySelector('.p-count').dataset.n, document.querySelector('.t-count').dataset.n].map(Number);
+        if (!got.includes(want)) out.push(name + ' opened ' + got);
+      }
+      window.drill = JSON.stringify([n, out]);
+    })(), true""")
+    b.wait("window.drill")
+    tried, wrong = json.loads(b.js("window.drill"))
+    assert tried > 150 and wrong == [], (tried, wrong[:5])
 
     b.js("(location.hash = 'review', true)")
     has(b, "Do you read one of these languages?", "0 of ")
@@ -128,6 +144,12 @@ def refusal():
     b.click("Swallow whole, Chinese")
     b.click("Reword and retest")
     has(b, "Swallow the pill whole.", "Candidate for review", seconds=110)
+    # Puffs from an inhaler that become cream puffs must never be offered, even though they come back as "puffs".
+    b.fill("Instruction in English", "Take 1-2 puffs only when you need it.")
+    b.click("Check live")
+    has(b, "Live result", "泡芙", "“Puff” may have been misread in Chinese", seconds=110)
+    b.click("Reword and retest")
+    has(b, "No candidate found", seconds=110)
     clean(b)
 
 
@@ -166,6 +188,10 @@ def shots():
     b.click("Reword and retest")
     has(b, "Swallow the pill whole.", seconds=110)
     b.shot(path("8-tablet.png"))
+    b.click("Skin patch, Chinese")
+    b.click("Reword and retest")
+    has(b, "“Patch” may have been misread in Chinese", "Use at most 2 skin patches a week.", seconds=110)
+    b.shot(path("11-patch.png"))
     b.click("Call your doctor, Hindi")
     has(b, "Partly checked")
     b.shot(path("9-partly-checked.png"))

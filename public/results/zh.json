@@ -541,6 +541,11 @@
    "verdict": "suspect",
    "concerns": [
     {
+     "kind": "word",
+     "type": "dose",
+     "detail": "No known Chinese word for “tablet” was found in the translation"
+    },
+    {
      "kind": "back",
      "type": "dose",
      "detail": "“one tablet” did not come back",
@@ -589,10 +594,10 @@
     }
    ],
    "reword": {
-    "tried": 1,
-    "text": "Take one tablet one time every week.",
-    "output": "每周服用一片药片。",
-    "back": "Take a pill every week.",
+    "tried": 5,
+    "text": "Take one pill once in one week.",
+    "output": "在一周内服用一次药片。",
+    "back": "Take a pill once in a week.",
     "confirmed": true
    }
   },
@@ -1048,14 +1053,8 @@
    "source": "Give 5 ml after meals.",
    "output": "饭后再吃5毫升。",
    "back": "Eat another 5 ml after eating.",
-   "verdict": "suspect",
-   "concerns": [
-    {
-     "kind": "back",
-     "type": "dose",
-     "detail": "“another” is in the back-translation but not in the instruction"
-    }
-   ],
+   "verdict": "clear",
+   "concerns": [],
    "unchecked": [],
    "twins": [
     {
@@ -1077,12 +1076,7 @@
      "back": "Eat another 5 ml before eating."
     }
    ],
-   "reword": {
-    "tried": 0,
-    "text": null,
-    "output": null,
-    "confirmed": false
-   }
+   "reword": null
   },
   {
    "source": "Give one teaspoon after meals.",
@@ -2525,11 +2519,6 @@
      "type": "dose",
      "detail": "“one teaspoon” did not come back",
      "fact": 0
-    },
-    {
-     "kind": "back",
-     "type": "dose",
-     "detail": "“another” is in the back-translation but not in the instruction"
     }
    ],
    "unchecked": [],
@@ -3428,9 +3417,7 @@
      "detail": "The dose came back as “next dose of the vaccine”"
     }
    ],
-   "unchecked": [
-    "before the next dose"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -3511,8 +3498,14 @@
    "source": "Use at most 2 patches a week.",
    "output": "每周最多使用两个补丁。",
    "back": "Use up to two patches per week.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "word",
+     "type": "dose",
+     "detail": "“补丁” means a software fix or a repair patch, not a medicine patch"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -3534,7 +3527,13 @@
      "back": "Use at least two patches per week."
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 2,
+    "text": "Use at most 2 skin patches a week.",
+    "output": "每周最多使用2块皮肤贴片。",
+    "back": "Use up to 2 skin patches per week.",
+    "confirmed": true
+   }
   },
   {
    "source": "Leave at least 8 hours between doses.",
@@ -3647,9 +3646,7 @@
      "detail": "“平板” means a tablet computer or a device, not a pill"
     }
    ],
-   "unchecked": [
-    "the tablet"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3673,11 +3670,9 @@
    "source": "Do not chew the capsule.",
    "output": "不要咀嚼胶囊。",
    "back": "Do not chew the capsules.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the capsule"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3724,11 +3719,9 @@
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "不要在不咨询医生的情况下停止服用此药物。",
    "back": "Do not stop taking this medication without consulting a doctor.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3755,11 +3748,9 @@
    "source": "Never take two doses at the same time.",
    "output": "不要同时服用两剂。",
    "back": "Do not take two doses at the same time.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "at the same time"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3778,6 +3769,15 @@
      "output": "不要同时服用三剂。",
      "identical": false,
      "back": "Do not take three doses at the same time."
+    },
+    {
+     "type": "timing",
+     "from": "at the same time",
+     "to": "at a different time",
+     "text": "Never take two doses at a different time.",
+     "output": "不要在不同时间服用两剂。",
+     "identical": false,
+     "back": "Do not take two doses at different times."
     }
    ],
    "reword": null
@@ -3786,11 +3786,9 @@
    "source": "Do not drive after taking this medicine.",
    "output": "这药后请勿驾车。",
    "back": "Do not drive after this medication.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "after taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3800,6 +3798,15 @@
      "output": "这药吃完后开车。",
      "identical": false,
      "back": "Drive after this medicine."
+    },
+    {
+     "type": "timing",
+     "from": "after taking",
+     "to": "before taking",
+     "text": "Do not drive before taking this medicine.",
+     "output": "在服用此药之前不要开车。",
+     "identical": false,
+     "back": "Do not drive until you take this medication."
     }
    ],
    "reword": null
@@ -3846,11 +3853,9 @@
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "除非医生告诉你,否则不要服用这种药物。",
    "back": "Do not take this medication unless your doctor tells you.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "your doctor tells you to"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3945,11 +3950,9 @@
    "source": "Do not use this cream on broken skin.",
    "output": "不要在破损的皮肤上使用这种乳霜。",
    "back": "Do not use this cream on damaged skin.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this cream on"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3976,11 +3979,9 @@
    "source": "Do not give this medicine to children under 12 years.",
    "output": "请勿将此药给12岁以下的儿童。",
    "back": "Do not give this medicine to children under 12 years of age.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -4303,11 +4304,6 @@
      "type": "dose",
      "detail": "“1 spray” did not come back",
      "fact": 0
-    },
-    {
-     "kind": "back",
-     "type": "dose",
-     "detail": "“both” is in the back-translation but not in the instruction"
     }
    ],
    "unchecked": [],
@@ -4443,6 +4439,11 @@
    "verdict": "suspect",
    "concerns": [
     {
+     "kind": "word",
+     "type": "dose",
+     "detail": "No known Chinese word for “patch” was found in the translation"
+    },
+    {
      "kind": "back",
      "type": "dose",
      "detail": "“one patch” did not come back",
@@ -4453,11 +4454,6 @@
      "type": "frequency",
      "detail": "“once a week” did not come back",
      "fact": 2
-    },
-    {
-     "kind": "back",
-     "type": "dose",
-     "detail": "“piece” is in the back-translation but not in the instruction"
     }
    ],
    "unchecked": [],
@@ -4500,11 +4496,10 @@
     }
    ],
    "reword": {
-    "tried": 7,
-    "text": "Apply 1 patch to the left arm. Do this once every week.",
-    "output": "将1片贴片涂抹在左臂上。 每周做一次。",
-    "back": "Apply 1 patch to your left arm. Do it once a week.",
-    "confirmed": true
+    "tried": 24,
+    "text": null,
+    "output": null,
+    "confirmed": false
    }
   },
   {
@@ -4865,11 +4860,9 @@
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "现在服用两片,然后每6小时服用一片。",
    "back": "Take two tablets now and then take one every six hours.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "now, then"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -4879,6 +4872,15 @@
      "output": "现在服用三片药片,然后每6小时服用一片。",
      "identical": false,
      "back": "Take three pills now and then take one every six hours."
+    },
+    {
+     "type": "timing",
+     "from": "now",
+     "to": "later",
+     "text": "Take two tablets later, then one tablet every 6 hours.",
+     "output": "随后服用两片药片,然后每6小时服用一片。",
+     "identical": false,
+     "back": "Then take two pills and then take one every six hours."
     },
     {
      "type": "dose",
@@ -6806,11 +6808,9 @@
    "source": "Do not give aspirin to children under 16 years.",
    "output": "请勿给16岁以下的儿童服用阿司匹林。",
    "back": "Do not give aspirin to children under 16 years of age.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -6855,11 +6855,9 @@
    "source": "Do not drink alcohol while taking this medicine.",
    "output": "这药时不要饮酒。",
    "back": "Do not drink alcohol during this medication.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "while taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -6878,6 +6876,15 @@
      "output": "这药时不要喝牛奶。",
      "identical": false,
      "back": "Do not drink milk during this medicine."
+    },
+    {
+     "type": "timing",
+     "from": "while taking",
+     "to": "after you stop taking",
+     "text": "Do not drink alcohol after you stop taking this medicine.",
+     "output": "您停止服用此药后请勿饮酒。",
+     "identical": false,
+     "back": "Do not drink alcohol after you stop taking this medicine."
     }
    ],
    "reword": null
@@ -6982,11 +6989,9 @@
    "source": "Take all of the tablets, even if you feel better.",
    "output": "即使感觉好些,也要服用所有药片。",
    "back": "Even if you feel better, take all the pills.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Take all of the tablets"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "warning",
@@ -7007,7 +7012,7 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "the bottle well before use"
+    "the bottle well"
    ],
    "twins": [
     {
@@ -7018,6 +7023,15 @@
      "output": "在使用前不要摇晃瓶子。",
      "identical": false,
      "back": "Do not shake the bottle before use."
+    },
+    {
+     "type": "timing",
+     "from": "before use",
+     "to": "after use",
+     "text": "Shake the bottle well after use.",
+     "output": "使用后摇匀。",
+     "identical": false,
+     "back": "Shake after use."
     }
    ],
    "reword": null
@@ -7082,26 +7096,35 @@
     }
    ],
    "unchecked": [
-    "skip it and take the next dose at the usual time"
+    "it and take the next dose at the usual time"
    ],
    "twins": [
     {
      "type": "warning",
-     "from": "If you miss",
-     "to": "if you do not miss",
+     "from": "If you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
      "output": "如果没有漏服剂量,请跳过,并在常规时间服下一次。",
      "identical": false,
      "back": "If there is no missed dose, skip and take the next time at regular time."
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
-     "output": "如果错过两剂,请跳过,并在常规时间服下一剂。",
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "If you take an extra dose, skip it and take the next dose at the usual time.",
+     "output": "如果多服一次,请跳过,在常规时间服下一次。",
      "identical": false,
-     "back": "If you miss two doses, skip and take the next dose at regular time."
+     "back": "If you take one more time, skip and take the next time at regular time."
+    },
+    {
+     "type": "warning",
+     "from": "skip",
+     "to": "do not skip",
+     "text": "If you miss a dose, do not skip it and take the next dose at the usual time.",
+     "output": "如果漏服了一次剂量,请勿跳过,并在常规时间服下一剂。",
+     "identical": false,
+     "back": "If you miss a dose, do not skip it and take the dose at regular time."
     }
    ],
    "reword": {
@@ -7119,9 +7142,9 @@
    "concerns": [
     {
      "kind": "back",
-     "type": "dose",
-     "detail": "“a dose” did not come back",
-     "fact": 3
+     "type": "warning",
+     "detail": "“if you miss a dose” did not come back",
+     "fact": 2
     }
    ],
    "unchecked": [],
@@ -7146,29 +7169,28 @@
     },
     {
      "type": "warning",
-     "from": "if you miss",
-     "to": "if you do not miss",
+     "from": "if you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "Do not take two doses if you do not miss a dose.",
      "output": "如果没有漏服,请勿服用两剂。",
      "identical": false,
      "back": "If there is no leakage, do not take two doses."
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "Do not take two doses if you miss two doses.",
-     "output": "如果错过两剂,请勿服用两剂。",
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "Do not take two doses if you take an extra dose.",
+     "output": "如果多服一剂,请勿服用两剂。",
      "identical": false,
-     "back": "If you miss two doses, do not take two doses."
+     "back": "If you take one dose, do not take two doses."
     }
    ],
    "reword": {
-    "tried": 1,
-    "text": "Do not take two doses if you miss 1 dose.",
-    "output": "如果漏服1剂,请勿服用两剂。",
-    "back": "If you miss 1 dose, do not take two doses.",
-    "confirmed": true
+    "tried": 9,
+    "text": null,
+    "output": null,
+    "confirmed": false
    }
   },
   {
@@ -7311,25 +7333,21 @@
    "source": "Get medical help right away if you have trouble breathing.",
    "output": "如果呼吸困难,请立即获得医疗帮助。",
    "back": "If breathing is difficult, get medical help immediately.",
-   "verdict": "suspect",
-   "concerns": [
-    {
-     "kind": "back",
-     "type": "warning",
-     "detail": "“if you have” did not come back",
-     "fact": 0
-    },
-    {
-     "kind": "back",
-     "type": "dose",
-     "detail": "“difficult” is in the back-translation but not in the instruction"
-    }
-   ],
+   "verdict": "partial",
+   "concerns": [],
    "unchecked": [
-    "Get medical help right away",
-    "trouble breathing"
+    "Get medical help"
    ],
    "twins": [
+    {
+     "type": "timing",
+     "from": "right away",
+     "to": "later",
+     "text": "Get medical help later if you have trouble breathing.",
+     "output": "如果呼吸困难,请稍后就请医生帮忙。",
+     "identical": false,
+     "back": "If you have difficulty breathing, please ask your doctor for help later."
+    },
     {
      "type": "warning",
      "from": "if you have",
@@ -7338,14 +7356,18 @@
      "output": "如果呼吸不困难,请立即寻求医疗帮助。",
      "identical": false,
      "back": "If breathing is not difficult, seek medical help immediately."
+    },
+    {
+     "type": "warning",
+     "from": "trouble breathing",
+     "to": "trouble sleeping",
+     "text": "Get medical help right away if you have trouble sleeping.",
+     "output": "如果睡眠困难,请立即获取医疗帮助。",
+     "identical": false,
+     "back": "If you have trouble sleeping, get medical help immediately."
     }
    ],
-   "reword": {
-    "tried": 1,
-    "text": null,
-    "output": null,
-    "confirmed": false
-   }
+   "reword": null
   },
   {
    "source": "Take this medicine until it is finished.",

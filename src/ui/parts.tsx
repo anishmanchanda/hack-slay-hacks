@@ -1,3 +1,4 @@
+import { wordProblems } from "../core/words.ts";
 import { FACT_LABEL, type Parsed } from "../core/facts.ts";
 import { tidy, type Result, type TwinResult, type Verdict } from "../core/check.ts";
 import type { Language } from "../core/languages.ts";
@@ -56,13 +57,15 @@ export function Proof({ result, twin, lang }: { result: Result; twin: TwinResult
   );
 }
 
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 export function headline(r: Result, lang?: Language): string {
   const name = lang?.name ?? "the translation";
   const lost = r.twins.find((t) => t.identical);
   if (lost) return `“${lost.from}” and “${lost.to}” come out the same in ${name}`;
   if (r.verdict === "suspect") {
     const kinds = r.concerns.map((c) => c.kind);
-    if (kinds.includes("word")) return `“Tablet” became a device in ${name}`;
+    const word = kinds.includes("word") && lang && wordProblems(r.source, r.output, lang)[0];
+    if (word) return `“${cap(word.name)}” may have been misread in ${name}`;
     if (kinds.includes("abbr") || kinds.includes("english")) return `This shorthand may not survive in ${name}`;
     return kinds.includes("number") ? `A number may be missing in ${name}` : `The ${lang?.name ?? "translation"} may say something else`;
   }
@@ -80,7 +83,7 @@ export function RoundTrip({ source, back, different, lang }: { source: string; b
       <div><span className="cap">You wrote</span><p>{source}</p></div>
       <div><span className="cap">The {lang?.name}, translated back</span><p>{back}</p></div>
       <figcaption>
-        {different ? "These do not match. The fault can be in either direction, so treat it as a warning." : "The rules see no difference. Compare them yourself too."}
+        {different ? "These do not match. The fault can be in either direction, so treat it as a warning. This check also flags some good translations (see Evidence)." : "The rules see no difference. Compare them yourself too."}
         {" "}A word with two meanings, such as “tablet”, can come back looking right when it is wrong.
       </figcaption>
     </figure>

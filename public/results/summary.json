@@ -1,7 +1,7 @@
 {
  "instructions": 111,
  "checks": 888,
- "pairs": 2672,
+ "pairs": 2696,
  "identical": 30,
  "byType": {
   "dose": {
@@ -13,7 +13,7 @@
    "identical": 25
   },
   "timing": {
-   "pairs": 344,
+   "pairs": 368,
    "identical": 1
   },
   "duration": {
@@ -38,29 +38,29 @@
   }
  },
  "lost": 30,
- "suspect": 47,
- "partial": 81,
- "clear": 730,
+ "suspect": 48,
+ "partial": 5,
+ "clear": 805,
  "backChecked": {
   "checks": 333,
-  "flagged": 48,
-  "flaggedNotLost": 43
+  "flagged": 46,
+  "flaggedNotLost": 41
  },
  "planted": {
-  "planted": 852,
-  "caught": 850,
+  "planted": 867,
+  "caught": 865,
   "byType": {
    "dose": {
-    "planted": 312,
-    "caught": 312
+    "planted": 315,
+    "caught": 315
    },
    "frequency": {
     "planted": 221,
     "caught": 219
    },
    "timing": {
-    "planted": 102,
-    "caught": 102
+    "planted": 114,
+    "caught": 114
    },
    "duration": {
     "planted": 60,
@@ -85,103 +85,103 @@
   }
  },
  "rewords": {
-  "needed": 77,
-  "confirmed": 41,
-  "unconfirmed": 23,
-  "declined": 13
+  "needed": 78,
+  "confirmed": 40,
+  "unconfirmed": 24,
+  "declined": 14
  },
  "warnings": {
   "instructions": 26,
   "checks": 208,
-  "pairs": 504,
+  "pairs": 544,
   "identical": 2,
   "lost": 2,
-  "suspect": 14,
-  "partial": 60,
-  "clear": 132,
+  "suspect": 12,
+  "partial": 37,
+  "clear": 157,
   "backChecked": {
    "checks": 78,
-   "flagged": 12,
-   "flaggedNotLost": 12
+   "flagged": 10,
+   "flaggedNotLost": 10
   },
   "rewords": {
-   "needed": 16,
-   "confirmed": 6,
+   "needed": 14,
+   "confirmed": 4,
    "unconfirmed": 3,
    "declined": 7
   },
   "languages": [
    {
     "lang": "hi",
-    "pairs": 63,
+    "pairs": 68,
     "identical": 0,
     "lost": 0,
     "suspect": 0,
-    "partial": 8,
-    "clear": 18
+    "partial": 5,
+    "clear": 21
    },
    {
     "lang": "bn",
-    "pairs": 63,
+    "pairs": 68,
     "identical": 0,
     "lost": 0,
     "suspect": 0,
-    "partial": 8,
-    "clear": 18
+    "partial": 5,
+    "clear": 21
    },
    {
     "lang": "ta",
-    "pairs": 63,
+    "pairs": 68,
     "identical": 2,
     "lost": 2,
     "suspect": 0,
-    "partial": 7,
-    "clear": 17
+    "partial": 4,
+    "clear": 20
    },
    {
     "lang": "ur",
-    "pairs": 63,
+    "pairs": 68,
     "identical": 0,
     "lost": 0,
     "suspect": 0,
-    "partial": 8,
-    "clear": 18
+    "partial": 5,
+    "clear": 21
    },
    {
     "lang": "ar",
-    "pairs": 63,
+    "pairs": 68,
     "identical": 0,
     "lost": 0,
-    "suspect": 4,
-    "partial": 8,
-    "clear": 14
+    "suspect": 3,
+    "partial": 5,
+    "clear": 18
    },
    {
     "lang": "es",
-    "pairs": 63,
+    "pairs": 68,
     "identical": 0,
     "lost": 0,
     "suspect": 2,
-    "partial": 8,
-    "clear": 16
+    "partial": 5,
+    "clear": 19
    },
    {
     "lang": "vi",
-    "pairs": 63,
+    "pairs": 68,
     "identical": 0,
     "lost": 0,
     "suspect": 1,
-    "partial": 8,
-    "clear": 17
+    "partial": 5,
+    "clear": 20
    },
    {
     "lang": "zh",
-    "pairs": 63,
+    "pairs": 68,
     "identical": 0,
     "lost": 0,
-    "suspect": 7,
-    "partial": 5,
-    "clear": 14
+    "suspect": 6,
+    "partial": 3,
+    "clear": 17
    }
   ]
  },
@@ -273,7 +273,7 @@
   {
    "lang": "hi",
    "instructions": 111,
-   "pairs": 334,
+   "pairs": 337,
    "identical": 2,
    "byType": {
     "dose": {
@@ -285,7 +285,7 @@
      "identical": 0
     },
     "timing": {
-     "pairs": 43,
+     "pairs": 46,
      "identical": 0
     },
     "duration": {
@@ -311,8 +311,8 @@
    },
    "lost": 2,
    "suspect": 0,
-   "partial": 11,
-   "clear": 98,
+   "partial": 1,
+   "clear": 108,
    "reasons": {
     "word": 0,
     "number": 0,
@@ -324,7 +324,7 @@
   {
    "lang": "bn",
    "instructions": 111,
-   "pairs": 334,
+   "pairs": 337,
    "identical": 9,
    "byType": {
     "dose": {
@@ -336,7 +336,7 @@
      "identical": 9
     },
     "timing": {
-     "pairs": 43,
+     "pairs": 46,
      "identical": 0
     },
     "duration": {
@@ -362,8 +362,8 @@
    },
    "lost": 9,
    "suspect": 0,
-   "partial": 11,
-   "clear": 91,
+   "partial": 1,
+   "clear": 101,
    "reasons": {
     "word": 0,
     "number": 0,
@@ -375,7 +375,7 @@
   {
    "lang": "ta",
    "instructions": 111,
-   "pairs": 334,
+   "pairs": 337,
    "identical": 1,
    "byType": {
     "dose": {
@@ -387,7 +387,7 @@
      "identical": 1
     },
     "timing": {
-     "pairs": 43,
+     "pairs": 46,
      "identical": 0
     },
     "duration": {
@@ -412,11 +412,11 @@
     }
    },
    "lost": 1,
-   "suspect": 0,
-   "partial": 11,
-   "clear": 99,
+   "suspect": 1,
+   "partial": 1,
+   "clear": 108,
    "reasons": {
-    "word": 0,
+    "word": 1,
     "number": 0,
     "back": 0,
     "english": 0,
@@ -426,7 +426,7 @@
   {
    "lang": "ur",
    "instructions": 111,
-   "pairs": 334,
+   "pairs": 337,
    "identical": 0,
    "byType": {
     "dose": {
@@ -438,7 +438,7 @@
      "identical": 0
     },
     "timing": {
-     "pairs": 43,
+     "pairs": 46,
      "identical": 0
     },
     "duration": {
@@ -464,8 +464,8 @@
    },
    "lost": 0,
    "suspect": 0,
-   "partial": 11,
-   "clear": 100,
+   "partial": 1,
+   "clear": 110,
    "reasons": {
     "word": 0,
     "number": 0,
@@ -477,7 +477,7 @@
   {
    "lang": "ar",
    "instructions": 111,
-   "pairs": 334,
+   "pairs": 337,
    "identical": 4,
    "byType": {
     "dose": {
@@ -489,7 +489,7 @@
      "identical": 4
     },
     "timing": {
-     "pairs": 43,
+     "pairs": 46,
      "identical": 0
     },
     "duration": {
@@ -514,13 +514,13 @@
     }
    },
    "lost": 4,
-   "suspect": 10,
-   "partial": 9,
-   "clear": 88,
+   "suspect": 9,
+   "partial": 0,
+   "clear": 98,
    "reasons": {
-    "word": 2,
+    "word": 3,
     "number": 4,
-    "back": 11,
+    "back": 10,
     "english": 0,
     "abbr": 0
    }
@@ -528,7 +528,7 @@
   {
    "lang": "es",
    "instructions": 111,
-   "pairs": 334,
+   "pairs": 337,
    "identical": 0,
    "byType": {
     "dose": {
@@ -540,7 +540,7 @@
      "identical": 0
     },
     "timing": {
-     "pairs": 43,
+     "pairs": 46,
      "identical": 0
     },
     "duration": {
@@ -566,8 +566,8 @@
    },
    "lost": 0,
    "suspect": 2,
-   "partial": 11,
-   "clear": 98,
+   "partial": 1,
+   "clear": 108,
    "reasons": {
     "word": 0,
     "number": 0,
@@ -579,7 +579,7 @@
   {
    "lang": "vi",
    "instructions": 111,
-   "pairs": 334,
+   "pairs": 337,
    "identical": 9,
    "byType": {
     "dose": {
@@ -591,7 +591,7 @@
      "identical": 9
     },
     "timing": {
-     "pairs": 43,
+     "pairs": 46,
      "identical": 0
     },
     "duration": {
@@ -616,11 +616,11 @@
     }
    },
    "lost": 9,
-   "suspect": 2,
-   "partial": 9,
-   "clear": 91,
+   "suspect": 3,
+   "partial": 0,
+   "clear": 99,
    "reasons": {
-    "word": 2,
+    "word": 3,
     "number": 0,
     "back": 0,
     "english": 0,
@@ -630,7 +630,7 @@
   {
    "lang": "zh",
    "instructions": 111,
-   "pairs": 334,
+   "pairs": 337,
    "identical": 5,
    "byType": {
     "dose": {
@@ -642,7 +642,7 @@
      "identical": 2
     },
     "timing": {
-     "pairs": 43,
+     "pairs": 46,
      "identical": 1
     },
     "duration": {
@@ -668,12 +668,12 @@
    },
    "lost": 5,
    "suspect": 33,
-   "partial": 8,
-   "clear": 65,
+   "partial": 0,
+   "clear": 73,
    "reasons": {
-    "word": 2,
+    "word": 5,
     "number": 3,
-    "back": 35,
+    "back": 34,
     "english": 0,
     "abbr": 0
    }

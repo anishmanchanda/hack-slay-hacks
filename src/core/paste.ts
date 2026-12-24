@@ -1,6 +1,7 @@
 // "Use another translator": the user translates our sentences elsewhere and pastes the lines back.
 import { candidates, concernsFor, same, verdictOf, type Result } from "./check.ts";
 import { parse, render, twins } from "./facts.ts";
+import { replaceable, swapWord } from "./words.ts";
 import type { Language } from "./languages.ts";
 
 /** The original first, then one line for each changed version. */
@@ -31,9 +32,10 @@ export function compareLines(source: string, got: string[], lang?: Language): Re
 }
 
 /** Other wordings to try when a detail was lost or looks doubtful. They are untested until the user runs them too. */
-export function nextWordings(r: Result): string[] {
+export function nextWordings(r: Result, lang?: Language): string[] {
   const trouble = new Set(r.twins.filter((t) => t.identical).map((t) => t.fact));
   for (const c of r.concerns) if (c.fact !== undefined) trouble.add(c.fact);
-  if (r.concerns.some((c) => c.kind === "word")) return [r.source.replace(/\btablet(s?)\b/gi, "pill$1")];
+  const misread = lang && r.concerns.some((c) => c.kind === "word") ? replaceable(r.source, r.output, lang) : [];
+  if (misread.length) return misread[0].instead!.map((_, n) => misread.reduce((t, f) => swapWord(t, f, f.instead![Math.min(n, f.instead!.length - 1)]), r.source));
   return trouble.size ? candidates(r.parsed, trouble).slice(0, 3).map((c) => render(r.parsed, c)) : [];
 }

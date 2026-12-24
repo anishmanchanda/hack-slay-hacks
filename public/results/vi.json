@@ -2699,11 +2699,9 @@
   {
    "source": "Wait at least 6 hours before the next dose.",
    "output": "Đợi ít nhất 6 tiếng trước liều tiếp theo.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "before the next dose"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -2883,9 +2881,7 @@
      "detail": "“máy tính bảng” means a tablet computer or a device, not a pill"
     }
    ],
-   "unchecked": [
-    "the tablet"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2906,11 +2902,9 @@
   {
    "source": "Do not chew the capsule.",
    "output": "Đừng nhai viên nang.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the capsule"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2952,11 +2946,9 @@
   {
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "Đừng ngừng dùng thuốc này mà không hỏi bác sĩ.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2980,11 +2972,9 @@
   {
    "source": "Never take two doses at the same time.",
    "output": "Không bao giờ dùng hai liều cùng một lúc.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "at the same time"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3001,6 +2991,14 @@
      "text": "Never take three doses at the same time.",
      "output": "Không bao giờ dùng ba liều cùng một lúc.",
      "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at the same time",
+     "to": "at a different time",
+     "text": "Never take two doses at a different time.",
+     "output": "Không bao giờ dùng hai liều vào một thời điểm khác.",
+     "identical": false
     }
    ],
    "reword": null
@@ -3008,11 +3006,9 @@
   {
    "source": "Do not drive after taking this medicine.",
    "output": "Đừng lái xe sau khi uống thuốc này.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "after taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3020,6 +3016,14 @@
      "to": "drive",
      "text": "Drive after taking this medicine.",
      "output": "Lái xe sau khi uống thuốc này.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after taking",
+     "to": "before taking",
+     "text": "Do not drive before taking this medicine.",
+     "output": "Đừng lái xe trước khi uống thuốc này.",
      "identical": false
     }
    ],
@@ -3062,11 +3066,9 @@
   {
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "Đừng dùng thuốc này trừ khi bác sĩ bảo bạn.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "your doctor tells you to"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3147,11 +3149,9 @@
   {
    "source": "Do not use this cream on broken skin.",
    "output": "Không sử dụng kem này trên da bị hỏng.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this cream on"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3175,11 +3175,9 @@
   {
    "source": "Do not give this medicine to children under 12 years.",
    "output": "Không cho thuốc này cho trẻ em dưới 12 tuổi.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3531,8 +3529,14 @@
   {
    "source": "Apply one patch to the left arm once a week.",
    "output": "Áp dụng một miếng vá cho cánh tay trái mỗi tuần một lần.",
-   "verdict": "clear",
-   "concerns": [],
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "word",
+     "type": "dose",
+     "detail": "“miếng vá” means a software fix or a repair patch, not a medicine patch"
+    }
+   ],
    "unchecked": [],
    "twins": [
     {
@@ -3568,7 +3572,12 @@
      "identical": false
     }
    ],
-   "reword": null
+   "reword": {
+    "tried": 1,
+    "text": "Apply one medicated skin patch to the left arm once a week.",
+    "output": "Áp dụng một miếng dán da thuốc cho cánh tay trái mỗi tuần một lần.",
+    "confirmed": false
+   }
   },
   {
    "source": "Take 1 to 2 tablets every 6 hours.",
@@ -3863,11 +3872,9 @@
   {
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "Uống hai viên ngay bây giờ, sau đó một viên mỗi 6 giờ.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "now, then"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -3875,6 +3882,14 @@
      "to": "three tablets",
      "text": "Take three tablets now, then one tablet every 6 hours.",
      "output": "Uống ba viên ngay bây giờ, sau đó một viên mỗi 6 giờ.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "now",
+     "to": "later",
+     "text": "Take two tablets later, then one tablet every 6 hours.",
+     "output": "Uống hai viên sau đó, sau đó một viên mỗi 6 giờ.",
      "identical": false
     },
     {
@@ -5472,11 +5487,9 @@
   {
    "source": "Do not give aspirin to children under 16 years.",
    "output": "Không dùng aspirin cho trẻ em dưới 16 tuổi.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5516,11 +5529,9 @@
   {
    "source": "Do not drink alcohol while taking this medicine.",
    "output": "Không uống rượu khi dùng thuốc này.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "while taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5536,6 +5547,14 @@
      "to": "milk",
      "text": "Do not drink milk while taking this medicine.",
      "output": "Không uống sữa khi dùng thuốc này.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "while taking",
+     "to": "after you stop taking",
+     "text": "Do not drink alcohol after you stop taking this medicine.",
+     "output": "Đừng uống rượu sau khi bạn ngừng dùng thuốc này.",
      "identical": false
     }
    ],
@@ -5630,11 +5649,9 @@
   {
    "source": "Take all of the tablets, even if you feel better.",
    "output": "Lấy tất cả các viên thuốc, ngay cả khi bạn cảm thấy tốt hơn.",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Take all of the tablets"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "warning",
@@ -5653,7 +5670,7 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "the bottle well before use"
+    "the bottle well"
    ],
    "twins": [
     {
@@ -5662,6 +5679,14 @@
      "to": "do not shake",
      "text": "Do not shake the bottle well before use.",
      "output": "Không lắc chai tốt trước khi sử dụng.",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before use",
+     "to": "after use",
+     "text": "Shake the bottle well after use.",
+     "output": "Lắc chai tốt sau khi sử dụng.",
      "identical": false
     }
    ],
@@ -5715,23 +5740,31 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "skip it and take the next dose at the usual time"
+    "it and take the next dose at the usual time"
    ],
    "twins": [
     {
      "type": "warning",
-     "from": "If you miss",
-     "to": "if you do not miss",
+     "from": "If you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
      "output": "Nếu bạn không bỏ lỡ một liều, bỏ qua nó và dùng liều tiếp theo vào thời gian thông thường.",
      "identical": false
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
-     "output": "Nếu bạn bỏ lỡ hai liều, hãy bỏ qua nó và dùng liều tiếp theo vào thời điểm thông thường.",
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "If you take an extra dose, skip it and take the next dose at the usual time.",
+     "output": "Nếu bạn dùng thêm một liều, bỏ qua nó và dùng liều tiếp theo vào thời gian thông thường.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "skip",
+     "to": "do not skip",
+     "text": "If you miss a dose, do not skip it and take the next dose at the usual time.",
+     "output": "Nếu bạn bỏ lỡ một liều, đừng bỏ qua nó và dùng liều tiếp theo vào thời điểm thông thường.",
      "identical": false
     }
    ],
@@ -5762,18 +5795,18 @@
     },
     {
      "type": "warning",
-     "from": "if you miss",
-     "to": "if you do not miss",
+     "from": "if you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "Do not take two doses if you do not miss a dose.",
      "output": "Không dùng hai liều nếu bạn không bỏ lỡ một liều.",
      "identical": false
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "Do not take two doses if you miss two doses.",
-     "output": "Không dùng hai liều nếu bạn bỏ lỡ hai liều.",
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "Do not take two doses if you take an extra dose.",
+     "output": "Không dùng hai liều nếu bạn dùng thêm một liều.",
      "identical": false
     }
    ],
@@ -5892,16 +5925,31 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "Get medical help right away",
-    "trouble breathing"
+    "Get medical help"
    ],
    "twins": [
+    {
+     "type": "timing",
+     "from": "right away",
+     "to": "later",
+     "text": "Get medical help later if you have trouble breathing.",
+     "output": "Nhận trợ giúp y tế sau này nếu bạn khó thở.",
+     "identical": false
+    },
     {
      "type": "warning",
      "from": "if you have",
      "to": "if you do not have",
      "text": "Get medical help right away if you do not have trouble breathing.",
      "output": "Nhận trợ giúp y tế ngay nếu bạn không bị khó thở.",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "trouble breathing",
+     "to": "trouble sleeping",
+     "text": "Get medical help right away if you have trouble sleeping.",
+     "output": "Nhận trợ giúp y tế ngay nếu bạn khó ngủ.",
      "identical": false
     }
    ],

@@ -41,42 +41,45 @@ This is a proposal. No clinic, pharmacist or carer has tried it yet.
 4. Choose **5 ml without food, Chinese** and press **Reword and retest**. Nothing passes, so it says to ask a pharmacist.
 5. Choose **Swallow whole, Chinese**. The Chinese says to swallow a tablet computer. **Reword and retest** offers "Swallow the pill
    whole", which does not.
-6. Choose **Call your doctor, Hindi**. The verdict is Partly checked, and it lists the words no rule covers.
-7. Choose **Label shorthand, Spanish**. "2 tabs" comes back as "eyelashes". Rewording writes the shorthand out in full.
-8. Open **Other translators** to test any app or website by copy and paste, and **Evidence** for every measured pair.
+6. Choose **Skin patch, Chinese**. "Patches" became software patches, and still came back as "patches".
+7. Choose **Call your doctor, Hindi**. The verdict is Partly checked, and it lists the words no rule covers.
+8. Choose **Label shorthand, Spanish**. "2 tabs" comes back as "eyelashes". Rewording writes the shorthand out in full.
+9. Open **Other translators** to test any app or website by copy and paste, and **Evidence** for every measured pair.
 
 ## What we measured
 
-The benchmark has 111 made-up instructions in 8 languages, which gives 2,672 pairs of instructions that differ in one detail.
+The benchmark has 111 made-up instructions in 8 languages, which gives 2,696 pairs of instructions that differ in one detail.
 Each pair of English sentences is counted once for each language.
 
 | Result | Count |
 | --- | --- |
-| Pairs with identical translations | 30 of 2,672 (1.1%) |
+| Pairs with identical translations | 30 of 2,696 (1.1%) |
 | "Every day" swapped with "every other day" | 23 of 80 identical (28.8%) |
 | "Once a week" swapped with "twice a week" | 2 of 56 identical, both in Chinese |
 | Pairs that differ in duration, limit, do/do not, or body site | 0 of 600 identical |
-| Translations flagged by the back-translation check (Arabic, Spanish, Chinese) | 48 of 333. 43 of them had no identical pair |
+| Translations flagged by the back-translation check (Arabic, Spanish, Chinese) | 46 of 333. 41 of them had no identical pair |
 
-Of the 888 translations, 77 were marked Lost or Suspect. In another 81, nothing was found but some words had no rule, so the verdict
+Of the 888 translations, 78 were marked Lost or Suspect. In another 5, nothing was found but some words had no rule, so the verdict
 is Partly checked. The reword search gave these results:
 
 | Result | Count |
 | --- | --- |
-| A wording with no difference flagged when translated back | 41 |
-| A wording with no check of its meaning, because the language has no reverse model | 23 |
-| Declined | 13 |
+| A wording with no difference flagged when translated back | 40 |
+| A wording with no check of its meaning, because the language has no reverse model | 24 |
+| Declined | 14 |
 
-**These are not counts of correct translations.** No fluent reader has checked any of them yet (0 of 329, which also
+**These are not counts of correct translations.** No fluent reader has checked any of them yet (0 of 325, which also
 counts the flagged translations and the first-page examples).
 
-**Warnings.** Another 26 sentences are warnings, such as "Stop taking this medicine if you get a rash". 2 of 504 pairs were
-identical, both in Tamil. The back-translation check flagged 12 of 78 translations. In 60 of 208, nothing was found but part of the
+**Warnings.** Another 26 sentences are warnings, such as "Stop taking this medicine if you get a rash". 2 of 544 pairs were
+identical, both in Tamil. The back-translation check flagged 10 of 78 translations. In 37 of 208, nothing was found but part of the
 sentence had no rule.
 
-"Swallow the tablet whole" and two similar sentences in the main set came out as a tablet computer or a device in Chinese, Vietnamese and
-Arabic, 9 translations in all. Translating back often hides this, because the word returns as "tablet". The tool now looks for those
-words directly, and writing "pill" instead removed them in all 9.
+**Misread words.** "Swallow the tablet whole" and two similar sentences came out as a tablet computer or a device in Chinese, Vietnamese and
+Arabic, 9 translations in all. "Patch" became a software patch or a repair patch in Chinese and Vietnamese, and an inhaler's "puffs" became cream puffs in
+Chinese. Translating back often hides this, because the word returns as "tablet" or "puffs". For 14 dose words, such as tablet, patch, puff and cream, the tool now
+looks for a known right word in each language and for known wrong ones. A wording that fails is never offered. An AI coding agent wrote these word lists
+(`src/core/words.ts`), and no fluent reader has checked them.
 
 **Label shorthand.** Another 26 instructions use label shorthand, such as "Take 1 tab BID". In 115 of 208 translations some English was left
 standing. Every instruction with shorthand is marked Suspect by rule, so the Suspect count for that set is not a finding.
@@ -85,15 +88,19 @@ standing. Every instruction with shorthand is marked Suspect by rule, so the Sus
 
 | Test | Result |
 | --- | --- |
-| New sentences whose meaning came back intact, but were flagged (false alarms) | 2 of 113 |
-| New sentences whose meaning did change, and were flagged | 6 of 7 |
-| Planted errors that were flagged | 850 of 852 |
+| New sentences whose meaning came back intact, but were flagged (false alarms) | 27 of 113 |
+| New sentences whose meaning did change, and were flagged | 19 of 22 |
+| Planted errors that were flagged (a best case) | 865 of 867 |
 
-The new sentences are 40 instructions written after the last change to the rules, and translated into Arabic, Spanish and Chinese and
-back. The AI coding agent that built this project judged whether each returned sentence means the same, before seeing the flags. Both
+The new sentences are 45 everyday instructions written after the last change to the back-translation rules, and translated into Arabic, Spanish and
+Chinese and back. The AI coding agent that built this project judged whether each returned sentence means the same, before seeing the flags. Both
 sides are in English, so you can check every judgement on the Evidence page or in `data/unseen/labels.json`. No person has checked them
-yet, and seven changed meanings is a small number. The one that was missed is "Do not take this medicine with ibuprofen", which came
-back as "Do not take ibuprofen medications."
+yet, and 22 changed meanings is a small number.
+
+So about one good translation in four is flagged on text like this. An earlier set gave 2 of 113, but its sentences were close to the
+templates the rules were written for. Two harder sets after it gave 37 of 121 and 21 of 115. We used those to improve the rules, so
+they no longer count as a fair test, and this is a fresh one. Those earlier figures came from older versions of the rules, so this code does
+not reproduce them. 39 of the 45 instructions also had words that no rule covers, so new text often ends as Partly checked.
 
 For the planted errors, we gave the check the translation of the changed version in place of the right one. These are changes the rules
 already know, so that rate is a best case. Neither test sees an error that only shows in the other language.
@@ -104,10 +111,10 @@ We also ran the same 111 instructions through Qwen3-0.6B, a general language mod
 
 | Result, English to Chinese | Qwen3-0.6B |
 | --- | --- |
-| Pairs with identical translations | 10 of 334 (3.0%) |
+| Pairs with identical translations | 10 of 337 (3.0%) |
 | Instructions marked Lost | 9 of 111 |
-| Instructions marked Suspect | 13 of 111 |
-| Responses with no Chinese characters at all | 29 of 437 |
+| Instructions marked Suspect | 26 of 111 |
+| Responses with no Chinese characters at all | 29 of 440 |
 
 This is a very small, compressed model with one plain prompt. It says nothing about larger models or about popular services such as
 Google Translate, which we have not tested. The Suspect count uses no back-translation, so do not compare it with the table above.
@@ -125,15 +132,15 @@ overwrites those files.
    facts that vanished or changed, and words that came from nowhere, such as "5 ml of food".
 4. **Verdict**.
    - **Lost**: two different instructions gave the same translation.
-   - **Suspect**: a number is missing, "tablet" became a computer, English was left standing, the instruction uses shorthand, or the back-translation differs.
+   - **Suspect**: a number is missing, a dose word was misread, English was left standing, the instruction uses shorthand, or the back-translation differs.
    - **Partly checked**: nothing was found, but no rule covers some of the words. They are listed.
    - **No loss found**: none of these happened. This does not mean the translation is correct.
 5. **Reword and retest**. It tries up to 24 wordings. One is offered only if all its twins differ, its numbers survive, its
-   shorthand is written out and, where a reverse model exists, the back-translation matches. Otherwise it declines.
+   shorthand is written out, its dose words are known to be right and, where a reverse model exists, the back-translation matches. Otherwise it declines.
 
 ## Add your own evidence
 
-**Score another translator.** `data/sentences.txt` has all 437 benchmark sentences, one on each line. Translate the file with any
+**Score another translator.** `data/sentences.txt` has all 440 benchmark sentences, one on each line. Translate the file with any
 tool, keep one sentence on each line, and save the output. Then run:
 
 ```
@@ -163,6 +170,7 @@ The sheets start with the translations the back-translation check flagged, so a 
 | Bergamot translator, from `@anylang/bergamot-wasm` | Runs the models in the browser and in Node | MPL 2.0 |
 | Qwen3-0.6B (Q4_K_M), from the `tripilot-model-qwen` npm package | The second translator tested. Only its saved responses ship with the demo | Apache 2.0 |
 | node-llama-cpp | Runs Qwen for that test. Not needed for the demo | MIT |
+| WordNet 3.1, from the `wordnet-db` npm package | Everyday synonyms for the back-translation check (`src/core/synonyms.json`) | WordNet licence, in `docs/WORDNET-LICENSE.txt` |
 | React, Vite, TypeScript, Vitest | Interface, build and tests | MIT, Apache 2.0 |
 | Atkinson Hyperlegible Next and Noto Sans, from Fontsource | Fonts | OFL 1.1 |
 | PyQt6 WebEngine (tests only, not shipped) | Browser for the automated tests | GPL 3 |
@@ -175,10 +183,11 @@ same answer every time. AI coding agents wrote most of the code and text in this
 - It finds lost and changed details. It does not find every bad translation, and it cannot say that one is right.
 - Identical translations prove that a distinction was lost. They do not show which version is wrong. In some pairs the original
   was translated acceptably and only the changed version was not.
-- The back-translation check has false alarms, for example "after meals" that comes back as "after lunch". It also misses words
-  with two meanings. "Tablet" is the only one with a check of its own.
+- The back-translation check has many false alarms on new text (see above). It also misses words with two meanings. Only the 14 listed
+  dose words, and "miss", have a check of their own.
+- The word lists may lack a correct word, which gives a false alarm, or a wrong one, which would be missed.
 - Hindi, Bengali, Tamil, Urdu and Vietnamese have no reverse model here, so nothing checks the meaning in those languages.
-- The back-translation check was adjusted after seeing results from the benchmark and the warnings. Only the 40 new sentences test it
+- The back-translation check was adjusted after seeing results from the benchmark and the warnings. Only the 45 new sentences test it
   fairly. The identical-pair counts do not depend on it.
 - Warnings are covered by a fixed list of conditions, illnesses, medicines and handling steps. Anything else is listed as not checked.
 - The sentences are generated from templates. The rates are not estimates for real prescriptions.

@@ -32,7 +32,7 @@ export function AnyTranslator() {
     reset();
     try { setResult(compare(source, pasted, lang)); } catch (e) { setError(`${problem(e)}.`); }
   }
-  const more = result ? nextWordings(result) : [];
+  const more = result ? nextWordings(result, lang) : [];
 
   return (
     <>

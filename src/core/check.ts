@@ -1,6 +1,7 @@
 // Compares translations of an instruction and its twins, and searches for a safer wording.
 import { parse, render, toNumber, twins, type Fact, type FactType, type Parsed, type Twin } from "./facts.ts";
-import { differences } from "./back.ts";
+import { differences, lostWords } from "./back.ts";
+import { garbled, replaceable, swapWord, wordProblems } from "./words.ts";
 import type { Language } from "./languages.ts";
 
 /** "partial" is "clear" with some of the instruction not covered by any rule. */
@@ -64,6 +65,9 @@ export function showsNumber(output: string, n: number, lang?: Language): boolean
 const LATIN_SCRIPT = new Set(["es", "vi"]);
 const UNITS = /^(?:mg|mcg|ml|g|kg|µg|iu)$/i;
 
+/** English words that are not also words in Spanish or Vietnamese. */
+const ENGLISH = /^(?:instill|apply|swallow|chew|rinse|every|with|daily|twice|tablets|puffs?|patches|before|after|sachets?|lozenges?)$/i;
+
 /** English left standing in the translation, such as "BID" or "q4h" in the middle of a Hindi sentence. */
 export function leftInEnglish(parsed: Parsed, output: string, lang?: Language): Concern[] {
   if (!lang) return [];
@@ -71,7 +75,7 @@ export function leftInEnglish(parsed: Parsed, output: string, lang?: Language): 
   const plain = (w: string) => w.toLowerCase().replace(/\./g, "");
   // Spanish and Vietnamese use the same letters, so there only an abbreviation copied unchanged counts.
   const abbreviations = new Set(parsed.facts.flatMap((f) => (f.abbr ? [plain(f.abbr)] : [])));
-  const left = LATIN_SCRIPT.has(lang.code) ? words.filter((w) => abbreviations.has(plain(w))) : words;
+  const left = LATIN_SCRIPT.has(lang.code) ? words.filter((w) => abbreviations.has(plain(w)) || ENGLISH.test(w)) : words;
   return left.map((w) => {
     const fact = parsed.facts.findIndex((f) => f.text.toLowerCase().split(/[^a-z\d.-]+/).some((x) => plain(x) === plain(w)));
     return { kind: "english", type: parsed.facts[fact]?.type ?? "dose", detail: `“${w}” was left in English`, ...(fact >= 0 && { fact }) };
@@ -86,15 +90,13 @@ const shorthand = (parsed: Parsed): Concern[] => parsed.facts.flatMap((f, fact):
   f.abbr ? [{ kind: "abbr", type: f.type, fact, detail: `“${f.abbr}” is shorthand that translators often copy or misread` }] : []);
 
 /** "Swallow the tablet whole" can come out as a tablet computer, and the back-translation then says "tablet" again. */
-function wrongWord(text: string, output: string, lang?: Language): Concern[] {
-  const word = /\btab(?:let)?s?\b/i.test(text) && lang?.device?.find((w) => output.normalize("NFC").toLowerCase().includes(w.normalize("NFC")));
-  return word ? [{ kind: "word", type: "dose", detail: `“${word}” means a tablet computer or a device, not a pill` }] : [];
-}
+const wrongWord = (text: string, output: string, lang?: Language): Concern[] =>
+  [...(lang ? wordProblems(text, output, lang) : []).map((w) => w.detail), ...[garbled(output) ?? []].flat()].map((detail) => ({ kind: "word", type: "dose", detail }));
 
 /**
  * The stricter test a new wording has to pass. Being different from its twins is not enough:
- * every number in it must survive, nothing may be left in English, and where a reverse model exists
- * the back-translation must show no difference in meaning.
+ * every number in it must survive, nothing may be left in English, words such as "puff" and "patch" must have
+ * become a word known to be right, and where a reverse model exists the back-translation must show no difference.
  */
 export function whyNot(source: Parsed, text: string, output: string, lang?: Language, back?: string): string | null {
   for (const n of numbersIn(text)) {
@@ -104,8 +106,13 @@ export function whyNot(source: Parsed, text: string, output: string, lang?: Lang
   if (lang?.code === "zh" && /不含食物/.test(output) && source.facts.some((f) => f.value === "without food")) {
     return "“不含食物” can describe what the tablet contains instead of when to take it";
   }
-  const why = wrongWord(source.text, output, lang)[0] ?? leftInEnglish(source, output, lang)[0] ?? (back === undefined ? undefined : differences(source, back, text)[0]);
-  return why?.detail ?? null;
+  // Both texts are checked: the wording may still say "puff", or may have replaced it with "inhalation".
+  const wrong = wrongWord(text, output, lang)[0];
+  const why = wrong ?? leftInEnglish(source, output, lang)[0] ?? (back === undefined ? undefined : differences(source, back, text)[0]);
+  if (why) return why.detail;
+  // Parts no rule covers are only listed for the original. A new wording has to bring their words back too.
+  const lost = back === undefined ? undefined : lostWords(source.unchecked, back)[0];
+  return lost ? `“${lost}” did not come back` : null;
 }
 
 const numbersIn = (text: string) =>
@@ -118,7 +125,9 @@ export function concernsFor(parsed: Parsed, output: string, lang?: Language, bac
   const returned = back === undefined ? [] : differences(parsed, back).map((d): Concern =>
     ({ kind: "back", type: d.type, detail: d.detail, ...(d.fact !== undefined && { fact: d.fact }) }));
   const left = leftInEnglish(parsed, output, lang);
-  return [...wrongWord(parsed.text, output, lang), ...missing, ...left, ...shorthand(parsed).filter((c) => !left.some((l) => l.fact === c.fact)), ...returned];
+  // Shorthand such as "tab" is flagged as shorthand, so a missing word for it says nothing new.
+  const words = parsed.facts.some((f) => f.abbr) ? [] : wrongWord(parsed.text, output, lang);
+  return [...words, ...missing, ...left, ...shorthand(parsed).filter((c) => !left.some((l) => l.fact === c.fact)), ...returned];
 }
 
 export const verdictOf = (t: { identical: boolean }[], concerns: Concern[], unchecked: string[]): Verdict =>
@@ -188,11 +197,13 @@ export async function reword(r: Result, translate: Translate, o: CheckOptions = 
   const trouble = new Set(r.twins.filter((t) => t.identical).map((t) => t.fact));
   for (const c of r.concerns) if (c.fact !== undefined) trouble.add(c.fact);
   const attempts: Attempt[] = [];
-  // When "tablet" was read as a computer, every wording says "pill" instead.
-  const device = r.concerns.some((c) => c.kind === "word");
-  const word = (s: string) => (device ? s.replace(/\btablet(s?)\b/gi, "pill$1") : s);
-  const list = [...(device ? [r.parsed.facts.map(() => 0)] : []), ...candidates(r.parsed, trouble)].slice(0, MAX_ATTEMPTS);
-  for (const [i, wording] of list.entries()) {
+  // When a word was misread, as with "tablet" for a computer, every wording uses clearer English for it instead.
+  const misread = o.lang && r.concerns.some((c) => c.kind === "word") ? replaceable(r.parsed.text, r.output, o.lang) : [];
+  const words = misread.length ? misread[0].instead!.map((_, n) => (s: string) =>
+    misread.reduce((t, f) => swapWord(t, f, f.instead![Math.min(n, f.instead!.length - 1)]), s)) : [(s: string) => s];
+  const wordings = [...(misread.length ? [r.parsed.facts.map(() => 0)] : []), ...candidates(r.parsed, trouble)];
+  const list = wordings.flatMap((wording) => words.map((word) => ({ wording, word }))).slice(0, MAX_ATTEMPTS);
+  for (const [i, { wording, word }] of list.entries()) {
     const text = word(render(r.parsed, wording));
     const output = await translate(text);
     const back = o.back ? await o.back(output) : undefined;

@@ -146,3 +146,8 @@ footer.wrap { color: var(--soft); padding-block: 2.5rem 3rem; } footer p { max-w
 .why { display: block; color: var(--soft); }
 .pairs [aria-pressed=true] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .pairs .row { align-items: center; }
+.num { font: inherit; color: inherit; min-width: 0; min-height: 0; padding: 0 .3rem; border: 0; border-radius: .25rem; background: #d6e6ea; cursor: pointer; }
+.num:hover { outline: 2px solid var(--ink); }
+.figures b .num { font-size: inherit; letter-spacing: inherit; }
+.matrix button.none { background: transparent; font-weight: 400; color: var(--soft); } .matrix button.none strong { color: var(--ink); }
+.pairs .why { font-size: 1rem; }

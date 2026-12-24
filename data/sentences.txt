@@ -335,8 +335,10 @@ Do not stop taking this medicine after asking your doctor.
 Never take two doses at the same time.
 Take two doses at the same time.
 Never take three doses at the same time.
+Never take two doses at a different time.
 Do not drive after taking this medicine.
 Drive after taking this medicine.
+Do not drive before taking this medicine.
 Do not take this medicine if you are pregnant.
 Take this medicine if you are pregnant.
 Do not take this medicine if you are not pregnant.
@@ -433,5 +435,6 @@ Inject 1 unit before meals.
 Inject 10 units after meals.
 Take two tablets now, then one tablet every 6 hours.
 Take three tablets now, then one tablet every 6 hours.
+Take two tablets later, then one tablet every 6 hours.
 Take two tablets now, then two tablets every 6 hours.
 Take two tablets now, then one tablet every 8 hours.

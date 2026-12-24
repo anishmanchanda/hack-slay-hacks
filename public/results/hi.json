@@ -2659,11 +2659,9 @@
   {
    "source": "Wait at least 6 hours before the next dose.",
    "output": "अगली खुराक से कम से कम 6 घंटे पहले प्रतीक्षा करें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "before the next dose"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "limit",
@@ -2835,11 +2833,9 @@
   {
    "source": "Do not crush the tablet.",
    "output": "टैबलेट को क्रश न करें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the tablet"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2855,11 +2851,9 @@
   {
    "source": "Do not chew the capsule.",
    "output": "कैप्सूल को चबाएं न करें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "the capsule"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2901,11 +2895,9 @@
   {
    "source": "Do not stop taking this medicine without asking your doctor.",
    "output": "अपने डॉक्टर से पूछे बिना इस दवा को लेना बंद न करें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2929,11 +2921,9 @@
   {
    "source": "Never take two doses at the same time.",
    "output": "एक ही समय में कभी भी दो खुराक न लें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "at the same time"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2950,6 +2940,14 @@
      "text": "Never take three doses at the same time.",
      "output": "एक ही समय में तीन खुराक कभी न लें।",
      "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at the same time",
+     "to": "at a different time",
+     "text": "Never take two doses at a different time.",
+     "output": "एक अलग समय पर कभी भी दो खुराक न लें।",
+     "identical": false
     }
    ],
    "reword": null
@@ -2957,11 +2955,9 @@
   {
    "source": "Do not drive after taking this medicine.",
    "output": "इस दवा को लेने के बाद ड्राइव न करें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "after taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -2969,6 +2965,14 @@
      "to": "drive",
      "text": "Drive after taking this medicine.",
      "output": "इस दवा को लेने के बाद ड्राइव करें।",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after taking",
+     "to": "before taking",
+     "text": "Do not drive before taking this medicine.",
+     "output": "इस दवा को लेने से पहले ड्राइव न करें।",
      "identical": false
     }
    ],
@@ -3011,11 +3015,9 @@
   {
    "source": "Do not take this medicine unless your doctor tells you to.",
    "output": "इस दवा को तब तक न लें जब तक कि आपका डॉक्टर आपको न बताए।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "your doctor tells you to"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3085,11 +3087,9 @@
   {
    "source": "Do not use this cream on broken skin.",
    "output": "टूटी हुई त्वचा पर इस क्रीम का इस्तेमाल न करें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this cream on"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3113,11 +3113,9 @@
   {
    "source": "Do not give this medicine to children under 12 years.",
    "output": "12 साल से कम उम्र के बच्चों को यह दवा न दें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "this medicine to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -3806,11 +3804,9 @@
   {
    "source": "Take two tablets now, then one tablet every 6 hours.",
    "output": "अब दो गोलियां लें, फिर हर 6 घंटे में एक टैबलेट लें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "now, then"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "dose",
@@ -3818,6 +3814,14 @@
      "to": "three tablets",
      "text": "Take three tablets now, then one tablet every 6 hours.",
      "output": "अब तीन गोलियां लें, फिर हर 6 घंटे में एक टैबलेट लें।",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "now",
+     "to": "later",
+     "text": "Take two tablets later, then one tablet every 6 hours.",
+     "output": "बाद में दो गोलियां लें, फिर हर 6 घंटे में एक टैबलेट लें।",
      "identical": false
     },
     {
@@ -5425,11 +5429,9 @@
   {
    "source": "Do not give aspirin to children under 16 years.",
    "output": "16 साल से कम उम्र के बच्चों को एस्पिरिन न दें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "to children"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5469,11 +5471,9 @@
   {
    "source": "Do not drink alcohol while taking this medicine.",
    "output": "इस दवा को लेते समय शराब न पिएं।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "while taking this medicine"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "negation",
@@ -5489,6 +5489,14 @@
      "to": "milk",
      "text": "Do not drink milk while taking this medicine.",
      "output": "इस दवा को लेते समय दूध न पिएं।",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "while taking",
+     "to": "after you stop taking",
+     "text": "Do not drink alcohol after you stop taking this medicine.",
+     "output": "इस दवा को लेना बंद करने के बाद शराब न पिएं।",
      "identical": false
     }
    ],
@@ -5583,11 +5591,9 @@
   {
    "source": "Take all of the tablets, even if you feel better.",
    "output": "सभी गोलियां लें, भले ही आप बेहतर महसूस करें।",
-   "verdict": "partial",
+   "verdict": "clear",
    "concerns": [],
-   "unchecked": [
-    "Take all of the tablets"
-   ],
+   "unchecked": [],
    "twins": [
     {
      "type": "warning",
@@ -5606,7 +5612,7 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "the bottle well before use"
+    "the bottle well"
    ],
    "twins": [
     {
@@ -5615,6 +5621,14 @@
      "to": "do not shake",
      "text": "Do not shake the bottle well before use.",
      "output": "उपयोग करने से पहले बोतल को अच्छी तरह से हिलाएं नहीं।",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before use",
+     "to": "after use",
+     "text": "Shake the bottle well after use.",
+     "output": "उपयोग के बाद बोतल को अच्छी तरह से हिलाएं।",
      "identical": false
     }
    ],
@@ -5668,23 +5682,31 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "skip it and take the next dose at the usual time"
+    "it and take the next dose at the usual time"
    ],
    "twins": [
     {
      "type": "warning",
-     "from": "If you miss",
-     "to": "if you do not miss",
+     "from": "If you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
      "output": "यदि आप एक खुराक याद नहीं करते हैं, तो इसे छोड़ दें और सामान्य समय पर अगली खुराक लें।",
      "identical": false
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "If you miss two doses, skip it and take the next dose at the usual time.",
-     "output": "यदि आप दो खुराक याद करते हैं, तो इसे छोड़ दें और सामान्य समय पर अगली खुराक लें।",
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "If you take an extra dose, skip it and take the next dose at the usual time.",
+     "output": "यदि आप एक अतिरिक्त खुराक लेते हैं, तो इसे छोड़ दें और सामान्य समय पर अगली खुराक लें।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "skip",
+     "to": "do not skip",
+     "text": "If you miss a dose, do not skip it and take the next dose at the usual time.",
+     "output": "यदि आप एक खुराक याद करते हैं, तो इसे न छोड़ें और सामान्य समय पर अगली खुराक लें।",
      "identical": false
     }
    ],
@@ -5715,18 +5737,18 @@
     },
     {
      "type": "warning",
-     "from": "if you miss",
-     "to": "if you do not miss",
+     "from": "if you miss a dose",
+     "to": "if you do not miss a dose",
      "text": "Do not take two doses if you do not miss a dose.",
      "output": "यदि आप एक खुराक नहीं छोड़ते हैं तो दो खुराक न लें।",
      "identical": false
     },
     {
-     "type": "dose",
-     "from": "a dose",
-     "to": "two doses",
-     "text": "Do not take two doses if you miss two doses.",
-     "output": "यदि आप दो खुराक याद करते हैं तो दो खुराक न लें।",
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "Do not take two doses if you take an extra dose.",
+     "output": "यदि आप अतिरिक्त खुराक लेते हैं तो दो खुराक न लें।",
      "identical": false
     }
    ],
@@ -5834,16 +5856,31 @@
    "verdict": "partial",
    "concerns": [],
    "unchecked": [
-    "Get medical help right away",
-    "trouble breathing"
+    "Get medical help"
    ],
    "twins": [
+    {
+     "type": "timing",
+     "from": "right away",
+     "to": "later",
+     "text": "Get medical help later if you have trouble breathing.",
+     "output": "सांस लेने में परेशानी होने पर बाद में चिकित्सा सहायता प्राप्त करें।",
+     "identical": false
+    },
     {
      "type": "warning",
      "from": "if you have",
      "to": "if you do not have",
      "text": "Get medical help right away if you do not have trouble breathing.",
      "output": "यदि आपको सांस लेने में परेशानी नहीं है तो तुरंत चिकित्सा सहायता प्राप्त करें।",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "trouble breathing",
+     "to": "trouble sleeping",
+     "text": "Get medical help right away if you have trouble sleeping.",
+     "output": "यदि आपको सोने में परेशानी होती है तो तुरंत चिकित्सा सहायता प्राप्त करें।",
      "identical": false
     }
    ],

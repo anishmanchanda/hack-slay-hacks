@@ -12,7 +12,7 @@ export const FACT_LABEL: Record<FactType, string> = {
   limit: "Limit",
   negation: "Do / do not",
   site: "Where",
-  warning: "Warning",
+  warning: "Warning, handling",
 };
 
 /** One way of wording a fact. `own` wordings leave the sentence and become a sentence of their own. */
@@ -45,6 +45,7 @@ export interface Parsed {
 }
 
 const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+const NTH: Record<string, number> = { third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7 };
 const NUM = String.raw`(?:(?<![\d/])(?:\d+\s+)?\d+/\d+|(?<![/\d.,])\d{1,3}(?:,\d{3})+|(?<![/\d.,])\d+(?:\.\d+)?|half|a|an|${WORDS.slice(1).join("|")})`;
 const RANGE = String.raw`(${NUM})(?:\s*(?:to|or|-|–)\s*(${NUM}))?`;
 const COUNTED = "tablet|capsule|pill|puff|drop|patch|sachet|spoonful|teaspoonful|tablespoonful|teaspoon|tablespoon|tab|cap|tsp|tbsp|gtt|lozenge|suppository|spray|injection|dose|unit";
@@ -159,7 +160,7 @@ const OPPOSITE: Record<string, string> = {
   "minimum of": "maximum of", minimum: "maximum", "no less than": "no more than", "not less than": "not more than", "a minimum of": "a maximum of",
 };
 
-const MEAL = "food|meals|a meal|each meal|every meal|breakfast|lunch|dinner|eating|you eat";
+const MEAL = "food|meals|a meal|each meal|every meal|breakfast|lunch|dinner|eating|you eat|(?:each|every|a) feed(?:ing)?|(?:your|the|an) (?:evening meal|dinner|breakfast|lunch)";
 const eat = (rel: string, noun: string) => {
   if (rel === "with" || rel === "without") return null;
   const clause: Record<string, string> = {
@@ -171,6 +172,7 @@ const eat = (rel: string, noun: string) => {
 const REL: Record<string, string> = { before: "after", after: "before", with: "without", without: "with" };
 const PART: Record<string, string> = {
   "in the morning": "in the evening", "in the evening": "in the morning", "in the afternoon": "in the morning",
+  "at noon": "at midnight", "at midday": "at midnight", "at breakfast": "at dinner", "at lunch": "at breakfast", "at dinner": "at breakfast",
   "at night": "in the morning", "at bedtime": "in the morning", "every morning": "every night",
   "every night": "every morning", "every evening": "every morning", "each morning": "each night", "each night": "each morning",
 };
@@ -178,7 +180,7 @@ const PART_SAY: Record<string, string> = {
   "at bedtime": "just before you go to sleep", "in the morning": "after you wake up in the morning",
 };
 
-const PER = String.raw`\s+(?:in|per|a|every|within)\s+(?:(?:any|a)\s+)?(?:24 (?:hours|hrs)|24-hour period|day|week)|\s*/\s*day|\s+daily`;
+const PER = String.raw`\s+(?:in|per|a|every|within)\s+(?:(?:any|a|one)\s+)?(?:24 (?:hours|hrs)|24-hour period|day|week)|\s*/\s*day|\s+daily`;
 
 /** Label abbreviations for "n times a day", in the American and the British style. */
 const LATIN: Record<string, number> = { qd: 1, bid: 2, tid: 3, qid: 4, bd: 2, tds: 3, qds: 4 };
@@ -221,8 +223,28 @@ const NAMED: { is: string; re: string; other: string; again?: string }[] = [
   { is: "alcohol", re: "alcohol(?:ic (?:drinks?|beverages?))?", other: "milk", again: "alcoholic drinks" },
   { is: "milk", re: "milk", other: "alcohol" },
   { is: "grapefruit", re: "grapefruit", other: "orange" },
-  { is: "chest pain", re: "chest pains?|pain in (?:the|your) chest", other: "stomach pain", again: "pain in your chest" },
+  { is: "chest pain", re: "chest (?:pains?|hurts)|pain in (?:the|your) chest", other: "stomach pain", again: "pain in your chest" },
   { is: "stomach pain", re: "(?:stomach|abdominal) pains?|pain in (?:the|your) stomach", other: "chest pain", again: "pain in your stomach" },
+  { is: "breathing", re: "(?:trouble|difficulty|difficulties|problems?) (?:in |with )?breathing|breathing (?:trouble|problems?|difficult(?:y|ies))|shortness of breath", other: "trouble sleeping", again: "difficulty breathing" },
+  { is: "wheezing", re: "wheez(?:ing|es?|y)?", other: "itching" },
+  { is: "migraine", re: "migraines?", other: "stomach pain" },
+  { is: "headache", re: "headaches?", other: "stomach pain" },
+  { is: "cough", re: "cough(?:ing|s)?", other: "fever" },
+  { is: "nausea", re: "nausea|nauseous|feeling sick", other: "headache", again: "feeling sick" },
+  { is: "vomiting", re: "vomit(?:ing|s)?|throw(?:ing)? up", other: "coughing" },
+  { is: "itching", re: "itch(?:ing|y|es)?", other: "bleeding" },
+  { is: "swelling", re: "swell(?:ing|s)?|swollen", other: "itching" },
+  { is: "infection", re: "infections?", other: "pain" },
+  { is: "diarrhoea", re: "diarrh(?:o?ea)", other: "fever" },
+  { is: "pain", re: "pains?|painful", other: "fever" },
+  { is: "sleepy", re: "sleepy|drowsy|fall asleep", other: "hungry", again: "drowsy" },
+  { is: "sleep", re: "(?<=for |to )sleep(?:ing)?", other: "pain" },
+  { is: "sunlight", re: "(?:direct )?(?:sunlight|sun exposure|exposure to (?:the )?(?:sun|sunlight))", other: "cold air" },
+  { is: "sore throat", re: "sore throat|throat pain", other: "stomach pain" },
+  { is: "face", re: "(?<=(?:the|your) )face", other: "feet" },
+  { is: "wound", re: "wounds?", other: "healthy skin" },
+  { is: "double dose", re: "double dose", other: "half dose" },
+  { is: "affected area", re: "affected (?:area|skin|part)s?", other: "healthy skin", again: "affected part" },
   { is: "asthma", re: "asthma", other: "diabetes" },
   { is: "diabetes", re: "diabetes", other: "asthma" },
   { is: "bleeding", re: "bleed(?:ing|s)?", other: "itching" },
@@ -239,15 +261,15 @@ const either = (yes: string, no: string, say: [string, string][]) =>
 /** Warnings, conditions and handling. Checked before the general "do not" rule. */
 const WARNINGS: Rule[] = [
   { // even if you feel better
-    re: /\beven (?:if|when) you (?:feel|are feeling|are) (?:better|well|good|fine)\b/gi,
+    re: /\beven (?:if|when|though) (?:(?:you (?:feel|are feeling|are)|it feels) (?:better|well|good|fine|healthy)|(?:your|the) symptoms (?:go away|disappear|improve|stop|get better|are gone))\b/gi,
     make: (m) => either("finish: even if better", "finish: until better", [[m[0], "only until you feel better"], ["do not stop when you feel better", "stop when you feel better"]]),
   },
   { // until it is finished
-    re: /\buntil (?:(?:it is|they are|you have) )?(?:all )?(?:finished|gone|used up)(?: it| them)?\b/gi,
+    re: /\buntil (?:(?:it is|(?:the )?(?:bottle|pack|box) is|it's|they are|you have|you) )?(?:all )?(?:finish(?:ed)?|completed?|empty|done|gone|used up)(?: it| them)?\b/gi,
     make: (m) => either("finish: all", "finish: until better", [[m[0], "until you feel better"], ["until none is left", "until you feel well"]]),
   },
   { // if you have, if you do not get, when you are
-    re: /\b(if|when|whenever|in case) you (?:(do not|don['’]t) )?(?!do\b|don|should|must|will|may|can|need|eat|go\b|wake|sleep)([a-z]+)( not)?\b/gi,
+    re: /\b(if|when|whenever|in case) you (?:(do not|don['’]t) )?(?!do\b|don|should|must|will|may|can|need|eat|still|go\b|wake|sleep)([a-z]+)( not)?\b/gi,
     make: (m) => {
       const verb = m[3].toLowerCase(), be = verb === "are", no = !!(m[2] || m[4]);
       const say = (lead: string, not: boolean) => (be ? `${lead} you are${not ? " not" : ""}` : `${lead} you ${not ? "do not " : ""}${verb}`);
@@ -323,7 +345,252 @@ const WARNINGS: Rule[] = [
   })),
 ];
 
+/** A two-way swap that is only about time, order or amount, labelled "When". */
+const when = (yes: string, no: string, say: [string, string][]) => ({ ...either(yes, no, say), type: "timing" as const });
+/** Actions: every word for each, first the one that names it. */
+const ACTIONS = ["rinse wash clean", "change replace", "remove peel", "dissolve melt", "chew", "discard dispose", "skip omit", "mix stir"].map((g) => g.split(" "));
+const ADJECTIVES: [string, string, string][] = [["thin", "thick", "thin"], ["thick", "thin", "thick"], ["old", "new", "old"], ["used", "new", "old"], ["new", "old", "new"], ["clean", "dirty", "clean"], ["dry", "wet", "dry"]];
+const WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+const ORDINAL = ["zero", "first", "second", "third", "fourth", "fifth", "sixth", "seventh"];
+const DOING = "taking|using|swallowing|applying|opening|giving|putting(?: on)?|wearing|you (?:take|use|swallow|apply|open|give|wear|put(?: it)? on)";
+
+/** Everyday phrases around a dose. They come before the general rules, because some contain a shorter phrase. */
+const PHRASES: Rule[] = [
+  { // 1 hour before or 2 hours after meals
+    re: new RegExp(String.raw`\b(${NUM})\s+(minute|hour)s?\s+before\s+(?:\w+\s+)?or\s+(${NUM})\s+(minute|hour)s?\s+after\s+(${MEAL}|food|a meal)\b`, "gi"),
+    make: (m) => {
+      const a = num(m[1]), b = num(m[3]), noun = m[5].toLowerCase(), un = (n: number, u: string) => (n === 1 ? u : `${u}s`);
+      type V = { a: number; b: number; flip: boolean };
+      const say = (v: V, x: string, y: string) => `${x} ${un(v.a, m[2].toLowerCase())} ${v.flip ? "after" : "before"} or ${y} ${un(v.b, m[4].toLowerCase())} ${v.flip ? "before" : "after"} ${noun}`;
+      const base = { a: a.n, b: b.n, flip: false };
+      return draft<V>("timing", [base, { ...base, a: otherSpan(a.n, m[2].toLowerCase()) }, { ...base, b: otherSpan(b.n, m[4].toLowerCase()) }],
+        (v) => `${v.a} before or ${v.b} after food`, [(v) => say(v, like(v.a, a), like(v.b, b)), (v) => say(v, digits(v.a), digits(v.b))], { numbers: [a.n, b.n] });
+    },
+  },
+  { // if you miss a dose
+    re: /\b(if|when) you (?:miss|forget)(?: to take)? (?:(?:a|one|your|the) dose|one|it)\b/gi,
+    make: (m) => {
+      const lead = m[1].toLowerCase(), key = ["missed", "not missed", "extra"];
+      const ways = [[m[0], `${lead} you do not miss a dose`, `${lead} you take an extra dose`], [`${lead} you forget to take a dose`, `${lead} you do not forget to take a dose`, `${lead} you take a dose too many`]];
+      return draft<number>("warning", [0, 1, 2], (v) => `dose: ${key[v]}`, ways.map((w) => (v: number) => w[v]));
+    },
+  },
+  {
+    re: /\bmissed dose\b/gi,
+    make: (m) => either("which: missed", "which: next", [[m[0], "next dose"], ["dose that you forgot", "dose that comes next"]]),
+  },
+  { // every fourth day
+    re: new RegExp(String.raw`\bevery (${Object.keys(NTH).join("|")}) (day|week)\b`, "gi"),
+    make: (m) => {
+      const n = NTH[m[1].toLowerCase()], u = m[2].toLowerCase();
+      return draft<number>("frequency", [n, n - 1], (v) => `every ${v} ${u}`, [(v) => (v === n ? m[0] : v === 2 ? `every other ${u}` : `every ${Object.keys(NTH).find((k) => NTH[k] === v)} ${u}`), (v) => `every ${v} ${u}s`, (v) => `once every ${v} ${u}s`]);
+    },
+  },
+  { // for the first week
+    re: /\b(for|in|during) the (first|second|last) (day|week|month)\b/gi,
+    make: (m) => when(`span: ${m[2].toLowerCase()} ${m[3].toLowerCase()}`, "span: other", [[m[0], `after the ${m[2].toLowerCase()} ${m[3].toLowerCase()}`]]),
+  },
+  { // above 38 degrees
+    re: new RegExp(String.raw`\b(above|over|higher than|more than|below|under|lower than|less than) (${NUM}) ?(?:degrees?|°)`, "gi"),
+    make: (m) => {
+      const q = num(m[2]), up = /above|over|higher|more/i.test(m[1]);
+      type V = { up: boolean; n: number };
+      return draft<V>("warning", [{ up, n: q.n }, { up: !up, n: q.n }, { up, n: q.n + 2 }], (v) => `degrees: ${v.up ? "above" : "below"} ${v.n}`,
+        [(v) => (v.up === up && v.n === q.n ? m[0] : `${v.up === up ? m[1] : up ? "below" : "above"} ${digits(v.n)} degrees`), (v) => `${v.up ? "higher" : "lower"} than ${digits(v.n)} degrees`], { numbers: [q.n] });
+    },
+  },
+  {
+    re: /\b(today|tomorrow|the (?:next day|day after|following day))\b/gi,
+    make: (m) => {
+      const day = /today/i.test(m[1]) ? "today" : /tomorrow/i.test(m[1]) ? "tomorrow" : "next day", other = day === "tomorrow" ? "today" : day === "today" ? "tomorrow" : "the same day";
+      return when(`date: ${day}`, `date: ${other}`, [[m[0], other]]);
+    },
+  },
+  { // in the affected eye
+    re: /\b(?:affected|infected|sore) (eye|ear)\b/gi,
+    make: (m) => ({ ...either("which part: affected", "which part: healthy", [[m[0], `healthy ${m[1].toLowerCase()}`]]), type: "site" }),
+  },
+  { // on day 1, on the first day
+    re: /\b(?:on (?:the )?)?(?:day (\d+)|(first|second|third|fourth|fifth|sixth|seventh) day)\b/gi,
+    make: (m) => {
+      const n = m[1] ? Number(m[1]) : ORDINAL.indexOf(m[2].toLowerCase()), on = /^on/i.test(m[0]) ? "on " : "";
+      if (n < 1 || n > 6) return null;
+      return draft<number>("timing", [n, n + 1], (v) => `day: ${v}`, [(v) => (v === n ? m[0] : m[1] ? `${on}day ${v}` : `${on}the ${ORDINAL[v]} day`), (v) => `on the ${ORDINAL[v]} day`]);
+    },
+  },
+  { // on Monday
+    re: new RegExp(String.raw`\b(on\s+|every\s+|each\s+)?(${WEEKDAYS.join("|")})(s?)\b`, "gi"),
+    make: (m) => {
+      const i = WEEKDAYS.findIndex((d) => d.toLowerCase() === m[2].toLowerCase()), other = WEEKDAYS[(i + 3) % 7];
+      return when(`weekday: ${WEEKDAYS[i]}`, `weekday: ${other}`, [[m[0], `${(m[1] ?? "").toLowerCase()}${other}${m[3]}`]]);
+    },
+  },
+  { // immediately, now, as soon as you remember. "Right away" with "call" is still about time.
+    re: /\b(?:immediately|straight(?= (?:after|before))|right away|straight away|at once|as soon as (?:possible|you (?:can|remember)(?: it)?|remembered)|now)\b/gi,
+    make: (m) => when("soon: now", "soon: later", [[m[0], "later"], ["without waiting", "after waiting a while"]]),
+  },
+  {
+    re: /\b(?:it is |it's )?(?:almost|nearly|close to) (?:the )?time (?:for|of) (?:the|your) next (?:dose|one)\b/gi,
+    make: (m) => when("next: near", "next: far", [[m[0], "it is still a long time until the next dose"], ["you will take the next dose soon", "you will not take the next dose soon"]]),
+  },
+  { // with milk or food
+    re: /\b(with|without) (?:food or (?:a glass of )?milk|milk or food)\b/gi,
+    make: (m) => {
+      const w = /^with /i.test(m[0]);
+      return draft<boolean>("timing", [w, !w], (v) => `${v ? "with" : "without"} food`, [(v) => (v === w ? m[0] : `${v ? "with" : "without"} food or milk`), (v) => (v ? "while you eat food or drink milk" : "without eating food or drinking milk")]);
+    },
+  },
+  {
+    re: /\bat the same time\b/gi,
+    make: (m) => when("same time: yes", "same time: no", [[m[0], "at a different time"], ["at one fixed time", "at a different time"]]),
+  },
+  {
+    re: /\b(?:as a single dose|as one dose|in a single dose|in one dose|all together|all at one time)\b/gi,
+    make: (m) => when("split: no", "split: yes", [[m[0], "in separate doses"], ["all at one time", "at separate times"]]),
+  },
+  { // at the first sign of
+    re: /\bat the (?:first|earliest) signs? of\b/gi,
+    make: (m) => when("sign: first", "sign: end", [[m[0], "at the end of"], ["as soon as you notice", "after the end of"]]),
+  },
+  { // while you are taking this medicine
+    re: /\b(?:while|when|whilst|during)\s+(?:you\s+are\s+|you're\s+)?(taking|using|on)\b|\bduring (?=(?:this|the|your) (?:medication|medicine|treatment))/gi,
+    make: (m) => {
+      const verb = /using/i.test(m[1] ?? "") ? "using" : "taking";
+      return when("while: during", "while: afterwards", [[m[0], `after you stop ${verb}`], [`during the time you are ${verb}`, `after you finish ${verb}`]]);
+    },
+  },
+  { // before using, an hour before you travel, after each use
+    re: new RegExp(String.raw`\b(?:(?<!\bfor )(${NUM})\s+(minute|hour|day|week)s?\s+)?(before|after)\s+(${DOING}|(?:each |every |the )?use|you [a-z]+|exercise|exercising|surgery|(?:the|your|an?) (?:test|scan|operation|surgery|procedure|trip|journey|pain)|[a-z]{3,}ing)\b(?<!eating|you eat|feeding)`, "gi"),
+    make: (m) => {
+      const q = m[1] ? num(m[1]) : null, u = m[2]?.toLowerCase(), rel = m[3].toLowerCase(), what = m[4].toLowerCase();
+      type V = { r: string; n?: number };
+      const lead = (v: V, w: (n: number) => string) => (v.n === undefined ? "" : `${w(v.n)} ${v.n === 1 ? u : `${u}s`} `);
+      const values: V[] = [{ r: rel, n: q?.n }, { r: REL[rel], n: q?.n }];
+      if (q) values.push({ r: rel, n: otherSpan(q.n, u!) });
+      const say: ((v: V) => string)[] = [(v) => (v.r === rel && v.n === q?.n ? m[0] : `${lead(v, (n) => like(n, q!))}${v.r} ${what}`)];
+      if (q) say.push((v) => `${lead(v, digits)}${v.r} ${what}`);
+      if (!q && /ing$/.test(what)) say.push((v) => `${v.r} you start ${what}`);
+      return draft<V>("timing", values, (v) => `order: ${v.n ? `${v.n} ${u} ` : ""}${v.r}`, say, { numbers: q ? [q.n] : [] });
+    },
+  },
+  { // after 14 days, for 30 minutes
+    re: new RegExp(String.raw`\b(for(?: at least)?|after(?: at least)?|wait(?: for)?|(?:within|in)(?: any)?(?! (?:24|one day)))\s+(${NUM})\s+(minute|hour|second)s?\b|\bafter\s+(${NUM})\s+(day|week|month)s?\b`, "gi"),
+    make: (m) => {
+      const q = num(m[2] ?? m[4]), u = (m[3] ?? m[5]).toLowerCase(), rel = (m[1] ?? "after").toLowerCase(), pl = (v: number) => (v === 1 ? u : `${u}s`);
+      const at = m[0].toLowerCase().indexOf((m[2] ?? m[4]).toLowerCase(), rel.length);
+      return draft<number>("duration", [q.n, otherSpan(q.n, u)], (v) => `${/^after/.test(rel) ? "after " : /in/.test(rel) ? "within " : ""}${v} ${u}`, [(v) => `${m[0].slice(0, at)}${like(v, q)} ${pl(v)}`, (v) => `${rel} ${digits(v)} ${pl(v)}`], { numbers: [q.n] });
+    },
+  },
+  { // with a full glass of water, plenty of water
+    re: /\b(with|without) (?:(?:a |some |enough |plenty of |lots of |a lot of )?(?:(?:full |large |whole |big )?(?:glass|cup) of )?)water\b/gi,
+    make: (m) => {
+      const w = /^with /i.test(m[0]);
+      return when(`water: ${w ? "with" : "without"}`, `water: ${w ? "without" : "with"}`, [[m[0], w ? "without water" : "with water"], [w ? "while you drink water" : "without drinking water", w ? "without drinking water" : "while you drink water"]]);
+    },
+  },
+  {
+    re: /\ba (small|little) (?:amount|bit) of\b/gi,
+    make: (m) => either("amount: little", "amount: much", [[m[0], "a large amount of"], ["only a little", "a lot of"]]),
+  },
+  { // at 8 in the morning, at 9 pm
+    re: /\b(at\s+)?(\d{1,2})(?::00)?\s*(o['’]clock\b|a\.?m\b\.?|p\.?m\b\.?|(?=in the (?:morning|evening|afternoon)\b|at night\b))/gi,
+    make: (m) => {
+      const n = Number(m[2]);
+      if (n < 1 || n > 12) return null;
+      const say = (v: number) => `${m[1] ?? ""}${v}${m[0].slice((m[1] ?? "").length + m[2].length)}`;
+      return draft<number>("timing", [n, n > 2 ? n - 2 : n + 2], (v) => `clock: ${v}`, [say], { numbers: [n] });
+    },
+  },
+  {
+    re: /\b(?:plenty|lots|a lot) of\b/gi,
+    make: (m) => either("amount: much", "amount: little", [[m[0], "only a little"], ["a large amount of", "a small amount of"]]),
+  },
+  { // over 4 weeks
+    re: new RegExp(String.raw`(?<!\b(?:lasts|for|not) )\bover (${NUM}) (day|week|month)s?\b(?! old)`, "gi"),
+    make: (m) => {
+      const q = num(m[1]), u = m[2].toLowerCase(), pl = (v: number) => (v === 1 ? u : `${u}s`);
+      return draft<number>("duration", [q.n, otherSpan(q.n, u)], (v) => `${v} ${u}`, [(v) => `over ${like(v, q)} ${pl(v)}`, (v) => `during ${digits(v)} ${pl(v)}`], { numbers: [q.n] });
+    },
+  },
+  { // a quarter of a tablet
+    re: /\b(?:an? |one )?(quarter|third) (?:of )?(?:an?|one|the) (tablet|capsule|pill|dose|sachet|patch)\b/gi,
+    make: (m) => {
+      const unit = m[2].toLowerCase(), n = /quarter/i.test(m[1]) ? 0.25 : 0.33;
+      return draft<number>("dose", [n, 0.5, 1], (v) => `${v} ${canonicalUnit(unit)}`, [(v) => (v === n ? m[0] : v === 1 ? `one ${unit}` : `half of a ${unit}`), (v) => (v === n ? `${n === 0.25 ? "1/4" : "1/3"} of a ${unit}` : v === 1 ? `1 ${unit}` : `1/2 of a ${unit}`)]);
+    },
+  },
+  {
+    re: /\bwith or without (food|meals)\b/gi,
+    make: (m) => when("either: yes", "either: no", [[m[0], `only with ${m[1].toLowerCase()}`], ["when you have eaten or when you have not", "only when you have eaten"]]),
+  },
+  { // breathe out
+    re: /\bbreathe (in|out)\b/gi,
+    make: (m) => {
+      const v = m[1].toLowerCase(), other = v === "in" ? "out" : "in";
+      return either(`breath: ${v}`, `breath: ${other}`, [[m[0], `breathe ${other}`], [v === "in" ? "inhale" : "exhale", v === "in" ? "exhale" : "inhale"]]);
+    },
+  },
+  { // take it off
+    re: new RegExp(String.raw`${NOT_BEFORE}\btake (?:(it|them|the (?:old )?patch) off|off)\b`, "gi"),
+    make: (m) => either("do remove: yes", "do remove: no", [[m[0], m[1] ? `keep ${m[1].toLowerCase()} on` : "keep on"]]),
+  },
+  {
+    re: /\b(?:the )?(?:full|whole|entire|complete) course\b/gi,
+    make: (m) => either("course: all", "course: half", [[m[0], "half of the course"], ["all of the course", "only part of the course"]]),
+  },
+  {
+    re: /\b(reduce|lower|decrease|increase|raise)\b/gi,
+    make: (m) => {
+      const less = /reduce|lower|decrease/i.test(m[1]);
+      return either(`change: ${less ? "less" : "more"}`, `change: ${less ? "more" : "less"}`, [[m[0], less ? "increase" : "reduce"]]);
+    },
+  },
+  {
+    re: /\b(?:for )?as long as\b/gi,
+    make: (m) => when("until: as long", "until: as soon", [[m[0], "as soon as"], ["for the whole time that", "from the moment that"]]),
+  },
+  {
+    re: /\b(?:in the )?morning and (?:at )?(?:night|evening)\b/gi,
+    make: (m) => when("parts: both", "parts: one", [[m[0], "only in the morning"], ["once in the morning and once in the evening", "in the morning and not in the evening"]]),
+  },
+  { // in your eyes
+    re: /\b(in|into|on) (?:the|your) (eyes|ears|nose|mouth)\b/gi,
+    make: (m) => {
+      const part = m[2].toLowerCase(), other = part === "eyes" ? "ears" : part === "ears" ? "eyes" : part === "nose" ? "mouth" : "nose";
+      const key = (x: string) => (x === "eyes" || x === "ears" ? `both ${x.slice(0, 3)}` : `part: ${x}`); // "both eyes" is the same place
+      return { ...either(key(part), key(other), [[m[0], `${m[1].toLowerCase()} your ${other}`]]), type: "site" };
+    },
+  },
+  {
+    re: /\b(?:suddenly|abruptly)\b/gi,
+    make: (m) => either("pace: sudden", "pace: slow", [[m[0], "slowly"], ["all of a sudden", "little by little"]]),
+  },
+  {
+    re: /\b(?:under|into|in|below|beneath) (?:the|your) (skin|muscle)\b/gi,
+    make: (m) => {
+      const skin = /skin/i.test(m[1]);
+      return { ...either(skin ? "under skin" : "in muscle", skin ? "in muscle" : "under skin", [[m[0], skin ? "into the muscle" : "under the skin"]]), type: "site" };
+    },
+  },
+  { // throw it away
+    re: new RegExp(String.raw`${NOT_BEFORE}\bthrow (?:(it|them|the bottle|the rest)(?: away| out)?|away|out)\b`, "gi"),
+    make: (m) => either("do discard: yes", "do discard: no", [[m[0], `keep ${m[1]?.toLowerCase() ?? "it"}`]]),
+  },
+  { // rinse, chew, dissolve
+    re: new RegExp(String.raw`${NOT_BEFORE}(?<!\b(?:is|are|on|the|a) )\b(${ACTIONS.flat().filter((w) => w !== "clean").join("|")})\b`, "gi"),
+    make: (m) => {
+      const verb = m[1].toLowerCase(), name = ACTIONS.find((g) => g.includes(verb))![0];
+      return either(`do ${name}: yes`, `do ${name}: no`, [[m[0], `do not ${verb}`], [`you must ${verb}`, `you must not ${verb}`]]);
+    },
+  },
+  ...ADJECTIVES.map(([is, other, value]): Rule => ({
+    re: new RegExp(String.raw`(?<=\b(?:a|an|the|your|any|on|to|in|of|with|clean,?|dry,?|and) )${is}(?=,? (?:layer|patch|skin|dry|clean|and|one|bottle|area|hands|syringe|needle|spoon|film|coat|cloth))\b`, "gi"),
+    make: (m) => either(`adj: ${value}`, `adj: ${other}`, [[m[0], other]]),
+  })),
+];
+
 const RULES: Rule[] = [
+  ...PHRASES,
   { // BID, t.i.d., qds. "OD" is left out on purpose: it can mean once a day or the right eye.
     re: new RegExp(String.raw`(?<![\w.])(${dotted(Object.keys(LATIN))})(?!\w)`, "gi"),
     make: (m) => {
@@ -361,7 +628,7 @@ const RULES: Rule[] = [
     },
   },
   { // as needed, if required
-    re: /\b(?:only\s+)?(?:as|when|if|whenever)\s+(?:it is\s+|you\s+)?(?:needed|required|necessary|need it|need to)\b/gi,
+    re: /\b(?:only\s+)?(?:as|when|if|whenever)\s+(?:it is\s+|you\s+)?(?:still\s+)?(?:needed|required|necessary|need (?:it|them)|need to)\b/gi,
     make: (m) => draft<boolean>("timing", [true, false], (v) => (v ? "as needed" : "regularly"),
       [(v) => (v ? m[0] : "regularly"), (v) => (v ? "only when you need it" : "regularly, even if you feel well"), (v) => (v ? "only if needed" : "always, on a schedule")]),
   },
@@ -429,11 +696,11 @@ const RULES: Rule[] = [
     },
   },
   { // for 7 days
-    re: new RegExp(String.raw`\bfor\s+(?:the next\s+)?(${NUM})\s+(day|week|month)s?\b`, "gi"),
+    re: new RegExp(String.raw`\bfor\s+(?:the next\s+)?(${NUM})\s+(day|night|week|month)s?\b`, "gi"),
     make: (m) => {
       const q = num(m[1]), u = m[2].toLowerCase();
       type V = { n: number; u: string };
-      const u2 = u === "day" ? "week" : u === "week" ? "day" : "week";
+      const u2 = u === "day" || u === "night" ? "week" : u === "week" ? "day" : "week";
       const pl = (v: V) => (v.n === 1 ? v.u : `${v.u}s`);
       return draft<V>("duration", [{ n: q.n, u }, { n: otherSpan(q.n, u), u }, { n: q.n, u: u2 }],
         (v) => `${v.n} ${v.u}`,
@@ -445,7 +712,7 @@ const RULES: Rule[] = [
     },
   },
   { // every other day
-    re: /\b(every other|every second|alternate)\s+(day|week)s?\b/gi,
+    re: /\b(every other|every second|alternate)\s+(day|week|night|morning|evening)s?\b/gi,
     make: (m) => {
       const u = m[2].toLowerCase();
       return draft<boolean>("frequency", [true, false], (v) => (v ? `every 2 ${u}` : `every 1 ${u}`),
@@ -505,9 +772,9 @@ const RULES: Rule[] = [
     },
   },
   { // every day, daily
-    re: /\b(?:(every|each)\s+(day|week)|(daily|weekly))\b/gi,
+    re: /\b(?:(every|each)\s+(day|week|month)|(daily|weekly|monthly))\b/gi,
     make: (m) => {
-      const u = m[2]?.toLowerCase() ?? (/daily/i.test(m[3]) ? "day" : "week");
+      const u = m[2]?.toLowerCase() ?? (/daily/i.test(m[3]) ? "day" : /weekly/i.test(m[3]) ? "week" : "month");
       return draft<number>("frequency", [1, 2], (v) => `every ${v} ${u}`,
         [
           (v) => (v === 1 ? m[0] : `every other ${u}`),
@@ -615,7 +882,7 @@ const RULES: Rule[] = [
   },
   ...WARNINGS,
   { // do not crush
-    re: /\b(do not|don['’]t|never)\s+(?!exceed\b)([a-z]+)\b/gi,
+    re: /\b(do not|don['’]t|never)\s+(?!exceed\b)(lie down|[a-z]+)\b/gi,
     make: (m) => {
       const verb = m[2].toLowerCase();
       return draft<boolean>("negation", [true, false], (v) => (v ? "not" : "do"),
@@ -647,7 +914,9 @@ function canonicalUnit(u: string): string {
 
 // Words that carry no dosing fact on their own. Everything else outside a fact is reported.
 const PLAIN = new Set(("take give use put apply place inhale instil insert swallow the a an your this it its of to in into and then medicine medication "
-  + "dose doses please you for with by on wait leave keep store inject between next doctor pharmacist").split(" "));
+  + "dose doses please you for with by on wait leave keep store inject between next doctor pharmacist "
+  // Dose forms and other things that are named, not measured. words.ts checks that the dose forms were not misread.
+  + "taking using giving instill tablet tablets capsule capsules pill pills cream ointment inhaler patch drops spray syrup eye bottle mouth hands skin water drink layer child child's children baby all time these those another other more powder gel can wear tells only glass cup box pack in row test before affected area area").split(" "));
 
 export function parse(text: string): Parsed {
   const taken: Fact[] = [];
@@ -669,7 +938,9 @@ export function parse(text: string): Parsed {
   }
   taken.sort((a, b) => a.start - b.start);
   // With several sentences, "How often: ..." at the end could be read as belonging to the wrong one.
-  if (/[.!?;\n]\s*\S/.test(text.replace(/\d\.\d/g, "0"))) {
+  // The same goes for one sentence with two doses, two times or two frequencies.
+  const repeated = taken.some((f, i) => ["dose", "frequency", "timing"].includes(f.type) && taken.some((g, j) => j < i && g.type === f.type));
+  if (repeated || /[.!?;\n]\s*\S/.test(text.replace(/\d\.\d/g, "0"))) {
     for (const f of taken) f.wordings = f.wordings.filter((w) => !w.own);
   }
 

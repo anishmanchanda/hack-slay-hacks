@@ -13,17 +13,18 @@ This workflow is a proposal. Nobody in those jobs has tried it yet.
 
 **Solution.** Lost Dose changes one detail in the English and translates both versions. If the results are identical, the detail
 is gone, and anyone can see that by eye. For Arabic, Spanish and Chinese it also translates
-the result back and compares the meaning. It then searches for a wording that survives, and declines if there is none.
+the result back and compares the meaning. It also checks that words such as "tablet", "patch" and "puff" were not misread. It then searches for a wording that survives, and declines if there is none.
 
 **AI.** Mozilla's Firefox Translations neural models (MPL 2.0) run on the user's device through the Bergamot engine. They are what
 is tested. They also retest each new wording, and reverse models translate the results back. Finding the facts and comparing the text use fixed rules.
 
-**Results.** On 111 generated instructions in 8 languages, 30 of 2,672 pairs came out identical. Swapping "every day" with
-"every other day" was lost in 23 of 80. In the three languages with a reverse model, the back-translation check flagged 48 of 333
-translations, and 43 of those had no identical pair. A second translator, the small language model Qwen3-0.6B, gave identical
-translations for 10 of 334 pairs from English to Chinese. On 40 new sentences, the back-translation check raised false alarms on 2 of 113
-translations whose meaning came back intact, and caught 6 of 7 whose meaning changed. The AI coding agent made those judgements, by
-comparing English with English. It also caught 850 of 852 planted errors. No fluent reader has checked the rewordings, so we do not claim how many are right.
+**Results.** On 111 generated instructions in 8 languages, 30 of 2,696 pairs came out identical. Swapping "every day" with
+"every other day" was lost in 23 of 80. In the three languages with a reverse model, the back-translation check flagged 46 of 333
+translations, and 41 of those had no identical pair. A second translator, the small language model Qwen3-0.6B, gave identical
+translations for 10 of 337 pairs from English to Chinese. On 45 new sentences, the back-translation check caught 19 of 22 translations whose
+meaning changed, but it also raised false alarms on 27 of 113 whose meaning came back intact. The AI coding agent made those judgements, by
+comparing English with English. It also caught 865 of 867 planted errors. That is a best case, because we planted only the kinds of change the rules
+already know. No fluent reader has checked the rewordings, so we do not claim how many are right.
 
 **Limits.** It can prove a loss. It cannot certify a translation. The sentences are generated, and no clinician, fluent reader or
 user study has checked the results.
@@ -42,13 +43,14 @@ decided and checked themselves.
 | 1:20 | 5 ml without food, Chinese; Reword and retest | "Five millilitres without food became five millilitres of food. No wording passes, so it refuses." |
 | 1:40 | Swallow whole, Chinese; Reword and retest | "Swallow the tablet whole. In Chinese it became a tablet computer. Say pill, and it is a pill again." |
 | 1:55 | Other translators, Fill in a sample, Compare | "It works with any translator you already use." |
-| 2:10 | Evidence, select a cell | "Every number opens the sentences behind it." |
+| 2:10 | Evidence, select a cell | "Select a count in these tables, and the sentences behind it open." |
 | 2:20 | The footer | "Lost Dose can prove a loss. It cannot certify a translation." |
 
 ## Still to do by a person
 
 - Send fluent readers the `#review` page, put their sheets in `data/review`, then run `npm run review`.
-- Look through the 120 judgements on the Evidence page and correct any you disagree with.
+- Look through the 135 judgements on the Evidence page and correct any you disagree with.
+- Ask fluent readers to check the word lists in `src/core/words.ts`.
 - Show the workflow to a pharmacist, nurse or carer, and write down what they say.
 - Score a widely used service, such as Google Translate. Only a small Qwen model has been scored so far. The page has buttons that copy the
   sentences in parts.

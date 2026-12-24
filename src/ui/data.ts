@@ -43,6 +43,7 @@ export const EXAMPLES: { lang: string; text: string; label: string }[] = [
   { lang: "zh", text: "Take one tablet twice a week without food.", label: "Twice a week, Chinese" },
   { lang: "zh", text: "Give 5 ml every 6 hours without food.", label: "5 ml without food, Chinese" },
   { lang: "zh", text: "Swallow the tablet whole.", label: "Swallow whole, Chinese" },
+  { lang: "zh", text: "Use at most 2 patches a week.", label: "Skin patch, Chinese" },
   { lang: "hi", text: "Call your doctor if the fever lasts more than 3 days.", label: "Call your doctor, Hindi" },
   { lang: "es", text: "Take 2 tabs QID.", label: "Label shorthand, Spanish" },
   { lang: "ar", text: "Take 2 capsules 30 minutes before food.", label: "2 capsules, Arabic" },

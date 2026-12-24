@@ -4,721 +4,811 @@
  "labels": [
   {
    "lang": "ar",
-   "source": "Take 3 capsules twice a day with food.",
-   "same": true,
-   "why": "Eat for take"
-  },
-  {
-   "lang": "ar",
-   "source": "Take one tablet every 3 days.",
+   "source": "Take one tablet every 6 hours while the pain lasts.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Give 10 ml three times a day for 5 days.",
+   "source": "Take 2 capsules at the start of each meal.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Take 100 mg once a week before breakfast.",
+   "source": "Use one eye drop in each eye before you go to sleep.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Take 2 tablets every 8 hours.",
+   "source": "Swallow the tablets with cold water only.",
+   "same": true,
+   "why": "“I” is odd, but the action is clear"
+  },
+  {
+   "lang": "ar",
+   "source": "Take 250 mg three times a day until you finish the box.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Put 1 drop in the right eye at bedtime.",
+   "source": "Do not take the tablets if they have changed colour.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Take no more than 2 tablets in 24 hours.",
+   "source": "Give the child half a teaspoon twice a day.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Wait at least 12 hours between doses.",
+   "source": "Put the cream on dry skin after your shower.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Do not break the capsule.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Take 4 tablets on the first day, then 2 tablets every day.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Give 2 teaspoons every morning.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Stop taking this medicine if you get a fever.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Do not take this medicine if you have diabetes.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Do not take this medicine if you are breastfeeding.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Tell your doctor if you have kidney problems.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Call your doctor if you have stomach pain.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Do not give this medicine to children under 6 years.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "This medicine may cause bleeding.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Do not drink grapefruit juice with this medicine.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Shake before use.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Do not swim if you feel dizzy.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Do not take this medicine with ibuprofen.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Keep using this cream even if you feel better.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Take one capsule every other day with food.",
+   "source": "Take the first tablet tonight and the second tomorrow morning.",
    "same": false,
-   "why": "Every other day became every day"
+   "why": "A board, not a tablet"
   },
   {
    "lang": "ar",
-   "source": "Give half a tablet twice a day for 4 days.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Take 2 capsules one hour before dinner.",
+   "source": "You must finish the treatment, even if the itching stops.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Put 4 drops in the left ear three times a day.",
+   "source": "Take 1 tablet before a long flight.",
+   "same": true,
+   "why": "Trip for flight"
+  },
+  {
+   "lang": "ar",
+   "source": "Do not take ibuprofen and aspirin together.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Take one tablet at night on an empty stomach.",
+   "source": "Hold your breath for 10 seconds after each puff.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Inhale 1 puff twice a day.",
+   "source": "Take 4 tablets a day, spread evenly through the day.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Take up to 6 tablets a day.",
+   "source": "If you take too many tablets, go to the hospital at once.",
+   "same": true,
+   "why": "A lot for too many"
+  },
+  {
+   "lang": "ar",
+   "source": "Do not use this cream on children.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Do not exceed 3 doses in 24 hours.",
+   "source": "Your skin may burn easily in the sun.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Apply one patch every 7 days.",
+   "source": "Press the patch down firmly for 30 seconds.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Take 1.5 ml every 12 hours.",
+   "source": "Take one tablet twice a week, on Tuesday and Saturday.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Stop using these drops if you have eye pain.",
+   "source": "Skip breakfast on the morning of the test.",
    "same": true,
    "why": ""
   },
   {
    "lang": "ar",
-   "source": "Do not take this medicine if you are allergic to aspirin.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Ask your pharmacist if you have asthma.",
-   "same": true,
-   "why": "Broken grammar, same action"
-  },
-  {
-   "lang": "ar",
-   "source": "This medicine may cause nausea.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Do not chew the tablet.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Do not take this medicine after dinner.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "ar",
-   "source": "Take the last dose at least 2 hours before bedtime.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Take 3 capsules twice a day with food.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Take one tablet every 3 days.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Give 10 ml three times a day for 5 days.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Take 100 mg once a week before breakfast.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Take 2 tablets every 8 hours.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Put 1 drop in the right eye at bedtime.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Take no more than 2 tablets in 24 hours.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Wait at least 12 hours between doses.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Do not break the capsule.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Take 4 tablets on the first day, then 2 tablets every day.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Give 2 teaspoons every morning.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Stop taking this medicine if you get a fever.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Do not take this medicine if you have diabetes.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Do not take this medicine if you are breastfeeding.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Tell your doctor if you have kidney problems.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Call your doctor if you have stomach pain.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Do not give this medicine to children under 6 years.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "This medicine may cause bleeding.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Do not drink grapefruit juice with this medicine.",
+   "source": "Clean the inhaler once a week with warm water.",
    "same": false,
-   "why": "Grapefruit became a word that is not a fruit"
+   "why": "The inhaler is lost"
   },
   {
-   "lang": "es",
-   "source": "Shake before use.",
+   "lang": "ar",
+   "source": "Take 5 ml when you wake up and 10 ml before bed.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "es",
-   "source": "Do not swim if you feel dizzy.",
+   "lang": "ar",
+   "source": "Do not take this medicine for longer than 3 months.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "es",
-   "source": "Do not take this medicine with ibuprofen.",
-   "same": true,
-   "why": "Broken grammar, still a prohibition"
-  },
-  {
-   "lang": "es",
-   "source": "Keep using this cream even if you feel better.",
+   "lang": "ar",
+   "source": "Ask the pharmacist which painkillers are safe for you.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "es",
-   "source": "Take one capsule every other day with food.",
+   "lang": "ar",
+   "source": "Take one capsule for every 10 kg of body weight.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "es",
-   "source": "Give half a tablet twice a day for 4 days.",
+   "lang": "ar",
+   "source": "Do not eat grapefruit until you have finished the tablets.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "es",
-   "source": "Take 2 capsules one hour before dinner.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Put 4 drops in the left ear three times a day.",
-   "same": true,
-   "why": "On for in"
-  },
-  {
-   "lang": "es",
-   "source": "Take one tablet at night on an empty stomach.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Inhale 1 puff twice a day.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Take up to 6 tablets a day.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Do not exceed 3 doses in 24 hours.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Apply one patch every 7 days.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Take 1.5 ml every 12 hours.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Stop using these drops if you have eye pain.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Do not take this medicine if you are allergic to aspirin.",
-   "same": true,
-   "why": "Broken grammar, still a prohibition"
-  },
-  {
-   "lang": "es",
-   "source": "Ask your pharmacist if you have asthma.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "This medicine may cause nausea.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Do not chew the tablet.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Do not take this medicine after dinner.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "es",
-   "source": "Take the last dose at least 2 hours before bedtime.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "zh",
-   "source": "Take 3 capsules twice a day with food.",
+   "lang": "ar",
+   "source": "Take the white tablet in the morning and the red tablet at night.",
    "same": false,
-   "why": "Twice became once, and food became something to take"
+   "why": "A whiteboard, not a tablet"
   },
   {
-   "lang": "zh",
-   "source": "Take one tablet every 3 days.",
+   "lang": "ar",
+   "source": "Mix 2 spoonfuls of powder into a glass of juice.",
+   "same": true,
+   "why": "Tablespoons for spoonfuls"
+  },
+  {
+   "lang": "ar",
+   "source": "Give the medicine slowly into the side of the mouth.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Give 10 ml three times a day for 5 days.",
+   "lang": "ar",
+   "source": "Test your urine twice a day.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Take 100 mg once a week before breakfast.",
-   "same": true,
-   "why": "Still 100 mg each week before breakfast"
-  },
-  {
-   "lang": "zh",
-   "source": "Take 2 tablets every 8 hours.",
+   "lang": "ar",
+   "source": "Take the tablets every day for the rest of your life.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Put 1 drop in the right eye at bedtime.",
-   "same": true,
-   "why": "Broken grammar, same action"
-  },
-  {
-   "lang": "zh",
-   "source": "Take no more than 2 tablets in 24 hours.",
+   "lang": "ar",
+   "source": "Apply the gel only to spots, not to the whole face.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Wait at least 12 hours between doses.",
+   "lang": "ar",
+   "source": "Do not have more than two alcoholic drinks a day.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Do not break the capsule.",
-   "same": true,
-   "why": "Destroy for break"
-  },
-  {
-   "lang": "zh",
-   "source": "Take 4 tablets on the first day, then 2 tablets every day.",
+   "lang": "ar",
+   "source": "Use a new needle for every injection.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Give 2 teaspoons every morning.",
+   "lang": "ar",
+   "source": "Raise the dose by 5 mg each week.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Stop taking this medicine if you get a fever.",
+   "lang": "ar",
+   "source": "Take your heart medicine at the usual time on the day of the operation.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Do not take this medicine if you have diabetes.",
+   "lang": "ar",
+   "source": "Lie down for 10 minutes after you use the ear drops.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Do not take this medicine if you are breastfeeding.",
+   "lang": "ar",
+   "source": "Do not take two different cold medicines at once.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Tell your doctor if you have kidney problems.",
+   "lang": "ar",
+   "source": "Stop breastfeeding for 24 hours after the dose.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Call your doctor if you have stomach pain.",
-   "same": true,
-   "why": "Adds urgency, same action"
-  },
-  {
-   "lang": "zh",
-   "source": "Do not give this medicine to children under 6 years.",
+   "lang": "ar",
+   "source": "Take 1 tablet after each loose stool, up to 8 a day.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "This medicine may cause bleeding.",
+   "lang": "ar",
+   "source": "Keep this medicine away from heat and light.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Do not drink grapefruit juice with this medicine.",
+   "lang": "ar",
+   "source": "See your doctor again in two weeks.",
+   "same": true,
+   "why": "“Within” two weeks"
+  },
+  {
+   "lang": "ar",
+   "source": "The effect starts after about an hour.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Shake before use.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "zh",
-   "source": "Do not swim if you feel dizzy.",
-   "same": true,
-   "why": "Dizzily for dizzy"
-  },
-  {
-   "lang": "zh",
-   "source": "Do not take this medicine with ibuprofen.",
+   "lang": "ar",
+   "source": "Chew two tablets when you have heartburn.",
    "same": false,
-   "why": "It now forbids ibuprofen alone, not the two together"
+   "why": "Chewing is lost"
   },
   {
-   "lang": "zh",
-   "source": "Keep using this cream even if you feel better.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "zh",
-   "source": "Take one capsule every other day with food.",
+   "lang": "ar",
+   "source": "Do not give this syrup to a child who is asleep.",
    "same": false,
-   "why": "Every other day became every day, and food became something to bring"
+   "why": "A drink, not a syrup"
   },
   {
-   "lang": "zh",
-   "source": "Give half a tablet twice a day for 4 days.",
+   "lang": "es",
+   "source": "Take one tablet every 6 hours while the pain lasts.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Take 2 capsules one hour before dinner.",
+   "lang": "es",
+   "source": "Take 2 capsules at the start of each meal.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Put 4 drops in the left ear three times a day.",
+   "lang": "es",
+   "source": "Use one eye drop in each eye before you go to sleep.",
    "same": true,
    "why": ""
   },
   {
-   "lang": "zh",
-   "source": "Take one tablet at night on an empty stomach.",
+   "lang": "es",
+   "source": "Swallow the tablets with cold water only.",
+   "same": true,
+   "why": "The verb is garbled, but the action is clear"
+  },
+  {
+   "lang": "es",
+   "source": "Take 250 mg three times a day until you finish the box.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Do not take the tablets if they have changed colour.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Give the child half a teaspoon twice a day.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Put the cream on dry skin after your shower.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Take the first tablet tonight and the second tomorrow morning.",
    "same": false,
-   "why": "The empty stomach is gone"
+   "why": "“Tomorrow” is lost"
   },
   {
-   "lang": "zh",
-   "source": "Inhale 1 puff twice a day.",
+   "lang": "es",
+   "source": "You must finish the treatment, even if the itching stops.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Take 1 tablet before a long flight.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Do not take ibuprofen and aspirin together.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Hold your breath for 10 seconds after each puff.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Take 4 tablets a day, spread evenly through the day.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "If you take too many tablets, go to the hospital at once.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Do not use this cream on children.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Your skin may burn easily in the sun.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Press the patch down firmly for 30 seconds.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Take one tablet twice a week, on Tuesday and Saturday.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Skip breakfast on the morning of the test.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Clean the inhaler once a week with warm water.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Take 5 ml when you wake up and 10 ml before bed.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Do not take this medicine for longer than 3 months.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Ask the pharmacist which painkillers are safe for you.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Take one capsule for every 10 kg of body weight.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Do not eat grapefruit until you have finished the tablets.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Take the white tablet in the morning and the red tablet at night.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Mix 2 spoonfuls of powder into a glass of juice.",
+   "same": true,
+   "why": "Tablespoons for spoonfuls"
+  },
+  {
+   "lang": "es",
+   "source": "Give the medicine slowly into the side of the mouth.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Test your urine twice a day.",
    "same": false,
-   "why": "One puff is gone, and inhaling became breathing"
+   "why": "Try, not test"
   },
   {
-   "lang": "zh",
-   "source": "Take up to 6 tablets a day.",
+   "lang": "es",
+   "source": "Take the tablets every day for the rest of your life.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Apply the gel only to spots, not to the whole face.",
+   "same": false,
+   "why": "Stains, not spots"
+  },
+  {
+   "lang": "es",
+   "source": "Do not have more than two alcoholic drinks a day.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Use a new needle for every injection.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Raise the dose by 5 mg each week.",
+   "same": false,
+   "why": "Raising the dose is lost"
+  },
+  {
+   "lang": "es",
+   "source": "Take your heart medicine at the usual time on the day of the operation.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Lie down for 10 minutes after you use the ear drops.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Do not take two different cold medicines at once.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Stop breastfeeding for 24 hours after the dose.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Take 1 tablet after each loose stool, up to 8 a day.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Keep this medicine away from heat and light.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "See your doctor again in two weeks.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "The effect starts after about an hour.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "es",
+   "source": "Chew two tablets when you have heartburn.",
+   "same": false,
+   "why": "Chewing is lost"
+  },
+  {
+   "lang": "es",
+   "source": "Do not give this syrup to a child who is asleep.",
    "same": true,
    "why": ""
   },
   {
    "lang": "zh",
-   "source": "Do not exceed 3 doses in 24 hours.",
+   "source": "Take one tablet every 6 hours while the pain lasts.",
+   "same": false,
+   "why": "“While the pain lasts” is lost"
+  },
+  {
+   "lang": "zh",
+   "source": "Take 2 capsules at the start of each meal.",
    "same": true,
    "why": ""
   },
   {
    "lang": "zh",
-   "source": "Apply one patch every 7 days.",
+   "source": "Use one eye drop in each eye before you go to sleep.",
    "same": true,
-   "why": "The patch is understood"
+   "why": "Awkward, but one drop in each eye"
   },
   {
    "lang": "zh",
-   "source": "Take 1.5 ml every 12 hours.",
-   "same": true,
-   "why": ""
-  },
-  {
-   "lang": "zh",
-   "source": "Stop using these drops if you have eye pain.",
+   "source": "Swallow the tablets with cold water only.",
    "same": true,
    "why": ""
   },
   {
    "lang": "zh",
-   "source": "Do not take this medicine if you are allergic to aspirin.",
+   "source": "Take 250 mg three times a day until you finish the box.",
    "same": true,
    "why": ""
   },
   {
    "lang": "zh",
-   "source": "Ask your pharmacist if you have asthma.",
+   "source": "Do not take the tablets if they have changed colour.",
    "same": true,
    "why": ""
   },
   {
    "lang": "zh",
-   "source": "This medicine may cause nausea.",
+   "source": "Give the child half a teaspoon twice a day.",
+   "same": false,
+   "why": "Once a day, not twice"
+  },
+  {
+   "lang": "zh",
+   "source": "Put the cream on dry skin after your shower.",
    "same": true,
    "why": ""
   },
   {
    "lang": "zh",
-   "source": "Do not chew the tablet.",
+   "source": "Take the first tablet tonight and the second tomorrow morning.",
    "same": true,
    "why": ""
   },
   {
    "lang": "zh",
-   "source": "Do not take this medicine after dinner.",
+   "source": "You must finish the treatment, even if the itching stops.",
    "same": true,
    "why": ""
   },
   {
    "lang": "zh",
-   "source": "Take the last dose at least 2 hours before bedtime.",
+   "source": "Take 1 tablet before a long flight.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Do not take ibuprofen and aspirin together.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Hold your breath for 10 seconds after each puff.",
+   "same": false,
+   "why": "Swelling, not a puff"
+  },
+  {
+   "lang": "zh",
+   "source": "Take 4 tablets a day, spread evenly through the day.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "If you take too many tablets, go to the hospital at once.",
+   "same": false,
+   "why": "“Once”, not “at once”"
+  },
+  {
+   "lang": "zh",
+   "source": "Do not use this cream on children.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Your skin may burn easily in the sun.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Press the patch down firmly for 30 seconds.",
+   "same": true,
+   "why": "“Firmly” is missing"
+  },
+  {
+   "lang": "zh",
+   "source": "Take one tablet twice a week, on Tuesday and Saturday.",
+   "same": false,
+   "why": "One tablet is lost"
+  },
+  {
+   "lang": "zh",
+   "source": "Skip breakfast on the morning of the test.",
+   "same": false,
+   "why": "The test is lost, and it is no longer an instruction"
+  },
+  {
+   "lang": "zh",
+   "source": "Clean the inhaler once a week with warm water.",
+   "same": false,
+   "why": "Last week, not once a week"
+  },
+  {
+   "lang": "zh",
+   "source": "Take 5 ml when you wake up and 10 ml before bed.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Do not take this medicine for longer than 3 months.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Ask the pharmacist which painkillers are safe for you.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Take one capsule for every 10 kg of body weight.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Do not eat grapefruit until you have finished the tablets.",
+   "same": false,
+   "why": "Before taking the pill, not until they are finished"
+  },
+  {
+   "lang": "zh",
+   "source": "Take the white tablet in the morning and the red tablet at night.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Mix 2 spoonfuls of powder into a glass of juice.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Give the medicine slowly into the side of the mouth.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Test your urine twice a day.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Take the tablets every day for the rest of your life.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Apply the gel only to spots, not to the whole face.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Do not have more than two alcoholic drinks a day.",
+   "same": false,
+   "why": "Any drinks, not alcoholic ones"
+  },
+  {
+   "lang": "zh",
+   "source": "Use a new needle for every injection.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Raise the dose by 5 mg each week.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Take your heart medicine at the usual time on the day of the operation.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Lie down for 10 minutes after you use the ear drops.",
+   "same": false,
+   "why": "The 10 minutes belong to the drops"
+  },
+  {
+   "lang": "zh",
+   "source": "Do not take two different cold medicines at once.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Stop breastfeeding for 24 hours after the dose.",
+   "same": true,
+   "why": "“Within” 24 hours of the dose"
+  },
+  {
+   "lang": "zh",
+   "source": "Take 1 tablet after each loose stool, up to 8 a day.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Keep this medicine away from heat and light.",
+   "same": false,
+   "why": "Keeping it away from heat and light is lost"
+  },
+  {
+   "lang": "zh",
+   "source": "See your doctor again in two weeks.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "The effect starts after about an hour.",
+   "same": true,
+   "why": ""
+  },
+  {
+   "lang": "zh",
+   "source": "Chew two tablets when you have heartburn.",
+   "same": false,
+   "why": "Cut two slices, not chew two tablets"
+  },
+  {
+   "lang": "zh",
+   "source": "Do not give this syrup to a child who is asleep.",
    "same": true,
    "why": ""
   }

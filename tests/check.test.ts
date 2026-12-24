@@ -86,6 +86,18 @@ describe("back-translation", () => {
     ["Do not take ibuprofen if you are pregnant.", "Do not take ibuprofen during pregnancy."],
     ["Do not swallow the tablet whole.", "Don't swallow the entire tablet."],
   ])("accepts %s as %s", (source, back) => expect(diff(source, back)).toEqual([]));
+  it.each([
+    ["Change the patch every 3 days.", "Replace the patch every 3 days."],
+    ["Take 1 tablet an hour before you travel.", "Take one tablet an hour before the trip."],
+    ["Take one tablet every fourth day.", "Take one tablet every four days."],
+    ["Take your tablet at 8 in the morning.", "Take your tablet at 8 a.m."],
+    ["Take one tablet a day, except on Sundays.", "Take one tablet a day, except on Sundays."],
+    ["Take 25 mg daily, in the morning.", "Take 25 mg every morning."],
+  ])("accepts the synonyms in %s", (source, back) => expect(diff(source, back)).toEqual([]));
+  it("still tells apart what synonyms do not cover", () => {
+    expect(diff("Rub the gel into the knee.", "Rub the gel into the elbow.").join()).toMatch(/elbow/);
+    expect(diff("Take one tablet every other night.", "Take one tablet every night.").join()).toMatch(/every other night/);
+  });
   it("does not flag a value that belongs to another part of the instruction", () => {
     expect(diff("Take two tablets now, then one tablet every 6 hours.", "Take two tablets now, then one every 6 hours.")).toEqual([]);
   });
@@ -129,18 +141,54 @@ describe("label shorthand", () => {
 });
 
 describe("tablet read as a computer", () => {
-  const vi = language("vi"), t = (s: string) => `${s.replace(/tablet/i, "máy tính bảng")}`;
+  const vi = language("vi"), t = (s: string) => s.replace(/tablet/i, "máy tính bảng").replace(/pill/i, "viên thuốc").replace(/swallow/i, "nuốt").replace(/chew/i, "nhai");
   it("is suspect, and is retried with “pill”", async () => {
     const r = await check("Swallow the tablet whole.", t, { lang: vi });
     expect([r.verdict, r.concerns[0].kind]).toEqual(["suspect", "word"]);
     expect((await reword(r, t, { lang: vi })).found?.text).toBe("Swallow the pill whole.");
   });
   it("leaves the medicine word alone", async () => {
-    expect((await check("Swallow the tablet whole.", (s) => s.replace("tablet", "viên thuốc"), { lang: vi })).verdict).toBe("clear");
+    expect((await check("Swallow the tablet whole.", (s) => t(s.replace("tablet", "pill")), { lang: vi })).verdict).toBe("clear");
+  });
+});
+
+describe("dose words with the wrong meaning", () => {
+  const zh = language("zh"), ar = language("ar");
+  const words = async (text: string, out: string, lang = zh) => (await check(text, () => out, { lang })).concerns.filter((c) => c.kind === "word").map((c) => c.detail).join();
+  it.each([
+    ["Take 1-2 puffs only when you need it.", "只有在需要时才服用1-2个泡芙。", /泡芙.*cream puff/],
+    ["Apply 1 patch once a week.", "每周使用一次补丁。", /补丁.*software/],
+    ["Apply the cream twice a day.", "每天涂抹奶油两次。", /奶油.*dairy/],
+    ["Take the pill every day.", "每天服用避孕药。", /避孕.*contraceptive/],
+    ["Take 10 drops with water.", "10滴水。", /滴水.*drops of water/],
+    ["Take one tablet.", "上周服用一次。", /No known Chinese word for “tablet”/],
+    ["Take one tablet.", "睡觉前先先先先服用一片药片。", /先先先先.*broke down/],
+  ])("flags %s as %s", async (text, out, why) => expect(await words(text, out)).toMatch(why));
+  it("accepts the right words", async () => {
+    expect(await words("Inhale 2 puffs.", "吸入2喷。")).toBe("");
+    expect(await words("Take 1 pill.", "خذ حبة واحدة.", ar)).toBe("");
+  });
+  it("does not offer a wording that still says cream puffs, whatever comes back", async () => {
+    const t = (s: string) => `${s.replace(/puffs?/g, "泡芙")}`, r = await check("Take 1-2 puffs only when you need it.", t, { lang: zh });
+    const w = await reword(r, t, { lang: zh, back: (s) => s.replace(/泡芙/g, "puffs") });
+    expect(w.attempts.length).toBeGreaterThan(3);
+    expect(w.found).toBeNull();
+  });
+  it("tries clearer English for the misread word", async () => {
+    const t = (s: string) => s.replace(/skin patch/, "贴片").replace(/patch/, "补丁").replace(/[A-Za-z]+/g, (w) => "字".repeat(w.length % 2 + 1) + w.length);
+    expect((await reword(await check("Apply 1 patch every 3 days.", t, { lang: zh }), t, { lang: zh })).found?.text).toMatch(/skin patch/);
+  });
+  it("needs the words of a part no rule covers to come back in a new wording", () => {
+    const p = parse("Rub the gel into the knee 4 times a day.");
+    expect(whyNot(p, p.text, "4", undefined, "They are the gel on the knee 4 times a day.")).toMatch(/Rub/);
   });
 });
 
 describe("reword and retest", () => {
+  it("never moves a detail into a sentence of its own when there are two doses", async () => {
+    const t = () => "same", r = await reword(await check("Take 2 tablets at breakfast and 1 tablet at dinner.", t), t);
+    for (const a of r.attempts) expect(a.text).not.toMatch(/Do this/);
+  });
   it("says whether a reverse model confirmed the meaning", async () => {
     const t = loses(/every other day/, "every day"), r = await check("Take one tablet every other day.", t);
     expect((await reword(r, t)).found?.confirmed).toBe(false);
