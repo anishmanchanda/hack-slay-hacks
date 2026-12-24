@@ -1,0 +1,56 @@
+{
+  "v": 1,
+  "from": "en",
+  "to": "vi",
+  "gemmPrecision": "int8shiftAlphaAll",
+  "files": {
+    "lex": {
+      "size": 4597684,
+      "sha256": "18116817fcd3d24dcdfd97cb57e9e60472800dae3b8a007f6f36d61d645f699c",
+      "parts": [
+        {
+          "path": "lex.50.50.envi.s2t.bin",
+          "size": 4597684,
+          "sha256": "18116817fcd3d24dcdfd97cb57e9e60472800dae3b8a007f6f36d61d645f699c"
+        }
+      ]
+    },
+    "model": {
+      "size": 31561787,
+      "sha256": "04fa6044593a404c2aa02b3096f203880852df6f8f41e5eb966ed9f2b4366737",
+      "parts": [
+        {
+          "path": "model.envi.intgemm.alphas.bin.1",
+          "size": 8388608,
+          "sha256": "0da08ea4db143d7dd4c52a15860a44241281ac31b86f96d5e743bbbfe7155262"
+        },
+        {
+          "path": "model.envi.intgemm.alphas.bin.2",
+          "size": 8388608,
+          "sha256": "297498a6e7acf359b9b4decc23d611965d3d950e4885b6deae6c89cc349384f0"
+        },
+        {
+          "path": "model.envi.intgemm.alphas.bin.3",
+          "size": 8388608,
+          "sha256": "18c8406d29b61ed2c2b228f36591e20c4898ca2d48415193addc6aa7a53e7168"
+        },
+        {
+          "path": "model.envi.intgemm.alphas.bin.4",
+          "size": 6395963,
+          "sha256": "b161d13c7e91637ad1f3a67d1f331c9dd937e9d7b61fc979fc1fb2ceaff1228a"
+        }
+      ]
+    },
+    "vocab": {
+      "size": 785200,
+      "sha256": "76daa9a49e393e50c865c889290e4dc36e9453e5e1ec9df7b9f3bc39ea782537",
+      "parts": [
+        {
+          "path": "vocab.envi.spm",
+          "size": 785200,
+          "sha256": "76daa9a49e393e50c865c889290e4dc36e9453e5e1ec9df7b9f3bc39ea782537"
+        }
+      ]
+    }
+  }
+}

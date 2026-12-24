@@ -1,0 +1,71 @@
+{
+  "v": 1,
+  "from": "zh",
+  "to": "en",
+  "gemmPrecision": "int8shiftAlphaAll",
+  "files": {
+    "lex": {
+      "size": 9219192,
+      "sha256": "8524dd4c93ffd7f0ae7be32f77a7c14fea7cdbbebe34ea6ad0ec368d5ddd8b13",
+      "parts": [
+        {
+          "path": "lex.50.50.zhen.s2t.bin.1",
+          "size": 8388608,
+          "sha256": "1596ac9cc2990fc74767e2e9e658270d4b218514daf109bae3d00678b551e6c4"
+        },
+        {
+          "path": "lex.50.50.zhen.s2t.bin.2",
+          "size": 830584,
+          "sha256": "82bbf6f5dcd81cba2119dcd90c8f8e959d10da519a6ea3819b5103824867ead7"
+        }
+      ]
+    },
+    "model": {
+      "size": 43977787,
+      "sha256": "5cd149601802fc8a18124a1c1306144dbbedc058630c4ddb2d53aa76fa9c7c06",
+      "parts": [
+        {
+          "path": "model.zhen.intgemm.alphas.bin.1",
+          "size": 8388608,
+          "sha256": "8d5959eed2a0f46443a399a3559b18325b99e0d1fb666107dbee38194d2f796d"
+        },
+        {
+          "path": "model.zhen.intgemm.alphas.bin.2",
+          "size": 8388608,
+          "sha256": "48bdadb4ad79bdc0171116dd30ca6aab23b9e491f2dd9c63a65addcc13177155"
+        },
+        {
+          "path": "model.zhen.intgemm.alphas.bin.3",
+          "size": 8388608,
+          "sha256": "1908c974ba51b3d6b3c85cdd7492e1dd7a6934571edc5be1083b42aaf733e587"
+        },
+        {
+          "path": "model.zhen.intgemm.alphas.bin.4",
+          "size": 8388608,
+          "sha256": "6da4ab3d0f857798f68e23fda29f49868fe284f62b99db41fbb1947eeb77d802"
+        },
+        {
+          "path": "model.zhen.intgemm.alphas.bin.5",
+          "size": 8388608,
+          "sha256": "1aee93cfd5bcc878006a0d141c13b77341ee3ec75244f1e77f3ab78ab5f5a360"
+        },
+        {
+          "path": "model.zhen.intgemm.alphas.bin.6",
+          "size": 2034747,
+          "sha256": "6cf0562f45b4e27a6939ccdc93ee7951da30f973dc6f8e35621de41338e995bc"
+        }
+      ]
+    },
+    "vocab": {
+      "size": 1359697,
+      "sha256": "dff594318ab7d8b7b60b844ab98ebe6b932ae8045fab15235404c787715965b3",
+      "parts": [
+        {
+          "path": "vocab.zhen.spm",
+          "size": 1359697,
+          "sha256": "dff594318ab7d8b7b60b844ab98ebe6b932ae8045fab15235404c787715965b3"
+        }
+      ]
+    }
+  }
+}

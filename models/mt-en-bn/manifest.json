@@ -1,0 +1,51 @@
+{
+  "v": 1,
+  "from": "en",
+  "to": "bn",
+  "gemmPrecision": "int8shiftAlphaAll",
+  "files": {
+    "lex": {
+      "size": 3207488,
+      "sha256": "74ad4234a0a9cf57b21d99b34fefc14f7c731d7e76da7940eb0155c13a234b5e",
+      "parts": [
+        {
+          "path": "lex.50.50.enbn.s2t.bin",
+          "size": 3207488,
+          "sha256": "74ad4234a0a9cf57b21d99b34fefc14f7c731d7e76da7940eb0155c13a234b5e"
+        }
+      ]
+    },
+    "model": {
+      "size": 17141051,
+      "sha256": "b63c8d5f8fdc1fcb8bbb2d20c751faab94af67ee1822427665119c93a11f6596",
+      "parts": [
+        {
+          "path": "model.enbn.intgemm.alphas.bin.1",
+          "size": 8388608,
+          "sha256": "3f96e70f87db5d678899bb009326948051ab8871f26a309e52eeb8ee92b4f2fa"
+        },
+        {
+          "path": "model.enbn.intgemm.alphas.bin.2",
+          "size": 8388608,
+          "sha256": "21a8742ea60ea0479261062d74a463767af5b4d5e5a9db1f36f0295958a36a18"
+        },
+        {
+          "path": "model.enbn.intgemm.alphas.bin.3",
+          "size": 363835,
+          "sha256": "328c53fad6c7893901c7bf499339fbe3b05094595fe23bfbf2541700630e230b"
+        }
+      ]
+    },
+    "vocab": {
+      "size": 981226,
+      "sha256": "8895bebb290adc2a5ef46710d81be13d341883a8c6c233e0c060f968df0deef4",
+      "parts": [
+        {
+          "path": "vocab.enbn.spm",
+          "size": 981226,
+          "sha256": "8895bebb290adc2a5ef46710d81be13d341883a8c6c233e0c060f968df0deef4"
+        }
+      ]
+    }
+  }
+}

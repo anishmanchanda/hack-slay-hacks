@@ -1,0 +1,56 @@
+{
+  "v": 1,
+  "from": "ar",
+  "to": "en",
+  "gemmPrecision": "int8shiftAlphaAll",
+  "files": {
+    "lex": {
+      "size": 4627200,
+      "sha256": "4b45f14dbea40d368093a13563fc1ca48457ee70c1291c82b206f3baff210081",
+      "parts": [
+        {
+          "path": "lex.50.50.aren.s2t.bin",
+          "size": 4627200,
+          "sha256": "4b45f14dbea40d368093a13563fc1ca48457ee70c1291c82b206f3baff210081"
+        }
+      ]
+    },
+    "model": {
+      "size": 31561787,
+      "sha256": "7b7af0282dc5f4d8805b9a298c2fa828967e3f09ca10f1942ebeea0b2cfc12fa",
+      "parts": [
+        {
+          "path": "model.aren.intgemm.alphas.bin.1",
+          "size": 8388608,
+          "sha256": "f3c8552133b25de0ba9b26a05ea9e0cd02926be5a334f6560a85df60f81264b3"
+        },
+        {
+          "path": "model.aren.intgemm.alphas.bin.2",
+          "size": 8388608,
+          "sha256": "1d8ed41c232045ad33072aca2ca06a32c35b7d840bac55056fe191e085cfc05c"
+        },
+        {
+          "path": "model.aren.intgemm.alphas.bin.3",
+          "size": 8388608,
+          "sha256": "b6d6e8eda2c378553ba67cb5e40cf21c1486e626c76836832f5d49feb98b86f3"
+        },
+        {
+          "path": "model.aren.intgemm.alphas.bin.4",
+          "size": 6395963,
+          "sha256": "7fda2d71e0e093245ec12ba97383aa25099d272c51abeebea5c2a6a56fa76223"
+        }
+      ]
+    },
+    "vocab": {
+      "size": 860035,
+      "sha256": "51b4ee3f828d10015464523d0b4f5a6c086b0b2a9bde716a581001cf6c260366",
+      "parts": [
+        {
+          "path": "vocab.aren.spm",
+          "size": 860035,
+          "sha256": "51b4ee3f828d10015464523d0b4f5a6c086b0b2a9bde716a581001cf6c260366"
+        }
+      ]
+    }
+  }
+}

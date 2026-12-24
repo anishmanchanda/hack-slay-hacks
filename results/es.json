@@ -1,0 +1,6727 @@
+{
+ "lang": "es",
+ "items": [
+  {
+   "source": "Take one tablet once a day.",
+   "output": "Tome una tableta una vez al día.",
+   "back": "Take one tablet once a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a day.",
+     "output": "Tome dos comprimidos una vez al día.",
+     "identical": false,
+     "back": "Take two tablets once a day."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day.",
+     "output": "Tome una tableta dos veces al día.",
+     "identical": false,
+     "back": "Take one tablet twice a day."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take one tablet once a week.",
+     "output": "Tome una tableta una vez a la semana.",
+     "identical": false,
+     "back": "Take one tablet once a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg once a day.",
+   "output": "Tomar 250 mg una vez al día.",
+   "back": "Take 250 mg once daily.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg once a day.",
+     "output": "Tomar 25 mg una vez al día.",
+     "identical": false,
+     "back": "Take 25 mg once daily."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg once a day.",
+     "output": "Tomar 250 mcg una vez al día.",
+     "identical": false,
+     "back": "Take 250 mcg once daily."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take 250 mg twice a day.",
+     "output": "Tomar 250 mg dos veces al día.",
+     "identical": false,
+     "back": "Take 250 mg twice daily."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take 250 mg once a week.",
+     "output": "Tomar 250 mg una vez a la semana.",
+     "identical": false,
+     "back": "Take 250 mg once a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules twice a day.",
+   "output": "Tomar 2 cápsulas dos veces al día.",
+   "back": "Take 2 capsules twice a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules twice a day.",
+     "output": "Tomar 3 cápsulas dos veces al día.",
+     "identical": false,
+     "back": "Take 3 capsules twice a day."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take 2 capsules once a day.",
+     "output": "Tomar 2 cápsulas una vez al día.",
+     "identical": false,
+     "back": "Take 2 capsules once a day."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take 2 capsules twice a week.",
+     "output": "Tomar 2 cápsulas dos veces por semana.",
+     "identical": false,
+     "back": "Take 2 capsules twice a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg twice a day.",
+   "output": "Tomar 500 mcg dos veces al día.",
+   "back": "Take 500 mcg twice a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg twice a day.",
+     "output": "Tomar 50 mcg dos veces al día.",
+     "identical": false,
+     "back": "Take 50 mcg twice a day."
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg twice a day.",
+     "output": "Tomar 500 mg dos veces al día.",
+     "identical": false,
+     "back": "Take 500 mg twice daily."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take 500 mcg once a day.",
+     "output": "Tomar 500 mcg una vez al día.",
+     "identical": false,
+     "back": "Take 500 mcg once a day."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take 500 mcg twice a week.",
+     "output": "Tomar 500 mcg dos veces por semana.",
+     "identical": false,
+     "back": "Take 500 mcg twice a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml three times a day.",
+   "output": "Administra 5 ml tres veces al día.",
+   "back": "Give 5 ml three times a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml three times a day.",
+     "output": "Administra 6 ml tres veces al día.",
+     "identical": false,
+     "back": "Give 6 ml three times a day."
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Give 5 ml twice a day.",
+     "output": "Dar 5 ml dos veces al día.",
+     "identical": false,
+     "back": "Give 5 ml twice daily."
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Give 5 ml three times a week.",
+     "output": "Administra 5 ml tres veces por semana.",
+     "identical": false,
+     "back": "Manage 5 ml three times a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon three times a day.",
+   "output": "Dale una cucharadita tres veces al día.",
+   "back": "Give him a teaspoon three times a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons three times a day.",
+     "output": "Administre dos cucharaditas tres veces al día.",
+     "identical": false,
+     "back": "Give two teaspoons three times a day."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon three times a day.",
+     "output": "Administra una cucharada tres veces al día.",
+     "identical": false,
+     "back": "Give one tablespoon three times a day."
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day.",
+     "output": "Dale una cucharadita dos veces al día.",
+     "identical": false,
+     "back": "Give him a teaspoon twice a day."
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Give one teaspoon three times a week.",
+     "output": "Dale una cucharadita tres veces por semana.",
+     "identical": false,
+     "back": "Give him a teaspoon three times a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every other day.",
+   "output": "Tomar 250 mg cada dos días.",
+   "back": "Take 250 mg every other day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every other day.",
+     "output": "Tome 25 mg cada dos días.",
+     "identical": false,
+     "back": "Take 25 mg every other day."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every other day.",
+     "output": "Tome 250 mcg cada dos días.",
+     "identical": false,
+     "back": "Take 250 mcg every other day."
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 250 mg every day.",
+     "output": "Tomar 250 mg todos los días.",
+     "identical": false,
+     "back": "Take 250 mg daily."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every other day.",
+   "output": "Tome la mitad de una tableta cada dos días.",
+   "back": "Take half a tablet every other day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every other day.",
+     "output": "Tome una tableta cada dos días.",
+     "identical": false,
+     "back": "Take one tablet every other day."
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take half a tablet every day.",
+     "output": "Tome media tableta todos los días.",
+     "identical": false,
+     "back": "Take half a tablet every day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 6 hours.",
+   "output": "Tome 500 mcg cada 6 horas.",
+   "back": "Take 500 mcg every 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 6 hours.",
+     "output": "Tome 50 mcg cada 6 horas.",
+     "identical": false,
+     "back": "Take 50 mcg every 6 hours."
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 6 hours.",
+     "output": "Tomar 500 mg cada 6 horas.",
+     "identical": false,
+     "back": "Take 500 mg every 6 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 500 mcg every 8 hours.",
+     "output": "Tome 500 mcg cada 8 horas.",
+     "identical": false,
+     "back": "Take 500 mcg every 8 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every 6 hours.",
+   "output": "Tome una tableta cada 6 horas.",
+   "back": "Take one tablet every 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every 6 hours.",
+     "output": "Tomar dos comprimidos cada 6 horas.",
+     "identical": false,
+     "back": "Take two tablets every 6 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take one tablet every 8 hours.",
+     "output": "Tome una tableta cada 8 horas.",
+     "identical": false,
+     "back": "Take one tablet every 8 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon every 4 to 6 hours.",
+   "output": "Dale una cucharadita cada 4 a 6 horas.",
+   "back": "Give it a teaspoon every 4 to 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons every 4 to 6 hours.",
+     "output": "Administre dos cucharaditas cada 4 a 6 horas.",
+     "identical": false,
+     "back": "Give two teaspoons every 4 to 6 hours."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon every 4 to 6 hours.",
+     "output": "Administra una cucharada cada 4 a 6 horas.",
+     "identical": false,
+     "back": "Give one tablespoon every 4 to 6 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Give one teaspoon every 4 to 8 hours.",
+     "output": "Dar una cucharadita cada 4 a 8 horas.",
+     "identical": false,
+     "back": "Give a teaspoon every 4 to 8 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every 4 to 6 hours.",
+   "output": "Tomar 2 cápsulas cada 4 a 6 horas.",
+   "back": "Take 2 capsules every 4 to 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every 4 to 6 hours.",
+     "output": "Tomar 3 cápsulas cada 4 a 6 horas.",
+     "identical": false,
+     "back": "Take 3 capsules every 4 to 6 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 2 capsules every 4 to 8 hours.",
+     "output": "Tomar 2 cápsulas cada 4 a 8 horas.",
+     "identical": false,
+     "back": "Take 2 capsules every 4 to 8 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every 12 hours.",
+   "output": "Tome media tableta cada 12 horas.",
+   "back": "Take half a tablet every 12 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every 12 hours.",
+     "output": "Tome una tableta cada 12 horas.",
+     "identical": false,
+     "back": "Take one tablet every 12 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take half a tablet every 6 hours.",
+     "output": "Tome media tableta cada 6 horas.",
+     "identical": false,
+     "back": "Take half a tablet every 6 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml every 12 hours.",
+   "output": "Dar 5 ml cada 12 horas.",
+   "back": "Give 5 ml every 12 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 12 hours.",
+     "output": "Administra 6 ml cada 12 horas.",
+     "identical": false,
+     "back": "Give 6 ml every 12 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Give 5 ml every 6 hours.",
+     "output": "Dar 5 ml cada 6 horas.",
+     "identical": false,
+     "back": "Give 5 ml every 6 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet once a week.",
+   "output": "Tome una tableta una vez a la semana.",
+   "back": "Take one tablet once a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a week.",
+     "output": "Tome dos comprimidos una vez a la semana.",
+     "identical": false,
+     "back": "Take two tablets once a week."
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Take one tablet twice a week.",
+     "output": "Tome una tableta dos veces por semana.",
+     "identical": false,
+     "back": "Take one tablet twice a week."
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Take one tablet once a day.",
+     "output": "Tome una tableta una vez al día.",
+     "identical": false,
+     "back": "Take one tablet once a day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg once a week.",
+   "output": "Tomar 250 mg una vez a la semana.",
+   "back": "Take 250 mg once a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg once a week.",
+     "output": "Tomar 25 mg una vez a la semana.",
+     "identical": false,
+     "back": "Take 25 mg once a week."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg once a week.",
+     "output": "Tome 250 mcg una vez a la semana.",
+     "identical": false,
+     "back": "Take 250 mcg once a week."
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Take 250 mg twice a week.",
+     "output": "Tomar 250 mg dos veces por semana.",
+     "identical": false,
+     "back": "Take 250 mg twice a week."
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Take 250 mg once a day.",
+     "output": "Tomar 250 mg una vez al día.",
+     "identical": false,
+     "back": "Take 250 mg once daily."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every day.",
+   "output": "Tomar 2 cápsulas al día.",
+   "back": "Take 2 capsules a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every day.",
+     "output": "Tomar 3 cápsulas cada día.",
+     "identical": false,
+     "back": "Take 3 capsules each day."
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 2 capsules every other day.",
+     "output": "Tomar 2 cápsulas cada dos días.",
+     "identical": false,
+     "back": "Take 2 capsules every other day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every day.",
+   "output": "Tome 500 mcg todos los días.",
+   "back": "Take 500 mcg every day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every day.",
+     "output": "Tomar 50 mcg todos los días.",
+     "identical": false,
+     "back": "Take 50 mcg every day."
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every day.",
+     "output": "Tome 500 mg todos los días.",
+     "identical": false,
+     "back": "Take 500 mg every day."
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 500 mcg every other day.",
+     "output": "Tome 500 mcg cada dos días.",
+     "identical": false,
+     "back": "Take 500 mcg every other day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml twice a week.",
+   "output": "Dar 5 ml dos veces a la semana.",
+   "back": "Give 5 ml twice a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml twice a week.",
+     "output": "Dar 6 ml dos veces por semana.",
+     "identical": false,
+     "back": "Give 6 ml twice a week."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Give 5 ml once a week.",
+     "output": "Dar 5 ml una vez por semana.",
+     "identical": false,
+     "back": "Give 5 ml once a week."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Give 5 ml twice a day.",
+     "output": "Dar 5 ml dos veces al día.",
+     "identical": false,
+     "back": "Give 5 ml twice daily."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon twice a week.",
+   "output": "Dale una cucharadita dos veces por semana.",
+   "back": "Give him a teaspoon twice a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons twice a week.",
+     "output": "Administre dos cucharaditas dos veces por semana.",
+     "identical": false,
+     "back": "Give two teaspoons twice a week."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon twice a week.",
+     "output": "Administra una cucharada dos veces por semana.",
+     "identical": false,
+     "back": "Give one tablespoon twice a week."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Give one teaspoon once a week.",
+     "output": "Dale una cucharadita una vez a la semana.",
+     "identical": false,
+     "back": "Give him a teaspoon once a week."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day.",
+     "output": "Dale una cucharadita dos veces al día.",
+     "identical": false,
+     "back": "Give him a teaspoon twice a day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg 4 times daily.",
+   "output": "Tomar 250 mg 4 veces al día.",
+   "back": "Take 250 mg 4 times daily.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg 4 times daily.",
+     "output": "Tomar 25 mg 4 veces al día.",
+     "identical": false,
+     "back": "Take 25 mg 4 times daily."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg 4 times daily.",
+     "output": "Tomar 250 mcg 4 veces al día.",
+     "identical": false,
+     "back": "Take 250 mcg 4 times a day."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take 250 mg 3 times daily.",
+     "output": "Tomar 250 mg 3 veces al día.",
+     "identical": false,
+     "back": "Take 250 mg 3 times a day."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take 250 mg 4 times weekly.",
+     "output": "Tome 250 mg 4 veces por semana.",
+     "identical": false,
+     "back": "Take 250 mg 4 times a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet 4 times daily.",
+   "output": "Tome medio comprimido 4 veces al día.",
+   "back": "Take half a tablet 4 times a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet 4 times daily.",
+     "output": "Tome una tableta 4 veces al día.",
+     "identical": false,
+     "back": "Take one tablet 4 times a day."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take half a tablet 3 times daily.",
+     "output": "Tome medio comprimido 3 veces al día.",
+     "identical": false,
+     "back": "Take half a tablet 3 times a day."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take half a tablet 4 times weekly.",
+     "output": "Tome la mitad de un comprimido 4 veces por semana.",
+     "identical": false,
+     "back": "Take half a tablet 4 times a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 2 days.",
+   "output": "Tome 500 mcg cada 2 días.",
+   "back": "Take 500 mcg every 2 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 2 days.",
+     "output": "Tomar 50 mcg cada 2 días.",
+     "identical": false,
+     "back": "Take 50 mcg every 2 days."
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 2 days.",
+     "output": "Tome 500 mg cada 2 días.",
+     "identical": false,
+     "back": "Take 500 mg every 2 days."
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Take 500 mcg every 3 days.",
+     "output": "Tomar 500 mcg cada 3 días.",
+     "identical": false,
+     "back": "Take 500 mcg every 3 days."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every 2 days.",
+   "output": "Tome una tableta cada 2 días.",
+   "back": "Take one tablet every 2 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every 2 days.",
+     "output": "Tomar dos comprimidos cada 2 días.",
+     "identical": false,
+     "back": "Take two tablets every 2 days."
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Take one tablet every 3 days.",
+     "output": "Tome una tableta cada 3 días.",
+     "identical": false,
+     "back": "Take one tablet every 3 days."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules before meals.",
+   "output": "Tome 2 cápsulas antes de las comidas.",
+   "back": "Take 2 capsules before meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules before meals.",
+     "output": "Tome 3 cápsulas antes de las comidas.",
+     "identical": false,
+     "back": "Take 3 capsules before meals."
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 2 capsules after meals.",
+     "output": "Tome 2 cápsulas después de las comidas.",
+     "identical": false,
+     "back": "Take 2 capsules after meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg before meals.",
+   "output": "Tome 500 mcg antes de las comidas.",
+   "back": "Take 500 mcg before meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg before meals.",
+     "output": "Tome 50 mcg antes de las comidas.",
+     "identical": false,
+     "back": "Take 50 mcg before meals."
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg before meals.",
+     "output": "Tome 500 mg antes de las comidas.",
+     "identical": false,
+     "back": "Take 500 mg before meals."
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 500 mcg after meals.",
+     "output": "Tome 500 mcg después de las comidas.",
+     "identical": false,
+     "back": "Take 500 mcg after meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml after meals.",
+   "output": "Dar 5 ml después de las comidas.",
+   "back": "Give 5 ml after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml after meals.",
+     "output": "Dar 6 ml después de las comidas.",
+     "identical": false,
+     "back": "Give 6 ml after meals."
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give 5 ml before meals.",
+     "output": "Dar 5 ml antes de las comidas.",
+     "identical": false,
+     "back": "Give 5 ml before meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon after meals.",
+   "output": "Dale una cucharadita después de las comidas.",
+   "back": "Give him a teaspoon after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons after meals.",
+     "output": "Administre dos cucharaditas después de las comidas.",
+     "identical": false,
+     "back": "Give two teaspoons after meals."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon after meals.",
+     "output": "Administra una cucharada después de las comidas.",
+     "identical": false,
+     "back": "Give a tablespoon after meals."
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one teaspoon before meals.",
+     "output": "Dale una cucharadita antes de las comidas.",
+     "identical": false,
+     "back": "Give him a teaspoon before meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg with food.",
+   "output": "Tome 250 mg con alimentos.",
+   "back": "Take 250 mg with food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg with food.",
+     "output": "Tome 25 mg con alimentos.",
+     "identical": false,
+     "back": "Take 25 mg with food."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg with food.",
+     "output": "Tome 250 mcg con comida.",
+     "identical": false,
+     "back": "Take 250 mcg with food."
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 250 mg without food.",
+     "output": "Tome 250 mg sin alimentos.",
+     "identical": false,
+     "back": "Take 250 mg without food."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet with food.",
+   "output": "Tome la mitad de un comprimido con comida.",
+   "back": "Take half a tablet with food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet with food.",
+     "output": "Tome una tableta con comida.",
+     "identical": false,
+     "back": "Take a tablet with food."
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take half a tablet without food.",
+     "output": "Tome la mitad de una tableta sin comida.",
+     "identical": false,
+     "back": "Take half a tablet without food."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg without food.",
+   "output": "Tome 500 mcg sin comida.",
+   "back": "Take 500 mcg without food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg without food.",
+     "output": "Tome 50 mcg sin comida.",
+     "identical": false,
+     "back": "Take 50 mcg without food."
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg without food.",
+     "output": "Tome 500 mg sin alimentos.",
+     "identical": false,
+     "back": "Take 500 mg without food."
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take 500 mcg with food.",
+     "output": "Tome 500 mcg con la comida.",
+     "identical": false,
+     "back": "Take 500 mcg with food."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet without food.",
+   "output": "Tome una tableta sin comida.",
+   "back": "Take a tablet without food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets without food.",
+     "output": "Tome dos pastillas sin comida.",
+     "identical": false,
+     "back": "Take two pills without food."
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take one tablet with food.",
+     "output": "Tome una tableta con comida.",
+     "identical": false,
+     "back": "Take a tablet with food."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon on an empty stomach.",
+   "output": "Dale una cucharadita con el estómago vacío.",
+   "back": "Give him a teaspoon on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons on an empty stomach.",
+     "output": "Administre dos cucharaditas con el estómago vacío.",
+     "identical": false,
+     "back": "Give two teaspoons on an empty stomach."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon on an empty stomach.",
+     "output": "Administra una cucharada con el estómago vacío.",
+     "identical": false,
+     "back": "Give a tablespoon on an empty stomach."
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Give one teaspoon on a full stomach.",
+     "output": "Dale una cucharadita con el estómago lleno.",
+     "identical": false,
+     "back": "Give him a teaspoon on a full stomach."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules on an empty stomach.",
+   "output": "Tome 2 cápsulas con el estómago vacío.",
+   "back": "Take 2 capsules on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules on an empty stomach.",
+     "output": "Tome 3 cápsulas con el estómago vacío.",
+     "identical": false,
+     "back": "Take 3 capsules on an empty stomach."
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take 2 capsules on a full stomach.",
+     "output": "Tome 2 cápsulas con el estómago lleno.",
+     "identical": false,
+     "back": "Take 2 capsules with a full stomach."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet in the morning.",
+   "output": "Tome media tableta por la mañana.",
+   "back": "Take half a tablet in the morning.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet in the morning.",
+     "output": "Tome una tableta por la mañana.",
+     "identical": false,
+     "back": "Take one tablet in the morning."
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Take half a tablet in the evening.",
+     "output": "Tome media tableta por la noche.",
+     "identical": false,
+     "back": "Take half a tablet at night."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml in the morning.",
+   "output": "Dar 5 ml por la mañana.",
+   "back": "Give 5 ml in the morning.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml in the morning.",
+     "output": "Dar 6 ml por la mañana.",
+     "identical": false,
+     "back": "Give 6 ml in the morning."
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Give 5 ml in the evening.",
+     "output": "Dar 5 ml en la noche.",
+     "identical": false,
+     "back": "Give 5 ml at night."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet at bedtime.",
+   "output": "Tome una tableta a la hora de acostarse.",
+   "back": "Take a tablet at bedtime.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets at bedtime.",
+     "output": "Tome dos comprimidos a la hora de acostarse.",
+     "identical": false,
+     "back": "Take two tablets at bedtime."
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Take one tablet in the morning.",
+     "output": "Tome una tableta por la mañana.",
+     "identical": false,
+     "back": "Take one tablet in the morning."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg at bedtime.",
+   "output": "Tome 250 mg a la hora de acostarse.",
+   "back": "Take 250 mg at bedtime.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg at bedtime.",
+     "output": "Tome 25 mg a la hora de acostarse.",
+     "identical": false,
+     "back": "Take 25 mg at bedtime."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg at bedtime.",
+     "output": "Tome 250 mcg a la hora de acostarse.",
+     "identical": false,
+     "back": "Take 250 mcg at bedtime."
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Take 250 mg in the morning.",
+     "output": "Tomar 250 mg por la mañana.",
+     "identical": false,
+     "back": "Take 250 mg in the morning."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules 30 minutes before food.",
+   "output": "Tome 2 cápsulas 30 minutos antes de la comida.",
+   "back": "Take 2 capsules 30 minutes before meal.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules 30 minutes before food.",
+     "output": "Tomar 3 cápsulas 30 minutos antes de la comida.",
+     "identical": false,
+     "back": "Take 3 capsules 30 minutes before meal."
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "30 minutes after food",
+     "text": "Take 2 capsules 30 minutes after food.",
+     "output": "Tome 2 cápsulas 30 minutos después de la comida.",
+     "identical": false,
+     "back": "Take 2 capsules 30 minutes after lunch."
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "60 minutes before food",
+     "text": "Take 2 capsules 60 minutes before food.",
+     "output": "Tomar 2 cápsulas 60 minutos antes de la comida.",
+     "identical": false,
+     "back": "Take 2 capsules 60 minutes before meal."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg 30 minutes before food.",
+   "output": "Tome 500 mcg 30 minutos antes de la comida.",
+   "back": "Take 500 mcg 30 minutes before lunch.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“lunch” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg 30 minutes before food.",
+     "output": "Tome 50 mcg 30 minutos antes de la comida.",
+     "identical": false,
+     "back": "Take 50 mcg 30 minutes before lunch."
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg 30 minutes before food.",
+     "output": "Tome 500 mg 30 minutos antes de la comida.",
+     "identical": false,
+     "back": "Take 500 mg 30 minutes before meal."
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "30 minutes after food",
+     "text": "Take 500 mcg 30 minutes after food.",
+     "output": "Tome 500 mcg 30 minutos después de la comida.",
+     "identical": false,
+     "back": "Take 500 mcg 30 minutes after lunch."
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "60 minutes before food",
+     "text": "Take 500 mcg 60 minutes before food.",
+     "output": "Tome 500 mcg 60 minutos antes de la comida.",
+     "identical": false,
+     "back": "Take 500 mcg 60 minutes before meal."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 500 micrograms 30 minutes before food.",
+    "output": "Tome 500 microgramos 30 minutos antes de la comida.",
+    "back": "Take 500 micrograms 30 minutes before meal.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Give 5 ml 2 hours after food.",
+   "output": "Administra 5 ml 2 horas después de la comida.",
+   "back": "Give 5 ml 2 hours after lunch.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“lunch” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml 2 hours after food.",
+     "output": "Administra 6 ml 2 horas después de la comida.",
+     "identical": false,
+     "back": "Give 6 ml 2 hours after lunch."
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "2 hours before food",
+     "text": "Give 5 ml 2 hours before food.",
+     "output": "Administra 5 ml 2 horas antes de la comida.",
+     "identical": false,
+     "back": "Give 5 ml 2 hours before meal."
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "4 hours after food",
+     "text": "Give 5 ml 4 hours after food.",
+     "output": "Administra 5 ml 4 horas después de la comida.",
+     "identical": false,
+     "back": "Give 5 ml 4 hours after lunch."
+    }
+   ],
+   "reword": {
+    "tried": 0,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Give one teaspoon 2 hours after food.",
+   "output": "Dale una cucharadita 2 horas después de la comida.",
+   "back": "Give it a teaspoon 2 hours after the meal.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons 2 hours after food.",
+     "output": "Administre dos cucharaditas 2 horas después de la comida.",
+     "identical": false,
+     "back": "Give two teaspoons 2 hours after the meal."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon 2 hours after food.",
+     "output": "Administra una cucharada 2 horas después de la comida.",
+     "identical": false,
+     "back": "Give one tablespoon 2 hours after the meal."
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "2 hours before food",
+     "text": "Give one teaspoon 2 hours before food.",
+     "output": "Dale una cucharadita 2 horas antes de la comida.",
+     "identical": false,
+     "back": "Give it a teaspoon 2 hours before the meal."
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "4 hours after food",
+     "text": "Give one teaspoon 4 hours after food.",
+     "output": "Dale una cucharadita 4 horas después de la comida.",
+     "identical": false,
+     "back": "Give it a teaspoon 4 hours after the meal."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every night.",
+   "output": "Tome 250 mg cada noche.",
+   "back": "Take 250 mg each night.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every night.",
+     "output": "Tome 25 mg cada noche.",
+     "identical": false,
+     "back": "Take 25 mg each night."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every night.",
+     "output": "Tome 250 mcg cada noche.",
+     "identical": false,
+     "back": "Take 250 mcg each night."
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Take 250 mg every morning.",
+     "output": "Tome 250 mg cada mañana.",
+     "identical": false,
+     "back": "Take 250 mg each morning."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every night.",
+   "output": "Tome media tableta cada noche.",
+   "back": "Take half a tablet each night.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every night.",
+     "output": "Tome una tableta cada noche.",
+     "identical": false,
+     "back": "Take one tablet each night."
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Take half a tablet every morning.",
+     "output": "Tome media tableta cada mañana.",
+     "identical": false,
+     "back": "Take half a tablet every morning."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet once a day for 3 days.",
+   "output": "Tome una tableta una vez al día durante 3 días.",
+   "back": "Take one tablet once daily for 3 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a day for 3 days.",
+     "output": "Tome dos comprimidos una vez al día durante 3 días.",
+     "identical": false,
+     "back": "Take two tablets once daily for 3 days."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day for 3 days.",
+     "output": "Tome una tableta dos veces al día durante 3 días.",
+     "identical": false,
+     "back": "Take one tablet twice daily for 3 days."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take one tablet once a week for 3 days.",
+     "output": "Tome una tableta una vez a la semana durante 3 días.",
+     "identical": false,
+     "back": "Take one tablet once a week for 3 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 5 days",
+     "text": "Take one tablet once a day for 5 days.",
+     "output": "Tome una tableta una vez al día durante 5 días.",
+     "identical": false,
+     "back": "Take one tablet once daily for 5 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 3 weeks",
+     "text": "Take one tablet once a day for 3 weeks.",
+     "output": "Tome una tableta una vez al día durante 3 semanas.",
+     "identical": false,
+     "back": "Take one tablet once daily for 3 weeks."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon every 4 to 6 hours for 3 days.",
+   "output": "Administre una cucharadita cada 4 a 6 horas durante 3 días.",
+   "back": "Give one teaspoon every 4 to 6 hours for 3 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons every 4 to 6 hours for 3 days.",
+     "output": "Administre dos cucharaditas cada 4 a 6 horas durante 3 días.",
+     "identical": false,
+     "back": "Give two teaspoons every 4 to 6 hours for 3 days."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon every 4 to 6 hours for 3 days.",
+     "output": "Administra una cucharada cada 4 a 6 horas durante 3 días.",
+     "identical": false,
+     "back": "Give one tablespoon every 4 to 6 hours for 3 days."
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Give one teaspoon every 4 to 8 hours for 3 days.",
+     "output": "Administre una cucharadita cada 4 a 8 horas durante 3 días.",
+     "identical": false,
+     "back": "Give one teaspoon every 4 to 8 hours for 3 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 5 days",
+     "text": "Give one teaspoon every 4 to 6 hours for 5 days.",
+     "output": "Administre una cucharadita cada 4 a 6 horas durante 5 días.",
+     "identical": false,
+     "back": "Give one teaspoon every 4 to 6 hours for 5 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 3 weeks",
+     "text": "Give one teaspoon every 4 to 6 hours for 3 weeks.",
+     "output": "Administre una cucharadita cada 4 a 6 horas durante 3 semanas.",
+     "identical": false,
+     "back": "Give one teaspoon every 4 to 6 hours for 3 weeks."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every 4 to 6 hours for 5 days.",
+   "output": "Tomar 2 cápsulas cada 4 a 6 horas durante 5 días.",
+   "back": "Take 2 capsules every 4 to 6 hours for 5 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every 4 to 6 hours for 5 days.",
+     "output": "Tomar 3 cápsulas cada 4 a 6 horas durante 5 días.",
+     "identical": false,
+     "back": "Take 3 capsules every 4 to 6 hours for 5 days."
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 2 capsules every 4 to 8 hours for 5 days.",
+     "output": "Tomar 2 cápsulas cada 4 a 8 horas durante 5 días.",
+     "identical": false,
+     "back": "Take 2 capsules every 4 to 8 hours for 5 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 7 days",
+     "text": "Take 2 capsules every 4 to 6 hours for 7 days.",
+     "output": "Tomar 2 cápsulas cada 4 a 6 horas durante 7 días.",
+     "identical": false,
+     "back": "Take 2 capsules every 4 to 6 hours for 7 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 5 weeks",
+     "text": "Take 2 capsules every 4 to 6 hours for 5 weeks.",
+     "output": "Tomar 2 cápsulas cada 4 a 6 horas durante 5 semanas.",
+     "identical": false,
+     "back": "Take 2 capsules every 4 to 6 hours for 5 weeks."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet 4 times daily for 5 days.",
+   "output": "Tome medio comprimido 4 veces al día durante 5 días.",
+   "back": "Take half a tablet 4 times daily for 5 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet 4 times daily for 5 days.",
+     "output": "Tome una tableta 4 veces al día durante 5 días.",
+     "identical": false,
+     "back": "Take one tablet 4 times a day for 5 days."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take half a tablet 3 times daily for 5 days.",
+     "output": "Tome medio comprimido 3 veces al día durante 5 días.",
+     "identical": false,
+     "back": "Take half a tablet 3 times a day for 5 days."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take half a tablet 4 times weekly for 5 days.",
+     "output": "Tome medio comprimido 4 veces por semana durante 5 días.",
+     "identical": false,
+     "back": "Take half a tablet 4 times a week for 5 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 7 days",
+     "text": "Take half a tablet 4 times daily for 7 days.",
+     "output": "Tome medio comprimido 4 veces al día durante 7 días.",
+     "identical": false,
+     "back": "Take half a tablet 4 times a day for 7 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 5 weeks",
+     "text": "Take half a tablet 4 times daily for 5 weeks.",
+     "output": "Tome la mitad de un comprimido 4 veces al día durante 5 semanas.",
+     "identical": false,
+     "back": "Take half a tablet 4 times a day for 5 weeks."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml 4 times daily for 7 days.",
+   "output": "Administra 5 ml 4 veces al día durante 7 días.",
+   "back": "Give 5 ml 4 times daily for 7 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml 4 times daily for 7 days.",
+     "output": "Administra 6 ml 4 veces al día durante 7 días.",
+     "identical": false,
+     "back": "Give 6 ml 4 times daily for 7 days."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Give 5 ml 3 times daily for 7 days.",
+     "output": "Administra 5 ml 3 veces al día durante 7 días.",
+     "identical": false,
+     "back": "Give 5 ml 3 times daily for 7 days."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Give 5 ml 4 times weekly for 7 days.",
+     "output": "Administra 5 ml 4 veces por semana durante 7 días.",
+     "identical": false,
+     "back": "Give 5 ml 4 times per week for 7 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 10 days",
+     "text": "Give 5 ml 4 times daily for 10 days.",
+     "output": "Administra 5 ml 4 veces al día durante 10 días.",
+     "identical": false,
+     "back": "Give 5 ml 4 times daily for 10 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 7 weeks",
+     "text": "Give 5 ml 4 times daily for 7 weeks.",
+     "output": "Administra 5 ml 4 veces al día durante 7 semanas.",
+     "identical": false,
+     "back": "Give 5 ml 4 times daily for 7 weeks."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every other day for 7 days.",
+   "output": "Tome una tableta cada dos días durante 7 días.",
+   "back": "Take one tablet every other day for 7 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every other day for 7 days.",
+     "output": "Tome dos comprimidos cada dos días durante 7 días.",
+     "identical": false,
+     "back": "Take two tablets every other day for 7 days."
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take one tablet every day for 7 days.",
+     "output": "Tome una tableta todos los días durante 7 días.",
+     "identical": false,
+     "back": "Take one tablet every day for 7 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 10 days",
+     "text": "Take one tablet every other day for 10 days.",
+     "output": "Tome una tableta cada dos días durante 10 días.",
+     "identical": false,
+     "back": "Take one tablet every other day for 10 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 7 weeks",
+     "text": "Take one tablet every other day for 7 weeks.",
+     "output": "Tome una tableta cada dos días durante 7 semanas.",
+     "identical": false,
+     "back": "Take one tablet every other day for 7 weeks."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every other day for 10 days.",
+   "output": "Tomar 250 mg cada dos días durante 10 días.",
+   "back": "Take 250 mg every other day for 10 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every other day for 10 days.",
+     "output": "Tomar 25 mg cada dos días durante 10 días.",
+     "identical": false,
+     "back": "Take 25 mg every other day for 10 days."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every other day for 10 days.",
+     "output": "Tome 250 mcg cada dos días durante 10 días.",
+     "identical": false,
+     "back": "Take 250 mcg every other day for 10 days."
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 250 mg every day for 10 days.",
+     "output": "Tomar 250 mg todos los días durante 10 días.",
+     "identical": false,
+     "back": "Take 250 mg daily for 10 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 250 mg every other day for 14 days.",
+     "output": "Tomar 250 mg cada dos días durante 14 días.",
+     "identical": false,
+     "back": "Take 250 mg every other day for 14 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 250 mg every other day for 10 weeks.",
+     "output": "Tome 250 mg cada dos días durante 10 semanas.",
+     "identical": false,
+     "back": "Take 250 mg every other day for 10 weeks."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every day for 10 days.",
+   "output": "Tomar 2 cápsulas al día durante 10 días.",
+   "back": "Take 2 capsules daily for 10 days.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every day for 10 days.",
+     "output": "Tomar 3 cápsulas cada día durante 10 días.",
+     "identical": false,
+     "back": "Take 3 capsules each day for 10 days."
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 2 capsules every other day for 10 days.",
+     "output": "Tomar 2 cápsulas cada dos días durante 10 días.",
+     "identical": false,
+     "back": "Take 2 capsules every other day for 10 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 2 capsules every day for 14 days.",
+     "output": "Tomar 2 cápsulas al día durante 14 días.",
+     "identical": false,
+     "back": "Take 2 capsules daily for 14 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 2 capsules every day for 10 weeks.",
+     "output": "Tomar 2 cápsulas al día durante 10 semanas.",
+     "identical": false,
+     "back": "Take 2 capsules daily for 10 weeks."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every day for 2 weeks.",
+   "output": "Tome 500 mcg todos los días durante 2 semanas.",
+   "back": "Take 500 mcg every day for 2 weeks.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every day for 2 weeks.",
+     "output": "Tome 50 mcg todos los días durante 2 semanas.",
+     "identical": false,
+     "back": "Take 50 mcg every day for 2 weeks."
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every day for 2 weeks.",
+     "output": "Tomar 500 mg todos los días durante 2 semanas.",
+     "identical": false,
+     "back": "Take 500 mg every day for 2 weeks."
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 500 mcg every other day for 2 weeks.",
+     "output": "Tome 500 mcg cada dos días durante 2 semanas.",
+     "identical": false,
+     "back": "Take 500 mcg every two days for 2 weeks."
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 3 weeks",
+     "text": "Take 500 mcg every day for 3 weeks.",
+     "output": "Tome 500 mcg todos los días durante 3 semanas.",
+     "identical": false,
+     "back": "Take 500 mcg every day for 3 weeks."
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 2 days",
+     "text": "Take 500 mcg every day for 2 days.",
+     "output": "Tome 500 mcg todos los días durante 2 días.",
+     "identical": false,
+     "back": "Take 500 mcg every day for 2 days."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml twice a day for 2 weeks.",
+   "output": "Administra 5 ml dos veces al día durante 2 semanas.",
+   "back": "Give 5 ml twice daily for 2 weeks.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml twice a day for 2 weeks.",
+     "output": "Administra 6 ml dos veces al día durante 2 semanas.",
+     "identical": false,
+     "back": "Give 6 ml twice daily for 2 weeks."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give 5 ml once a day for 2 weeks.",
+     "output": "Administra 5 ml una vez al día durante 2 semanas.",
+     "identical": false,
+     "back": "Give 5 ml once daily for 2 weeks."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give 5 ml twice a week for 2 weeks.",
+     "output": "Administra 5 ml dos veces por semana durante 2 semanas.",
+     "identical": false,
+     "back": "Give 5 ml twice a week for 2 weeks."
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 3 weeks",
+     "text": "Give 5 ml twice a day for 3 weeks.",
+     "output": "Administra 5 ml dos veces al día durante 3 semanas.",
+     "identical": false,
+     "back": "Give 5 ml twice daily for 3 weeks."
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 2 days",
+     "text": "Give 5 ml twice a day for 2 days.",
+     "output": "Administra 5 ml dos veces al día durante 2 días.",
+     "identical": false,
+     "back": "Give 5 ml twice daily for 2 days."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon twice a day for one month.",
+   "output": "Dale una cucharadita dos veces al día durante un mes.",
+   "back": "Give it a teaspoon twice a day for a month.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons twice a day for one month.",
+     "output": "Administre dos cucharaditas dos veces al día durante un mes.",
+     "identical": false,
+     "back": "Give two teaspoons twice a day for a month."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon twice a day for one month.",
+     "output": "Administra una cucharada dos veces al día durante un mes.",
+     "identical": false,
+     "back": "Give a tablespoon twice a day for a month."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give one teaspoon once a day for one month.",
+     "output": "Dale una cucharadita una vez al día durante un mes.",
+     "identical": false,
+     "back": "Give it a teaspoon once a day for a month."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give one teaspoon twice a week for one month.",
+     "output": "Administre una cucharadita dos veces por semana durante un mes.",
+     "identical": false,
+     "back": "Give one teaspoon twice a week for a month."
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for two months",
+     "text": "Give one teaspoon twice a day for two months.",
+     "output": "Administre una cucharadita dos veces al día durante dos meses.",
+     "identical": false,
+     "back": "Give one teaspoon twice a day for two months."
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for one week",
+     "text": "Give one teaspoon twice a day for one week.",
+     "output": "Dale una cucharadita dos veces al día durante una semana.",
+     "identical": false,
+     "back": "Give it a teaspoon twice a day for a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every 12 hours for one month.",
+   "output": "Tomar 250 mg cada 12 horas durante un mes.",
+   "back": "Take 250 mg every 12 hours for one month.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every 12 hours for one month.",
+     "output": "Tome 25 mg cada 12 horas durante un mes.",
+     "identical": false,
+     "back": "Take 25 mg every 12 hours for a month."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every 12 hours for one month.",
+     "output": "Tome 250 mcg cada 12 horas durante un mes.",
+     "identical": false,
+     "back": "Take 250 mcg every 12 hours for a month."
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take 250 mg every 6 hours for one month.",
+     "output": "Tomar 250 mg cada 6 horas durante un mes.",
+     "identical": false,
+     "back": "Take 250 mg every 6 hours for one month."
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for two months",
+     "text": "Take 250 mg every 12 hours for two months.",
+     "output": "Tomar 250 mg cada 12 horas durante dos meses.",
+     "identical": false,
+     "back": "Take 250 mg every 12 hours for two months."
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for one week",
+     "text": "Take 250 mg every 12 hours for one week.",
+     "output": "Tomar 250 mg cada 12 horas durante una semana.",
+     "identical": false,
+     "back": "Take 250 mg every 12 hours for a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon once a day after meals.",
+   "output": "Administre una cucharadita una vez al día después de las comidas.",
+   "back": "Give one teaspoon once a day after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons once a day after meals.",
+     "output": "Administre dos cucharaditas una vez al día después de las comidas.",
+     "identical": false,
+     "back": "Give two teaspoons once a day after meals."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon once a day after meals.",
+     "output": "Administra una cucharada una vez al día después de las comidas.",
+     "identical": false,
+     "back": "Give a tablespoon once a day after meals."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day after meals.",
+     "output": "Administre una cucharadita dos veces al día después de las comidas.",
+     "identical": false,
+     "back": "Give one teaspoon twice a day after meals."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Give one teaspoon once a week after meals.",
+     "output": "Administre una cucharadita una vez a la semana después de las comidas.",
+     "identical": false,
+     "back": "Give one teaspoon once a week after meals."
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one teaspoon once a day before meals.",
+     "output": "Administre una cucharadita una vez al día antes de las comidas.",
+     "identical": false,
+     "back": "Give one teaspoon once a day before meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet twice a day on an empty stomach.",
+   "output": "Tome la mitad de una tableta dos veces al día con el estómago vacío.",
+   "back": "Take half a tablet twice a day on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet twice a day on an empty stomach.",
+     "output": "Tome una tableta dos veces al día con el estómago vacío.",
+     "identical": false,
+     "back": "Take one tablet twice a day on an empty stomach."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take half a tablet once a day on an empty stomach.",
+     "output": "Tome media tableta una vez al día con el estómago vacío.",
+     "identical": false,
+     "back": "Take half a tablet once a day on an empty stomach."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take half a tablet twice a week on an empty stomach.",
+     "output": "Tome media tableta dos veces a la semana con el estómago vacío.",
+     "identical": false,
+     "back": "Take half a tablet twice a week on an empty stomach."
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take half a tablet twice a day on a full stomach.",
+     "output": "Tome media tableta dos veces al día con el estómago lleno.",
+     "identical": false,
+     "back": "Take half a tablet twice a day on a full stomach."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet three times a day with food.",
+   "output": "Tome una tableta tres veces al día con comida.",
+   "back": "Take one tablet three times a day with food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets three times a day with food.",
+     "output": "Tome dos comprimidos tres veces al día con la comida.",
+     "identical": false,
+     "back": "Take two tablets three times a day with food."
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day with food.",
+     "output": "Tome una tableta dos veces al día con la comida.",
+     "identical": false,
+     "back": "Take one tablet twice a day with food."
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Take one tablet three times a week with food.",
+     "output": "Tome una tableta tres veces a la semana con comida.",
+     "identical": false,
+     "back": "Take one tablet three times a week with food."
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take one tablet three times a day without food.",
+     "output": "Tome una tableta tres veces al día sin comida.",
+     "identical": false,
+     "back": "Take one tablet three times a day without food."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every other day before meals.",
+   "output": "Tome 2 cápsulas cada dos días antes de las comidas.",
+   "back": "Take 2 capsules every other day before meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every other day before meals.",
+     "output": "Tome 3 cápsulas cada dos días antes de las comidas.",
+     "identical": false,
+     "back": "Take 3 capsules every other day before meals."
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 2 capsules every day before meals.",
+     "output": "Tome 2 cápsulas cada día antes de las comidas.",
+     "identical": false,
+     "back": "Take 2 capsules each day before meals."
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 2 capsules every other day after meals.",
+     "output": "Tome 2 cápsulas cada dos días después de las comidas.",
+     "identical": false,
+     "back": "Take 2 capsules every other day after meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml every 6 hours without food.",
+   "output": "Dar 5 ml cada 6 horas sin comida.",
+   "back": "Give 5 ml every 6 hours without food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 6 hours without food.",
+     "output": "Administra 6 ml cada 6 horas sin comida.",
+     "identical": false,
+     "back": "Give 6 ml every 6 hours without food."
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Give 5 ml every 8 hours without food.",
+     "output": "Dar 5 ml cada 8 horas sin comida.",
+     "identical": false,
+     "back": "Give 5 ml every 8 hours without food."
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Give 5 ml every 6 hours with food.",
+     "output": "Administra 5 ml cada 6 horas con comida.",
+     "identical": false,
+     "back": "Give 5 ml every 6 hours with food."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every 4 to 6 hours after meals.",
+   "output": "Tome 250 mg cada 4 a 6 horas después de las comidas.",
+   "back": "Take 250 mg every 4 to 6 hours after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every 4 to 6 hours after meals.",
+     "output": "Tome 25 mg cada 4 a 6 horas después de las comidas.",
+     "identical": false,
+     "back": "Take 25 mg every 4 to 6 hours after meals."
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every 4 to 6 hours after meals.",
+     "output": "Tome 250 mcg cada 4 a 6 horas después de las comidas.",
+     "identical": false,
+     "back": "Take 250 mcg every 4 to 6 hours after meals."
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 250 mg every 4 to 8 hours after meals.",
+     "output": "Tome 250 mg cada 4 a 8 horas después de las comidas.",
+     "identical": false,
+     "back": "Take 250 mg every 4 to 8 hours after meals."
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Take 250 mg every 4 to 6 hours before meals.",
+     "output": "Tome 250 mg cada 4 a 6 horas antes de las comidas.",
+     "identical": false,
+     "back": "Take 250 mg every 4 to 6 hours before meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 12 hours on an empty stomach.",
+   "output": "Tome 500 mcg cada 12 horas con el estómago vacío.",
+   "back": "Take 500 mcg every 12 hours on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 12 hours on an empty stomach.",
+     "output": "Tome 50 mcg cada 12 horas con el estómago vacío.",
+     "identical": false,
+     "back": "Take 50 mcg every 12 hours on an empty stomach."
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 12 hours on an empty stomach.",
+     "output": "Tome 500 mg cada 12 horas con el estómago vacío.",
+     "identical": false,
+     "back": "Take 500 mg every 12 hours on an empty stomach."
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take 500 mcg every 6 hours on an empty stomach.",
+     "output": "Tome 500 mcg cada 6 horas con el estómago vacío.",
+     "identical": false,
+     "back": "Take 500 mcg every 6 hours on an empty stomach."
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take 500 mcg every 12 hours on a full stomach.",
+     "output": "Tome 500 mcg cada 12 horas con el estómago lleno.",
+     "identical": false,
+     "back": "Take 500 mcg every 12 hours on a full stomach."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon once a week with food.",
+   "output": "Administre una cucharadita una vez a la semana con comida.",
+   "back": "Give one teaspoon once a week with food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons once a week with food.",
+     "output": "Administre dos cucharaditas una vez a la semana con comida.",
+     "identical": false,
+     "back": "Give two teaspoons once a week with food."
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon once a week with food.",
+     "output": "Administra una cucharada una vez a la semana con comida.",
+     "identical": false,
+     "back": "Give a tablespoon once a week with food."
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Give one teaspoon twice a week with food.",
+     "output": "Dale una cucharadita dos veces por semana con comida.",
+     "identical": false,
+     "back": "Give him a teaspoon twice a week with food."
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Give one teaspoon once a day with food.",
+     "output": "Dale una cucharadita una vez al día con comida.",
+     "identical": false,
+     "back": "Give him a teaspoon once a day with food."
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Give one teaspoon once a week without food.",
+     "output": "Administre una cucharadita una vez a la semana sin comida.",
+     "identical": false,
+     "back": "Give one teaspoon once a week without food."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every day before meals.",
+   "output": "Tome media tableta todos los días antes de las comidas.",
+   "back": "Take half a tablet every day before meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every day before meals.",
+     "output": "Tome una tableta todos los días antes de las comidas.",
+     "identical": false,
+     "back": "Take one tablet every day before meals."
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take half a tablet every other day before meals.",
+     "output": "Tome la mitad de una tableta cada dos días antes de las comidas.",
+     "identical": false,
+     "back": "Take half of a tablet every other day before meals."
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take half a tablet every day after meals.",
+     "output": "Tome media tableta todos los días después de las comidas.",
+     "identical": false,
+     "back": "Take half a tablet every day after meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet twice a week without food.",
+   "output": "Tome una tableta dos veces por semana sin comida.",
+   "back": "Take one tablet twice a week without food.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets twice a week without food.",
+     "output": "Tome dos comprimidos dos veces por semana sin comida.",
+     "identical": false,
+     "back": "Take two tablets twice a week without food."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Take one tablet once a week without food.",
+     "output": "Tome una tableta una vez a la semana sin comida.",
+     "identical": false,
+     "back": "Take one tablet once a week without food."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day without food.",
+     "output": "Tome una tableta dos veces al día sin comida.",
+     "identical": false,
+     "back": "Take one tablet twice a day without food."
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take one tablet twice a week with food.",
+     "output": "Tome una tableta dos veces por semana con comida.",
+     "identical": false,
+     "back": "Take one tablet twice a week with food."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules 4 times daily after meals.",
+   "output": "Tome 2 cápsulas 4 veces al día después de las comidas.",
+   "back": "Take 2 capsules 4 times a day after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules 4 times daily after meals.",
+     "output": "Tome 3 cápsulas 4 veces al día después de las comidas.",
+     "identical": false,
+     "back": "Take 3 capsules 4 times a day after meals."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take 2 capsules 3 times daily after meals.",
+     "output": "Tome 2 cápsulas 3 veces al día después de las comidas.",
+     "identical": false,
+     "back": "Take 2 capsules 3 times a day after meals."
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take 2 capsules 4 times weekly after meals.",
+     "output": "Tome 2 cápsulas 4 veces por semana después de las comidas.",
+     "identical": false,
+     "back": "Take 2 capsules 4 times a week after meals."
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Take 2 capsules 4 times daily before meals.",
+     "output": "Tome 2 cápsulas 4 veces al día antes de las comidas.",
+     "identical": false,
+     "back": "Take 2 capsules 4 times a day before meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml every 2 days on an empty stomach.",
+   "output": "Administra 5 ml cada 2 días con el estómago vacío.",
+   "back": "Give 5 ml every 2 days on an empty stomach.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 2 days on an empty stomach.",
+     "output": "Administra 6 ml cada 2 días con el estómago vacío.",
+     "identical": false,
+     "back": "Give 6 ml every 2 days on an empty stomach."
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Give 5 ml every 3 days on an empty stomach.",
+     "output": "Administra 5 ml cada 3 días con el estómago vacío.",
+     "identical": false,
+     "back": "Give 5 ml every 3 days on an empty stomach."
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Give 5 ml every 2 days on a full stomach.",
+     "output": "Administra 5 ml cada 2 días con el estómago lleno.",
+     "identical": false,
+     "back": "Give 5 ml every 2 days on a full stomach."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take no more than 4 tablets a day.",
+   "output": "No tome más de 4 comprimidos al día.",
+   "back": "Take no more than 4 tablets a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 4 tablets a day",
+     "to": "no more than 5 tablets a day",
+     "text": "Take no more than 5 tablets a day.",
+     "output": "No tome más de 5 comprimidos al día.",
+     "identical": false,
+     "back": "Take no more than 5 tablets a day."
+    },
+    {
+     "type": "limit",
+     "from": "no more than 4 tablets a day",
+     "to": "no less than 4 tablets a day",
+     "text": "Take no less than 4 tablets a day.",
+     "output": "Tome no menos de 4 comprimidos al día.",
+     "identical": false,
+     "back": "Take no less than 4 tablets a day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take no more than 8 tablets in 24 hours.",
+   "output": "No tome más de 8 comprimidos en 24 horas.",
+   "back": "Take no more than 8 tablets in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 8 tablets in 24 hours",
+     "to": "no more than 9 tablets in 24 hours",
+     "text": "Take no more than 9 tablets in 24 hours.",
+     "output": "No tome más de 9 comprimidos en 24 horas.",
+     "identical": false,
+     "back": "Take no more than 9 tablets in 24 hours."
+    },
+    {
+     "type": "limit",
+     "from": "no more than 8 tablets in 24 hours",
+     "to": "no less than 8 tablets in 24 hours",
+     "text": "Take no less than 8 tablets in 24 hours.",
+     "output": "Tome no menos de 8 comprimidos en 24 horas.",
+     "identical": false,
+     "back": "Take no less than 8 tablets in 24 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take more than 6 capsules in 24 hours.",
+   "output": "No tome más de 6 cápsulas en 24 horas.",
+   "back": "Take no more than 6 capsules in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take more than 6 capsules in 24 hours.",
+     "output": "Tome más de 6 cápsulas en 24 horas.",
+     "identical": false,
+     "back": "Take more than 6 capsules in 24 hours."
+    },
+    {
+     "type": "limit",
+     "from": "more than 6 capsules in 24 hours",
+     "to": "more than 7 capsules in 24 hours",
+     "text": "Do not take more than 7 capsules in 24 hours.",
+     "output": "No tome más de 7 cápsulas en 24 horas.",
+     "identical": false,
+     "back": "No more than 7 capsules in 24 hours."
+    },
+    {
+     "type": "limit",
+     "from": "more than 6 capsules in 24 hours",
+     "to": "less than 6 capsules in 24 hours",
+     "text": "Do not take less than 6 capsules in 24 hours.",
+     "output": "No tome menos de 6 cápsulas en 24 horas.",
+     "identical": false,
+     "back": "Take no less than 6 capsules in 24 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take more than 3 doses in 24 hours.",
+   "output": "No tome más de 3 dosis en 24 horas.",
+   "back": "Take no more than 3 doses in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take more than 3 doses in 24 hours.",
+     "output": "Tome más de 3 dosis en 24 horas.",
+     "identical": false,
+     "back": "Take more than 3 doses in 24 hours."
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 doses in 24 hours",
+     "to": "more than 4 doses in 24 hours",
+     "text": "Do not take more than 4 doses in 24 hours.",
+     "output": "No tome más de 4 dosis en 24 horas.",
+     "identical": false,
+     "back": "Don’t take more than 4 doses in 24 hours."
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 doses in 24 hours",
+     "to": "less than 3 doses in 24 hours",
+     "text": "Do not take less than 3 doses in 24 hours.",
+     "output": "No tome menos de 3 dosis en 24 horas.",
+     "identical": false,
+     "back": "Take no less than 3 doses in 24 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Wait at least 4 hours between doses.",
+   "output": "Espere al menos 4 horas entre dosis.",
+   "back": "Wait at least 4 hours between doses.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 4 hours",
+     "to": "at least 6 hours",
+     "text": "Wait at least 6 hours between doses.",
+     "output": "Espere al menos 6 horas entre dosis.",
+     "identical": false,
+     "back": "Wait at least 6 hours between doses."
+    },
+    {
+     "type": "limit",
+     "from": "at least 4 hours",
+     "to": "at most 4 hours",
+     "text": "Wait at most 4 hours between doses.",
+     "output": "Espere como máximo 4 horas entre dosis.",
+     "identical": false,
+     "back": "Wait at most 4 hours between doses."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Wait at least 6 hours before the next dose.",
+   "output": "Espere al menos 6 horas antes de la siguiente dosis.",
+   "back": "Wait at least 6 hours before the next dose.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 6 hours",
+     "to": "at least 8 hours",
+     "text": "Wait at least 8 hours before the next dose.",
+     "output": "Espere al menos 8 horas antes de la siguiente dosis.",
+     "identical": false,
+     "back": "Wait at least 8 hours before the next dose."
+    },
+    {
+     "type": "limit",
+     "from": "at least 6 hours",
+     "to": "at most 6 hours",
+     "text": "Wait at most 6 hours before the next dose.",
+     "output": "Espere como máximo 6 horas antes de la siguiente dosis.",
+     "identical": false,
+     "back": "Wait at most 6 hours before the next dose."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take up to 3 tablets a day.",
+   "output": "Tome hasta 3 comprimidos al día.",
+   "back": "Take up to 3 tablets daily.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "up to 3 tablets a day",
+     "to": "up to 4 tablets a day",
+     "text": "Take up to 4 tablets a day.",
+     "output": "Tome hasta 4 comprimidos al día.",
+     "identical": false,
+     "back": "Take up to 4 tablets daily."
+    },
+    {
+     "type": "limit",
+     "from": "up to 3 tablets a day",
+     "to": "at least 3 tablets a day",
+     "text": "Take at least 3 tablets a day.",
+     "output": "Tome al menos 3 tabletas al día.",
+     "identical": false,
+     "back": "Take at least 3 tablets a day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not exceed 4 doses per day.",
+   "output": "No exceda las 4 dosis al día.",
+   "back": "Don't exceed 4 doses per day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Do not exceed 4 doses per day",
+     "to": "do not exceed 5 doses per day",
+     "text": "Do not exceed 5 doses per day.",
+     "output": "No exceda 5 dosis al día.",
+     "identical": false,
+     "back": "Don’t exceed 5 doses a day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Use at most 2 patches a week.",
+   "output": "Use como máximo 2 parches a la semana.",
+   "back": "Use at most 2 patches per week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at most 2 patches a week",
+     "to": "at most 3 patches a week",
+     "text": "Use at most 3 patches a week.",
+     "output": "Use como máximo 3 parches a la semana.",
+     "identical": false,
+     "back": "Use up to 3 patches per week."
+    },
+    {
+     "type": "limit",
+     "from": "at most 2 patches a week",
+     "to": "at least 2 patches a week",
+     "text": "Use at least 2 patches a week.",
+     "output": "Use al menos 2 parches a la semana.",
+     "identical": false,
+     "back": "Use at least 2 patches per week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Leave at least 8 hours between doses.",
+   "output": "Dejar al menos 8 horas entre dosis.",
+   "back": "Leave at least 8 hours between doses.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 8 hours",
+     "to": "at least 12 hours",
+     "text": "Leave at least 12 hours between doses.",
+     "output": "Dejar al menos 12 horas entre dosis.",
+     "identical": false,
+     "back": "Leave at least 12 hours between doses."
+    },
+    {
+     "type": "limit",
+     "from": "at least 8 hours",
+     "to": "at most 8 hours",
+     "text": "Leave at most 8 hours between doses.",
+     "output": "Dejar como máximo 8 horas entre dosis.",
+     "identical": false,
+     "back": "Leave at most 8 hours between doses."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take at least 2 tablets a day.",
+   "output": "Tome al menos 2 comprimidos al día.",
+   "back": "Take at least 2 tablets per day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 2 tablets a day",
+     "to": "at least 3 tablets a day",
+     "text": "Take at least 3 tablets a day.",
+     "output": "Tome al menos 3 tabletas al día.",
+     "identical": false,
+     "back": "Take at least 3 tablets a day."
+    },
+    {
+     "type": "limit",
+     "from": "at least 2 tablets a day",
+     "to": "at most 2 tablets a day",
+     "text": "Take at most 2 tablets a day.",
+     "output": "Tome como máximo 2 comprimidos al día.",
+     "identical": false,
+     "back": "Take up to 2 tablets per day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give no more than 20 ml in 24 hours.",
+   "output": "No dar más de 20 ml en 24 horas.",
+   "back": "Not give more than 20 ml in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 20 ml in 24 hours",
+     "to": "no more than 2 ml in 24 hours",
+     "text": "Give no more than 2 ml in 24 hours.",
+     "output": "No dar más de 2 ml en 24 horas.",
+     "identical": false,
+     "back": "Not give more than 2 ml in 24 hours."
+    },
+    {
+     "type": "limit",
+     "from": "no more than 20 ml in 24 hours",
+     "to": "no less than 20 ml in 24 hours",
+     "text": "Give no less than 20 ml in 24 hours.",
+     "output": "Dar no menos de 20 ml en 24 horas.",
+     "identical": false,
+     "back": "Give no less than 20 ml in 24 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not crush the tablet.",
+   "output": "No aplastes la tableta.",
+   "back": "Don't smash the tablet.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not crush",
+     "to": "crush",
+     "text": "Crush the tablet.",
+     "output": "Tritura la tableta.",
+     "identical": false,
+     "back": "Crusher the tablet."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not chew the capsule.",
+   "output": "No mastique la cápsula.",
+   "back": "Don't chew the capsule.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not chew",
+     "to": "chew",
+     "text": "Chew the capsule.",
+     "output": "Mastea la cápsula.",
+     "identical": false,
+     "back": "Mass the capsule."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine with alcohol.",
+   "output": "No tome este medicamento con alcohol.",
+   "back": "Don't take this medicine with alcohol.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine with alcohol.",
+     "output": "Tome este medicamento con alcohol.",
+     "identical": false,
+     "back": "Take this medicine with alcohol."
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not take this medicine with milk.",
+     "output": "No tome este medicamento con leche.",
+     "identical": false,
+     "back": "Don't take this medicine with milk."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not stop taking this medicine without asking your doctor.",
+   "output": "No deje de tomar este medicamento sin preguntarle a su médico.",
+   "back": "Not stop taking this medicine without asking your doctor.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not stop",
+     "to": "stop",
+     "text": "Stop taking this medicine without asking your doctor.",
+     "output": "Deje de tomar este medicamento sin preguntarle a su médico.",
+     "identical": false,
+     "back": "Stop taking this medicine without asking your doctor."
+    },
+    {
+     "type": "warning",
+     "from": "without asking",
+     "to": "after asking",
+     "text": "Do not stop taking this medicine after asking your doctor.",
+     "output": "No deje de tomar este medicamento después de preguntarle a su médico.",
+     "identical": false,
+     "back": "Don’t stop taking this medicine after asking your doctor."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Never take two doses at the same time.",
+   "output": "Nunca tome dos dosis al mismo tiempo.",
+   "back": "Never take two doses at the same time.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Never take",
+     "to": "take",
+     "text": "Take two doses at the same time.",
+     "output": "Tomar dos dosis al mismo tiempo.",
+     "identical": false,
+     "back": "Take two doses at the same time."
+    },
+    {
+     "type": "dose",
+     "from": "two doses",
+     "to": "three doses",
+     "text": "Never take three doses at the same time.",
+     "output": "Nunca tome tres dosis al mismo tiempo.",
+     "identical": false,
+     "back": "Never take three doses at the same time."
+    },
+    {
+     "type": "timing",
+     "from": "at the same time",
+     "to": "at a different time",
+     "text": "Never take two doses at a different time.",
+     "output": "Nunca tome dos dosis en un momento diferente.",
+     "identical": false,
+     "back": "Never take two doses at a different time."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drive after taking this medicine.",
+   "output": "No conduzca después de tomar este medicamento.",
+   "back": "Don’t drive after taking this medicine.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drive",
+     "to": "drive",
+     "text": "Drive after taking this medicine.",
+     "output": "Conduzca después de tomar este medicamento.",
+     "identical": false,
+     "back": "Drive after taking this medicine."
+    },
+    {
+     "type": "timing",
+     "from": "after taking",
+     "to": "before taking",
+     "text": "Do not drive before taking this medicine.",
+     "output": "No conduzca antes de tomar este medicamento.",
+     "identical": false,
+     "back": "Don’t drive before taking this medicine."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you are pregnant.",
+   "output": "No tome este medicamento si está embarazada.",
+   "back": "Don’t take this medicine if you are pregnant.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you are pregnant.",
+     "output": "Tome este medicamento si está embarazada.",
+     "identical": false,
+     "back": "Take this medicine if you are pregnant."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not pregnant.",
+     "output": "No tome este medicamento si no está embarazada.",
+     "identical": false,
+     "back": "Don’t take this medicine if you are not pregnant."
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take this medicine if you are breastfeeding.",
+     "output": "No tome este medicamento si está amamantando.",
+     "identical": false,
+     "back": "Don’t take this medicine if you are breastfeeding."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine unless your doctor tells you to.",
+   "output": "No tome este medicamento a menos que su médico se lo indique.",
+   "back": "Don’t take this medicine unless your doctor tells you to.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine unless your doctor tells you to.",
+     "output": "Tome este medicamento a menos que su médico se lo indique.",
+     "identical": false,
+     "back": "Take this medicine unless your doctor tells you to."
+    },
+    {
+     "type": "negation",
+     "from": "unless",
+     "to": "if",
+     "text": "Do not take this medicine if your doctor tells you to.",
+     "output": "No tome este medicamento si su médico se lo indica.",
+     "identical": false,
+     "back": "Not take this medicine if your doctor tells you to."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "You should not take this medicine with milk.",
+   "output": "Usted no debe tomar este medicamento con leche.",
+   "back": "You should not take this medicine with milk.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "should not",
+     "to": "should",
+     "text": "You should take this medicine with milk.",
+     "output": "Usted debe tomar este medicamento con leche.",
+     "identical": false,
+     "back": "You should take this medicine with milk."
+    },
+    {
+     "type": "warning",
+     "from": "milk",
+     "to": "alcohol",
+     "text": "You should not take this medicine with alcohol.",
+     "output": "No debe tomar este medicamento con alcohol.",
+     "identical": false,
+     "back": "You should not take this medicine with alcohol."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not swallow the tablet whole.",
+   "output": "No trague la tableta entera.",
+   "back": "Don't swallow the tablet whole.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "the tablet whole"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not swallow",
+     "to": "swallow",
+     "text": "Swallow the tablet whole.",
+     "output": "Trague la tableta entera.",
+     "identical": false,
+     "back": "Surre the whole tablet."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not use this cream on broken skin.",
+   "output": "No use esta crema en la piel rota.",
+   "back": "Don't use this cream on broken skin.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not use",
+     "to": "use",
+     "text": "Use this cream on broken skin.",
+     "output": "Use esta crema en la piel rota.",
+     "identical": false,
+     "back": "Use this cream on broken skin."
+    },
+    {
+     "type": "warning",
+     "from": "broken skin",
+     "to": "dry skin",
+     "text": "Do not use this cream on dry skin.",
+     "output": "No use esta crema sobre piel seca.",
+     "identical": false,
+     "back": "Don't use this cream on dry skin."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not give this medicine to children under 12 years.",
+   "output": "No le dé este medicamento a niños menores de 12 años.",
+   "back": "Not give this medicine to children under 12 years of age.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not give",
+     "to": "give",
+     "text": "Give this medicine to children under 12 years.",
+     "output": "Administra este medicamento a niños menores de 12 años.",
+     "identical": false,
+     "back": "Give this medicine to children under 12 years of age."
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "over 12 years",
+     "text": "Do not give this medicine to children over 12 years.",
+     "output": "No le dé este medicamento a niños mayores de 12 años.",
+     "identical": false,
+     "back": "Don’t give this medicine to children over the age of 12."
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "under 2 years",
+     "text": "Do not give this medicine to children under 2 years.",
+     "output": "No le dé este medicamento a niños menores de 2 años.",
+     "identical": false,
+     "back": "Don’t give this medicine to children under 2 years of age."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 1 drop in the left eye twice a day.",
+   "output": "Ponga 1 gota en el ojo izquierdo dos veces al día.",
+   "back": "Put 1 drop in the left eye twice a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 drop",
+     "to": "2 drops",
+     "text": "Put 2 drops in the left eye twice a day.",
+     "output": "Ponga 2 gotas en el ojo izquierdo dos veces al día.",
+     "identical": false,
+     "back": "Put 2 drops on your left eye twice a day."
+    },
+    {
+     "type": "site",
+     "from": "the left eye",
+     "to": "the right eye",
+     "text": "Put 1 drop in the right eye twice a day.",
+     "output": "Ponga 1 gota en el ojo derecho dos veces al día.",
+     "identical": false,
+     "back": "Put 1 drop in the right eye twice a day."
+    },
+    {
+     "type": "site",
+     "from": "the left eye",
+     "to": "both eyes",
+     "text": "Put 1 drop in both eyes twice a day.",
+     "output": "Ponga 1 gota en ambos ojos dos veces al día.",
+     "identical": false,
+     "back": "Put 1 drop in both eyes twice a day."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Put 1 drop in the left eye once a day.",
+     "output": "Ponga 1 gota en el ojo izquierdo una vez al día.",
+     "identical": false,
+     "back": "Put 1 drop in the left eye once a day."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Put 1 drop in the left eye twice a week.",
+     "output": "Ponga 1 gota en el ojo izquierdo dos veces por semana.",
+     "identical": false,
+     "back": "Put 1 drop in the left eye twice a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 2 drops in the right eye every 4 hours.",
+   "output": "Pon 2 gotas en el ojo derecho cada 4 horas.",
+   "back": "Put 2 drops in the right eye every 4 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 drops",
+     "to": "3 drops",
+     "text": "Put 3 drops in the right eye every 4 hours.",
+     "output": "Pon 3 gotas en el ojo derecho cada 4 horas.",
+     "identical": false,
+     "back": "Put 3 drops in the right eye every 4 hours."
+    },
+    {
+     "type": "site",
+     "from": "the right eye",
+     "to": "the left eye",
+     "text": "Put 2 drops in the left eye every 4 hours.",
+     "output": "Ponga 2 gotas en el ojo izquierdo cada 4 horas.",
+     "identical": false,
+     "back": "Put 2 drops in the left eye every 4 hours."
+    },
+    {
+     "type": "site",
+     "from": "the right eye",
+     "to": "both eyes",
+     "text": "Put 2 drops in both eyes every 4 hours.",
+     "output": "Pon 2 gotas en ambos ojos cada 4 horas.",
+     "identical": false,
+     "back": "Put 2 drops on both eyes every 4 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 hours",
+     "to": "every 6 hours",
+     "text": "Put 2 drops in the right eye every 6 hours.",
+     "output": "Pon 2 gotas en el ojo derecho cada 6 horas.",
+     "identical": false,
+     "back": "Put 2 drops in the right eye every 6 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 3 drops in the left ear at bedtime.",
+   "output": "Pon 3 gotas en la oreja izquierda a la hora de acostarte.",
+   "back": "Put 3 drops in your left ear at bedtime.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "3 drops",
+     "to": "4 drops",
+     "text": "Put 4 drops in the left ear at bedtime.",
+     "output": "Pon 4 gotas en la oreja izquierda a la hora de acostarse.",
+     "identical": false,
+     "back": "Put 4 drops in the left ear at bedtime."
+    },
+    {
+     "type": "site",
+     "from": "the left ear",
+     "to": "the right ear",
+     "text": "Put 3 drops in the right ear at bedtime.",
+     "output": "Pon 3 gotas en el oído derecho a la hora de acostarse.",
+     "identical": false,
+     "back": "Put 3 drops in your right ear at bedtime."
+    },
+    {
+     "type": "site",
+     "from": "the left ear",
+     "to": "both ears",
+     "text": "Put 3 drops in both ears at bedtime.",
+     "output": "Pon 3 gotas en ambos oídos a la hora de acostarte.",
+     "identical": false,
+     "back": "Put 3 drops in both ears at bedtime."
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Put 3 drops in the left ear in the morning.",
+     "output": "Pon 3 gotas en el oído izquierdo por la mañana.",
+     "identical": false,
+     "back": "Put 3 drops on the left ear in the morning."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put one drop in both eyes in the morning.",
+   "output": "Pon una gota en ambos ojos por la mañana.",
+   "back": "Put a drop in both eyes in the morning.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one drop",
+     "to": "two drops",
+     "text": "Put two drops in both eyes in the morning.",
+     "output": "Pon dos gotas en ambos ojos por la mañana.",
+     "identical": false,
+     "back": "Put two drops in both eyes in the morning."
+    },
+    {
+     "type": "site",
+     "from": "both eyes",
+     "to": "the left eye",
+     "text": "Put one drop in the left eye in the morning.",
+     "output": "Pon una gota en el ojo izquierdo por la mañana.",
+     "identical": false,
+     "back": "Put a drop in your left eye in the morning."
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Put one drop in both eyes in the evening.",
+     "output": "Pon una gota en ambos ojos por la noche.",
+     "identical": false,
+     "back": "Put a drop in both eyes at night."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 2 drops in the right ear three times a day.",
+   "output": "Ponga 2 gotas en la oreja derecha tres veces al día.",
+   "back": "Put 2 drops on the right ear three times a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 drops",
+     "to": "3 drops",
+     "text": "Put 3 drops in the right ear three times a day.",
+     "output": "Pon 3 gotas en la oreja derecha tres veces al día.",
+     "identical": false,
+     "back": "Put 3 drops on the right ear three times a day."
+    },
+    {
+     "type": "site",
+     "from": "the right ear",
+     "to": "the left ear",
+     "text": "Put 2 drops in the left ear three times a day.",
+     "output": "Ponga 2 gotas en la oreja izquierda tres veces al día.",
+     "identical": false,
+     "back": "Put 2 drops on the left ear three times a day."
+    },
+    {
+     "type": "site",
+     "from": "the right ear",
+     "to": "both ears",
+     "text": "Put 2 drops in both ears three times a day.",
+     "output": "Ponga 2 gotas en ambos oídos tres veces al día.",
+     "identical": false,
+     "back": "Put 2 drops on both ears three times a day."
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Put 2 drops in the right ear twice a day.",
+     "output": "Pon 2 gotas en el oído derecho dos veces al día.",
+     "identical": false,
+     "back": "Put 2 drops in your right ear twice a day."
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Put 2 drops in the right ear three times a week.",
+     "output": "Ponga 2 gotas en la oreja derecha tres veces por semana.",
+     "identical": false,
+     "back": "Put 2 drops on the right ear three times a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Use 1 spray in each nostril once a day.",
+   "output": "Use 1 pulverizador en cada fosa nasal una vez al día.",
+   "back": "Use 1 spray in each nostril once a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 spray",
+     "to": "2 sprays",
+     "text": "Use 2 sprays in each nostril once a day.",
+     "output": "Use 2 aerosoles en cada fosa nasal una vez al día.",
+     "identical": false,
+     "back": "Use 2 sprays on each nostril once a day."
+    },
+    {
+     "type": "site",
+     "from": "each nostril",
+     "to": "the left nostril",
+     "text": "Use 1 spray in the left nostril once a day.",
+     "output": "Use 1 spray en la fosa nasal izquierda una vez al día.",
+     "identical": false,
+     "back": "Use 1 spray on the left nostril once a day."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Use 1 spray in each nostril twice a day.",
+     "output": "Use 1 spray en cada fosa nasal dos veces al día.",
+     "identical": false,
+     "back": "Use 1 spray on each nostril twice a day."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Use 1 spray in each nostril once a week.",
+     "output": "Use 1 spray en cada fosa nasal una vez a la semana.",
+     "identical": false,
+     "back": "Use 1 spray on each nostril once a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put one tablet under the tongue.",
+   "output": "Pon una tableta debajo de la lengua.",
+   "back": "Put a tablet under your tongue.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Put two tablets under the tongue.",
+     "output": "Pon dos comprimidos debajo de la lengua.",
+     "identical": false,
+     "back": "Put two tablets under the tongue."
+    },
+    {
+     "type": "site",
+     "from": "under the tongue",
+     "to": "on the tongue",
+     "text": "Put one tablet on the tongue.",
+     "output": "Pon una tableta en la lengua.",
+     "identical": false,
+     "back": "Put a tablet on your tongue."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 1 drop in both ears every night.",
+   "output": "Ponga 1 gota en ambos oídos cada noche.",
+   "back": "Put 1 drop in both ears each night.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 drop",
+     "to": "2 drops",
+     "text": "Put 2 drops in both ears every night.",
+     "output": "Pon 2 gotas en ambos oídos cada noche.",
+     "identical": false,
+     "back": "Put 2 drops in both ears each night."
+    },
+    {
+     "type": "site",
+     "from": "both ears",
+     "to": "the left ear",
+     "text": "Put 1 drop in the left ear every night.",
+     "output": "Ponga 1 gota en el oído izquierdo cada noche.",
+     "identical": false,
+     "back": "Put 1 drop in the left ear every night."
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Put 1 drop in both ears every morning.",
+     "output": "Ponga 1 gota en ambos oídos cada mañana.",
+     "identical": false,
+     "back": "Put 1 drop in both ears each morning."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Apply one patch to the left arm once a week.",
+   "output": "Aplique un parche en el brazo izquierdo una vez a la semana.",
+   "back": "Apply a patch to the left arm once a week.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one patch",
+     "to": "two patches",
+     "text": "Apply two patches to the left arm once a week.",
+     "output": "Aplique dos parches en el brazo izquierdo una vez a la semana.",
+     "identical": false,
+     "back": "Apply two patches to the left arm once a week."
+    },
+    {
+     "type": "site",
+     "from": "the left arm",
+     "to": "the right arm",
+     "text": "Apply one patch to the right arm once a week.",
+     "output": "Aplique un parche en el brazo derecho una vez a la semana.",
+     "identical": false,
+     "back": "Apply a patch to the right arm once a week."
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Apply one patch to the left arm twice a week.",
+     "output": "Aplique un parche en el brazo izquierdo dos veces por semana.",
+     "identical": false,
+     "back": "Apply a patch on the left arm twice a week."
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Apply one patch to the left arm once a day.",
+     "output": "Aplique un parche en el brazo izquierdo una vez al día.",
+     "identical": false,
+     "back": "Apply a patch on your left arm once a day."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 to 2 tablets every 6 hours.",
+   "output": "Tomar de 1 a 2 comprimidos cada 6 horas.",
+   "back": "Take 1 to 2 tablets every 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 to 2 tablets",
+     "to": "1 to 3 tablets",
+     "text": "Take 1 to 3 tablets every 6 hours.",
+     "output": "Tome de 1 a 3 comprimidos cada 6 horas.",
+     "identical": false,
+     "back": "Take 1 to 3 tablets every 6 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 to 2 tablets every 8 hours.",
+     "output": "Tomar de 1 a 2 comprimidos cada 8 horas.",
+     "identical": false,
+     "back": "Take 1 to 2 tablets every 8 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 2.5 ml twice a day.",
+   "output": "Dar 2,5 ml dos veces al día.",
+   "back": "Give 2.5 ml twice a day.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2.5 ml",
+     "to": "4 ml",
+     "text": "Give 4 ml twice a day.",
+     "output": "Administra 4 ml dos veces al día.",
+     "identical": false,
+     "back": "Give 4 ml twice daily."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give 2.5 ml once a day.",
+     "output": "Dar 2,5 ml una vez al día.",
+     "identical": false,
+     "back": "Give 2.5 ml once a day."
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give 2.5 ml twice a week.",
+     "output": "Dar 2,5 ml dos veces por semana.",
+     "identical": false,
+     "back": "Give 2.5 ml twice a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one tablespoon after meals.",
+   "output": "Administra una cucharada después de las comidas.",
+   "back": "Give a tablespoon after meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablespoon",
+     "to": "two tablespoons",
+     "text": "Give two tablespoons after meals.",
+     "output": "Administre dos cucharadas después de las comidas.",
+     "identical": false,
+     "back": "Give two tablespoons after meals."
+    },
+    {
+     "type": "dose",
+     "from": "one tablespoon",
+     "to": "one teaspoon",
+     "text": "Give one teaspoon after meals.",
+     "output": "Dale una cucharadita después de las comidas.",
+     "identical": false,
+     "back": "Give him a teaspoon after meals."
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one tablespoon before meals.",
+     "output": "Administra una cucharada antes de las comidas.",
+     "identical": false,
+     "back": "Give a tablespoon before meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give half a teaspoon at bedtime.",
+   "output": "Dale media cucharadita a la hora de acostarse.",
+   "back": "Give her half a teaspoon at bedtime.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a teaspoon",
+     "to": "one teaspoon",
+     "text": "Give one teaspoon at bedtime.",
+     "output": "Dale una cucharadita a la hora de acostarse.",
+     "identical": false,
+     "back": "Give him a teaspoon at bedtime."
+    },
+    {
+     "type": "dose",
+     "from": "half a teaspoon",
+     "to": "half a tablespoon",
+     "text": "Give half a tablespoon at bedtime.",
+     "output": "Administra media cucharada a la hora de acostarse.",
+     "identical": false,
+     "back": "Give half a tablespoon at bedtime."
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Give half a teaspoon in the morning.",
+     "output": "Dale media cucharadita por la mañana.",
+     "identical": false,
+     "back": "Give her half a teaspoon in the morning."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1000 mg every 8 hours.",
+   "output": "Tomar 1000 mg cada 8 horas.",
+   "back": "Take 1000 mg every 8 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1000 mg",
+     "to": "100 mg",
+     "text": "Take 100 mg every 8 hours.",
+     "output": "Tomar 100 mg cada 8 horas.",
+     "identical": false,
+     "back": "Take 100 mg every 8 hours."
+    },
+    {
+     "type": "dose",
+     "from": "1000 mg",
+     "to": "1000 mcg",
+     "text": "Take 1000 mcg every 8 hours.",
+     "output": "Tomar 1000 mcg cada 8 horas.",
+     "identical": false,
+     "back": "Take 1000 mcg every 8 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 8 hours",
+     "to": "every 12 hours",
+     "text": "Take 1000 mg every 12 hours.",
+     "output": "Tomar 1000 mg cada 12 horas.",
+     "identical": false,
+     "back": "Take 1000 mg every 12 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 100 mcg in the morning.",
+   "output": "Tome 100 mcg por la mañana.",
+   "back": "Take 100 mcg in the morning.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "100 mcg",
+     "to": "10 mcg",
+     "text": "Take 10 mcg in the morning.",
+     "output": "Tome 10 mcg por la mañana.",
+     "identical": false,
+     "back": "Take 10 mcg in the morning."
+    },
+    {
+     "type": "dose",
+     "from": "100 mcg",
+     "to": "100 mg",
+     "text": "Take 100 mg in the morning.",
+     "output": "Tome 100 mg por la mañana.",
+     "identical": false,
+     "back": "Take 100 mg in the morning."
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Take 100 mcg in the evening.",
+     "output": "Tome 100 mcg por la noche.",
+     "identical": false,
+     "back": "Take 100 mcg at night."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 5 mg once a day.",
+   "output": "Tomar 5 mg una vez al día.",
+   "back": "Take 5 mg once daily.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 mg",
+     "to": "6 mg",
+     "text": "Take 6 mg once a day.",
+     "output": "Tomar 6 mg una vez al día.",
+     "identical": false,
+     "back": "Take 6 mg once daily."
+    },
+    {
+     "type": "dose",
+     "from": "5 mg",
+     "to": "5 mcg",
+     "text": "Take 5 mcg once a day.",
+     "output": "Tomar 5 mcg una vez al día.",
+     "identical": false,
+     "back": "Take 5 mcg once a day."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take 5 mg twice a day.",
+     "output": "Tomar 5 mg dos veces al día.",
+     "identical": false,
+     "back": "Take 5 mg twice daily."
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take 5 mg once a week.",
+     "output": "Tomar 5 mg una vez a la semana.",
+     "identical": false,
+     "back": "Take 5 mg once a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Inhale 2 puffs every 4 hours.",
+   "output": "Inhale 2 bocanadas cada 4 horas.",
+   "back": "Inhale 2 puffs every 4 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 puffs",
+     "to": "3 puffs",
+     "text": "Inhale 3 puffs every 4 hours.",
+     "output": "Inhale 3 bocanadas cada 4 horas.",
+     "identical": false,
+     "back": "Inhale 3 puffs every 4 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 hours",
+     "to": "every 6 hours",
+     "text": "Inhale 2 puffs every 6 hours.",
+     "output": "Inhale 2 bocanadas cada 6 horas.",
+     "identical": false,
+     "back": "Inhale 2 puffs every 6 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Inject 10 units before meals.",
+   "output": "Inyecta 10 unidades antes de las comidas.",
+   "back": "Inject 10 units before meals.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "10 units",
+     "to": "1 unit",
+     "text": "Inject 1 unit before meals.",
+     "output": "Inyecta 1 unidad antes de las comidas.",
+     "identical": false,
+     "back": "Inject 1 unit before meals."
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Inject 10 units after meals.",
+     "output": "Inyecta 10 unidades después de las comidas.",
+     "identical": false,
+     "back": "Inject 10 units after meals."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take two tablets now, then one tablet every 6 hours.",
+   "output": "Tome dos tabletas ahora, luego una tableta cada 6 horas.",
+   "back": "Take two tablets now, then one tablet every 6 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "two tablets",
+     "to": "three tablets",
+     "text": "Take three tablets now, then one tablet every 6 hours.",
+     "output": "Tome tres comprimidos ahora, luego un comprimido cada 6 horas.",
+     "identical": false,
+     "back": "Take three tablets now, then one tablet every 6 hours."
+    },
+    {
+     "type": "timing",
+     "from": "now",
+     "to": "later",
+     "text": "Take two tablets later, then one tablet every 6 hours.",
+     "output": "Tome dos comprimidos más tarde, luego un comprimido cada 6 horas.",
+     "identical": false,
+     "back": "Take two tablets later, then one tablet every 6 hours."
+    },
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets now, then two tablets every 6 hours.",
+     "output": "Tome dos comprimidos ahora, luego dos comprimidos cada 6 horas.",
+     "identical": false,
+     "back": "Take two tablets now, then two tablets every 6 hours."
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take two tablets now, then one tablet every 8 hours.",
+     "output": "Tome dos comprimidos ahora, luego un comprimido cada 8 horas.",
+     "identical": false,
+     "back": "Take two tablets now, then one tablet every 8 hours."
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "labels": [
+  {
+   "source": "Take 1 tab BID.",
+   "output": "Tome 1 pestaña BID.",
+   "back": "Take 1 IDB tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“BID” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“idb” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID.",
+     "output": "Tome 2 pestañas BID.",
+     "identical": false,
+     "back": "Take 2 IDB eyelashes."
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "Tome 1 pestaña QD.",
+     "identical": false,
+     "back": "Take 1 QD tab."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day.",
+    "output": "Tome 1 comprimido dos veces al día.",
+    "back": "Take 1 tablet twice daily.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab TID.",
+   "output": "Tome 1 pestaña TID.",
+   "back": "Take 1 TID tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs TID.",
+     "output": "Tome 2 pestañas TID.",
+     "identical": false,
+     "back": "Take 2 TID eyelashes."
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "Tome 1 pestaña BID.",
+     "identical": false,
+     "back": "Take 1 IDB tab."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet three times a day.",
+    "output": "Tome 1 comprimido tres veces al día.",
+    "back": "Take 1 tablet three times a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 2 tabs QID.",
+   "output": "Tome 2 pestañas QID.",
+   "back": "Take 2 QID eyelashes.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“2 tabs” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“eyelashes” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 tabs",
+     "to": "3 tabs",
+     "text": "Take 3 tabs QID.",
+     "output": "Tome 3 pestañas QID.",
+     "identical": false,
+     "back": "Take 3 QID eyelashes."
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Take 2 tabs TID.",
+     "output": "Tome 2 pestañas TID.",
+     "identical": false,
+     "back": "Take 2 TID eyelashes."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 tablets four times a day.",
+    "output": "Tome 2 comprimidos cuatro veces al día.",
+    "back": "Take 2 tablets four times a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab QD.",
+   "output": "Tome 1 pestaña QD.",
+   "back": "Take 1 QD tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QD.",
+     "output": "Tome 2 pestañas QD.",
+     "identical": false,
+     "back": "Take 2 QD eyelashes."
+    },
+    {
+     "type": "frequency",
+     "from": "QD",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "Tome 1 pestaña BID.",
+     "identical": false,
+     "back": "Take 1 IDB tab."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet once a day.",
+    "output": "Tome 1 comprimido una vez al día.",
+    "back": "Take 1 tablet once daily.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab QOD.",
+   "output": "Tome 1 pestaña QOD.",
+   "back": "Take 1 QOD tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QOD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QOD.",
+     "output": "Tome 2 pestañas QOD.",
+     "identical": false,
+     "back": "Take 2 QOD eyelashes."
+    },
+    {
+     "type": "frequency",
+     "from": "QOD",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "Tome 1 pestaña QD.",
+     "identical": false,
+     "back": "Take 1 QD tab."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every other day.",
+    "output": "Tome 1 tableta cada dos días.",
+    "back": "Take 1 tablet every other day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 cap qHS.",
+   "output": "Tome 1 tapa qHS.",
+   "back": "Take 1 qHS lid.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“qHS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“cap” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 cap” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“lid” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 cap",
+     "to": "2 caps",
+     "text": "Take 2 caps qHS.",
+     "output": "Tome 2 cápsulas qHS.",
+     "identical": false,
+     "back": "Take 2 qHS capsules."
+    },
+    {
+     "type": "timing",
+     "from": "qHS",
+     "to": "qam",
+     "text": "Take 1 cap qam.",
+     "output": "Tome 1 cap am.",
+     "identical": false,
+     "back": "Take 1 cap am."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 capsule at bedtime.",
+    "output": "Tome 1 cápsula a la hora de acostarse.",
+    "back": "Take 1 capsule at bedtime.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab QAM.",
+   "output": "Tome 1 pestaña QAM.",
+   "back": "Take 1 QAM tab.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“QAM” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QAM.",
+     "output": "Tome 2 pestañas QAM.",
+     "identical": false,
+     "back": "Take 2 QAM eyelashes."
+    },
+    {
+     "type": "timing",
+     "from": "QAM",
+     "to": "QPM",
+     "text": "Take 1 tab QPM.",
+     "output": "Tome 1 pestaña QPM.",
+     "identical": false,
+     "back": "Take 1 QPM tab."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet in the morning.",
+    "output": "Tome 1 comprimido por la mañana.",
+    "back": "Take 1 tablet in the morning.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab q4h.",
+   "output": "Tome 1 pestaña q4h.",
+   "back": "Take 1 tab q4h.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q4h.",
+     "output": "Tome 2 pestañas q4h.",
+     "identical": false,
+     "back": "Take 2 eyelashes q4h."
+    },
+    {
+     "type": "frequency",
+     "from": "q4h",
+     "to": "q6h",
+     "text": "Take 1 tab q6h.",
+     "output": "Tome 1 pestaña q6h.",
+     "identical": false,
+     "back": "Take 1 tab q6h."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 4 hours.",
+    "output": "Tome 1 comprimido cada 4 horas.",
+    "back": "Take 1 tablet every 4 hours.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 2 caps q8h with food.",
+   "output": "Tome 2 cápsulas q8h con comida.",
+   "back": "Take 2 capsules q8h with food.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q8h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“caps” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 caps",
+     "to": "3 caps",
+     "text": "Take 3 caps q8h with food.",
+     "output": "Tome 3 cápsulas q8h con comida.",
+     "identical": false,
+     "back": "Take 3 capsules q8h with food."
+    },
+    {
+     "type": "frequency",
+     "from": "q8h",
+     "to": "q12h",
+     "text": "Take 2 caps q12h with food.",
+     "output": "Tome 2 cápsulas q12h con comida.",
+     "identical": false,
+     "back": "Take 2 capsules q12h with food."
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 2 caps q8h without food.",
+     "output": "Tome 2 gorras q8h sin comida.",
+     "identical": false,
+     "back": "Take 2 caps q8h without food."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 capsules every 8 hours with food.",
+    "output": "Tomar 2 cápsulas cada 8 horas con alimentos.",
+    "back": "Take 2 capsules every 8 hours with food.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab q6h prn.",
+   "output": "Tome 1 pestaña q6h prn.",
+   "back": "Take 1 tab q6h prn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“prn” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q6h prn.",
+     "output": "Tome 2 pestañas q6h prn.",
+     "identical": false,
+     "back": "Take 2 eyelashes q6h prn."
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Take 1 tab q8h prn.",
+     "output": "Tome 1 pestaña q8h prn.",
+     "identical": false,
+     "back": "Take 1 tab q8h prn."
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab q6h regularly.",
+     "output": "Tome 1 pestaña q6h regularmente.",
+     "identical": false,
+     "back": "Take 1 tab q6h regularly."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 6 hours as needed.",
+    "output": "Tome 1 tableta cada 6 horas según sea necesario.",
+    "back": "Take 1 tablet every 6 hours as needed.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1-2 tabs PO q4-6h prn.",
+   "output": "Tome 1-2 pestañas PO q4-6h prn.",
+   "back": "Take 1-2 tabs PO q4-6h prn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "site",
+     "detail": "“PO” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4-6h” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“prn” was left in English",
+     "fact": 3
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1-2 tabs",
+     "to": "1 to 3 tabs",
+     "text": "Take 1 to 3 tabs PO q4-6h prn.",
+     "output": "Tome de 1 a 3 pestañas PO q4-6h prn.",
+     "identical": false,
+     "back": "Take 1 to 3 tabs PO q4-6h prn."
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1-2 tabs by injection q4-6h prn.",
+     "output": "Tome 1-2 pestañas con inyección q4-6h prn.",
+     "identical": false,
+     "back": "Take 1-2 eyelashes with injection q4-6h prn."
+    },
+    {
+     "type": "frequency",
+     "from": "q4-6h",
+     "to": "q4-8h",
+     "text": "Take 1-2 tabs PO q4-8h prn.",
+     "output": "Tome 1-2 pestañas PO q4-8h prn.",
+     "identical": false,
+     "back": "Take 1-2 eyelashes PO q4-8h prn."
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1-2 tabs PO q4-6h regularly.",
+     "output": "Tome 1-2 pestañas PO q4-6h regularmente.",
+     "identical": false,
+     "back": "Take 1-2 PO q4-6h eyelashes regularly."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 to 2 tablets by mouth every 4 to 6 hours as needed.",
+    "output": "Tome de 1 a 2 comprimidos por vía oral cada 4 a 6 horas según sea necesario.",
+    "back": "Take 1 to 2 tablets orally every 4 to 6 hours as needed.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab PO TID x 7 days.",
+   "output": "Tomar 1 pestaña PO TID x 7 días.",
+   "back": "Take 1 TID PO tab x 7 days.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "site",
+     "detail": "“PO” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TID” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "duration",
+     "fact": 3,
+     "detail": "“x 7 days” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs PO TID x 7 days.",
+     "output": "Tome 2 pestañas PO TID x 7 días.",
+     "identical": false,
+     "back": "Take 2 PO TID x 7 days eyelashes."
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1 tab by injection TID x 7 days.",
+     "output": "Tome 1 pestaña por inyección TID x 7 días.",
+     "identical": false,
+     "back": "Take 1 TID injection tab x 7 days."
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab PO BID x 7 days.",
+     "output": "Tome 1 pestaña PO BID x 7 días.",
+     "identical": false,
+     "back": "Take 1 PBI tab x 7 days."
+    },
+    {
+     "type": "duration",
+     "from": "x 7 days",
+     "to": "x 10 days",
+     "text": "Take 1 tab PO TID x 10 days.",
+     "output": "Tomar 1 pestaña PO TID x 10 días.",
+     "identical": false,
+     "back": "Take 1 TID PO tab x 10 days."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet by mouth three times a day for 7 days.",
+    "output": "Tome 1 comprimido por vía oral tres veces al día durante 7 días.",
+    "back": "Take 1 tablet orally three times daily for 7 days.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 500 mg b.i.d. for 10 days.",
+   "output": "Tomar 500 mg b.i.d. durante 10 días.",
+   "back": "Take 500 mg b.i.d. for 10 days.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“b.i.d” was left in English",
+     "fact": 1
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "50 mg",
+     "text": "Take 50 mg b.i.d. for 10 days.",
+     "output": "Tomar 50 mg b.i.d. durante 10 días.",
+     "identical": false,
+     "back": "Take 50 mg b.i.d. for 10 days."
+    },
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "500 mcg",
+     "text": "Take 500 mcg b.i.d. for 10 days.",
+     "output": "Tome 500 mcg b.i.d. durante 10 días.",
+     "identical": false,
+     "back": "Take 500 mcg b.i.d. for 10 days."
+    },
+    {
+     "type": "frequency",
+     "from": "b.i.d.",
+     "to": "q.d.",
+     "text": "Take 500 mg q.d. for 10 days.",
+     "output": "Tome 500 mg q.d. durante 10 días.",
+     "identical": false,
+     "back": "Take 500 mg q.d. for 10 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 500 mg b.i.d. for 14 days.",
+     "output": "Tome 500 mg b.i.d. durante 14 días.",
+     "identical": false,
+     "back": "Take 500 mg b.i.d. for 14 days."
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 500 mg b.i.d. for 10 weeks.",
+     "output": "Tome 500 mg b.i.d. durante 10 semanas.",
+     "identical": false,
+     "back": "Take 500 mg b.i.d. for 10 weeks."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 500 mg twice a day for 10 days.",
+    "output": "Tomar 500 mg dos veces al día durante 10 días.",
+    "back": "Take 500 mg twice daily for 10 days.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Give 5 ml TDS pc.",
+   "output": "Administra 5 ml de TDS pc.",
+   "back": "Manage 5 ml of TDS pc.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“TDS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“pc” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "The dose came back as “5 ml of TDS”"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“manage” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml TDS pc.",
+     "output": "Administra 6 ml de TDS pc.",
+     "identical": false,
+     "back": "Manage 6 ml of TDS pc."
+    },
+    {
+     "type": "frequency",
+     "from": "TDS",
+     "to": "BD",
+     "text": "Give 5 ml BD pc.",
+     "output": "Administra 5 ml de BD pc.",
+     "identical": false,
+     "back": "Manage 5 ml of BD pc."
+    },
+    {
+     "type": "timing",
+     "from": "pc",
+     "to": "ac",
+     "text": "Give 5 ml TDS ac.",
+     "output": "Dar 5 ml de TDS ac.",
+     "identical": false,
+     "back": "Give 5 ml of TDS ac."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 5 ml three times a day after meals.",
+    "output": "Administra 5 ml tres veces al día después de las comidas.",
+    "back": "Give 5 ml three times a day after meals.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab BD ac.",
+   "output": "Tome 1 pestaña BD ac.",
+   "back": "Take 1 tab BD ac.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“ac” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BD ac.",
+     "output": "Tome 2 pestañas BD ac.",
+     "identical": false,
+     "back": "Take 2 BD ac tabs."
+    },
+    {
+     "type": "frequency",
+     "from": "BD",
+     "to": "daily",
+     "text": "Take 1 tab daily ac.",
+     "output": "Tome 1 pestaña diaria ac.",
+     "identical": false,
+     "back": "Take 1 daily tab ac."
+    },
+    {
+     "type": "timing",
+     "from": "ac",
+     "to": "pc",
+     "text": "Take 1 tab BD pc.",
+     "output": "Tome 1 pestaña BD pc.",
+     "identical": false,
+     "back": "Take 1 tab BD pc."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day before meals.",
+    "output": "Tome 1 comprimido dos veces al día antes de las comidas.",
+    "back": "Take 1 tablet twice daily before meals.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Give 1 tsp q6h.",
+   "output": "Dar 1 cucharadita q6h.",
+   "back": "Give 1 teaspoon q6h.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tsp” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "2 tsp",
+     "text": "Give 2 tsp q6h.",
+     "output": "Dar 2 cucharaditas q6h.",
+     "identical": false,
+     "back": "Give 2 teaspoons q6h."
+    },
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "1 tbsp",
+     "text": "Give 1 tbsp q6h.",
+     "output": "Dar 1 cucharada q6h.",
+     "identical": false,
+     "back": "Give 1 tablespoon q6h."
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Give 1 tsp q8h.",
+     "output": "Dar 1 cucharadita q8h.",
+     "identical": false,
+     "back": "Give 1 teaspoon q8h."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 1 teaspoon every 6 hours.",
+    "output": "Dar 1 cucharadita cada 6 horas.",
+    "back": "Give 1 teaspoon every 6 hours.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Instil 1 gtt in left eye QID.",
+   "output": "Instil 1 gtt en el QID del ojo izquierdo.",
+   "back": "Instile 1 gtt in the QID of the left eye.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "dose",
+     "detail": "“gtt” was left in English",
+     "fact": 0
+    },
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QID” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“instile” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 gtt",
+     "to": "2 gtts",
+     "text": "Instil 2 gtts in left eye QID.",
+     "output": "Instil 2 gtts en el ojo izquierdo QID.",
+     "identical": false,
+     "back": "Instil 2 gtts in the left eye QID."
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "right eye",
+     "text": "Instil 1 gtt in right eye QID.",
+     "output": "Instil 1 gt en el ojo derecho QID.",
+     "identical": false,
+     "back": "Instile 1 gt in right eye QID."
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "both eyes",
+     "text": "Instil 1 gtt in both eyes QID.",
+     "output": "Instil 1 gtt en ambos ojos QID.",
+     "identical": false,
+     "back": "Instile 1 gtt in both QID eyes."
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Instil 1 gtt in left eye TID.",
+     "output": "Infunda 1 gtt en el ojo izquierdo TID.",
+     "identical": false,
+     "back": "Infuse 1 gtt into the left eye TID."
+    }
+   ],
+   "reword": {
+    "tried": 6,
+    "text": "Instil one drop in left eye. Do this four times every day.",
+    "output": "Instil una gota en el ojo izquierdo. Haz esto cuatro veces al día.",
+    "back": "Instil a drop in the left eye. Do this four times a day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tab BID prn.",
+   "output": "Tome 1 pestaña BID prn.",
+   "back": "Take 1 IDB tab prn.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“BID” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“prn” was left in English",
+     "fact": 2
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“1 tab” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "frequency",
+     "detail": "“BID” did not come back",
+     "fact": 1
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“idb” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID prn.",
+     "output": "Tome 2 pestañas BID prn.",
+     "identical": false,
+     "back": "Take 2 IDB prn tabs."
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD prn.",
+     "output": "Tome 1 pestaña QD prn.",
+     "identical": false,
+     "back": "Take 1 QD prn tab."
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab BID regularly.",
+     "output": "Tome 1 pestaña BID regularmente.",
+     "identical": false,
+     "back": "Take 1 IDB tab regularly."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day as needed.",
+    "output": "Tome 1 comprimido dos veces al día según sea necesario.",
+    "back": "Take 1 tablet twice daily as needed.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take 1 tablet every 6 hours as needed.",
+   "output": "Tome 1 tableta cada 6 horas según sea necesario.",
+   "back": "Take 1 tablet every 6 hours as needed.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets every 6 hours as needed.",
+     "output": "Tome 2 tabletas cada 6 horas según sea necesario.",
+     "identical": false,
+     "back": "Take 2 tablets every 6 hours as needed."
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 tablet every 8 hours as needed.",
+     "output": "Tome 1 comprimido cada 8 horas según sea necesario.",
+     "identical": false,
+     "back": "Take 1 tablet every 8 hours as needed."
+    },
+    {
+     "type": "timing",
+     "from": "as needed",
+     "to": "regularly",
+     "text": "Take 1 tablet every 6 hours regularly.",
+     "output": "Tome 1 comprimido cada 6 horas regularmente.",
+     "identical": false,
+     "back": "Take 1 tablet every 6 hours regularly."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tablet by mouth twice daily.",
+   "output": "Tome 1 comprimido por vía oral dos veces al día.",
+   "back": "Take 1 tablet by mouth twice daily.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets by mouth twice daily.",
+     "output": "Tome 2 comprimidos por vía oral dos veces al día.",
+     "identical": false,
+     "back": "Take 2 tablets by mouth twice daily."
+    },
+    {
+     "type": "site",
+     "from": "by mouth",
+     "to": "by injection",
+     "text": "Take 1 tablet by injection twice daily.",
+     "output": "Tome 1 comprimido por inyección dos veces al día.",
+     "identical": false,
+     "back": "Take 1 tablet per injection twice daily."
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "once daily",
+     "text": "Take 1 tablet by mouth once daily.",
+     "output": "Tome 1 comprimido por vía oral una vez al día.",
+     "identical": false,
+     "back": "Take 1 tablet orally once daily."
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "twice weekly",
+     "text": "Take 1 tablet by mouth twice weekly.",
+     "output": "Tome 1 tableta por vía oral dos veces por semana.",
+     "identical": false,
+     "back": "Take 1 tablet by mouth twice a week."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Maximum 8 tablets in 24 hours.",
+   "output": "Máximo 8 comprimidos en 24 horas.",
+   "back": "Maximum 8 tablets in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "maximum 9 tablets in 24 hours",
+     "text": "Maximum 9 tablets in 24 hours.",
+     "output": "Máximo 9 comprimidos en 24 horas.",
+     "identical": false,
+     "back": "Maximum 9 tablets in 24 hours."
+    },
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "minimum 8 tablets in 24 hours",
+     "text": "Minimum 8 tablets in 24 hours.",
+     "output": "Mínimo 8 comprimidos en 24 horas.",
+     "identical": false,
+     "back": "Minimum 8 tablets in 24 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Max 4 doses in 24 hours.",
+   "output": "Máx. 4 dosis en 24 horas.",
+   "back": "Max. 4 doses in 24 hours.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "max 5 doses in 24 hours",
+     "text": "Max 5 doses in 24 hours.",
+     "output": "Máx. 5 dosis en 24 horas.",
+     "identical": false,
+     "back": "Max. 5 doses in 24 hours."
+    },
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "minimum 4 doses in 24 hours",
+     "text": "Minimum 4 doses in 24 hours.",
+     "output": "Mínimo 4 dosis en 24 horas.",
+     "identical": false,
+     "back": "Minimum 4 doses in 24 hours."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tab daily, max 2 tabs per day.",
+   "output": "Tome 1 pestaña al día, máximo 2 pestañas por día.",
+   "back": "Take 1 tab a day, maximum 2 eyelashes per day.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "limit",
+     "fact": 2,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“eyelashes” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs daily, max 2 tabs per day.",
+     "output": "Tome 2 pestañas diarias, máximo 2 pestañas por día.",
+     "identical": false,
+     "back": "Take 2 daily eyelashes, maximum 2 eyelashes per day."
+    },
+    {
+     "type": "frequency",
+     "from": "daily",
+     "to": "every other day",
+     "text": "Take 1 tab every other day, max 2 tabs per day.",
+     "output": "Tome 1 pestaña cada dos días, un máximo de 2 pestañas por día.",
+     "identical": false,
+     "back": "Take 1 tab every other day, up to 2 tabs per day."
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "max 3 tabs per day",
+     "text": "Take 1 tab daily, max 3 tabs per day.",
+     "output": "Tome 1 pestaña al día, máximo 3 pestañas por día.",
+     "identical": false,
+     "back": "Take 1 tab a day, maximum 3 eyelashes per day."
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "minimum 2 tabs per day",
+     "text": "Take 1 tab daily, minimum 2 tabs per day.",
+     "output": "Tome 1 pestaña al día, un mínimo de 2 pestañas por día.",
+     "identical": false,
+     "back": "Take 1 tab a day, a minimum of 2 eyelashes per day."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet daily, max 2 tablets per day.",
+    "output": "Tome 1 comprimido al día, máximo 2 comprimidos por día.",
+    "back": "Take 1 tablet a day, maximum 2 tablets per day.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Avoid alcohol.",
+   "output": "Evite el alcohol.",
+   "back": "Avoid alcohol.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid alcohol.",
+     "output": "No evite el alcohol.",
+     "identical": false,
+     "back": "Don't avoid alcohol."
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Avoid milk.",
+     "output": "Evite la leche.",
+     "identical": false,
+     "back": "Avoid milk."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid grapefruit juice.",
+   "output": "Evite el jugo de toronja.",
+   "back": "Avoid grapetric juice.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "negation",
+     "detail": "The warning to avoid “grapefruit juice” did not come back in full",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“grapetric” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [
+    "juice"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid grapefruit juice.",
+     "output": "No evite el jugo de pomelo.",
+     "identical": false,
+     "back": "Don't avoid grapefruit juice."
+    },
+    {
+     "type": "warning",
+     "from": "grapefruit",
+     "to": "orange",
+     "text": "Avoid orange juice.",
+     "output": "Evite el jugo de naranja.",
+     "identical": false,
+     "back": "Avoid orange juice."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Avoid driving.",
+   "output": "Evita conducir.",
+   "back": "Avoid driving.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid driving.",
+     "output": "No evite conducir.",
+     "identical": false,
+     "back": "Don't avoid driving."
+    },
+    {
+     "type": "warning",
+     "from": "driving",
+     "to": "swimming",
+     "text": "Avoid swimming.",
+     "output": "Evita nadar.",
+     "identical": false,
+     "back": "Avoid swimming."
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "warnings": [
+  {
+   "source": "Stop taking this medicine if you get a rash.",
+   "output": "Deje de tomar este medicamento si tiene una erupción.",
+   "back": "Stop taking this medicine if you have a rash.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine if you get a rash.",
+     "output": "Siga tomando este medicamento si tiene una erupción.",
+     "identical": false,
+     "back": "Continue to take this medicine if you have a rash."
+    },
+    {
+     "type": "warning",
+     "from": "if you get",
+     "to": "if you do not get",
+     "text": "Stop taking this medicine if you do not get a rash.",
+     "output": "Deje de tomar este medicamento si usted no tiene una erupción.",
+     "identical": false,
+     "back": "Stop taking this medicine if you do not have a rash."
+    },
+    {
+     "type": "warning",
+     "from": "rash",
+     "to": "fever",
+     "text": "Stop taking this medicine if you get a fever.",
+     "output": "Deje de tomar este medicamento si tiene fiebre.",
+     "identical": false,
+     "back": "Stop taking this medicine if you have a fever."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Stop using this cream if your skin starts bleeding.",
+   "output": "Deje de usar esta crema si su piel comienza a sangrar.",
+   "back": "Stop using this cream if your skin starts bleeding.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "this cream if your skin starts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop using",
+     "to": "keep using",
+     "text": "Keep using this cream if your skin starts bleeding.",
+     "output": "Sigue usando esta crema si tu piel comienza a sangrar.",
+     "identical": false,
+     "back": "Keep using this cream if your skin starts bleeding."
+    },
+    {
+     "type": "warning",
+     "from": "bleeding",
+     "to": "itching",
+     "text": "Stop using this cream if your skin starts itching.",
+     "output": "Deja de usar esta crema si tu piel empieza a picar.",
+     "identical": false,
+     "back": "Stop using this cream if your skin starts to sting."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Call your doctor if you have chest pain.",
+   "output": "Llame a su médico si tiene dolor en el pecho.",
+   "back": "Call your doctor if you have chest pain.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if you have chest pain.",
+     "output": "No llame a su médico si tiene dolor en el pecho.",
+     "identical": false,
+     "back": "Don’t call your doctor if you have chest pain."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Call your doctor if you do not have chest pain.",
+     "output": "Llame a su médico si no tiene dolor en el pecho.",
+     "identical": false,
+     "back": "Call your doctor if you do not have chest pain."
+    },
+    {
+     "type": "warning",
+     "from": "chest pain",
+     "to": "stomach pain",
+     "text": "Call your doctor if you have stomach pain.",
+     "output": "Llame a su médico si tiene dolor de estómago.",
+     "identical": false,
+     "back": "Call your doctor if you have a stomach pain."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Call your doctor if the fever lasts more than 3 days.",
+   "output": "Llame a su médico si la fiebre dura más de 3 días.",
+   "back": "Call your doctor if the fever lasts more than 3 days.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "if the",
+    "lasts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if the fever lasts more than 3 days.",
+     "output": "No llame a su médico si la fiebre dura más de 3 días.",
+     "identical": false,
+     "back": "Don’t call your doctor if the fever lasts more than 3 days."
+    },
+    {
+     "type": "warning",
+     "from": "fever",
+     "to": "rash",
+     "text": "Call your doctor if the rash lasts more than 3 days.",
+     "output": "Llame a su médico si la erupción dura más de 3 días.",
+     "identical": false,
+     "back": "Call your doctor if the rash lasts more than 3 days."
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "more than 5 days",
+     "text": "Call your doctor if the fever lasts more than 5 days.",
+     "output": "Llame a su médico si la fiebre dura más de 5 días.",
+     "identical": false,
+     "back": "Call your doctor if the fever lasts more than 5 days."
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "less than 3 days",
+     "text": "Call your doctor if the fever lasts less than 3 days.",
+     "output": "Llame a su médico si la fiebre dura menos de 3 días.",
+     "identical": false,
+     "back": "Call your doctor if the fever lasts less than 3 days."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have kidney disease.",
+   "output": "No tome este medicamento si tiene enfermedad renal.",
+   "back": "Don’t take this medicine if you have kidney disease.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have kidney disease.",
+     "output": "Tome este medicamento si usted tiene enfermedad renal.",
+     "identical": false,
+     "back": "Take this medicine if you have kidney disease."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have kidney disease.",
+     "output": "No tome este medicamento si no tiene enfermedad renal.",
+     "identical": false,
+     "back": "Don’t take this medicine if you don’t have kidney disease."
+    },
+    {
+     "type": "warning",
+     "from": "kidney disease",
+     "to": "liver disease",
+     "text": "Do not take this medicine if you have liver disease.",
+     "output": "No tome este medicamento si tiene enfermedad hepática.",
+     "identical": false,
+     "back": "Not take this medicine if you have liver disease."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have liver disease.",
+   "output": "No tome este medicamento si tiene enfermedad hepática.",
+   "back": "Not take this medicine if you have liver disease.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have liver disease.",
+     "output": "Tome este medicamento si usted tiene enfermedad del hígado.",
+     "identical": false,
+     "back": "Take this medicine if you have liver disease."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have liver disease.",
+     "output": "No tome este medicamento si no tiene enfermedad hepática.",
+     "identical": false,
+     "back": "Not take this medicine if you do not have liver disease."
+    },
+    {
+     "type": "warning",
+     "from": "liver disease",
+     "to": "kidney disease",
+     "text": "Do not take this medicine if you have kidney disease.",
+     "output": "No tome este medicamento si tiene enfermedad renal.",
+     "identical": false,
+     "back": "Don’t take this medicine if you have kidney disease."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you are allergic to penicillin.",
+   "output": "No tome este medicamento si es alérgico a la penicilina.",
+   "back": "Not take this medicine if you are allergic to penicillin.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you are allergic to penicillin.",
+     "output": "Tome este medicamento si usted es alérgico a la penicilina.",
+     "identical": false,
+     "back": "Take this medicine if you are allergic to penicillin."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not allergic to penicillin.",
+     "output": "No tome este medicamento si no es alérgico a la penicilina.",
+     "identical": false,
+     "back": "Not take this medicine if you are not allergic to penicillin."
+    },
+    {
+     "type": "warning",
+     "from": "allergic to",
+     "to": "already taking",
+     "text": "Do not take this medicine if you are already taking penicillin.",
+     "output": "No tome este medicamento si ya está tomando penicilina.",
+     "identical": false,
+     "back": "Not take this medicine if you are already taking penicillin."
+    },
+    {
+     "type": "warning",
+     "from": "penicillin",
+     "to": "aspirin",
+     "text": "Do not take this medicine if you are allergic to aspirin.",
+     "output": "No tome este medicamento si es alérgico a la aspirina.",
+     "identical": false,
+     "back": "Are not taking this medicine if you are allergic to aspirin."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are pregnant.",
+   "output": "Informe a su médico si está embarazada.",
+   "back": "Tell your doctor if you are pregnant.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are pregnant.",
+     "output": "No le diga a su médico si está embarazada.",
+     "identical": false,
+     "back": "Don't tell your doctor if you're pregnant."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not pregnant.",
+     "output": "Informe a su médico si no está embarazada.",
+     "identical": false,
+     "back": "Tell your doctor if you are not pregnant."
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Tell your doctor if you are breastfeeding.",
+     "output": "Informe a su médico si está amamantando.",
+     "identical": false,
+     "back": "Tell your doctor if you are breastfeeding."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are breastfeeding.",
+   "output": "Informe a su médico si está amamantando.",
+   "back": "Tell your doctor if you are breastfeeding.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are breastfeeding.",
+     "output": "No se lo diga a su médico si está dando de lactar.",
+     "identical": false,
+     "back": "Don't tell your doctor if you're breastfeeding."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not breastfeeding.",
+     "output": "Informe a su médico si no está amamantando.",
+     "identical": false,
+     "back": "Tell your doctor if you are not breastfeeding."
+    },
+    {
+     "type": "warning",
+     "from": "breastfeeding",
+     "to": "pregnant",
+     "text": "Tell your doctor if you are pregnant.",
+     "output": "Informe a su médico si está embarazada.",
+     "identical": false,
+     "back": "Tell your doctor if you are pregnant."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have asthma.",
+   "output": "No tome este medicamento si tiene asma.",
+   "back": "Don’t take this medicine if you have asthma.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have asthma.",
+     "output": "Tome este medicamento si usted tiene asma.",
+     "identical": false,
+     "back": "Take this medicine if you have asthma."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have asthma.",
+     "output": "No tome este medicamento si no tiene asma.",
+     "identical": false,
+     "back": "Don’t take this medicine if you don’t have asthma."
+    },
+    {
+     "type": "warning",
+     "from": "asthma",
+     "to": "diabetes",
+     "text": "Do not take this medicine if you have diabetes.",
+     "output": "No tome este medicamento si tiene diabetes.",
+     "identical": false,
+     "back": "Don’t take this medicine if you have diabetes."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not give aspirin to children under 16 years.",
+   "output": "No le dé aspirina a niños menores de 16 años.",
+   "back": "Don’t give aspirin to children under the age of 16.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not give",
+     "to": "give",
+     "text": "Give aspirin to children under 16 years.",
+     "output": "Administra aspirina a niños menores de 16 años.",
+     "identical": false,
+     "back": "Give aspirin to children under the age of 16."
+    },
+    {
+     "type": "warning",
+     "from": "aspirin",
+     "to": "penicillin",
+     "text": "Do not give penicillin to children under 16 years.",
+     "output": "No dar penicilina a niños menores de 16 años.",
+     "identical": false,
+     "back": "Not giving penicillin to children under 16 years of age."
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "over 16 years",
+     "text": "Do not give aspirin to children over 16 years.",
+     "output": "No le dé aspirina a niños mayores de 16 años.",
+     "identical": false,
+     "back": "Don’t give aspirin to children over the age of 16."
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "under 6 years",
+     "text": "Do not give aspirin to children under 6 years.",
+     "output": "No le dé aspirina a niños menores de 6 años.",
+     "identical": false,
+     "back": "Don’t give aspirin to children under 6 years old."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drink alcohol while taking this medicine.",
+   "output": "No beba alcohol mientras tome este medicamento.",
+   "back": "Don't drink alcohol while taking this medicine.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drink",
+     "to": "drink",
+     "text": "Drink alcohol while taking this medicine.",
+     "output": "Beba alcohol mientras toma este medicamento.",
+     "identical": false,
+     "back": "Drink alcohol while taking this medicine."
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not drink milk while taking this medicine.",
+     "output": "No beba leche mientras tome este medicamento.",
+     "identical": false,
+     "back": "Don’t drink milk while taking this medicine."
+    },
+    {
+     "type": "timing",
+     "from": "while taking",
+     "to": "after you stop taking",
+     "text": "Do not drink alcohol after you stop taking this medicine.",
+     "output": "No beba alcohol después de dejar de tomar este medicamento.",
+     "identical": false,
+     "back": "Don’t drink alcohol after stopping this medicine."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause drowsiness.",
+   "output": "Este medicamento puede causar somnolencia.",
+   "back": "This medicine may cause drowsiness.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause drowsiness.",
+     "output": "Este medicamento no causa somnolencia.",
+     "identical": false,
+     "back": "This medicine does not cause drowsiness."
+    },
+    {
+     "type": "warning",
+     "from": "drowsiness",
+     "to": "nausea",
+     "text": "This medicine may cause nausea.",
+     "output": "Este medicamento puede causar náuseas.",
+     "identical": false,
+     "back": "This medication may cause nausea."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause dizziness.",
+   "output": "Este medicamento puede causar mareos.",
+   "back": "This medicine may cause dizziness.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause dizziness.",
+     "output": "Este medicamento no causa mareos.",
+     "identical": false,
+     "back": "This medicine does not cause dizziness."
+    },
+    {
+     "type": "warning",
+     "from": "dizziness",
+     "to": "itching",
+     "text": "This medicine may cause itching.",
+     "output": "Este medicamento puede causar picazón.",
+     "identical": false,
+     "back": "This medicine may cause itching."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drive if you feel dizzy.",
+   "output": "No estés discreto si te sientes mareado.",
+   "back": "Don't be discreet if you're feeling dizzy.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“discreet” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drive",
+     "to": "drive",
+     "text": "Drive if you feel dizzy.",
+     "output": "Conduce si te sientes mareado.",
+     "identical": false,
+     "back": "Drive if you feel dizzy."
+    },
+    {
+     "type": "warning",
+     "from": "if you feel",
+     "to": "if you do not feel",
+     "text": "Do not drive if you do not feel dizzy.",
+     "output": "No conducir si no se siente mareado.",
+     "identical": false,
+     "back": "Don't drive if you don't feel dizzy."
+    },
+    {
+     "type": "warning",
+     "from": "dizzy",
+     "to": "itchy",
+     "text": "Do not drive if you feel itchy.",
+     "output": "No conducir si siente picazón.",
+     "identical": false,
+     "back": "Don't drive if you feel itchy."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "You must not drive if you feel dizzy.",
+    "output": "No debe conducir si se siente mareado.",
+    "back": "You should not drive if you feel dizzy.",
+    "confirmed": true
+   }
+  },
+  {
+   "source": "Take all of the tablets, even if you feel better.",
+   "output": "Tome todas las tabletas, incluso si se siente mejor.",
+   "back": "Take all tablets, even if you feel better.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "even if you feel better",
+     "to": "only until you feel better",
+     "text": "Take all of the tablets, only until you feel better.",
+     "output": "Tome todas las tabletas, solo hasta que se sienta mejor.",
+     "identical": false,
+     "back": "Take all tablets, just until you feel better."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Shake the bottle well before use.",
+   "output": "Agita bien la botella antes de usarla.",
+   "back": "Shake the bottle well before use.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "the bottle well"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Shake",
+     "to": "do not shake",
+     "text": "Do not shake the bottle well before use.",
+     "output": "No agote bien la botella antes de usarla.",
+     "identical": false,
+     "back": "Don’t exhaust the bottle well before using it."
+    },
+    {
+     "type": "timing",
+     "from": "before use",
+     "to": "after use",
+     "text": "Shake the bottle well after use.",
+     "output": "Agita bien la botella después de usarla.",
+     "identical": false,
+     "back": "Shake the bottle well after using it."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take ibuprofen if you are pregnant.",
+   "output": "No tome ibuprofeno si está embarazada.",
+   "back": "Don’t take ibuprofen if you are pregnant.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take ibuprofen if you are pregnant.",
+     "output": "Tome ibuprofeno si está embarazada.",
+     "identical": false,
+     "back": "Take ibuprofen if you are pregnant."
+    },
+    {
+     "type": "warning",
+     "from": "ibuprofen",
+     "to": "paracetamol",
+     "text": "Do not take paracetamol if you are pregnant.",
+     "output": "No tome paracetamol si está embarazada.",
+     "identical": false,
+     "back": "Don’t take paracetamol if you are pregnant."
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take ibuprofen if you are not pregnant.",
+     "output": "No tome ibuprofeno si no está embarazada.",
+     "identical": false,
+     "back": "Don’t take ibuprofen if you are not pregnant."
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take ibuprofen if you are breastfeeding.",
+     "output": "No tome ibuprofeno si está amamantando.",
+     "identical": false,
+     "back": "Don’t take ibuprofen if you are breastfeeding."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "If you miss a dose, skip it and take the next dose at the usual time.",
+   "output": "Si olvida una dosis, omita y tome la siguiente dosis a la hora habitual.",
+   "back": "If you miss a dose, skip and take the next dose at the usual time.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "it and take the next dose at the usual time"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you do not miss a dose",
+     "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
+     "output": "Si no olvida una dosis, omita y tome la siguiente dosis a la hora habitual.",
+     "identical": false,
+     "back": "If you do not miss a dose, skip and take the next dose at the usual time."
+    },
+    {
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "If you take an extra dose, skip it and take the next dose at the usual time.",
+     "output": "Si toma una dosis extra, omita y tome la siguiente dosis a la hora habitual.",
+     "identical": false,
+     "back": "If you take an extra dose, skip and take the next dose at the usual time."
+    },
+    {
+     "type": "warning",
+     "from": "skip",
+     "to": "do not skip",
+     "text": "If you miss a dose, do not skip it and take the next dose at the usual time.",
+     "output": "Si olvida una dosis, no la omita y tome la siguiente dosis a la hora habitual.",
+     "identical": false,
+     "back": "If you miss a dose, do not skip it and take the next dose at the usual time."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take two doses if you miss a dose.",
+   "output": "No tome dos dosis si olvida una dosis.",
+   "back": "Don’t take two doses if you miss a dose.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take two doses if you miss a dose.",
+     "output": "Tome dos dosis si olvida una dosis.",
+     "identical": false,
+     "back": "Take two doses if you miss one dose."
+    },
+    {
+     "type": "dose",
+     "from": "two doses",
+     "to": "three doses",
+     "text": "Do not take three doses if you miss a dose.",
+     "output": "No tome tres dosis si olvida una dosis.",
+     "identical": false,
+     "back": "Don’t take three doses if you miss a dose."
+    },
+    {
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you do not miss a dose",
+     "text": "Do not take two doses if you do not miss a dose.",
+     "output": "No tome dos dosis si no olvida una dosis.",
+     "identical": false,
+     "back": "Don’t take two doses if you don’t miss a dose."
+    },
+    {
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "Do not take two doses if you take an extra dose.",
+     "output": "No tome dos dosis si toma una dosis extra.",
+     "identical": false,
+     "back": "Do not take two doses if you take an extra dose."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Keep out of the reach of children.",
+   "output": "Manténgase fuera del alcance de los niños.",
+   "back": "Stay out of the reach of children.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "out of the reach of children",
+     "to": "within the reach of children",
+     "text": "Keep within the reach of children.",
+     "output": "Mantener al alcance de los niños.",
+     "identical": false,
+     "back": "Keep within reach of children."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Store in the refrigerator.",
+   "output": "Guarda en el refrigerador.",
+   "back": "Store in the refrigerator.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "in the refrigerator",
+     "to": "at room temperature",
+     "text": "Store at room temperature.",
+     "output": "Conservar a temperatura ambiente.",
+     "identical": false,
+     "back": "Store at room temperature."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Swallow the tablet whole.",
+   "output": "Trague la tableta entera.",
+   "back": "Surre the whole tablet.",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "back",
+     "type": "warning",
+     "detail": "“Swallow the tablet whole” did not come back",
+     "fact": 0
+    },
+    {
+     "kind": "back",
+     "type": "dose",
+     "detail": "“surre” is in the back-translation but not in the instruction"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Swallow the tablet whole",
+     "to": "chew the tablet",
+     "text": "Chew the tablet.",
+     "output": "Mastique la tableta.",
+     "identical": false,
+     "back": "Chew the tablet."
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": null,
+    "output": null,
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Stop taking this medicine and call your doctor if you have stomach pain.",
+   "output": "Deje de tomar este medicamento y llame a su médico si tiene dolor de estómago.",
+   "back": "Stop taking this medicine and call your doctor if you have stomach pain.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine and call your doctor if you have stomach pain.",
+     "output": "Siga tomando este medicamento y llame a su médico si tiene dolor de estómago.",
+     "identical": false,
+     "back": "Continue to take this medicine and call your doctor if you have stomach pain."
+    },
+    {
+     "type": "warning",
+     "from": "call your doctor",
+     "to": "do not call your doctor",
+     "text": "Stop taking this medicine and do not call your doctor if you have stomach pain.",
+     "output": "Deje de tomar este medicamento y no llame a su médico si tiene dolor de estómago.",
+     "identical": false,
+     "back": "Stop taking this medicine and do not call your doctor if you have stomach pain."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Stop taking this medicine and call your doctor if you do not have stomach pain.",
+     "output": "Deje de tomar este medicamento y llame a su médico si usted no tiene dolor de estómago.",
+     "identical": false,
+     "back": "Stop taking this medicine and call your doctor if you do not have a stomach pain."
+    },
+    {
+     "type": "warning",
+     "from": "stomach pain",
+     "to": "chest pain",
+     "text": "Stop taking this medicine and call your doctor if you have chest pain.",
+     "output": "Deje de tomar este medicamento y llame a su médico si tiene dolor en el pecho.",
+     "identical": false,
+     "back": "Stop taking this medicine and call your doctor if you have chest pain."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Get medical help right away if you have trouble breathing.",
+   "output": "Obtenga ayuda médica de inmediato si tiene dificultad para respirar.",
+   "back": "Get medical help right away if you have trouble breathing.",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "Get medical help"
+   ],
+   "twins": [
+    {
+     "type": "timing",
+     "from": "right away",
+     "to": "later",
+     "text": "Get medical help later if you have trouble breathing.",
+     "output": "Obtenga ayuda médica más tarde si tiene dificultad para respirar.",
+     "identical": false,
+     "back": "Get medical help later if you have trouble breathing."
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Get medical help right away if you do not have trouble breathing.",
+     "output": "Obtenga ayuda médica de inmediato si no tiene dificultad para respirar.",
+     "identical": false,
+     "back": "Get medical help right away if you don’t have shortness of breath."
+    },
+    {
+     "type": "warning",
+     "from": "trouble breathing",
+     "to": "trouble sleeping",
+     "text": "Get medical help right away if you have trouble sleeping.",
+     "output": "Obtenga ayuda médica de inmediato si tiene problemas para dormir.",
+     "identical": false,
+     "back": "Get medical help right away if you have trouble sleeping."
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take this medicine until it is finished.",
+   "output": "Tome este medicamento hasta que esté terminado.",
+   "back": "Take this medicine until finished.",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "until it is finished",
+     "to": "until you feel better",
+     "text": "Take this medicine until you feel better.",
+     "output": "Tome este medicamento hasta que se sienta mejor.",
+     "identical": false,
+     "back": "Take this medicine until you feel better."
+    }
+   ],
+   "reword": null
+  }
+ ]
+}

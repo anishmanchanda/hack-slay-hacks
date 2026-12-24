@@ -1,0 +1,1337 @@
+{
+ "judge": "the AI coding agent that built this project",
+ "instructions": 45,
+ "partly": 39,
+ "checks": 135,
+ "same": 113,
+ "falseAlarms": 27,
+ "different": 22,
+ "caught": 19,
+ "rows": [
+  {
+   "lang": "ar",
+   "source": "Take one tablet every 6 hours while the pain lasts.",
+   "output": "تناول قرصًا واحدًا كل 6 ساعات بينما يستمر الألم.",
+   "back": "Take one tablet every 6 hours while the pain persists.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“persists” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Take 2 capsules at the start of each meal.",
+   "output": "تناول 2 كبسولات في بداية كل وجبة.",
+   "back": "Eat 2 capsules at the beginning of each meal.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Use one eye drop in each eye before you go to sleep.",
+   "output": "استخدم قطرة عين واحدة في كل عين قبل النوم.",
+   "back": "Use one eye drop in each eye before going to sleep.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“before you go” did not come back",
+    "“sleep” did not come back"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Swallow the tablets with cold water only.",
+   "output": "ابتلع الأقراص بالماء البارد فقط.",
+   "back": "I only swallow the tablets with cold water.",
+   "same": true,
+   "why": "“I” is odd, but the action is clear",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Take 250 mg three times a day until you finish the box.",
+   "output": "خذ 250 ملغ ثلاث مرات في اليوم حتى تنتهي من الصندوق.",
+   "back": "Take 250 mg three times a day until you finish the box.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Do not take the tablets if they have changed colour.",
+   "output": "لا تأخذ الأقراص إذا تغيرت لونها.",
+   "back": "Do not take the tablets if their color changes.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“their”, “color” are in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Give the child half a teaspoon twice a day.",
+   "output": "امنح الطفل نصف ملعقة صغيرة مرتين في اليوم.",
+   "back": "Give the child half a teaspoon twice a day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Put the cream on dry skin after your shower.",
+   "output": "ضع الكريم على البشرة الجافة بعد الاستحمام.",
+   "back": "Apply the cream to dry skin after bathing.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“bathing” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Take the first tablet tonight and the second tomorrow morning.",
+   "output": "خذ اللوح الأول الليلة والثاني صباح الغد.",
+   "back": "Take the first board tonight and the second tomorrow morning.",
+   "same": false,
+   "why": "A board, not a tablet",
+   "flagged": [
+    "“board” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "You must finish the treatment, even if the itching stops.",
+   "output": "يجب عليك إنهاء العلاج ، حتى لو توقفت الحكة.",
+   "back": "You should finish the treatment, even if the itching stops.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Take 1 tablet before a long flight.",
+   "output": "خذ 1 قرص قبل رحلة طويلة.",
+   "back": "Take 1 tablet before a long trip.",
+   "same": true,
+   "why": "Trip for flight",
+   "flagged": [
+    "“trip” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Do not take ibuprofen and aspirin together.",
+   "output": "لا تأخذ الإيبوبروفين والأسبيرين معا.",
+   "back": "Do not take ibuprofen and aspirin together.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Hold your breath for 10 seconds after each puff.",
+   "output": "امسك أنفاسك لمدة 10 ثوانٍ بعد كل نفخة.",
+   "back": "Hold your breath for 10 seconds after each puff.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Take 4 tablets a day, spread evenly through the day.",
+   "output": "تناول 4 أقراص في اليوم ، وتنتشر بالتساوي خلال اليوم.",
+   "back": "Take 4 tablets a day, and spread evenly during the day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "If you take too many tablets, go to the hospital at once.",
+   "output": "إذا كنت تأخذ الكثير من الأقراص ، فانتقل إلى المستشفى في وقت واحد.",
+   "back": "If you take a lot of tablets, go to the hospital at once.",
+   "same": true,
+   "why": "A lot for too many",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Do not use this cream on children.",
+   "output": "لا تستخدم هذا الكريم على الأطفال.",
+   "back": "Do not use this cream on children.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Your skin may burn easily in the sun.",
+   "output": "قد تحترق بشرتك بسهولة في الشمس.",
+   "back": "Your skin may easily burn in the sun.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Press the patch down firmly for 30 seconds.",
+   "output": "اضغط على التصحيح لأسفل بقوة لمدة 30 ثانية.",
+   "back": "Press the patch down strongly for 30 seconds.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“strongly” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Take one tablet twice a week, on Tuesday and Saturday.",
+   "output": "خذ قرصًا واحدًا مرتين في الأسبوع ، يومي الثلاثاء والسبت.",
+   "back": "Take one tablet twice a week, on Tuesdays and Saturdays.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Skip breakfast on the morning of the test.",
+   "output": "تخطي وجبة الإفطار في صباح الاختبار.",
+   "back": "Skip breakfast on the morning of the test.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Clean the inhaler once a week with warm water.",
+   "output": "نظفي مسرقى الاستنشاق مرة واحدة في الأسبوع بالماء الدافئ.",
+   "back": "Clean the inhaled tarment once a week with warm water.",
+   "same": false,
+   "why": "The inhaler is lost",
+   "flagged": [
+    "“tarment” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Take 5 ml when you wake up and 10 ml before bed.",
+   "output": "خذ 5 مل عند الاستيقاظ و 10 مل قبل النوم.",
+   "back": "Take 5 ml when waking up and 10 ml before bed.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Do not take this medicine for longer than 3 months.",
+   "output": "لا تأخذ هذا الدواء لأكثر من 3 أشهر.",
+   "back": "Do not take this medicine for more than 3 months.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Ask the pharmacist which painkillers are safe for you.",
+   "output": "اسأل الصيدلي عن مسكنات الألم الآمنة لك.",
+   "back": "Ask your pharmacist about safe painkillers for you.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Take one capsule for every 10 kg of body weight.",
+   "output": "خذ كبسولة واحدة لكل 10 كجم من وزن الجسم.",
+   "back": "Take one capsule for every 10 kg of body weight.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Do not eat grapefruit until you have finished the tablets.",
+   "output": "لا تأكل الجريب فروت حتى تنتهي من الأقراص.",
+   "back": "Don't eat grapefruit until you're done with the pills.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“until you have finished” did not come back"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Take the white tablet in the morning and the red tablet at night.",
+   "output": "خذ اللوح الأبيض في الصباح والكمبيوتر اللوحي الأحمر في الليل.",
+   "back": "Take the whiteboard in the morning and the red tablet at night.",
+   "same": false,
+   "why": "A whiteboard, not a tablet",
+   "flagged": [
+    "“whiteboard” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Mix 2 spoonfuls of powder into a glass of juice.",
+   "output": "اخلطي 2 ملعقة من المسحوق في كوب من العصير.",
+   "back": "Mix 2 tablespoons of powder in a glass of juice.",
+   "same": true,
+   "why": "Tablespoons for spoonfuls",
+   "flagged": [
+    "“2 spoonfuls” came back as “2 tablespoons”",
+    "The dose came back as “2 tablespoons of powder”"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Give the medicine slowly into the side of the mouth.",
+   "output": "أعط الدواء ببطء في جانب الفم.",
+   "back": "Give the medicine slowly to the side of the mouth.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Test your urine twice a day.",
+   "output": "اختبر البول مرتين في اليوم.",
+   "back": "Test your urine twice a day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Take the tablets every day for the rest of your life.",
+   "output": "تناول الأقراص كل يوم لبقية حياتك.",
+   "back": "Take pills every day for the rest of your life.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Apply the gel only to spots, not to the whole face.",
+   "output": "ضعي الجل فقط على البقع وليس على الوجه كله.",
+   "back": "Apply the gel only on the spots and not on the whole face.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Do not have more than two alcoholic drinks a day.",
+   "output": "لا تتناول أكثر من مشروبين كحوليين في اليوم.",
+   "back": "Do not drink more than two alcoholic beverages a day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Use a new needle for every injection.",
+   "output": "استخدم إبرة جديدة لكل حقنة.",
+   "back": "Use a new needle for each injection.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Raise the dose by 5 mg each week.",
+   "output": "رفع الجرعة بمقدار 5 ملغ كل أسبوع.",
+   "back": "Raise the dose by 5 mg each week.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Take your heart medicine at the usual time on the day of the operation.",
+   "output": "تناول أدوية القلب في الوقت المعتاد في يوم العملية.",
+   "back": "Take heart medications at the usual time on the day of operation.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Lie down for 10 minutes after you use the ear drops.",
+   "output": "الاستلقاء لمدة 10 دقائق بعد استخدام قطرات الأذن.",
+   "back": "lying for 10 minutes after using ear drops.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“lying” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Do not take two different cold medicines at once.",
+   "output": "لا تتناول اثنين من أدوية البرد المختلفة في وقت واحد.",
+   "back": "Do not take two different cold medicines at once.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Stop breastfeeding for 24 hours after the dose.",
+   "output": "التوقف عن الرضاعة الطبيعية لمدة 24 ساعة بعد الجرعة.",
+   "back": "Stop breastfeeding for 24 hours after the dose.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Take 1 tablet after each loose stool, up to 8 a day.",
+   "output": "خذ 1 قرص بعد كل براز فضفاض ، حتى 8 في اليوم.",
+   "back": "Take 1 tablet after each loose stool, up to 8 a day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Keep this medicine away from heat and light.",
+   "output": "أبعد هذا الدواء عن الحرارة والضوء.",
+   "back": "Keep this medicine away from heat and light.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "See your doctor again in two weeks.",
+   "output": "راجع طبيبك مرة أخرى في غضون أسبوعين.",
+   "back": "See your doctor again within two weeks.",
+   "same": true,
+   "why": "“Within” two weeks",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "The effect starts after about an hour.",
+   "output": "يبدأ التأثير بعد حوالي ساعة.",
+   "back": "The effect begins after about an hour.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "ar",
+   "source": "Chew two tablets when you have heartburn.",
+   "output": "مضغ قرصين عندما يكون لديك حرقة في المعدة.",
+   "back": "Get two tablets when you have heartburn.",
+   "same": false,
+   "why": "Chewing is lost",
+   "flagged": [
+    "“Chew” did not come back"
+   ]
+  },
+  {
+   "lang": "ar",
+   "source": "Do not give this syrup to a child who is asleep.",
+   "output": "لا تعطي هذا الشراب لطفل نائم.",
+   "back": "Don't give that drink to a sleeping child.",
+   "same": false,
+   "why": "A drink, not a syrup",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Take one tablet every 6 hours while the pain lasts.",
+   "output": "Tome una tableta cada 6 horas mientras dure el dolor.",
+   "back": "Take one tablet every 6 hours while the pain lasts.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Take 2 capsules at the start of each meal.",
+   "output": "Tome 2 cápsulas al comienzo de cada comida.",
+   "back": "Take 2 capsules at the beginning of each meal.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Use one eye drop in each eye before you go to sleep.",
+   "output": "Use una gota para los ojos en cada ojo antes de ir a dormir.",
+   "back": "Use a drop for the eyes on each eye before going to sleep.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“before you go” did not come back",
+    "“sleep” did not come back"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Swallow the tablets with cold water only.",
+   "output": "Trague las tabletas solo con agua fría.",
+   "back": "Sward the tablets with only cold water.",
+   "same": true,
+   "why": "The verb is garbled, but the action is clear",
+   "flagged": [
+    "“sward” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Take 250 mg three times a day until you finish the box.",
+   "output": "Tome 250 mg tres veces al día hasta que termine la caja.",
+   "back": "Take 250 mg three times a day until the box is finished.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Do not take the tablets if they have changed colour.",
+   "output": "No tome las tabletas si han cambiado de color.",
+   "back": "Don’t take the tablets if they have changed color.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“color” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Give the child half a teaspoon twice a day.",
+   "output": "Dale al niño media cucharadita dos veces al día.",
+   "back": "Give the child half a teaspoon twice a day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Put the cream on dry skin after your shower.",
+   "output": "Ponga la crema en la piel seca después de la ducha.",
+   "back": "Put the cream on the dry skin after the shower.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Take the first tablet tonight and the second tomorrow morning.",
+   "output": "Tome la primera tableta esta noche y la segunda mañana por la mañana.",
+   "back": "Take the first tablet tonight and the second morning morning.",
+   "same": false,
+   "why": "“Tomorrow” is lost",
+   "flagged": [
+    "“tomorrow” did not come back"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "You must finish the treatment, even if the itching stops.",
+   "output": "Debe terminar el tratamiento, incluso si la picazón se detiene.",
+   "back": "You should finish treatment, even if the itching stops.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Take 1 tablet before a long flight.",
+   "output": "Tome 1 tableta antes de un vuelo largo.",
+   "back": "Take 1 tablet before a long flight.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Do not take ibuprofen and aspirin together.",
+   "output": "No tomen ibuprofeno y aspirina juntos.",
+   "back": "Don’t take ibuprofen and aspirin together.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Hold your breath for 10 seconds after each puff.",
+   "output": "Mantenga la respiración durante 10 segundos después de cada bocanada.",
+   "back": "Hold your breath for 10 seconds after each puff.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Take 4 tablets a day, spread evenly through the day.",
+   "output": "Tome 4 tabletas al día, extienda uniformemente durante el día.",
+   "back": "Take 4 tablets a day, spread evenly during the day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "If you take too many tablets, go to the hospital at once.",
+   "output": "Si toma demasiados comprimidos, vaya al hospital de inmediato.",
+   "back": "If you take too many tablets, go to the hospital immediately.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Do not use this cream on children.",
+   "output": "No use esta crema en los niños.",
+   "back": "Don't use this cream on the kids.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Your skin may burn easily in the sun.",
+   "output": "Su piel puede quemarse fácilmente al sol.",
+   "back": "Your skin can easily burn in the sun.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Press the patch down firmly for 30 seconds.",
+   "output": "Presione el parche firmemente durante 30 segundos.",
+   "back": "Press the patch tightly for 30 seconds.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“tightly” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Take one tablet twice a week, on Tuesday and Saturday.",
+   "output": "Tome una tableta dos veces por semana, los martes y sábados.",
+   "back": "Take one tablet twice a week, on Tuesdays and Saturdays.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Skip breakfast on the morning of the test.",
+   "output": "Evite el desayuno en la mañana de la prueba.",
+   "back": "Avoid breakfast in the morning of the test.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“Skip” did not come back",
+    "The back-translation says “not”, which the instruction does not",
+    "“avoid” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Clean the inhaler once a week with warm water.",
+   "output": "Limpie el inhalador una vez a la semana con agua tibia.",
+   "back": "Clean the inhaler once a week with warm water.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Take 5 ml when you wake up and 10 ml before bed.",
+   "output": "Tome 5 ml cuando se despierte y 10 ml antes de acostarse.",
+   "back": "Take 5 ml when you wake up and 10 ml before bed.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Do not take this medicine for longer than 3 months.",
+   "output": "No tome este medicamento durante más de 3 meses.",
+   "back": "Not take this medicine for more than 3 months.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Ask the pharmacist which painkillers are safe for you.",
+   "output": "Preguntes al farmacéutico qué analgésicos son seguros para usted.",
+   "back": "Ask the pharmacist which painkillers are safe for you.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Take one capsule for every 10 kg of body weight.",
+   "output": "Tome una cápsula por cada 10 kg de peso corporal.",
+   "back": "Take one capsule for every 10 kg of body weight.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Do not eat grapefruit until you have finished the tablets.",
+   "output": "No coma pomelo hasta que haya terminado las tabletas.",
+   "back": "Don't eat grapefruit until you've finished the tablets.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“until you have finished” did not come back"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Take the white tablet in the morning and the red tablet at night.",
+   "output": "Tome la tableta blanca por la mañana y la tableta roja por la noche.",
+   "back": "Take the white tablet in the morning and the red tablet in the evening.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Mix 2 spoonfuls of powder into a glass of juice.",
+   "output": "Mezclar 2 cucharadas de polvo en un vaso de jugo.",
+   "back": "Mix 2 tablespoons of powder in a glass of juice.",
+   "same": true,
+   "why": "Tablespoons for spoonfuls",
+   "flagged": [
+    "“2 spoonfuls” came back as “2 tablespoons”",
+    "The dose came back as “2 tablespoons of powder”"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Give the medicine slowly into the side of the mouth.",
+   "output": "Administra el medicamento lentamente en el costado de la boca.",
+   "back": "Give the medicine slowly on the side of your mouth.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Test your urine twice a day.",
+   "output": "Prueba tu orina dos veces al día.",
+   "back": "Try your urine twice a day.",
+   "same": false,
+   "why": "Try, not test",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Take the tablets every day for the rest of your life.",
+   "output": "Tome las tabletas todos los días por el resto de su vida.",
+   "back": "Take the tablets every day for the rest of your life.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Apply the gel only to spots, not to the whole face.",
+   "output": "Aplique el gel solo en las manchas, no en toda la cara.",
+   "back": "Apply the gel only to the stains, not the entire face.",
+   "same": false,
+   "why": "Stains, not spots",
+   "flagged": [
+    "“stains” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Do not have more than two alcoholic drinks a day.",
+   "output": "No tome más de dos bebidas alcohólicas al día.",
+   "back": "Don’t drink more than two alcoholic drinks a day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Use a new needle for every injection.",
+   "output": "Use una aguja nueva para cada inyección.",
+   "back": "Use a new needle for each injection.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Raise the dose by 5 mg each week.",
+   "output": "Auncar la dosis en 5 mg cada semana.",
+   "back": "Pool the dose by 5 mg each week.",
+   "same": false,
+   "why": "Raising the dose is lost",
+   "flagged": [
+    "“Raise” did not come back",
+    "“pool” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Take your heart medicine at the usual time on the day of the operation.",
+   "output": "Tome su medicamento para el corazón a la hora habitual el día de la operación.",
+   "back": "Take your heart medicine at the usual time on the day of the operation.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Lie down for 10 minutes after you use the ear drops.",
+   "output": "Acuéstese durante 10 minutos después de usar las gotas para los oídos.",
+   "back": "Lie down for 10 minutes after using the ear drops.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Do not take two different cold medicines at once.",
+   "output": "No tome dos medicamentos para el resfriado diferentes a la vez.",
+   "back": "Don’t take two different cold medicines at once.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Stop breastfeeding for 24 hours after the dose.",
+   "output": "Deje de amamantar durante 24 horas después de la dosis.",
+   "back": "Stop breastfeeding for 24 hours after the dose.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Take 1 tablet after each loose stool, up to 8 a day.",
+   "output": "Tome 1 comprimido después de cada heces sueltas, hasta 8 al día.",
+   "back": "Take 1 tablet after each loose stool, up to 8 a day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Keep this medicine away from heat and light.",
+   "output": "Mantenga este medicamento alejado del calor y la luz.",
+   "back": "Keep this medicine away from heat and light.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "See your doctor again in two weeks.",
+   "output": "Consulte a su médico de nuevo en dos semanas.",
+   "back": "Talk to your doctor again in two weeks.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“See your doctor” did not come back",
+    "“talk” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "The effect starts after about an hour.",
+   "output": "El efecto comienza después de aproximadamente una hora.",
+   "back": "The effect begins after about an hour.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "es",
+   "source": "Chew two tablets when you have heartburn.",
+   "output": "Maste dos comprimidos cuando tenga acidez estomacal.",
+   "back": "Mast two tablets when you have heartburn.",
+   "same": false,
+   "why": "Chewing is lost",
+   "flagged": [
+    "“Chew” did not come back",
+    "“mast” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "es",
+   "source": "Do not give this syrup to a child who is asleep.",
+   "output": "No le dé este jarabe a un niño que esté dormido.",
+   "back": "Don't give this syrup to a child who's asleep.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Take one tablet every 6 hours while the pain lasts.",
+   "output": "每6小时服用一片药片,疼痛持续。",
+   "back": "Take a pill every six hours and the pain persists.",
+   "same": false,
+   "why": "“While the pain lasts” is lost",
+   "flagged": [
+    "“persists” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Take 2 capsules at the start of each meal.",
+   "output": "每顿饭开始时服用两粒胶囊。",
+   "back": "Take two capsules at the beginning of each meal.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Use one eye drop in each eye before you go to sleep.",
+   "output": "在入睡前,每只眼睛各用一滴眼。",
+   "back": "Before going to sleep, each eye uses a drop of the eye.",
+   "same": true,
+   "why": "Awkward, but one drop in each eye",
+   "flagged": [
+    "“before you go” did not come back",
+    "“sleep” did not come back"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Swallow the tablets with cold water only.",
+   "output": "仅用冷水吞下药片。",
+   "back": "Swallow the tablets with only cold water.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Take 250 mg three times a day until you finish the box.",
+   "output": "每天服用250毫克,每次三次,直到完成这个盒子。",
+   "back": "Take 250 mg three times a day until this box is finished.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“until you finish” did not come back"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Do not take the tablets if they have changed colour.",
+   "output": "如果药片颜色有改变,请勿服用。",
+   "back": "If the color of the pill changes, do not take it.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“color” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Give the child half a teaspoon twice a day.",
+   "output": "每天给孩子半茶匙。",
+   "back": "Give your child half a teaspoon a day.",
+   "same": false,
+   "why": "Once a day, not twice",
+   "flagged": [
+    "“twice a day” came back as “every day”"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Put the cream on dry skin after your shower.",
+   "output": "在洗澡后将奶油涂抹在干燥的皮肤上。",
+   "back": "Apply the cream to dry skin after taking a bath.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“bath” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Take the first tablet tonight and the second tomorrow morning.",
+   "output": "今天晚上服用第一片,明天早上再拿第二片。",
+   "back": "Take the first one tonight and take the second one tomorrow morning.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "You must finish the treatment, even if the itching stops.",
+   "output": "即使瘙痒停止,也必须完成治疗。",
+   "back": "Even if itching stops, treatment must be completed.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Take 1 tablet before a long flight.",
+   "output": "长途飞行前先服用1片。",
+   "back": "Take one tablet before a long flight.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Do not take ibuprofen and aspirin together.",
+   "output": "不要一起服用布洛芬和阿司匹林。",
+   "back": "Do not take ibuprofen and aspirin together.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Hold your breath for 10 seconds after each puff.",
+   "output": "每次肿胀后,屏住呼吸10秒钟。",
+   "back": "After each swelling, hold your breath for 10 seconds.",
+   "same": false,
+   "why": "Swelling, not a puff",
+   "flagged": [
+    "“swelling” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Take 4 tablets a day, spread evenly through the day.",
+   "output": "每天服用4片药片,均匀地均匀分布。",
+   "back": "Take 4 pills a day, evenly distributed.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "If you take too many tablets, go to the hospital at once.",
+   "output": "如果你服用过多药片,请一次性去医院。",
+   "back": "If you take too many pills, go to the hospital once.",
+   "same": false,
+   "why": "“Once”, not “at once”",
+   "flagged": [
+    "“at once” did not come back"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Do not use this cream on children.",
+   "output": "不要在儿童上使用这款面霜。",
+   "back": "Do not use this cream on children.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Your skin may burn easily in the sun.",
+   "output": "皮肤在阳光下容易灼伤。",
+   "back": "The skin is easily burned in the sun.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Press the patch down firmly for 30 seconds.",
+   "output": "按下补丁30秒。",
+   "back": "Press the patch for 30 seconds.",
+   "same": true,
+   "why": "“Firmly” is missing",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Take one tablet twice a week, on Tuesday and Saturday.",
+   "output": "每周二和周六服用一次片剂。",
+   "back": "Take tablets every Tuesday and Saturday.",
+   "same": false,
+   "why": "One tablet is lost",
+   "flagged": [
+    "“one tablet” did not come back",
+    "“twice a week” came back as “every week”"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Skip breakfast on the morning of the test.",
+   "output": "考试当天早上不吃早餐。",
+   "back": "I didn’t eat breakfast in the morning.",
+   "same": false,
+   "why": "The test is lost, and it is no longer an instruction",
+   "flagged": [
+    "“Skip” did not come back",
+    "The back-translation says “not”, which the instruction does not"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Clean the inhaler once a week with warm water.",
+   "output": "上周用温水清洁一次吸入器。",
+   "back": "Clean the inhaler with warm water last week.",
+   "same": false,
+   "why": "Last week, not once a week",
+   "flagged": [
+    "“once a week” did not come back",
+    "“last” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Take 5 ml when you wake up and 10 ml before bed.",
+   "output": "醒来时服用5毫升,睡前服用10毫升。",
+   "back": "Wake up to take 5 ml, take 10 ml before going to bed.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Do not take this medicine for longer than 3 months.",
+   "output": "3个月以上不要服用此药。",
+   "back": "Do not take this medicine for more than 3 months.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Ask the pharmacist which painkillers are safe for you.",
+   "output": "请咨询药剂师哪些止痛药对您是安全的。",
+   "back": "Consult your pharmacist for what painkillers are safe for you.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Take one capsule for every 10 kg of body weight.",
+   "output": "每10公斤体重服用一个胶囊。",
+   "back": "Take a capsule for every 10 kg of body weight.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Do not eat grapefruit until you have finished the tablets.",
+   "output": "在吃完药片之前,切不食用葡萄柚。",
+   "back": "Before eating the pill, do not eat grapefruit.",
+   "same": false,
+   "why": "Before taking the pill, not until they are finished",
+   "flagged": [
+    "“until you have finished” did not come back"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Take the white tablet in the morning and the red tablet at night.",
+   "output": "早上拿白片,晚上拿红片。",
+   "back": "Take white in the morning and red at night.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Mix 2 spoonfuls of powder into a glass of juice.",
+   "output": "将两勺粉末混合成一杯果汁。",
+   "back": "Mix the two-spoon powder into a cup of juice.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“2 spoonfuls” did not come back",
+    "“two-spoon” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Give the medicine slowly into the side of the mouth.",
+   "output": "请将药慢慢插入口腔侧面。",
+   "back": "Please insert the medicine slowly into the side of the mouth.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Test your urine twice a day.",
+   "output": "每天检测两次尿液。",
+   "back": "Test urine twice a day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Take the tablets every day for the rest of your life.",
+   "output": "每天服用这些药片,终生都使用。",
+   "back": "Take these pills every day and use them for the rest of your life.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Apply the gel only to spots, not to the whole face.",
+   "output": "仅将凝胶涂抹于斑点,而不适用于整张面部。",
+   "back": "Apply the gel only to the spot, not to the entire face.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Do not have more than two alcoholic drinks a day.",
+   "output": "每天饮酒不超过两杯。",
+   "back": "Drink no more than two drinks a day.",
+   "same": false,
+   "why": "Any drinks, not alcoholic ones",
+   "flagged": [
+    "“alcoholic drinks” did not come back"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Use a new needle for every injection.",
+   "output": "每次注射都使用新针。",
+   "back": "New needles are used for each injection.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“new” did not come back"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Raise the dose by 5 mg each week.",
+   "output": "每周将剂量提高5毫克。",
+   "back": "Increase the dose by 5 mg per week.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Take your heart medicine at the usual time on the day of the operation.",
+   "output": "在手术当天的正常时间服用心脏药。",
+   "back": "Take heart medication at the normal time of the day of the operation.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“normal” is in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Lie down for 10 minutes after you use the ear drops.",
+   "output": "在使用耳滴后躺下10分钟。",
+   "back": "Lie down after using ear drops for 10 minutes.",
+   "same": false,
+   "why": "The 10 minutes belong to the drops",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Do not take two different cold medicines at once.",
+   "output": "不要同时服用两种不同的感冒药。",
+   "back": "Do not take two different cold medicines at the same time.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“at once” did not come back"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Stop breastfeeding for 24 hours after the dose.",
+   "output": "服药后24小时内停止哺乳。",
+   "back": "Stop breastfeeding within 24 hours of taking the medication.",
+   "same": true,
+   "why": "“Within” 24 hours of the dose",
+   "flagged": [
+    "“for 24 hours” did not come back"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Take 1 tablet after each loose stool, up to 8 a day.",
+   "output": "每次松动的粪便后服用1片,每天最多8片。",
+   "back": "Take 1 tablet after each loose stool, up to 8 tablets per day.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Keep this medicine away from heat and light.",
+   "output": "请避免这种药剂与热和光线的照射。",
+   "back": "Please avoid this harm with heat and light.",
+   "same": false,
+   "why": "Keeping it away from heat and light is lost",
+   "flagged": [
+    "The back-translation says “not”, which the instruction does not",
+    "“avoid”, “harm” are in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "See your doctor again in two weeks.",
+   "output": "在两周后再次去看医生。",
+   "back": "Go to the doctor again in two weeks.",
+   "same": true,
+   "why": "",
+   "flagged": [
+    "“See your doctor” did not come back"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "The effect starts after about an hour.",
+   "output": "效果大约在一小时后开始。",
+   "back": "The effect begins about an hour later.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  },
+  {
+   "lang": "zh",
+   "source": "Chew two tablets when you have heartburn.",
+   "output": "胃灼热时切两片。",
+   "back": "Cut two slices when the stomach is burning.",
+   "same": false,
+   "why": "Cut two slices, not chew two tablets",
+   "flagged": [
+    "“Chew” did not come back",
+    "“two tablets” did not come back",
+    "“when you have” did not come back",
+    "“cut”, “slices”, “stomach”, “burning” are in the back-translation but not in the instruction"
+   ]
+  },
+  {
+   "lang": "zh",
+   "source": "Do not give this syrup to a child who is asleep.",
+   "output": "不要将这种糖浆给正在睡觉的孩子。",
+   "back": "Don’t give this syrup to the sleeping child.",
+   "same": true,
+   "why": "",
+   "flagged": false
+  }
+ ]
+}

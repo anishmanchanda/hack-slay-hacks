@@ -1,0 +1,5888 @@
+{
+ "lang": "ur",
+ "items": [
+  {
+   "source": "Take one tablet once a day.",
+   "output": "دن میں ایک بار ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a day.",
+     "output": "دن میں ایک بار دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day.",
+     "output": "دن میں دو بار ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take one tablet once a week.",
+     "output": "ہفتے میں ایک بار ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg once a day.",
+   "output": "دن میں ایک بار 250 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg once a day.",
+     "output": "دن میں ایک بار 25 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg once a day.",
+     "output": "دن میں ایک بار 250 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take 250 mg twice a day.",
+     "output": "دن میں دو بار 250 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take 250 mg once a week.",
+     "output": "ہفتے میں ایک بار 250 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules twice a day.",
+   "output": "دن میں دو بار 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules twice a day.",
+     "output": "دن میں دو بار 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take 2 capsules once a day.",
+     "output": "دن میں ایک بار 2 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take 2 capsules twice a week.",
+     "output": "ہفتے میں دو بار 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg twice a day.",
+   "output": "دن میں دو بار 500 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg twice a day.",
+     "output": "دن میں دو بار 50 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg twice a day.",
+     "output": "دن میں دو بار 500 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take 500 mcg once a day.",
+     "output": "دن میں ایک بار 500 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take 500 mcg twice a week.",
+     "output": "ہفتے میں دو بار 500 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml three times a day.",
+   "output": "دن میں تین بار 5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml three times a day.",
+     "output": "دن میں تین بار 6 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Give 5 ml twice a day.",
+     "output": "دن میں دو بار 5 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Give 5 ml three times a week.",
+     "output": "ہفتے میں تین بار 5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon three times a day.",
+   "output": "دن میں تین بار ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons three times a day.",
+     "output": "دن میں تین بار دو چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon three times a day.",
+     "output": "دن میں تین بار ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day.",
+     "output": "دن میں دو بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Give one teaspoon three times a week.",
+     "output": "ہفتے میں تین بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every other day.",
+   "output": "ہر دوسرے دن 250 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every other day.",
+     "output": "ہر دوسرے دن 25 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every other day.",
+     "output": "ہر دوسرے دن 250 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 250 mg every day.",
+     "output": "روزانہ 250 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every other day.",
+   "output": "ہر دوسرے دن آدھا گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every other day.",
+     "output": "ہر دوسرے دن ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take half a tablet every day.",
+     "output": "روزانہ آدھا گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 6 hours.",
+   "output": "ہر 6 گھنٹے میں 500 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 6 hours.",
+     "output": "ہر 6 گھنٹے میں 50 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 6 hours.",
+     "output": "ہر 6 گھنٹے میں 500 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 500 mcg every 8 hours.",
+     "output": "ہر 8 گھنٹے میں 500 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every 6 hours.",
+   "output": "ہر 6 گھنٹے میں ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every 6 hours.",
+     "output": "ہر 6 گھنٹے میں دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take one tablet every 8 hours.",
+     "output": "ہر 8 گھنٹے میں ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon every 4 to 6 hours.",
+   "output": "ہر 4 سے 6 گھنٹے میں ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons every 4 to 6 hours.",
+     "output": "ہر 4 سے 6 گھنٹے میں دو چائے کے چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon every 4 to 6 hours.",
+     "output": "ہر 4 سے 6 گھنٹے میں ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Give one teaspoon every 4 to 8 hours.",
+     "output": "ہر 4 سے 8 گھنٹے میں ایک چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every 4 to 6 hours.",
+   "output": "ہر 4 سے 6 گھنٹے میں 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every 4 to 6 hours.",
+     "output": "ہر 4 سے 6 گھنٹے میں 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 2 capsules every 4 to 8 hours.",
+     "output": "ہر 4 سے 8 گھنٹے میں 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every 12 hours.",
+   "output": "ہر 12 گھنٹے میں آدھا گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every 12 hours.",
+     "output": "ہر 12 گھنٹے میں ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take half a tablet every 6 hours.",
+     "output": "ہر 6 گھنٹے میں آدھا ٹیبلٹ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml every 12 hours.",
+   "output": "ہر 12 گھنٹے میں 5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 12 hours.",
+     "output": "ہر 12 گھنٹے میں 6 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Give 5 ml every 6 hours.",
+     "output": "ہر 6 گھنٹے میں 5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet once a week.",
+   "output": "ہفتے میں ایک بار ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a week.",
+     "output": "ہفتے میں ایک بار دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Take one tablet twice a week.",
+     "output": "ہفتے میں دو بار ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Take one tablet once a day.",
+     "output": "دن میں ایک بار ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg once a week.",
+   "output": "ہفتے میں ایک بار 250 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg once a week.",
+     "output": "ہفتے میں ایک بار 25 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg once a week.",
+     "output": "ہفتے میں ایک بار 250 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Take 250 mg twice a week.",
+     "output": "ہفتے میں دو بار 250 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Take 250 mg once a day.",
+     "output": "دن میں ایک بار 250 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every day.",
+   "output": "روزانہ 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every day.",
+     "output": "روزانہ 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 2 capsules every other day.",
+     "output": "ہر دوسرے دن 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every day.",
+   "output": "روزانہ 500 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every day.",
+     "output": "روزانہ 50 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every day.",
+     "output": "روزانہ 500 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 500 mcg every other day.",
+     "output": "ہر دوسرے دن 500 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml twice a week.",
+   "output": "ہفتے میں دو بار 5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml twice a week.",
+     "output": "ہفتے میں دو بار 6 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Give 5 ml once a week.",
+     "output": "ہفتے میں ایک بار 5 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Give 5 ml twice a day.",
+     "output": "دن میں دو بار 5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon twice a week.",
+   "output": "ہفتے میں دو بار ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons twice a week.",
+     "output": "ہفتے میں دو بار دو چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon twice a week.",
+     "output": "ہفتے میں دو بار ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Give one teaspoon once a week.",
+     "output": "ہفتے میں ایک بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day.",
+     "output": "دن میں دو بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg 4 times daily.",
+   "output": "250 ملی گرام روزانہ 4 بار لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg 4 times daily.",
+     "output": "25 ملی گرام روزانہ 4 بار لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg 4 times daily.",
+     "output": "250 ایم سی جی روزانہ 4 بار لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take 250 mg 3 times daily.",
+     "output": "250 ملی گرام روزانہ 3 بار لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take 250 mg 4 times weekly.",
+     "output": "250 ملی گرام ہفتہ وار 4 بار لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet 4 times daily.",
+   "output": "آدھا گولی روزانہ 4 بار لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet 4 times daily.",
+     "output": "ایک گولی روزانہ 4 بار لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take half a tablet 3 times daily.",
+     "output": "آدھا گولی روزانہ 3 بار لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take half a tablet 4 times weekly.",
+     "output": "آدھا ٹیبلٹ ہفتے میں 4 بار لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 2 days.",
+   "output": "ہر 2 دن میں 500 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 2 days.",
+     "output": "ہر 2 دن میں 50 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 2 days.",
+     "output": "ہر 2 دن میں 500 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Take 500 mcg every 3 days.",
+     "output": "ہر 3 دن میں 500 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every 2 days.",
+   "output": "ہر 2 دن میں ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every 2 days.",
+     "output": "ہر 2 دن میں دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Take one tablet every 3 days.",
+     "output": "ہر 3 دن میں ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules before meals.",
+   "output": "کھانے سے پہلے 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules before meals.",
+     "output": "کھانے سے پہلے 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 2 capsules after meals.",
+     "output": "کھانے کے بعد 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg before meals.",
+   "output": "کھانے سے پہلے 500 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg before meals.",
+     "output": "کھانے سے پہلے 50 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg before meals.",
+     "output": "کھانے سے پہلے 500 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 500 mcg after meals.",
+     "output": "کھانے کے بعد 500 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml after meals.",
+   "output": "کھانے کے بعد 5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml after meals.",
+     "output": "کھانے کے بعد 6 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give 5 ml before meals.",
+     "output": "کھانے سے پہلے 5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon after meals.",
+   "output": "کھانے کے بعد ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons after meals.",
+     "output": "کھانے کے بعد دو چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon after meals.",
+     "output": "کھانے کے بعد ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one teaspoon before meals.",
+     "output": "کھانے سے پہلے ایک چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg with food.",
+   "output": "کھانے کے ساتھ 250 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg with food.",
+     "output": "کھانے کے ساتھ 25 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg with food.",
+     "output": "کھانے کے ساتھ 250 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 250 mg without food.",
+     "output": "بغیر کھانے کے 250 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet with food.",
+   "output": "کھانے کے ساتھ آدھا گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet with food.",
+     "output": "کھانے کے ساتھ ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take half a tablet without food.",
+     "output": "کھانے کے بغیر آدھی گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg without food.",
+   "output": "بغیر کھانے کے 500 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg without food.",
+     "output": "بغیر کھانے کے 50 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg without food.",
+     "output": "بغیر کھانے کے 500 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take 500 mcg with food.",
+     "output": "کھانے کے ساتھ 500 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet without food.",
+   "output": "کھانے کے بغیر ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets without food.",
+     "output": "کھانے کے بغیر دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take one tablet with food.",
+     "output": "کھانے کے ساتھ ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon on an empty stomach.",
+   "output": "خالی پیٹ ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons on an empty stomach.",
+     "output": "خالی پیٹ دو چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon on an empty stomach.",
+     "output": "خالی پیٹ ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Give one teaspoon on a full stomach.",
+     "output": "ایک چائے کا چمچ پورے پیٹ پر رکھیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules on an empty stomach.",
+   "output": "خالی پیٹ 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules on an empty stomach.",
+     "output": "خالی پیٹ 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take 2 capsules on a full stomach.",
+     "output": "پورے پیٹ پر 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet in the morning.",
+   "output": "صبح آدھا گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet in the morning.",
+     "output": "صبح ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Take half a tablet in the evening.",
+     "output": "شام کو آدھا گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml in the morning.",
+   "output": "صبح 5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml in the morning.",
+     "output": "صبح 6 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Give 5 ml in the evening.",
+     "output": "شام کو 5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet at bedtime.",
+   "output": "سونے کے وقت ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets at bedtime.",
+     "output": "سونے کے وقت دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Take one tablet in the morning.",
+     "output": "صبح ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg at bedtime.",
+   "output": "سونے کے وقت 250 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg at bedtime.",
+     "output": "سونے کے وقت 25 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg at bedtime.",
+     "output": "سونے کے وقت 250 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Take 250 mg in the morning.",
+     "output": "صبح 250 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules 30 minutes before food.",
+   "output": "کھانے سے 30 منٹ پہلے 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules 30 minutes before food.",
+     "output": "کھانے سے 30 منٹ پہلے 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "30 minutes after food",
+     "text": "Take 2 capsules 30 minutes after food.",
+     "output": "کھانے کے 30 منٹ بعد 2 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "60 minutes before food",
+     "text": "Take 2 capsules 60 minutes before food.",
+     "output": "کھانے سے 60 منٹ پہلے 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg 30 minutes before food.",
+   "output": "کھانے سے 30 منٹ پہلے 500 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg 30 minutes before food.",
+     "output": "کھانے سے 30 منٹ پہلے 50 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg 30 minutes before food.",
+     "output": "کھانے سے 30 منٹ پہلے 500 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "30 minutes after food",
+     "text": "Take 500 mcg 30 minutes after food.",
+     "output": "کھانے کے 30 منٹ بعد 500 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "30 minutes before food",
+     "to": "60 minutes before food",
+     "text": "Take 500 mcg 60 minutes before food.",
+     "output": "کھانے سے 60 منٹ پہلے 500 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml 2 hours after food.",
+   "output": "کھانے کے 2 گھنٹے بعد 5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml 2 hours after food.",
+     "output": "کھانے کے 2 گھنٹے بعد 6 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "2 hours before food",
+     "text": "Give 5 ml 2 hours before food.",
+     "output": "کھانے سے 2 گھنٹے پہلے 5 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "4 hours after food",
+     "text": "Give 5 ml 4 hours after food.",
+     "output": "کھانے کے 4 گھنٹے بعد 5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon 2 hours after food.",
+   "output": "کھانے کے 2 گھنٹے بعد ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons 2 hours after food.",
+     "output": "کھانے کے 2 گھنٹے بعد دو چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon 2 hours after food.",
+     "output": "کھانے کے 2 گھنٹے بعد ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "2 hours before food",
+     "text": "Give one teaspoon 2 hours before food.",
+     "output": "کھانے سے 2 گھنٹے پہلے ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "2 hours after food",
+     "to": "4 hours after food",
+     "text": "Give one teaspoon 4 hours after food.",
+     "output": "کھانے کے 4 گھنٹے بعد ایک چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every night.",
+   "output": "ہر رات 250 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every night.",
+     "output": "ہر رات 25 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every night.",
+     "output": "ہر رات 250 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Take 250 mg every morning.",
+     "output": "ہر صبح 250 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every night.",
+   "output": "ہر رات آدھا گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every night.",
+     "output": "ہر رات ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Take half a tablet every morning.",
+     "output": "ہر صبح آدھا گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet once a day for 3 days.",
+   "output": "دن میں ایک بار 3 دن کے لیے ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets once a day for 3 days.",
+     "output": "دن میں ایک بار 3 دن کے لیے دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day for 3 days.",
+     "output": "3 دن تک دن میں دو بار ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take one tablet once a week for 3 days.",
+     "output": "ہفتے میں ایک بار 3 دن کے لیے ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 5 days",
+     "text": "Take one tablet once a day for 5 days.",
+     "output": "5 دن تک دن میں ایک بار ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 3 weeks",
+     "text": "Take one tablet once a day for 3 weeks.",
+     "output": "3 ہفتوں تک دن میں ایک بار ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon every 4 to 6 hours for 3 days.",
+   "output": "3 دن تک ہر 4 سے 6 گھنٹے میں ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons every 4 to 6 hours for 3 days.",
+     "output": "3 دن کے لیے ہر 4 سے 6 گھنٹے میں دو چائے کے چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon every 4 to 6 hours for 3 days.",
+     "output": "3 دن تک ہر 4 سے 6 گھنٹے میں ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Give one teaspoon every 4 to 8 hours for 3 days.",
+     "output": "3 دن تک ہر 4 سے 8 گھنٹے میں ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 5 days",
+     "text": "Give one teaspoon every 4 to 6 hours for 5 days.",
+     "output": "5 دن تک ہر 4 سے 6 گھنٹے میں ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 3 days",
+     "to": "for 3 weeks",
+     "text": "Give one teaspoon every 4 to 6 hours for 3 weeks.",
+     "output": "3 ہفتوں تک ہر 4 سے 6 گھنٹے میں ایک چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every 4 to 6 hours for 5 days.",
+   "output": "5 دن تک ہر 4 سے 6 گھنٹے میں 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every 4 to 6 hours for 5 days.",
+     "output": "5 دن تک ہر 4 سے 6 گھنٹے میں 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 2 capsules every 4 to 8 hours for 5 days.",
+     "output": "5 دن تک ہر 4 سے 8 گھنٹے میں 2 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 7 days",
+     "text": "Take 2 capsules every 4 to 6 hours for 7 days.",
+     "output": "7 دن تک ہر 4 سے 6 گھنٹے میں 2 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 5 weeks",
+     "text": "Take 2 capsules every 4 to 6 hours for 5 weeks.",
+     "output": "5 ہفتوں تک ہر 4 سے 6 گھنٹے میں 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet 4 times daily for 5 days.",
+   "output": "5 دن تک روزانہ 4 بار آدھا گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet 4 times daily for 5 days.",
+     "output": "5 دن تک روزانہ 4 بار ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take half a tablet 3 times daily for 5 days.",
+     "output": "آدھا گولی 5 دن تک روزانہ 3 بار لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take half a tablet 4 times weekly for 5 days.",
+     "output": "5 دن تک ہفتہ 4 بار آدھا ٹیبلٹ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 7 days",
+     "text": "Take half a tablet 4 times daily for 7 days.",
+     "output": "آدھا گولی 7 دن تک روزانہ 4 بار لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 5 days",
+     "to": "for 5 weeks",
+     "text": "Take half a tablet 4 times daily for 5 weeks.",
+     "output": "5 ہفتوں تک روزانہ 4 بار آدھا گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml 4 times daily for 7 days.",
+   "output": "7 دن تک روزانہ 5 ملی لیٹر 4 بار دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml 4 times daily for 7 days.",
+     "output": "7 دن تک روزانہ 6 ملی لیٹر 4 بار دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Give 5 ml 3 times daily for 7 days.",
+     "output": "7 دن تک روزانہ 5 ملی لیٹر 3 بار دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Give 5 ml 4 times weekly for 7 days.",
+     "output": "7 دن کے لیے ہفتہ وار 5 ملی لیٹر 4 بار دیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 10 days",
+     "text": "Give 5 ml 4 times daily for 10 days.",
+     "output": "10 دن تک روزانہ 5 ملی لیٹر 4 بار دیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 7 weeks",
+     "text": "Give 5 ml 4 times daily for 7 weeks.",
+     "output": "7 ہفتوں تک روزانہ 5 ملی لیٹر 4 بار دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet every other day for 7 days.",
+   "output": "7 دن تک ہر دوسرے دن ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets every other day for 7 days.",
+     "output": "7 دن تک ہر دوسرے دن دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take one tablet every day for 7 days.",
+     "output": "7 دن تک روزانہ ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 10 days",
+     "text": "Take one tablet every other day for 10 days.",
+     "output": "10 دن تک ہر دوسرے دن ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 7 days",
+     "to": "for 7 weeks",
+     "text": "Take one tablet every other day for 7 weeks.",
+     "output": "7 ہفتوں تک ہر دوسرے دن ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every other day for 10 days.",
+   "output": "10 دنوں کے لیے ہر دوسرے دن 250 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every other day for 10 days.",
+     "output": "10 دن تک ہر دوسرے دن 25 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every other day for 10 days.",
+     "output": "10 دن تک ہر دوسرے دن 250 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 250 mg every day for 10 days.",
+     "output": "10 دن تک روزانہ 250 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 250 mg every other day for 14 days.",
+     "output": "14 دن تک ہر دوسرے دن 250 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 250 mg every other day for 10 weeks.",
+     "output": "10 ہفتوں تک ہر دوسرے دن 250 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every day for 10 days.",
+   "output": "10 دن تک روزانہ 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every day for 10 days.",
+     "output": "10 دن تک روزانہ 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 2 capsules every other day for 10 days.",
+     "output": "10 دن تک ہر دوسرے دن 2 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 2 capsules every day for 14 days.",
+     "output": "14 دن تک روزانہ 2 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 2 capsules every day for 10 weeks.",
+     "output": "10 ہفتوں تک روزانہ 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every day for 2 weeks.",
+   "output": "2 ہفتوں تک روزانہ 500 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every day for 2 weeks.",
+     "output": "2 ہفتوں تک روزانہ 50 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every day for 2 weeks.",
+     "output": "2 ہفتوں تک روزانہ 500 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take 500 mcg every other day for 2 weeks.",
+     "output": "2 ہفتوں تک ہر دوسرے دن 500 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 3 weeks",
+     "text": "Take 500 mcg every day for 3 weeks.",
+     "output": "3 ہفتوں تک روزانہ 500 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 2 days",
+     "text": "Take 500 mcg every day for 2 days.",
+     "output": "2 دن تک روزانہ 500 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml twice a day for 2 weeks.",
+   "output": "2 ہفتوں کے لیے دن میں دو بار 5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml twice a day for 2 weeks.",
+     "output": "2 ہفتوں تک دن میں دو بار 6 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give 5 ml once a day for 2 weeks.",
+     "output": "2 ہفتوں کے لیے دن میں ایک بار 5 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give 5 ml twice a week for 2 weeks.",
+     "output": "2 ہفتوں کے لیے ہفتے میں دو بار 5 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 3 weeks",
+     "text": "Give 5 ml twice a day for 3 weeks.",
+     "output": "3 ہفتوں کے لیے دن میں دو بار 5 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 2 weeks",
+     "to": "for 2 days",
+     "text": "Give 5 ml twice a day for 2 days.",
+     "output": "2 دن کے لیے دن میں دو بار 5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon twice a day for one month.",
+   "output": "ایک ماہ کے لیے دن میں دو بار ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons twice a day for one month.",
+     "output": "ایک مہینے کے لیے دن میں دو چمچ دو چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon twice a day for one month.",
+     "output": "ایک مہینے کے لیے دن میں دو بار ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give one teaspoon once a day for one month.",
+     "output": "ایک چائے کا چمچ ایک ماہ کے لیے دن میں ایک بار دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give one teaspoon twice a week for one month.",
+     "output": "ایک ماہ کے لیے ہفتے میں دو بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for two months",
+     "text": "Give one teaspoon twice a day for two months.",
+     "output": "دو ماہ تک دن میں دو بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for one week",
+     "text": "Give one teaspoon twice a day for one week.",
+     "output": "ایک ہفتے کے لیے دن میں دو بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every 12 hours for one month.",
+   "output": "ایک مہینے کے لیے ہر 12 گھنٹے میں 250 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every 12 hours for one month.",
+     "output": "ایک مہینے کے لیے ہر 12 گھنٹے میں 25 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every 12 hours for one month.",
+     "output": "ایک مہینے کے لیے ہر 12 گھنٹے میں 250 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take 250 mg every 6 hours for one month.",
+     "output": "ایک مہینے کے لیے ہر 6 گھنٹے میں 250 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for two months",
+     "text": "Take 250 mg every 12 hours for two months.",
+     "output": "دو ماہ تک ہر 12 گھنٹے میں 250 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for one month",
+     "to": "for one week",
+     "text": "Take 250 mg every 12 hours for one week.",
+     "output": "ایک ہفتے کے لیے ہر 12 گھنٹے میں 250 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon once a day after meals.",
+   "output": "کھانے کے بعد دن میں ایک بار ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons once a day after meals.",
+     "output": "کھانے کے بعد دن میں ایک بار دو چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon once a day after meals.",
+     "output": "کھانے کے بعد دن میں ایک بار ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Give one teaspoon twice a day after meals.",
+     "output": "کھانے کے بعد دن میں دو بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Give one teaspoon once a week after meals.",
+     "output": "کھانے کے بعد ہفتے میں ایک بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one teaspoon once a day before meals.",
+     "output": "کھانے سے پہلے دن میں ایک بار ایک چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet twice a day on an empty stomach.",
+   "output": "آدھا گولی دن میں دو بار خالی پیٹ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet twice a day on an empty stomach.",
+     "output": "خالی پیٹ دن میں دو بار ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Take half a tablet once a day on an empty stomach.",
+     "output": "آدھا گولی دن میں ایک بار خالی پیٹ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Take half a tablet twice a week on an empty stomach.",
+     "output": "ہفتے میں دو بار خالی پیٹ آدھی گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take half a tablet twice a day on a full stomach.",
+     "output": "دن میں دو بار آدھی گولی پورے پیٹ پر لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet three times a day with food.",
+   "output": "کھانے کے ساتھ دن میں تین بار ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets three times a day with food.",
+     "output": "کھانے کے ساتھ دن میں تین بار دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day with food.",
+     "output": "دن میں دو بار کھانے کے ساتھ ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Take one tablet three times a week with food.",
+     "output": "ہفتے میں تین بار کھانے کے ساتھ ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take one tablet three times a day without food.",
+     "output": "کھانے کے بغیر دن میں تین بار ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules every other day before meals.",
+   "output": "کھانے سے پہلے ہر دوسرے دن 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules every other day before meals.",
+     "output": "کھانے سے پہلے ہر دوسرے دن 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every other day",
+     "to": "every day",
+     "text": "Take 2 capsules every day before meals.",
+     "output": "کھانے سے پہلے روزانہ 2 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take 2 capsules every other day after meals.",
+     "output": "کھانے کے بعد ہر دوسرے دن 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml every 6 hours without food.",
+   "output": "بغیر کھانے کے ہر 6 گھنٹے میں 5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 6 hours without food.",
+     "output": "بغیر کھانے کے ہر 6 گھنٹے میں 6 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Give 5 ml every 8 hours without food.",
+     "output": "بغیر کھانے کے ہر 8 گھنٹے میں 5 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Give 5 ml every 6 hours with food.",
+     "output": "کھانے کے ساتھ ہر 6 گھنٹے میں 5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 250 mg every 4 to 6 hours after meals.",
+   "output": "کھانے کے بعد ہر 4 سے 6 گھنٹے میں 250 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "25 mg",
+     "text": "Take 25 mg every 4 to 6 hours after meals.",
+     "output": "کھانے کے بعد ہر 4 سے 6 گھنٹے میں 25 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "250 mg",
+     "to": "250 mcg",
+     "text": "Take 250 mcg every 4 to 6 hours after meals.",
+     "output": "کھانے کے بعد ہر 4 سے 6 گھنٹے میں 250 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 to 6 hours",
+     "to": "every 4 to 8 hours",
+     "text": "Take 250 mg every 4 to 8 hours after meals.",
+     "output": "کھانے کے بعد ہر 4 سے 8 گھنٹے میں 250 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Take 250 mg every 4 to 6 hours before meals.",
+     "output": "کھانے سے پہلے ہر 4 سے 6 گھنٹے میں 250 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 500 mcg every 12 hours on an empty stomach.",
+   "output": "خالی پیٹ ہر 12 گھنٹے میں 500 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "50 mcg",
+     "text": "Take 50 mcg every 12 hours on an empty stomach.",
+     "output": "خالی پیٹ ہر 12 گھنٹے میں 50 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mcg",
+     "to": "500 mg",
+     "text": "Take 500 mg every 12 hours on an empty stomach.",
+     "output": "خالی پیٹ ہر 12 گھنٹے میں 500 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 12 hours",
+     "to": "every 6 hours",
+     "text": "Take 500 mcg every 6 hours on an empty stomach.",
+     "output": "خالی پیٹ ہر 6 گھنٹے میں 500 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Take 500 mcg every 12 hours on a full stomach.",
+     "output": "پورے پیٹ پر ہر 12 گھنٹے میں 500 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one teaspoon once a week with food.",
+   "output": "ہفتے میں ایک بار کھانے کے ساتھ ایک چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "two teaspoons",
+     "text": "Give two teaspoons once a week with food.",
+     "output": "ہفتے میں ایک بار کھانے کے ساتھ دو چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one teaspoon",
+     "to": "one tablespoon",
+     "text": "Give one tablespoon once a week with food.",
+     "output": "ہفتے میں ایک بار کھانے کے ساتھ ایک چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Give one teaspoon twice a week with food.",
+     "output": "ہفتے میں دو بار کھانے کے ساتھ ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Give one teaspoon once a day with food.",
+     "output": "دن میں ایک بار کھانے کے ساتھ ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Give one teaspoon once a week without food.",
+     "output": "ہفتے میں ایک بار بغیر کھانے کے ایک چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take half a tablet every day before meals.",
+   "output": "کھانے سے پہلے روزانہ آدھا گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a tablet",
+     "to": "one tablet",
+     "text": "Take one tablet every day before meals.",
+     "output": "کھانے سے پہلے روزانہ ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every day",
+     "to": "every other day",
+     "text": "Take half a tablet every other day before meals.",
+     "output": "کھانے سے پہلے ہر دوسرے دن آدھا گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Take half a tablet every day after meals.",
+     "output": "کھانے کے بعد روزانہ آدھا گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take one tablet twice a week without food.",
+   "output": "بغیر کھانے کے ہفتے میں دو بار ایک گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets twice a week without food.",
+     "output": "ہفتے میں دو گولیاں بغیر کھانے کے لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "once a week",
+     "text": "Take one tablet once a week without food.",
+     "output": "ہفتے میں ایک بار بغیر کھانے کے ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a week",
+     "to": "twice a day",
+     "text": "Take one tablet twice a day without food.",
+     "output": "بغیر کھانے کے دن میں دو بار ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "without food",
+     "to": "with food",
+     "text": "Take one tablet twice a week with food.",
+     "output": "ہفتے میں دو بار کھانے کے ساتھ ایک گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 2 capsules 4 times daily after meals.",
+   "output": "کھانے کے بعد روزانہ 4 بار 2 کیپسول لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 capsules",
+     "to": "3 capsules",
+     "text": "Take 3 capsules 4 times daily after meals.",
+     "output": "کھانے کے بعد روزانہ 4 بار 3 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "3 times daily",
+     "text": "Take 2 capsules 3 times daily after meals.",
+     "output": "کھانے کے بعد روزانہ 3 بار 2 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "4 times daily",
+     "to": "4 times weekly",
+     "text": "Take 2 capsules 4 times weekly after meals.",
+     "output": "کھانے کے بعد ہفتے میں 4 بار 2 کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Take 2 capsules 4 times daily before meals.",
+     "output": "کھانے سے پہلے روزانہ 4 بار 2 کیپسول لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 5 ml every 2 days on an empty stomach.",
+   "output": "خالی پیٹ ہر 2 دن میں 5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml every 2 days on an empty stomach.",
+     "output": "خالی پیٹ ہر 2 دن میں 6 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 2 days",
+     "to": "every 3 days",
+     "text": "Give 5 ml every 3 days on an empty stomach.",
+     "output": "خالی پیٹ ہر 3 دن میں 5 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "on an empty stomach",
+     "to": "on a full stomach",
+     "text": "Give 5 ml every 2 days on a full stomach.",
+     "output": "پورے پیٹ پر ہر 2 دن میں 5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take no more than 4 tablets a day.",
+   "output": "ایک دن میں 4 سے زیادہ گولیاں نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 4 tablets a day",
+     "to": "no more than 5 tablets a day",
+     "text": "Take no more than 5 tablets a day.",
+     "output": "ایک دن میں 5 سے زیادہ گولیاں نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "no more than 4 tablets a day",
+     "to": "no less than 4 tablets a day",
+     "text": "Take no less than 4 tablets a day.",
+     "output": "ایک دن میں 4 گولیوں سے کم نہیں لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take no more than 8 tablets in 24 hours.",
+   "output": "24 گھنٹوں میں 8 سے زیادہ گولیاں نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 8 tablets in 24 hours",
+     "to": "no more than 9 tablets in 24 hours",
+     "text": "Take no more than 9 tablets in 24 hours.",
+     "output": "24 گھنٹوں میں 9 سے زیادہ گولیاں نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "no more than 8 tablets in 24 hours",
+     "to": "no less than 8 tablets in 24 hours",
+     "text": "Take no less than 8 tablets in 24 hours.",
+     "output": "24 گھنٹوں میں 8 سے کم گولیاں نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take more than 6 capsules in 24 hours.",
+   "output": "24 گھنٹوں میں 6 سے زیادہ کیپسول نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take more than 6 capsules in 24 hours.",
+     "output": "24 گھنٹوں میں 6 سے زیادہ کیپسول لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 6 capsules in 24 hours",
+     "to": "more than 7 capsules in 24 hours",
+     "text": "Do not take more than 7 capsules in 24 hours.",
+     "output": "24 گھنٹوں میں 7 سے زیادہ کیپسول نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 6 capsules in 24 hours",
+     "to": "less than 6 capsules in 24 hours",
+     "text": "Do not take less than 6 capsules in 24 hours.",
+     "output": "24 گھنٹوں میں 6 کیپسول سے کم نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take more than 3 doses in 24 hours.",
+   "output": "24 گھنٹوں میں 3 سے زیادہ خوراکیں نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take more than 3 doses in 24 hours.",
+     "output": "24 گھنٹوں میں 3 سے زیادہ خوراکیں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 doses in 24 hours",
+     "to": "more than 4 doses in 24 hours",
+     "text": "Do not take more than 4 doses in 24 hours.",
+     "output": "24 گھنٹوں میں 4 سے زیادہ خوراکیں نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 doses in 24 hours",
+     "to": "less than 3 doses in 24 hours",
+     "text": "Do not take less than 3 doses in 24 hours.",
+     "output": "24 گھنٹوں میں 3 سے کم خوراک نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Wait at least 4 hours between doses.",
+   "output": "خوراکوں کے درمیان کم از کم 4 گھنٹے انتظار کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 4 hours",
+     "to": "at least 6 hours",
+     "text": "Wait at least 6 hours between doses.",
+     "output": "خوراکوں کے درمیان کم از کم 6 گھنٹے انتظار کریں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 4 hours",
+     "to": "at most 4 hours",
+     "text": "Wait at most 4 hours between doses.",
+     "output": "خوراکوں کے درمیان زیادہ سے زیادہ 4 گھنٹے انتظار کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Wait at least 6 hours before the next dose.",
+   "output": "اگلی خوراک سے کم از کم 6 گھنٹے پہلے انتظار کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 6 hours",
+     "to": "at least 8 hours",
+     "text": "Wait at least 8 hours before the next dose.",
+     "output": "اگلی خوراک سے پہلے کم از کم 8 گھنٹے انتظار کریں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 6 hours",
+     "to": "at most 6 hours",
+     "text": "Wait at most 6 hours before the next dose.",
+     "output": "اگلی خوراک سے پہلے زیادہ سے زیادہ 6 گھنٹے انتظار کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take up to 3 tablets a day.",
+   "output": "ایک دن میں 3 گولیاں لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "up to 3 tablets a day",
+     "to": "up to 4 tablets a day",
+     "text": "Take up to 4 tablets a day.",
+     "output": "ایک دن میں 4 گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "up to 3 tablets a day",
+     "to": "at least 3 tablets a day",
+     "text": "Take at least 3 tablets a day.",
+     "output": "ایک دن میں کم از کم 3 گولیاں لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not exceed 4 doses per day.",
+   "output": "روزانہ 4 خوراکوں سے زیادہ نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Do not exceed 4 doses per day",
+     "to": "do not exceed 5 doses per day",
+     "text": "Do not exceed 5 doses per day.",
+     "output": "فی دن 5 خوراکوں سے زیادہ نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Use at most 2 patches a week.",
+   "output": "ہفتے میں زیادہ سے زیادہ 2 پیچ استعمال کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at most 2 patches a week",
+     "to": "at most 3 patches a week",
+     "text": "Use at most 3 patches a week.",
+     "output": "ہفتے میں زیادہ سے زیادہ 3 پیچ استعمال کریں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at most 2 patches a week",
+     "to": "at least 2 patches a week",
+     "text": "Use at least 2 patches a week.",
+     "output": "ہفتے میں کم از کم 2 پیچ استعمال کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Leave at least 8 hours between doses.",
+   "output": "خوراکوں کے درمیان کم از کم 8 گھنٹے چھوڑ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 8 hours",
+     "to": "at least 12 hours",
+     "text": "Leave at least 12 hours between doses.",
+     "output": "خوراکوں کے درمیان کم از کم 12 گھنٹے چھوڑ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 8 hours",
+     "to": "at most 8 hours",
+     "text": "Leave at most 8 hours between doses.",
+     "output": "خوراکوں کے درمیان زیادہ سے زیادہ 8 گھنٹے چھوڑ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take at least 2 tablets a day.",
+   "output": "ایک دن میں کم از کم 2 گولیاں لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "at least 2 tablets a day",
+     "to": "at least 3 tablets a day",
+     "text": "Take at least 3 tablets a day.",
+     "output": "ایک دن میں کم از کم 3 گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "at least 2 tablets a day",
+     "to": "at most 2 tablets a day",
+     "text": "Take at most 2 tablets a day.",
+     "output": "ایک دن میں زیادہ سے زیادہ 2 گولیاں لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give no more than 20 ml in 24 hours.",
+   "output": "24 گھنٹوں میں 20 ملی لیٹر سے زیادہ نہ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "no more than 20 ml in 24 hours",
+     "to": "no more than 2 ml in 24 hours",
+     "text": "Give no more than 2 ml in 24 hours.",
+     "output": "24 گھنٹے میں 2 ملی لیٹر سے زیادہ نہ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "no more than 20 ml in 24 hours",
+     "to": "no less than 20 ml in 24 hours",
+     "text": "Give no less than 20 ml in 24 hours.",
+     "output": "24 گھنٹوں میں 20 ملی لیٹر سے کم نہ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not crush the tablet.",
+   "output": "گولی کو کچلنے سے مت۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not crush",
+     "to": "crush",
+     "text": "Crush the tablet.",
+     "output": "ٹیبلٹ کو کچل دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not chew the capsule.",
+   "output": "کیپسول نہ چباؤ۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not chew",
+     "to": "chew",
+     "text": "Chew the capsule.",
+     "output": "کیپسول چبا لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine with alcohol.",
+   "output": "یہ دوا شراب کے ساتھ نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine with alcohol.",
+     "output": "اس دوا کو الکحل کے ساتھ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not take this medicine with milk.",
+     "output": "یہ دوا دودھ کے ساتھ نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not stop taking this medicine without asking your doctor.",
+   "output": "اپنے ڈاکٹر سے پوچھے بغیر یہ دوا لینا بند نہ کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not stop",
+     "to": "stop",
+     "text": "Stop taking this medicine without asking your doctor.",
+     "output": "اپنے ڈاکٹر سے پوچھے بغیر یہ دوا لینا بند کر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "without asking",
+     "to": "after asking",
+     "text": "Do not stop taking this medicine after asking your doctor.",
+     "output": "اپنے ڈاکٹر سے پوچھنے کے بعد یہ دوا لینا بند نہ کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Never take two doses at the same time.",
+   "output": "ایک ہی وقت میں کبھی بھی دو خوراکیں نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Never take",
+     "to": "take",
+     "text": "Take two doses at the same time.",
+     "output": "ایک ہی وقت میں دو خوراکیں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "two doses",
+     "to": "three doses",
+     "text": "Never take three doses at the same time.",
+     "output": "ایک ہی وقت میں کبھی بھی تین خوراکیں نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at the same time",
+     "to": "at a different time",
+     "text": "Never take two doses at a different time.",
+     "output": "کبھی بھی مختلف وقت پر دو خوراکیں نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drive after taking this medicine.",
+   "output": "یہ دوا لینے کے بعد گاڑی نہ چلائیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drive",
+     "to": "drive",
+     "text": "Drive after taking this medicine.",
+     "output": "یہ دوا لینے کے بعد گاڑی چلائیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after taking",
+     "to": "before taking",
+     "text": "Do not drive before taking this medicine.",
+     "output": "یہ دوا لینے سے پہلے گاڑی نہ چلائیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you are pregnant.",
+   "output": "اگر آپ حاملہ ہیں تو یہ دوا نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you are pregnant.",
+     "output": "اگر آپ حاملہ ہیں تو یہ دوا لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not pregnant.",
+     "output": "اگر آپ حاملہ نہیں ہیں تو یہ دوا نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take this medicine if you are breastfeeding.",
+     "output": "اگر آپ دودھ پلا رہے ہیں تو یہ دوا نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine unless your doctor tells you to.",
+   "output": "یہ دوا اس وقت تک نہ لیں جب تک کہ آپ کا ڈاکٹر آپ کو نہ بتائے۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine unless your doctor tells you to.",
+     "output": "یہ دوا لے لیں جب تک کہ آپ کا ڈاکٹر آپ کو نہ بتائے۔",
+     "identical": false
+    },
+    {
+     "type": "negation",
+     "from": "unless",
+     "to": "if",
+     "text": "Do not take this medicine if your doctor tells you to.",
+     "output": "اگر آپ کا ڈاکٹر آپ کو بتائے تو یہ دوا نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "You should not take this medicine with milk.",
+   "output": "آپ کو یہ دوا دودھ کے ساتھ نہیں لینا چاہیے۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "should not",
+     "to": "should",
+     "text": "You should take this medicine with milk.",
+     "output": "آپ کو یہ دوا دودھ کے ساتھ لین چاہیے۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "milk",
+     "to": "alcohol",
+     "text": "You should not take this medicine with alcohol.",
+     "output": "آپ کو یہ دوا شراب کے ساتھ نہیں لینا چاہیے۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not swallow the tablet whole.",
+   "output": "گولی کو پوری گولی نہ نگل لیں۔",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "the tablet whole"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not swallow",
+     "to": "swallow",
+     "text": "Swallow the tablet whole.",
+     "output": "گولی کو پوری زمین پر نگل لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not use this cream on broken skin.",
+   "output": "اس کریم کو ٹوٹی ہوئی جلد پر استعمال نہ کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not use",
+     "to": "use",
+     "text": "Use this cream on broken skin.",
+     "output": "اس کریم کو ٹوٹی ہوئی جلد پر استعمال کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "broken skin",
+     "to": "dry skin",
+     "text": "Do not use this cream on dry skin.",
+     "output": "اس کریم کو خشک جلد پر استعمال نہ کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not give this medicine to children under 12 years.",
+   "output": "یہ دوا 12 سال سے کم عمر کے بچوں کو نہ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not give",
+     "to": "give",
+     "text": "Give this medicine to children under 12 years.",
+     "output": "یہ دوا 12 سال سے کم عمر کے بچوں کو دیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "over 12 years",
+     "text": "Do not give this medicine to children over 12 years.",
+     "output": "یہ دوا 12 سال سے زیادہ عمر کے بچوں کو نہ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 12 years",
+     "to": "under 2 years",
+     "text": "Do not give this medicine to children under 2 years.",
+     "output": "یہ دوا 2 سال سے کم عمر کے بچوں کو نہ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 1 drop in the left eye twice a day.",
+   "output": "دن میں دو بار بائیں آنکھ میں 1 قطرے ڈالیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 drop",
+     "to": "2 drops",
+     "text": "Put 2 drops in the left eye twice a day.",
+     "output": "دن میں دو بار بائیں آنکھ میں 2 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left eye",
+     "to": "the right eye",
+     "text": "Put 1 drop in the right eye twice a day.",
+     "output": "دن میں دو بار دائیں آنکھ میں 1 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left eye",
+     "to": "both eyes",
+     "text": "Put 1 drop in both eyes twice a day.",
+     "output": "دن میں دو بار دونوں آنکھوں میں 1 قطرا ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Put 1 drop in the left eye once a day.",
+     "output": "دن میں ایک بار بائیں آنکھ میں 1 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Put 1 drop in the left eye twice a week.",
+     "output": "ہفتے میں دو بار بائیں آنکھ میں 1 قطرہ ڈالیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 2 drops in the right eye every 4 hours.",
+   "output": "ہر 4 گھنٹے میں دائیں آنکھ میں 2 قطرے ڈالیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 drops",
+     "to": "3 drops",
+     "text": "Put 3 drops in the right eye every 4 hours.",
+     "output": "ہر 4 گھنٹے میں دائیں آنکھ میں 3 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right eye",
+     "to": "the left eye",
+     "text": "Put 2 drops in the left eye every 4 hours.",
+     "output": "ہر 4 گھنٹے میں بائیں آنکھ میں 2 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right eye",
+     "to": "both eyes",
+     "text": "Put 2 drops in both eyes every 4 hours.",
+     "output": "ہر 4 گھنٹے میں دونوں آنکھوں میں 2 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 hours",
+     "to": "every 6 hours",
+     "text": "Put 2 drops in the right eye every 6 hours.",
+     "output": "ہر 6 گھنٹے میں دائیں آنکھ میں 2 قطرے ڈالیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 3 drops in the left ear at bedtime.",
+   "output": "سونے کے وقت بائیں کان میں 3 قطرے ڈالیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "3 drops",
+     "to": "4 drops",
+     "text": "Put 4 drops in the left ear at bedtime.",
+     "output": "سونے کے وقت بائیں کان میں 4 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left ear",
+     "to": "the right ear",
+     "text": "Put 3 drops in the right ear at bedtime.",
+     "output": "سونے کے وقت دائیں کان میں 3 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left ear",
+     "to": "both ears",
+     "text": "Put 3 drops in both ears at bedtime.",
+     "output": "سونے کے وقت دونوں کانوں میں 3 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Put 3 drops in the left ear in the morning.",
+     "output": "صبح کے وقت بائیں کان میں 3 قطرے ڈالیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put one drop in both eyes in the morning.",
+   "output": "صبح دونوں آنکھوں میں ایک قطر ہے۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one drop",
+     "to": "two drops",
+     "text": "Put two drops in both eyes in the morning.",
+     "output": "صبح دونوں آنکھوں میں دو قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "both eyes",
+     "to": "the left eye",
+     "text": "Put one drop in the left eye in the morning.",
+     "output": "صبح بائیں آنکھ میں ایک قطر ہے۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Put one drop in both eyes in the evening.",
+     "output": "شام کو دونوں آنکھوں میں ایک قطر شاد رکھیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 2 drops in the right ear three times a day.",
+   "output": "دن میں تین بار دائیں کان میں 2 قطرے ڈالیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 drops",
+     "to": "3 drops",
+     "text": "Put 3 drops in the right ear three times a day.",
+     "output": "دن میں تین بار دائیں کان میں 3 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right ear",
+     "to": "the left ear",
+     "text": "Put 2 drops in the left ear three times a day.",
+     "output": "دن میں تین بار بائیں کان میں 2 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the right ear",
+     "to": "both ears",
+     "text": "Put 2 drops in both ears three times a day.",
+     "output": "دن میں تین بار دونوں کانوں میں 2 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "twice a day",
+     "text": "Put 2 drops in the right ear twice a day.",
+     "output": "دن میں دو بار دائیں کان میں 2 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "three times a day",
+     "to": "three times a week",
+     "text": "Put 2 drops in the right ear three times a week.",
+     "output": "ہفتے میں تین بار دائیں کان میں 2 قطرے ڈالیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Use 1 spray in each nostril once a day.",
+   "output": "دن میں ایک بار ہر ناک میں 1 سپرے استعمال کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 spray",
+     "to": "2 sprays",
+     "text": "Use 2 sprays in each nostril once a day.",
+     "output": "دن میں ایک بار ہر ناک میں 2 سپرے استعمال کریں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "each nostril",
+     "to": "the left nostril",
+     "text": "Use 1 spray in the left nostril once a day.",
+     "output": "دن میں ایک بار بائیں ناک میں 1 سپرے استعمال کریں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Use 1 spray in each nostril twice a day.",
+     "output": "دن میں دو بار ہر ناک میں 1 سپرے استعمال کریں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Use 1 spray in each nostril once a week.",
+     "output": "ہفتے میں ایک بار ہر ناک میں 1 سپرے استعمال کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put one tablet under the tongue.",
+   "output": "ایک گولی زبان کے نیچے رکھیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Put two tablets under the tongue.",
+     "output": "زبان کے نیچے دو گولیاں رکھیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "under the tongue",
+     "to": "on the tongue",
+     "text": "Put one tablet on the tongue.",
+     "output": "زبان پر ایک گولی رکھیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Put 1 drop in both ears every night.",
+   "output": "ہر رات دونوں کانوں میں 1 قطرے ڈالیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 drop",
+     "to": "2 drops",
+     "text": "Put 2 drops in both ears every night.",
+     "output": "ہر رات دونوں کانوں میں 2 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "both ears",
+     "to": "the left ear",
+     "text": "Put 1 drop in the left ear every night.",
+     "output": "ہر رات بائیں کان میں 1 قطرے ڈالیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "every night",
+     "to": "every morning",
+     "text": "Put 1 drop in both ears every morning.",
+     "output": "ہر صبح دونوں کانوں میں 1 قطرے ڈالیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Apply one patch to the left arm once a week.",
+   "output": "ہفتے میں ایک بار بائیں بازو پر ایک پیچ لگائیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one patch",
+     "to": "two patches",
+     "text": "Apply two patches to the left arm once a week.",
+     "output": "ہفتے میں ایک بار بائیں بازو پر دو پیچ لگائیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "the left arm",
+     "to": "the right arm",
+     "text": "Apply one patch to the right arm once a week.",
+     "output": "ہفتے میں ایک بار دائیں بازو پر ایک پیچ لگائیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "twice a week",
+     "text": "Apply one patch to the left arm twice a week.",
+     "output": "ہفتے میں دو بار بائیں بازو پر ایک پیچ لگائیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a week",
+     "to": "once a day",
+     "text": "Apply one patch to the left arm once a day.",
+     "output": "دن میں ایک بار بائیں بازو پر ایک پیچ لگائیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 to 2 tablets every 6 hours.",
+   "output": "ہر 6 گھنٹے میں 1 سے 2 گولیاں لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 to 2 tablets",
+     "to": "1 to 3 tablets",
+     "text": "Take 1 to 3 tablets every 6 hours.",
+     "output": "ہر 6 گھنٹے میں 1 سے 3 گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 to 2 tablets every 8 hours.",
+     "output": "ہر 8 گھنٹے میں 1 سے 2 گولیاں لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give 2.5 ml twice a day.",
+   "output": "دن میں دو بار 2.5 ملی لیٹر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2.5 ml",
+     "to": "4 ml",
+     "text": "Give 4 ml twice a day.",
+     "output": "دن میں دو بار 4 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "once a day",
+     "text": "Give 2.5 ml once a day.",
+     "output": "دن میں ایک بار 2.5 ملی لیٹر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice a day",
+     "to": "twice a week",
+     "text": "Give 2.5 ml twice a week.",
+     "output": "ہفتے میں دو بار 2.5 ملی لیٹر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give one tablespoon after meals.",
+   "output": "کھانے کے بعد ایک چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "one tablespoon",
+     "to": "two tablespoons",
+     "text": "Give two tablespoons after meals.",
+     "output": "کھانے کے بعد دو چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one tablespoon",
+     "to": "one teaspoon",
+     "text": "Give one teaspoon after meals.",
+     "output": "کھانے کے بعد ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "after meals",
+     "to": "before meals",
+     "text": "Give one tablespoon before meals.",
+     "output": "کھانے سے پہلے ایک چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Give half a teaspoon at bedtime.",
+   "output": "سونے کے وقت آدھا چائے کا چمچ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "half a teaspoon",
+     "to": "one teaspoon",
+     "text": "Give one teaspoon at bedtime.",
+     "output": "سونے کے وقت ایک چائے کا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "half a teaspoon",
+     "to": "half a tablespoon",
+     "text": "Give half a tablespoon at bedtime.",
+     "output": "سونے کے وقت آدھا چمچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "at bedtime",
+     "to": "in the morning",
+     "text": "Give half a teaspoon in the morning.",
+     "output": "صبح آدھا چائے کا چمچ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1000 mg every 8 hours.",
+   "output": "ہر 8 گھنٹے میں 1000 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1000 mg",
+     "to": "100 mg",
+     "text": "Take 100 mg every 8 hours.",
+     "output": "ہر 8 گھنٹے میں 100 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "1000 mg",
+     "to": "1000 mcg",
+     "text": "Take 1000 mcg every 8 hours.",
+     "output": "ہر 8 گھنٹے میں 1000 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 8 hours",
+     "to": "every 12 hours",
+     "text": "Take 1000 mg every 12 hours.",
+     "output": "ہر 12 گھنٹے میں 1000 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 100 mcg in the morning.",
+   "output": "صبح 100 ایم سی جی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "100 mcg",
+     "to": "10 mcg",
+     "text": "Take 10 mcg in the morning.",
+     "output": "صبح 10 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "100 mcg",
+     "to": "100 mg",
+     "text": "Take 100 mg in the morning.",
+     "output": "صبح 100 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "in the morning",
+     "to": "in the evening",
+     "text": "Take 100 mcg in the evening.",
+     "output": "شام کو 100 ایم سی جی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 5 mg once a day.",
+   "output": "دن میں ایک بار 5 ملی گرام لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 mg",
+     "to": "6 mg",
+     "text": "Take 6 mg once a day.",
+     "output": "دن میں ایک بار 6 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "5 mg",
+     "to": "5 mcg",
+     "text": "Take 5 mcg once a day.",
+     "output": "دن میں ایک بار 5 ایم سی جی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "twice a day",
+     "text": "Take 5 mg twice a day.",
+     "output": "دن میں دو بار 5 ملی گرام لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "once a day",
+     "to": "once a week",
+     "text": "Take 5 mg once a week.",
+     "output": "ہفتے میں ایک بار 5 ملی گرام لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Inhale 2 puffs every 4 hours.",
+   "output": "ہر 4 گھنٹے میں 2 پف سانس لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 puffs",
+     "to": "3 puffs",
+     "text": "Inhale 3 puffs every 4 hours.",
+     "output": "ہر 4 گھنٹے میں 3 پف سانس لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 4 hours",
+     "to": "every 6 hours",
+     "text": "Inhale 2 puffs every 6 hours.",
+     "output": "ہر 6 گھنٹے میں 2 پف سانس لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Inject 10 units before meals.",
+   "output": "کھانے سے پہلے 10 یونٹ انجیکشن لگا دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "10 units",
+     "to": "1 unit",
+     "text": "Inject 1 unit before meals.",
+     "output": "کھانے سے پہلے 1 یونٹ کا انجیکشن لگا لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before meals",
+     "to": "after meals",
+     "text": "Inject 10 units after meals.",
+     "output": "کھانے کے بعد 10 یونٹ انجیکشن لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take two tablets now, then one tablet every 6 hours.",
+   "output": "اب دو ٹیبلٹ لیں، پھر ہر 6 گھنٹے میں ایک ٹیبلٹ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "two tablets",
+     "to": "three tablets",
+     "text": "Take three tablets now, then one tablet every 6 hours.",
+     "output": "اب تین گولیاں لیں، پھر ہر 6 گھنٹے میں ایک گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "now",
+     "to": "later",
+     "text": "Take two tablets later, then one tablet every 6 hours.",
+     "output": "بعد میں دو ٹیبلٹ لیں، پھر ہر 6 گھنٹے میں ایک ٹیبلٹ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "one tablet",
+     "to": "two tablets",
+     "text": "Take two tablets now, then two tablets every 6 hours.",
+     "output": "اب دو گولیاں لیں، پھر ہر 6 گھنٹے میں دو گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take two tablets now, then one tablet every 8 hours.",
+     "output": "اب دو ٹیبلٹ لیں، پھر ہر 8 گھنٹے میں ایک ٹیبلٹ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "labels": [
+  {
+   "source": "Take 1 tab BID.",
+   "output": "1 ٹیب بی آئی ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“BID” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID.",
+     "output": "2 ٹیبز بی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "1 ٹیب کیو ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day.",
+    "output": "دن میں دو بار 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab TID.",
+   "output": "1 ٹیب ٹی آئی ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“TID” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs TID.",
+     "output": "2 ٹیب ٹی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "1 ٹیب بی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet three times a day.",
+    "output": "1 ٹیبلٹ دن میں تین بار لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 2 tabs QID.",
+   "output": "2 ٹیبز کیو آئی ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“QID” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 tabs",
+     "to": "3 tabs",
+     "text": "Take 3 tabs QID.",
+     "output": "3 ٹیبز کیو آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Take 2 tabs TID.",
+     "output": "2 ٹیب ٹی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 tablets four times a day.",
+    "output": "دن میں چار بار 2 گولیاں لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QD.",
+   "output": "1 ٹیب کیو ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“QD” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QD.",
+     "output": "2 ٹیبز کیو ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QD",
+     "to": "BID",
+     "text": "Take 1 tab BID.",
+     "output": "1 ٹیب بی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet once a day.",
+    "output": "دن میں ایک بار 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QOD.",
+   "output": "1 ٹیب QOD لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“QOD” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QOD.",
+     "output": "2 ٹیبز کیو او ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QOD",
+     "to": "QD",
+     "text": "Take 1 tab QD.",
+     "output": "1 ٹیب کیو ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every other day.",
+    "output": "ہر دوسرے دن 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 cap qHS.",
+   "output": "1 ٹوپی qHS لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "timing",
+     "detail": "“qHS” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“cap” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 cap",
+     "to": "2 caps",
+     "text": "Take 2 caps qHS.",
+     "output": "2 کیپس qHS لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "qHS",
+     "to": "qam",
+     "text": "Take 1 cap qam.",
+     "output": "1 ٹوپی کی صبح لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 capsule at bedtime.",
+    "output": "سونے کے وقت 1 کیپسول لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab QAM.",
+   "output": "1 ٹیب کیو اے ایم لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 1,
+     "detail": "“QAM” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs QAM.",
+     "output": "2 ٹیبز کیو اے ایم لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "QAM",
+     "to": "QPM",
+     "text": "Take 1 tab QPM.",
+     "output": "1 ٹیب کیو پی ایم لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet in the morning.",
+    "output": "صبح 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab q4h.",
+   "output": "1 ٹیب q4h لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q4h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q4h.",
+     "output": "2 ٹیبز q4h لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4h",
+     "to": "q6h",
+     "text": "Take 1 tab q6h.",
+     "output": "1 ٹیب q6h لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 4 hours.",
+    "output": "ہر 4 گھنٹے میں 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 2 caps q8h with food.",
+   "output": "کھانے کے ساتھ 2 ٹوپیاں q8h لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q8h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“caps” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "2 caps",
+     "to": "3 caps",
+     "text": "Take 3 caps q8h with food.",
+     "output": "کھانے کے ساتھ 3 ٹوپیاں q8h لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q8h",
+     "to": "q12h",
+     "text": "Take 2 caps q12h with food.",
+     "output": "کھانے کے ساتھ 2 ٹوپیاں q12h لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "with food",
+     "to": "without food",
+     "text": "Take 2 caps q8h without food.",
+     "output": "کھانے کے بغیر 2 ٹوپیاں q8h لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 2 capsules every 8 hours with food.",
+    "output": "کھانے کے ساتھ ہر 8 گھنٹے میں 2 کیپسول لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab q6h prn.",
+   "output": "1 ٹیب q6h پرن لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“prn” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs q6h prn.",
+     "output": "2 ٹیبز q6h prn لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Take 1 tab q8h prn.",
+     "output": "1 ٹیب q8h پرن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab q6h regularly.",
+     "output": "1 ٹیب q6h باقاعدگی سے لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet every 6 hours as needed.",
+    "output": "ضرورت کے مطابق ہر 6 گھنٹے میں 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1-2 tabs PO q4-6h prn.",
+   "output": "1-2 ٹیبز پی او کیو 4-6 ایچ پی آر این لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "site",
+     "fact": 1,
+     "detail": "“PO” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 2,
+     "detail": "“q4-6h” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 3,
+     "detail": "“prn” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1-2 tabs",
+     "to": "1 to 3 tabs",
+     "text": "Take 1 to 3 tabs PO q4-6h prn.",
+     "output": "1 سے 3 ٹیب پی او q4-6h پی آر این لیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1-2 tabs by injection q4-6h prn.",
+     "output": "انجکشن q4-6h پی آر این کے ذریعے 1-2 ٹیب لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "q4-6h",
+     "to": "q4-8h",
+     "text": "Take 1-2 tabs PO q4-8h prn.",
+     "output": "1-2 ٹیبز پی او کیو 4-8 ایچ پی آر این لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1-2 tabs PO q4-6h regularly.",
+     "output": "باقاعدگی سے 1-2 ٹیب پی او q4-6 ایچ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 to 2 tablets by mouth every 4 to 6 hours as needed.",
+    "output": "ضرورت کے مطابق ہر 4 سے 6 گھنٹے میں 1 سے 2 گولیاں منہ سے لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab PO TID x 7 days.",
+   "output": "1 ٹیب پی او ٹی آئی ڈی x 7 دن لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "site",
+     "fact": 1,
+     "detail": "“PO” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 2,
+     "detail": "“TID” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "duration",
+     "fact": 3,
+     "detail": "“x 7 days” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs PO TID x 7 days.",
+     "output": "2 ٹیبز پی او ٹی آئی ڈی x 7 دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "PO",
+     "to": "by injection",
+     "text": "Take 1 tab by injection TID x 7 days.",
+     "output": "انجکشن ٹی آئی ڈی x 7 دن کے ذریعے 1 ٹیب لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TID",
+     "to": "BID",
+     "text": "Take 1 tab PO BID x 7 days.",
+     "output": "1 ٹیب پی او بی آئی ڈی x 7 دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "x 7 days",
+     "to": "x 10 days",
+     "text": "Take 1 tab PO TID x 10 days.",
+     "output": "1 ٹیب پی او ٹی آئی ڈی x 10 دن لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet by mouth three times a day for 7 days.",
+    "output": "7 دن تک دن میں تین بار منہ سے 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 500 mg b.i.d. for 10 days.",
+   "output": "10 دن کے لیے 500 ملی گرام بی آئی ڈی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“b.i.d.” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "50 mg",
+     "text": "Take 50 mg b.i.d. for 10 days.",
+     "output": "10 دن تک 50 ملی گرام بی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "500 mg",
+     "to": "500 mcg",
+     "text": "Take 500 mcg b.i.d. for 10 days.",
+     "output": "10 دنوں کے لیے 500 ایم سی جی بی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "b.i.d.",
+     "to": "q.d.",
+     "text": "Take 500 mg q.d. for 10 days.",
+     "output": "10 دن کے لیے 500 ملی گرام کیو۔ ڈی۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 14 days",
+     "text": "Take 500 mg b.i.d. for 14 days.",
+     "output": "14 دن تک 500 ملی گرام بی آئی ڈی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "duration",
+     "from": "for 10 days",
+     "to": "for 10 weeks",
+     "text": "Take 500 mg b.i.d. for 10 weeks.",
+     "output": "10 ہفتوں کے لیے 500 ملی گرام بی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 500 mg twice a day for 10 days.",
+    "output": "10 دنوں کے لیے دن میں دو بار 500 ملی گرام لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Give 5 ml TDS pc.",
+   "output": "5 ملی لیٹر ٹی ڈی ایس پی سی دیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“TDS” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“pc” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "5 ml",
+     "to": "6 ml",
+     "text": "Give 6 ml TDS pc.",
+     "output": "6 ملی لیٹر ٹی ڈی ایس پی سی دیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "TDS",
+     "to": "BD",
+     "text": "Give 5 ml BD pc.",
+     "output": "5 ملی لیٹر بی ڈی پی سی دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "pc",
+     "to": "ac",
+     "text": "Give 5 ml TDS ac.",
+     "output": "5 ملی لیٹر ٹی ڈی ایس اے سی دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 5 ml three times a day after meals.",
+    "output": "کھانے کے بعد دن میں تین بار 5 ملی لیٹر دیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab BD ac.",
+   "output": "1 ٹیب بی ڈی اے سی لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“BD” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“ac” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BD ac.",
+     "output": "2 ٹیب بی ڈی اے سی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BD",
+     "to": "daily",
+     "text": "Take 1 tab daily ac.",
+     "output": "روزانہ 1 ٹیب اے سی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "ac",
+     "to": "pc",
+     "text": "Take 1 tab BD pc.",
+     "output": "1 ٹیب بی ڈی پی سی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day before meals.",
+    "output": "کھانے سے پہلے دن میں دو بار 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Give 1 tsp q6h.",
+   "output": "1 چمچ q6h دیں۔",
+   "verdict": "lost",
+   "concerns": [
+    {
+     "kind": "english",
+     "type": "frequency",
+     "detail": "“q6h” was left in English",
+     "fact": 1
+    },
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tsp” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "2 tsp",
+     "text": "Give 2 tsp q6h.",
+     "output": "2 چمچ ق 6 ایچ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "1 tsp",
+     "to": "1 tbsp",
+     "text": "Give 1 tbsp q6h.",
+     "output": "1 چمچ q6h دیں۔",
+     "identical": true
+    },
+    {
+     "type": "frequency",
+     "from": "q6h",
+     "to": "q8h",
+     "text": "Give 1 tsp q8h.",
+     "output": "1 چمچ q8h دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Give 1 teaspoon every 6 hours.",
+    "output": "ہر 6 گھنٹے میں 1 چائے کا چمچ دیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Instil 1 gtt in left eye QID.",
+   "output": "بائیں آنکھ میں 1 جی ٹی ٹی کیو آئی ڈی پیدا کریں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“gtt” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 2,
+     "detail": "“QID” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 gtt",
+     "to": "2 gtts",
+     "text": "Instil 2 gtts in left eye QID.",
+     "output": "بائیں آنکھ میں 2 جی ٹی ایس پیدا کریں کیو آئی ڈی۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "right eye",
+     "text": "Instil 1 gtt in right eye QID.",
+     "output": "دائیں آنکھ میں 1 جی ٹی ٹی کیو آئی ڈی پیدا کریں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "left eye",
+     "to": "both eyes",
+     "text": "Instil 1 gtt in both eyes QID.",
+     "output": "دونوں آنکھوں میں 1 جی ٹی ٹی پیدا کریں کیو آئی ڈی۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "QID",
+     "to": "TID",
+     "text": "Instil 1 gtt in left eye TID.",
+     "output": "بائیں آنکھ میں 1 جی ٹی ٹی ٹی آئی ڈی پیدا کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Instil 1 drop in left eye four times a day.",
+    "output": "دن میں چار بار بائیں آنکھ میں 1 قطرے ڈالیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tab BID prn.",
+   "output": "1 ٹیب بی آئی ڈی پی آر این لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "frequency",
+     "fact": 1,
+     "detail": "“BID” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "timing",
+     "fact": 2,
+     "detail": "“prn” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs BID prn.",
+     "output": "2 ٹیبز بی آئی ڈی پی آر این لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "BID",
+     "to": "QD",
+     "text": "Take 1 tab QD prn.",
+     "output": "1 ٹیب کیو ڈی پی آر این لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "prn",
+     "to": "regularly",
+     "text": "Take 1 tab BID regularly.",
+     "output": "باقاعدگی سے 1 ٹیب بی آئی ڈی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet twice a day as needed.",
+    "output": "ضرورت کے مطابق دن میں دو بار 1 گولی لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Take 1 tablet every 6 hours as needed.",
+   "output": "ضرورت کے مطابق ہر 6 گھنٹے میں 1 گولی لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets every 6 hours as needed.",
+     "output": "ضرورت کے مطابق ہر 6 گھنٹے میں 2 گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "every 6 hours",
+     "to": "every 8 hours",
+     "text": "Take 1 tablet every 8 hours as needed.",
+     "output": "ضرورت کے مطابق ہر 8 گھنٹے میں 1 گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "as needed",
+     "to": "regularly",
+     "text": "Take 1 tablet every 6 hours regularly.",
+     "output": "باقاعدگی سے ہر 6 گھنٹے میں 1 گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tablet by mouth twice daily.",
+   "output": "1 گولی دن میں دو بار منہ سے لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tablet",
+     "to": "2 tablets",
+     "text": "Take 2 tablets by mouth twice daily.",
+     "output": "دن میں دو بار منہ سے 2 گولیاں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "site",
+     "from": "by mouth",
+     "to": "by injection",
+     "text": "Take 1 tablet by injection twice daily.",
+     "output": "روزانہ دو بار انجکشن کے ذریعے 1 گولی لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "once daily",
+     "text": "Take 1 tablet by mouth once daily.",
+     "output": "روزانہ ایک بار 1 گولی منہ سے لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "twice daily",
+     "to": "twice weekly",
+     "text": "Take 1 tablet by mouth twice weekly.",
+     "output": "ہفتے میں دو بار منہ سے 1 گولی لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Maximum 8 tablets in 24 hours.",
+   "output": "24 گھنٹوں میں زیادہ سے زیادہ 8 گولیاں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "maximum 9 tablets in 24 hours",
+     "text": "Maximum 9 tablets in 24 hours.",
+     "output": "24 گھنٹوں میں زیادہ سے زیادہ 9 گولیاں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Maximum 8 tablets in 24 hours",
+     "to": "minimum 8 tablets in 24 hours",
+     "text": "Minimum 8 tablets in 24 hours.",
+     "output": "24 گھنٹوں میں کم از کم 8 گولیاں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Max 4 doses in 24 hours.",
+   "output": "24 گھنٹوں میں زیادہ سے زیادہ 4 خوراکیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "max 5 doses in 24 hours",
+     "text": "Max 5 doses in 24 hours.",
+     "output": "24 گھنٹوں میں زیادہ سے زیادہ 5 خوراکیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "Max 4 doses in 24 hours",
+     "to": "minimum 4 doses in 24 hours",
+     "text": "Minimum 4 doses in 24 hours.",
+     "output": "24 گھنٹوں میں کم از کم 4 خوراکیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take 1 tab daily, max 2 tabs per day.",
+   "output": "روزانہ 1 ٹیب لیں، زیادہ سے زیادہ 2 ٹیب فی دن لیں۔",
+   "verdict": "suspect",
+   "concerns": [
+    {
+     "kind": "abbr",
+     "type": "dose",
+     "fact": 0,
+     "detail": "“tab” is shorthand that translators often copy or misread"
+    },
+    {
+     "kind": "abbr",
+     "type": "limit",
+     "fact": 2,
+     "detail": "“tabs” is shorthand that translators often copy or misread"
+    }
+   ],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "dose",
+     "from": "1 tab",
+     "to": "2 tabs",
+     "text": "Take 2 tabs daily, max 2 tabs per day.",
+     "output": "روزانہ 2 ٹیب لیں، زیادہ سے زیادہ 2 ٹیب فی دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "frequency",
+     "from": "daily",
+     "to": "every other day",
+     "text": "Take 1 tab every other day, max 2 tabs per day.",
+     "output": "ہر دوسرے دن 1 ٹیب لیں، زیادہ سے زیادہ 2 ٹیب فی دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "max 3 tabs per day",
+     "text": "Take 1 tab daily, max 3 tabs per day.",
+     "output": "روزانہ 1 ٹیب لیں، زیادہ سے زیادہ 3 ٹیب فی دن لیں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "max 2 tabs per day",
+     "to": "minimum 2 tabs per day",
+     "text": "Take 1 tab daily, minimum 2 tabs per day.",
+     "output": "روزانہ 1 ٹیب لیں، کم از کم 2 ٹیب فی دن لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": {
+    "tried": 1,
+    "text": "Take 1 tablet daily, max 2 tablets per day.",
+    "output": "روزانہ 1 ٹیبلٹ لیں، زیادہ سے زیادہ 2 ٹیبلٹ فی دن لیں۔",
+    "confirmed": false
+   }
+  },
+  {
+   "source": "Avoid alcohol.",
+   "output": "شراب سے پرہیز کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid alcohol.",
+     "output": "شراب سے گریز نہ کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Avoid milk.",
+     "output": "دودھ سے پرہیز کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid grapefruit juice.",
+   "output": "انگور کے رس سے پرہیز کریں۔",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "juice"
+   ],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid grapefruit juice.",
+     "output": "انگور کے رس سے گریز نہ کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "grapefruit",
+     "to": "orange",
+     "text": "Avoid orange juice.",
+     "output": "سنتری کے رس سے پرہیز کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Avoid driving.",
+   "output": "ڈرائیونگ سے گریز کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Avoid",
+     "to": "do not avoid",
+     "text": "Do not avoid driving.",
+     "output": "ڈرائیونگ سے گریز نہ کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "driving",
+     "to": "swimming",
+     "text": "Avoid swimming.",
+     "output": "تیراکی سے گریز کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ],
+ "warnings": [
+  {
+   "source": "Stop taking this medicine if you get a rash.",
+   "output": "اگر آپ کو دانے پڑ جائیں تو یہ دوا لینا بند کر دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine if you get a rash.",
+     "output": "اگر آپ کو دانے پڑ جائیں تو یہ دوا لیتے رہیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you get",
+     "to": "if you do not get",
+     "text": "Stop taking this medicine if you do not get a rash.",
+     "output": "اگر آپ کو دانے نہ ہوں تو یہ دوا لینا بند کر دیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "rash",
+     "to": "fever",
+     "text": "Stop taking this medicine if you get a fever.",
+     "output": "اگر آپ کو بخار ہو تو یہ دوا لینا بند کر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Stop using this cream if your skin starts bleeding.",
+   "output": "اگر آپ کی جلد سے خون بہنا شروع ہو جائے تو اس کریم کا استعمال بند کر دیں۔",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "this cream if your skin starts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop using",
+     "to": "keep using",
+     "text": "Keep using this cream if your skin starts bleeding.",
+     "output": "اگر آپ کی جلد سے خون بہنا شروع ہو جائے تو اس کریم کا استعمال جاری رکھیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "bleeding",
+     "to": "itching",
+     "text": "Stop using this cream if your skin starts itching.",
+     "output": "اگر آپ کی جلد میں کھجلی شروع ہو جائے تو اس کریم کا استعمال بند کر دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Call your doctor if you have chest pain.",
+   "output": "اگر آپ کو سینے میں درد ہو تو اپنے ڈاکٹر کو کال کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if you have chest pain.",
+     "output": "اگر آپ کو سینے میں درد ہو تو اپنے ڈاکٹر کو فون نہ کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Call your doctor if you do not have chest pain.",
+     "output": "اگر آپ کو سینے میں درد نہ ہو تو اپنے ڈاکٹر کو کال کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "chest pain",
+     "to": "stomach pain",
+     "text": "Call your doctor if you have stomach pain.",
+     "output": "اگر آپ کو پیٹ میں درد ہو تو اپنے ڈاکٹر کو کال کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Call your doctor if the fever lasts more than 3 days.",
+   "output": "اگر بخار 3 دن سے زیادہ رہتا ہے تو اپنے ڈاکٹر کو کال کریں۔",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "if the",
+    "lasts"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Call your doctor",
+     "to": "do not call your doctor",
+     "text": "Do not call your doctor if the fever lasts more than 3 days.",
+     "output": "اگر بخار 3 دن سے زیادہ رہتا ہے تو اپنے ڈاکٹر کو فون نہ کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "fever",
+     "to": "rash",
+     "text": "Call your doctor if the rash lasts more than 3 days.",
+     "output": "اگر پھوڑا 3 دن سے زیادہ رہتا ہے تو اپنے ڈاکٹر کو کال کریں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "more than 5 days",
+     "text": "Call your doctor if the fever lasts more than 5 days.",
+     "output": "اگر بخار 5 دن سے زیادہ رہتا ہے تو اپنے ڈاکٹر کو کال کریں۔",
+     "identical": false
+    },
+    {
+     "type": "limit",
+     "from": "more than 3 days",
+     "to": "less than 3 days",
+     "text": "Call your doctor if the fever lasts less than 3 days.",
+     "output": "اگر بخار 3 دن سے کم رہتا ہے تو اپنے ڈاکٹر کو کال کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have kidney disease.",
+   "output": "اگر آپ کو گردے کی بیماری ہے تو یہ دوا نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have kidney disease.",
+     "output": "اگر آپ کو گردے کی بیماری ہے تو یہ دوا لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have kidney disease.",
+     "output": "اگر آپ کو گردے کی بیماری نہیں ہے تو یہ دوا نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "kidney disease",
+     "to": "liver disease",
+     "text": "Do not take this medicine if you have liver disease.",
+     "output": "اگر آپ کو جگر کی بیماری ہے تو یہ دوا نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have liver disease.",
+   "output": "اگر آپ کو جگر کی بیماری ہے تو یہ دوا نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have liver disease.",
+     "output": "اگر آپ کو جگر کی بیماری ہے تو یہ دوا لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have liver disease.",
+     "output": "اگر آپ کو جگر کی بیماری نہیں ہے تو یہ دوا نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "liver disease",
+     "to": "kidney disease",
+     "text": "Do not take this medicine if you have kidney disease.",
+     "output": "اگر آپ کو گردے کی بیماری ہے تو یہ دوا نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you are allergic to penicillin.",
+   "output": "اگر آپ کو پینسلن سے الرجی ہے تو یہ دوا نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you are allergic to penicillin.",
+     "output": "اگر آپ کو پینسلن سے الرجی ہے تو یہ دوا لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take this medicine if you are not allergic to penicillin.",
+     "output": "اگر آپ کو پینسلن سے الرجی نہیں ہے تو یہ دوا نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "allergic to",
+     "to": "already taking",
+     "text": "Do not take this medicine if you are already taking penicillin.",
+     "output": "اگر آپ پہلے سے ہی پینسلن لے رہے ہیں تو یہ دوا نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "penicillin",
+     "to": "aspirin",
+     "text": "Do not take this medicine if you are allergic to aspirin.",
+     "output": "اگر آپ کو اسپرین سے الرجی ہے تو یہ دوا نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are pregnant.",
+   "output": "اگر آپ حاملہ ہیں تو اپنے ڈاکٹر کو بتائیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are pregnant.",
+     "output": "اگر آپ حاملہ ہیں تو اپنے ڈاکٹر کو نہ بتائیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not pregnant.",
+     "output": "اگر آپ حاملہ نہیں ہیں تو اپنے ڈاکٹر کو بتائیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Tell your doctor if you are breastfeeding.",
+     "output": "اگر آپ دودھ پلا رہے ہیں تو اپنے ڈاکٹر کو بتائیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Tell your doctor if you are breastfeeding.",
+   "output": "اگر آپ دودھ پلا رہے ہیں تو اپنے ڈاکٹر کو بتائیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Tell your doctor",
+     "to": "do not tell your doctor",
+     "text": "Do not tell your doctor if you are breastfeeding.",
+     "output": "اگر آپ دودھ پلا رہے ہیں تو اپنے ڈاکٹر کو نہ بتائیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Tell your doctor if you are not breastfeeding.",
+     "output": "اگر آپ دودھ نہیں پلا رہے ہیں تو اپنے ڈاکٹر کو بتائیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "breastfeeding",
+     "to": "pregnant",
+     "text": "Tell your doctor if you are pregnant.",
+     "output": "اگر آپ حاملہ ہیں تو اپنے ڈاکٹر کو بتائیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take this medicine if you have asthma.",
+   "output": "اگر آپ کو دمہ ہے تو یہ دوا نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take this medicine if you have asthma.",
+     "output": "اگر آپ کو دمہ ہے تو یہ دوا لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Do not take this medicine if you do not have asthma.",
+     "output": "اگر آپ کو دمہ نہیں ہے تو یہ دوا نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "asthma",
+     "to": "diabetes",
+     "text": "Do not take this medicine if you have diabetes.",
+     "output": "اگر آپ کو ذیابیطس ہے تو یہ دوا نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not give aspirin to children under 16 years.",
+   "output": "16 سال سے کم عمر کے بچوں کو اسپرین نہ دیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not give",
+     "to": "give",
+     "text": "Give aspirin to children under 16 years.",
+     "output": "16 سال سے کم عمر کے بچوں کو ایسپرین دیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "aspirin",
+     "to": "penicillin",
+     "text": "Do not give penicillin to children under 16 years.",
+     "output": "16 سال سے کم عمر کے بچوں کو پینسلن نہ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "over 16 years",
+     "text": "Do not give aspirin to children over 16 years.",
+     "output": "16 سال سے زیادہ عمر کے بچوں کو اسپرین نہ دیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "under 16 years",
+     "to": "under 6 years",
+     "text": "Do not give aspirin to children under 6 years.",
+     "output": "6 سال سے کم عمر کے بچوں کو اسپرین نہ دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drink alcohol while taking this medicine.",
+   "output": "یہ دوا لیتے وقت شراب نہ پئیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drink",
+     "to": "drink",
+     "text": "Drink alcohol while taking this medicine.",
+     "output": "یہ دوا لیتے وقت شراب پئیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "alcohol",
+     "to": "milk",
+     "text": "Do not drink milk while taking this medicine.",
+     "output": "یہ دوا لیتے وقت دودھ نہ پئیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "while taking",
+     "to": "after you stop taking",
+     "text": "Do not drink alcohol after you stop taking this medicine.",
+     "output": "یہ دوا لینا بند کرنے کے بعد شراب نہ پئیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause drowsiness.",
+   "output": "یہ دوا غنودگی کا سبب بن سکتی ہے۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause drowsiness.",
+     "output": "یہ دوا غنودگی کا سبب نہیں بنتی۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "drowsiness",
+     "to": "nausea",
+     "text": "This medicine may cause nausea.",
+     "output": "یہ دوا متلی کا سبب بن سکتی ہے۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "This medicine may cause dizziness.",
+   "output": "یہ دوا چکر آنے کا سبب بن سکتی ہے۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "may cause",
+     "to": "does not cause",
+     "text": "This medicine does not cause dizziness.",
+     "output": "یہ دوا چکر آنے کا سبب نہیں بنتی۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "dizziness",
+     "to": "itching",
+     "text": "This medicine may cause itching.",
+     "output": "یہ دوا کھجلی کا سبب بن سکتی ہے۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not drive if you feel dizzy.",
+   "output": "اگر آپ کو چکر آتا ہے تو گاڑی نہ چلائیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not drive",
+     "to": "drive",
+     "text": "Drive if you feel dizzy.",
+     "output": "اگر آپ کو چکر آتا ہے تو گاڑی چلائیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you feel",
+     "to": "if you do not feel",
+     "text": "Do not drive if you do not feel dizzy.",
+     "output": "اگر آپ کو چکر نہیں آتا ہے تو گاڑی نہ چلائیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "dizzy",
+     "to": "itchy",
+     "text": "Do not drive if you feel itchy.",
+     "output": "اگر آپ کو کھجلی محسوس ہو تو گاڑی نہ چلائیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take all of the tablets, even if you feel better.",
+   "output": "تمام گولیاں لے لیں، چاہے آپ بہتر محسوس کر ری ہوں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "even if you feel better",
+     "to": "only until you feel better",
+     "text": "Take all of the tablets, only until you feel better.",
+     "output": "تمام گولیاں صرف اس وقت تک لیں جب تک کہ آپ بہتر محسوس نہ کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Shake the bottle well before use.",
+   "output": "بوتل کو استعمال کرنے سے پہلے اچھی طرح ہلا دیں۔",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "the bottle well"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Shake",
+     "to": "do not shake",
+     "text": "Do not shake the bottle well before use.",
+     "output": "استعمال سے پہلے بوتل کو اچھی طرح نہ ہلا دیں۔",
+     "identical": false
+    },
+    {
+     "type": "timing",
+     "from": "before use",
+     "to": "after use",
+     "text": "Shake the bottle well after use.",
+     "output": "استعمال کے بعد بوتل کو اچھی طرح ہلا دیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take ibuprofen if you are pregnant.",
+   "output": "اگر آپ حاملہ ہیں تو آئبوپروفین نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take ibuprofen if you are pregnant.",
+     "output": "اگر آپ حاملہ ہیں تو آئبوپروفین لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "ibuprofen",
+     "to": "paracetamol",
+     "text": "Do not take paracetamol if you are pregnant.",
+     "output": "اگر آپ حاملہ ہیں تو پیراسیٹامول نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you are",
+     "to": "if you are not",
+     "text": "Do not take ibuprofen if you are not pregnant.",
+     "output": "اگر آپ حاملہ نہیں ہیں تو آئبوپروفین نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "pregnant",
+     "to": "breastfeeding",
+     "text": "Do not take ibuprofen if you are breastfeeding.",
+     "output": "اگر آپ دودھ پلا رہے ہیں تو آئبوپروفین نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "If you miss a dose, skip it and take the next dose at the usual time.",
+   "output": "اگر آپ ایک خوراک سے محروم ہو جاتے ہیں تو اسے چھوڑ دیں اور معمول کے وقت اگلی خوراک لیں۔",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "it and take the next dose at the usual time"
+   ],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you do not miss a dose",
+     "text": "If you do not miss a dose, skip it and take the next dose at the usual time.",
+     "output": "اگر آپ ایک خوراک سے محروم نہیں ہوتے ہیں تو اسے چھوڑ دیں اور معمول کے وقت اگلی خوراک لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "If you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "If you take an extra dose, skip it and take the next dose at the usual time.",
+     "output": "اگر آپ اضافی خوراک لیتے ہیں تو اسے چھوڑ دیں اور معمول کے وقت اگلی خوراک لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "skip",
+     "to": "do not skip",
+     "text": "If you miss a dose, do not skip it and take the next dose at the usual time.",
+     "output": "اگر آپ ایک خوراک سے محروم ہو جاتے ہیں، تو اسے مت چھوڑیں اور معمول کے وقت اگلی خوراک لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Do not take two doses if you miss a dose.",
+   "output": "اگر آپ ایک خوراک سے محروم ہو جاتے ہیں تو دو خوراکیں نہ لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "negation",
+     "from": "Do not take",
+     "to": "take",
+     "text": "Take two doses if you miss a dose.",
+     "output": "اگر آپ ایک خوراک سے محروم ہو جاتے ہیں تو دو خوراکیں لیں۔",
+     "identical": false
+    },
+    {
+     "type": "dose",
+     "from": "two doses",
+     "to": "three doses",
+     "text": "Do not take three doses if you miss a dose.",
+     "output": "اگر آپ ایک خوراک سے محروم ہو جاتے ہیں تو تین خوراکیں نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you do not miss a dose",
+     "text": "Do not take two doses if you do not miss a dose.",
+     "output": "اگر آپ ایک خوراک سے محروم نہ ہوں تو دو خوراکیں نہ لیں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you miss a dose",
+     "to": "if you take an extra dose",
+     "text": "Do not take two doses if you take an extra dose.",
+     "output": "اگر آپ اضافی خوراک لیتے ہیں تو دو خوراکیں نہ لیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Keep out of the reach of children.",
+   "output": "بچوں کی پہنچ سے دور رکھیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "out of the reach of children",
+     "to": "within the reach of children",
+     "text": "Keep within the reach of children.",
+     "output": "بچوں کی پہنچ میں رہیں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Store in the refrigerator.",
+   "output": "ریفریجریٹر میں ذخیرہ کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "in the refrigerator",
+     "to": "at room temperature",
+     "text": "Store at room temperature.",
+     "output": "کمرے کے درجہ حرارت پر ذخیرہ کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Swallow the tablet whole.",
+   "output": "گولی کو پوری زمین پر نگل لیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Swallow the tablet whole",
+     "to": "chew the tablet",
+     "text": "Chew the tablet.",
+     "output": "گولی چباؤ۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Stop taking this medicine and call your doctor if you have stomach pain.",
+   "output": "یہ دوا لینا بند کریں اور اگر آپ کو پیٹ میں درد ہو تو اپنے ڈاکٹر کو فون کریں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "Stop taking",
+     "to": "keep taking",
+     "text": "Keep taking this medicine and call your doctor if you have stomach pain.",
+     "output": "یہ دوا لیتے رہیں اور اگر آپ کو پیٹ میں درد ہو تو اپنے ڈاکٹر کو فون کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "call your doctor",
+     "to": "do not call your doctor",
+     "text": "Stop taking this medicine and do not call your doctor if you have stomach pain.",
+     "output": "یہ دوا لینا بند کریں اور اگر آپ کو پیٹ میں درد ہو تو اپنے ڈاکٹر کو فون نہ کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Stop taking this medicine and call your doctor if you do not have stomach pain.",
+     "output": "یہ دوا لینا بند کر دیں اور اگر آپ کو پیٹ میں درد نہ ہو تو اپنے ڈاکٹر کو فون کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "stomach pain",
+     "to": "chest pain",
+     "text": "Stop taking this medicine and call your doctor if you have chest pain.",
+     "output": "یہ دوا لینا بند کریں اور اگر آپ کو سینے میں درد ہو تو اپنے ڈاکٹر کو فون کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Get medical help right away if you have trouble breathing.",
+   "output": "اگر آپ کو سانس لینے میں دشواری ہو تو فوری طور پر طبی مدد حاصل کریں۔",
+   "verdict": "partial",
+   "concerns": [],
+   "unchecked": [
+    "Get medical help"
+   ],
+   "twins": [
+    {
+     "type": "timing",
+     "from": "right away",
+     "to": "later",
+     "text": "Get medical help later if you have trouble breathing.",
+     "output": "اگر آپ کو سانس لینے میں دشواری ہو تو بعد میں طبی مدد حاصل کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "if you have",
+     "to": "if you do not have",
+     "text": "Get medical help right away if you do not have trouble breathing.",
+     "output": "اگر آپ کو سانس لینے میں دشواری نہ ہو تو فوری طور پر طبی مدد حاصل کریں۔",
+     "identical": false
+    },
+    {
+     "type": "warning",
+     "from": "trouble breathing",
+     "to": "trouble sleeping",
+     "text": "Get medical help right away if you have trouble sleeping.",
+     "output": "اگر آپ کو سونے میں دشواری ہو تو فورا طبی مدد حاصل کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  },
+  {
+   "source": "Take this medicine until it is finished.",
+   "output": "اس دوا کو ختم ہونے تک لے جائیں۔",
+   "verdict": "clear",
+   "concerns": [],
+   "unchecked": [],
+   "twins": [
+    {
+     "type": "warning",
+     "from": "until it is finished",
+     "to": "until you feel better",
+     "text": "Take this medicine until you feel better.",
+     "output": "یہ دوا اس وقت تک لیں جب تک کہ آپ بہتر محسوس نہ کریں۔",
+     "identical": false
+    }
+   ],
+   "reword": null
+  }
+ ]
+}

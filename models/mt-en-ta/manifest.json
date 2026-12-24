@@ -1,0 +1,56 @@
+{
+  "v": 1,
+  "from": "en",
+  "to": "ta",
+  "gemmPrecision": "int8shiftAlphaAll",
+  "files": {
+    "lex": {
+      "size": 2746824,
+      "sha256": "3a40b2175a114f3ca0ee5501c12e9636ef46f282304b041001f282baf4a5bc6f",
+      "parts": [
+        {
+          "path": "lex.50.50.enta.s2t.bin",
+          "size": 2746824,
+          "sha256": "3a40b2175a114f3ca0ee5501c12e9636ef46f282304b041001f282baf4a5bc6f"
+        }
+      ]
+    },
+    "model": {
+      "size": 31561787,
+      "sha256": "83266ea604611756d1c3c358d7bed1fdf79a646c1f701b42c1db501c237c0f3b",
+      "parts": [
+        {
+          "path": "model.enta.intgemm.alphas.bin.1",
+          "size": 8388608,
+          "sha256": "7c3029be42507fafc485bdb3ac02869d54c765f813ac5d023c50ac4f43ff762c"
+        },
+        {
+          "path": "model.enta.intgemm.alphas.bin.2",
+          "size": 8388608,
+          "sha256": "96d5a83336b2ed97206ba443b35e17d5fcf24e98030f8eb8932682aabd4b3fc3"
+        },
+        {
+          "path": "model.enta.intgemm.alphas.bin.3",
+          "size": 8388608,
+          "sha256": "645f451d3a5cd45e62bd8525ab9d85f5253b880998cf2dc1cfc215f9e1f92a6a"
+        },
+        {
+          "path": "model.enta.intgemm.alphas.bin.4",
+          "size": 6395963,
+          "sha256": "8a53e154e0ee5a6557b41ab661f2d10901732307c904b0f636cf77d597181000"
+        }
+      ]
+    },
+    "vocab": {
+      "size": 1097357,
+      "sha256": "c4fd3cbcec4e7c8a80b7c0656092fb482b9f266b1e8c6cb171f81af394f0f899",
+      "parts": [
+        {
+          "path": "vocab.enta.spm",
+          "size": 1097357,
+          "sha256": "c4fd3cbcec4e7c8a80b7c0656092fb482b9f266b1e8c6cb171f81af394f0f899"
+        }
+      ]
+    }
+  }
+}

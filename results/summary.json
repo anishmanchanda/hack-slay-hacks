@@ -1,0 +1,747 @@
+{
+ "instructions": 111,
+ "checks": 888,
+ "pairs": 2696,
+ "identical": 30,
+ "byType": {
+  "dose": {
+   "pairs": 976,
+   "identical": 4
+  },
+  "frequency": {
+   "pairs": 688,
+   "identical": 25
+  },
+  "timing": {
+   "pairs": 368,
+   "identical": 1
+  },
+  "duration": {
+   "pairs": 192,
+   "identical": 0
+  },
+  "limit": {
+   "pairs": 184,
+   "identical": 0
+  },
+  "negation": {
+   "pairs": 120,
+   "identical": 0
+  },
+  "warning": {
+   "pairs": 64,
+   "identical": 0
+  },
+  "site": {
+   "pairs": 104,
+   "identical": 0
+  }
+ },
+ "lost": 30,
+ "suspect": 48,
+ "partial": 5,
+ "clear": 805,
+ "backChecked": {
+  "checks": 333,
+  "flagged": 46,
+  "flaggedNotLost": 41
+ },
+ "planted": {
+  "planted": 867,
+  "caught": 865,
+  "byType": {
+   "dose": {
+    "planted": 315,
+    "caught": 315
+   },
+   "frequency": {
+    "planted": 221,
+    "caught": 219
+   },
+   "timing": {
+    "planted": 114,
+    "caught": 114
+   },
+   "duration": {
+    "planted": 60,
+    "caught": 60
+   },
+   "limit": {
+    "planted": 59,
+    "caught": 59
+   },
+   "negation": {
+    "planted": 41,
+    "caught": 41
+   },
+   "warning": {
+    "planted": 24,
+    "caught": 24
+   },
+   "site": {
+    "planted": 33,
+    "caught": 33
+   }
+  }
+ },
+ "rewords": {
+  "needed": 78,
+  "confirmed": 40,
+  "unconfirmed": 24,
+  "declined": 14
+ },
+ "warnings": {
+  "instructions": 26,
+  "checks": 208,
+  "pairs": 544,
+  "identical": 2,
+  "lost": 2,
+  "suspect": 12,
+  "partial": 37,
+  "clear": 157,
+  "backChecked": {
+   "checks": 78,
+   "flagged": 10,
+   "flaggedNotLost": 10
+  },
+  "rewords": {
+   "needed": 14,
+   "confirmed": 4,
+   "unconfirmed": 3,
+   "declined": 7
+  },
+  "languages": [
+   {
+    "lang": "hi",
+    "pairs": 68,
+    "identical": 0,
+    "lost": 0,
+    "suspect": 0,
+    "partial": 5,
+    "clear": 21
+   },
+   {
+    "lang": "bn",
+    "pairs": 68,
+    "identical": 0,
+    "lost": 0,
+    "suspect": 0,
+    "partial": 5,
+    "clear": 21
+   },
+   {
+    "lang": "ta",
+    "pairs": 68,
+    "identical": 2,
+    "lost": 2,
+    "suspect": 0,
+    "partial": 4,
+    "clear": 20
+   },
+   {
+    "lang": "ur",
+    "pairs": 68,
+    "identical": 0,
+    "lost": 0,
+    "suspect": 0,
+    "partial": 5,
+    "clear": 21
+   },
+   {
+    "lang": "ar",
+    "pairs": 68,
+    "identical": 0,
+    "lost": 0,
+    "suspect": 3,
+    "partial": 5,
+    "clear": 18
+   },
+   {
+    "lang": "es",
+    "pairs": 68,
+    "identical": 0,
+    "lost": 0,
+    "suspect": 2,
+    "partial": 5,
+    "clear": 19
+   },
+   {
+    "lang": "vi",
+    "pairs": 68,
+    "identical": 0,
+    "lost": 0,
+    "suspect": 1,
+    "partial": 5,
+    "clear": 20
+   },
+   {
+    "lang": "zh",
+    "pairs": 68,
+    "identical": 0,
+    "lost": 0,
+    "suspect": 6,
+    "partial": 3,
+    "clear": 17
+   }
+  ]
+ },
+ "labels": {
+  "instructions": 26,
+  "checks": 208,
+  "pairs": 568,
+  "identical": 2,
+  "lost": 2,
+  "suspect": 155,
+  "partial": 6,
+  "clear": 45,
+  "shorthand": 152,
+  "leftInEnglish": 115,
+  "rewords": {
+   "needed": 157,
+   "confirmed": 55,
+   "unconfirmed": 96,
+   "declined": 6
+  },
+  "languages": [
+   {
+    "lang": "hi",
+    "lost": 1,
+    "suspect": 19,
+    "partial": 0,
+    "clear": 6,
+    "leftInEnglish": 11
+   },
+   {
+    "lang": "bn",
+    "lost": 0,
+    "suspect": 19,
+    "partial": 1,
+    "clear": 6,
+    "leftInEnglish": 11
+   },
+   {
+    "lang": "ta",
+    "lost": 0,
+    "suspect": 19,
+    "partial": 1,
+    "clear": 6,
+    "leftInEnglish": 17
+   },
+   {
+    "lang": "ur",
+    "lost": 1,
+    "suspect": 18,
+    "partial": 1,
+    "clear": 6,
+    "leftInEnglish": 6
+   },
+   {
+    "lang": "ar",
+    "lost": 0,
+    "suspect": 19,
+    "partial": 1,
+    "clear": 6,
+    "leftInEnglish": 17
+   },
+   {
+    "lang": "es",
+    "lost": 0,
+    "suspect": 20,
+    "partial": 0,
+    "clear": 6,
+    "leftInEnglish": 18
+   },
+   {
+    "lang": "vi",
+    "lost": 0,
+    "suspect": 19,
+    "partial": 1,
+    "clear": 6,
+    "leftInEnglish": 19
+   },
+   {
+    "lang": "zh",
+    "lost": 0,
+    "suspect": 22,
+    "partial": 1,
+    "clear": 3,
+    "leftInEnglish": 16
+   }
+  ]
+ },
+ "languages": [
+  {
+   "lang": "hi",
+   "instructions": 111,
+   "pairs": 337,
+   "identical": 2,
+   "byType": {
+    "dose": {
+     "pairs": 122,
+     "identical": 2
+    },
+    "frequency": {
+     "pairs": 86,
+     "identical": 0
+    },
+    "timing": {
+     "pairs": 46,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "warning": {
+     "pairs": 8,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 2,
+   "suspect": 0,
+   "partial": 1,
+   "clear": 108,
+   "reasons": {
+    "word": 0,
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
+  },
+  {
+   "lang": "bn",
+   "instructions": 111,
+   "pairs": 337,
+   "identical": 9,
+   "byType": {
+    "dose": {
+     "pairs": 122,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 86,
+     "identical": 9
+    },
+    "timing": {
+     "pairs": 46,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "warning": {
+     "pairs": 8,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 9,
+   "suspect": 0,
+   "partial": 1,
+   "clear": 101,
+   "reasons": {
+    "word": 0,
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
+  },
+  {
+   "lang": "ta",
+   "instructions": 111,
+   "pairs": 337,
+   "identical": 1,
+   "byType": {
+    "dose": {
+     "pairs": 122,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 86,
+     "identical": 1
+    },
+    "timing": {
+     "pairs": 46,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "warning": {
+     "pairs": 8,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 1,
+   "suspect": 1,
+   "partial": 1,
+   "clear": 108,
+   "reasons": {
+    "word": 1,
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
+  },
+  {
+   "lang": "ur",
+   "instructions": 111,
+   "pairs": 337,
+   "identical": 0,
+   "byType": {
+    "dose": {
+     "pairs": 122,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 86,
+     "identical": 0
+    },
+    "timing": {
+     "pairs": 46,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "warning": {
+     "pairs": 8,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 0,
+   "suspect": 0,
+   "partial": 1,
+   "clear": 110,
+   "reasons": {
+    "word": 0,
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
+  },
+  {
+   "lang": "ar",
+   "instructions": 111,
+   "pairs": 337,
+   "identical": 4,
+   "byType": {
+    "dose": {
+     "pairs": 122,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 86,
+     "identical": 4
+    },
+    "timing": {
+     "pairs": 46,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "warning": {
+     "pairs": 8,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 4,
+   "suspect": 9,
+   "partial": 0,
+   "clear": 98,
+   "reasons": {
+    "word": 3,
+    "number": 4,
+    "back": 10,
+    "english": 0,
+    "abbr": 0
+   }
+  },
+  {
+   "lang": "es",
+   "instructions": 111,
+   "pairs": 337,
+   "identical": 0,
+   "byType": {
+    "dose": {
+     "pairs": 122,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 86,
+     "identical": 0
+    },
+    "timing": {
+     "pairs": 46,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "warning": {
+     "pairs": 8,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 0,
+   "suspect": 2,
+   "partial": 1,
+   "clear": 108,
+   "reasons": {
+    "word": 0,
+    "number": 0,
+    "back": 2,
+    "english": 0,
+    "abbr": 0
+   }
+  },
+  {
+   "lang": "vi",
+   "instructions": 111,
+   "pairs": 337,
+   "identical": 9,
+   "byType": {
+    "dose": {
+     "pairs": 122,
+     "identical": 0
+    },
+    "frequency": {
+     "pairs": 86,
+     "identical": 9
+    },
+    "timing": {
+     "pairs": 46,
+     "identical": 0
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "warning": {
+     "pairs": 8,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 9,
+   "suspect": 3,
+   "partial": 0,
+   "clear": 99,
+   "reasons": {
+    "word": 3,
+    "number": 0,
+    "back": 0,
+    "english": 0,
+    "abbr": 0
+   }
+  },
+  {
+   "lang": "zh",
+   "instructions": 111,
+   "pairs": 337,
+   "identical": 5,
+   "byType": {
+    "dose": {
+     "pairs": 122,
+     "identical": 2
+    },
+    "frequency": {
+     "pairs": 86,
+     "identical": 2
+    },
+    "timing": {
+     "pairs": 46,
+     "identical": 1
+    },
+    "duration": {
+     "pairs": 24,
+     "identical": 0
+    },
+    "limit": {
+     "pairs": 23,
+     "identical": 0
+    },
+    "negation": {
+     "pairs": 15,
+     "identical": 0
+    },
+    "warning": {
+     "pairs": 8,
+     "identical": 0
+    },
+    "site": {
+     "pairs": 13,
+     "identical": 0
+    }
+   },
+   "lost": 5,
+   "suspect": 33,
+   "partial": 0,
+   "clear": 73,
+   "reasons": {
+    "word": 5,
+    "number": 3,
+    "back": 34,
+    "english": 0,
+    "abbr": 0
+   }
+  }
+ ],
+ "phrases": [
+  {
+   "type": "frequency",
+   "a": "every day",
+   "b": "every other day",
+   "pairs": 80,
+   "identical": 23,
+   "languages": [
+    "bn",
+    "ta",
+    "ar",
+    "vi"
+   ]
+  },
+  {
+   "type": "frequency",
+   "a": "once a week",
+   "b": "twice a week",
+   "pairs": 56,
+   "identical": 2,
+   "languages": [
+    "zh"
+   ]
+  },
+  {
+   "type": "dose",
+   "a": "250 mcg",
+   "b": "250 mg",
+   "pairs": 80,
+   "identical": 2,
+   "languages": [
+    "zh"
+   ]
+  },
+  {
+   "type": "dose",
+   "a": "half a tablespoon",
+   "b": "half a teaspoon",
+   "pairs": 8,
+   "identical": 1,
+   "languages": [
+    "hi"
+   ]
+  },
+  {
+   "type": "timing",
+   "a": "in the evening",
+   "b": "in the morning",
+   "pairs": 32,
+   "identical": 1,
+   "languages": [
+    "zh"
+   ]
+  },
+  {
+   "type": "dose",
+   "a": "one tablespoon",
+   "b": "one teaspoon",
+   "pairs": 80,
+   "identical": 1,
+   "languages": [
+    "hi"
+   ]
+  }
+ ]
+}
